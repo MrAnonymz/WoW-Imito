@@ -1,10 +1,12 @@
-# WoW Imito 1.5.14
+# WoW Imito 1.5.15
 
-- Fixed the joystick stopping when loot or bags close during a movement gesture.
-- Fixed action bar 4 moving to the right after mounting or changing pet state; custom positions and sizes are preserved.
-- Added Turnip compatibility settings for Adreno 710/720/732 and Samsung devices with Adreno 740.
-- Adjusted texture decoding on Qualcomm GPUs and Box64 memory mappings on Mali, while retaining existing GPU-specific fixes.
-- Fixed audio-buffer recovery that could worsen crackling after an underrun; playback now has room to adapt under load.
-- Problem reports retain the latest touch-control readback failure details without adding continuous logging.
-- Forever reports now retain recent launcher errors and observed startup phase timings, including failures after a long login.
-- If a problem persists in 1.5.14, send a fresh in-app report immediately after it occurs, with the screen or error you see.
+- New Forever installations open a prepared Battle.net launcher without running its installer. Battle.net continues to handle its own updates.
+- Reload can recover an unfinished Battle.net installation. Existing launchers, saved accounts and installed games are preserved.
+- Restored the 1.5.13 memory-mapping settings for classic clients using Mali + VirGL.
+- Problem reports now distinguish failures to start or connect to the graphics check, helping diagnose failed driver checks.
+- Forever now recognizes sustained low memory from the previous session even when Android does not report a low-memory kill, and reduces runtime memory use on the next launch.
+- Forever ECO now uses the game's frame limiter to reduce unnecessary CPU waiting while keeping the selected FPS limit. Previous game settings are restored when ECO is turned off.
+- Forever reports now retain the final recognized startup error even if the process closes its output immediately.
+- Touch controls now recover through a verified alternative readback when Android repeatedly returns damaged UI state, addressing disappearing joystick, autorun and walk/run buttons.
+- Improved VirGL handling of failed graphics allocations and transfers, and automatic graphics selection for affected Mali-G52 drivers.
+- If a problem persists, send a fresh report from 1.5.15 immediately after it happens. Low FPS and freezes on some Mali-G52 devices remain under investigation.
