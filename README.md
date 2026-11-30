@@ -1,5 +1,5 @@
 
-<p align="center">Also check out LOTRO Imito - https://github.com/MrAnonymz/LOTRO-Imito</p>
+
 
 <p align="center"><a href="README.md">English</a> · <a href="docs/readme/README.de.md">Deutsch</a> · <a href="docs/readme/README.cs.md">Čeština</a> · <a href="docs/readme/README.pl.md">Polski</a> · <a href="docs/readme/README.ru.md">Русский</a> · <a href="docs/readme/README.it.md">Italiano</a> · <a href="docs/readme/README.es.md">Español</a> · <a href="docs/readme/README.zh-CN.md">简体中文</a> · <a href="docs/readme/README.ja.md">日本語</a> · <a href="docs/readme/README.tr.md">Türkçe</a> · <a href="docs/readme/README.ar.md">العربية</a></p>
 
@@ -22,7 +22,7 @@
   <thead><tr><th>Supporter</th></tr></thead>
   <tbody><tr><td><strong>Amunkyinatuxedo9</strong></td></tr></tbody>
 </table>
-
+<p align="center">Also check out LOTRO Imito - https://github.com/MrAnonymz/LOTRO-Imito</p>
 
 
 
