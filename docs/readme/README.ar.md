@@ -143,8 +143,6 @@
 
 https://github.com/user-attachments/assets/42c25ccb-5174-4ab2-91b8-37bb56bfc82c
 
-**[تنزيل الفيديو بالجودة الأصلية (3:53, MP4)](https://github.com/MrAnonymz/WoW-Imito/releases/download/imito-touch-ui-features/Imito-Touch-UI-Features-Music-Louder.mp4)**
-
 - **Imito Touch UI:** عناصر تحكم قابلة للتحريك وتغيير الحجم، مع إمكانية تثبيت نافذة الدردشة. افتح **Menu > Touch UI > Show tutorial** لتعلّم التحكم؛ يحفظ **Save & reload** ترتيب واجهتك.
 - **وحدات التحكم والإضافات:** يتوفر ConsolePort وإضافات اختيارية، ويختلف توفرها بحسب عميل اللعبة؛ تفاصيل الإعداد أدناه.
 - **أجهزة الألعاب المحمولة ذات الشاشتين:** عرض حي للخريطة المصغرة والدردشة والمهام ومعلومات اللاعب والهدف على شاشة ثانية مستقلة. فعّل **Options > Controller > Second-screen controls**، واستخدم **Displays** لإعادة الاتصال. تتوفر أيضًا واجهتا لوحة اللمس ولوحة المفاتيح.

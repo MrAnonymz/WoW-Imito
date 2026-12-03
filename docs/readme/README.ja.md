@@ -141,8 +141,6 @@ GitHub から APK をダウンロードし、SHA-256 を同じリリースの `S
 
 https://github.com/user-attachments/assets/42c25ccb-5174-4ab2-91b8-37bb56bfc82c
 
-**[元の画質で動画をダウンロード (3:53, MP4)](https://github.com/MrAnonymz/WoW-Imito/releases/download/imito-touch-ui-features/Imito-Touch-UI-Features-Music-Louder.mp4)**
-
 - **Imito Touch UI：** 移動やサイズ変更が可能な操作ボタンと、固定できるチャットを備えています。**Menu > Touch UI > Show tutorial** で操作方法を学べます。**Save & reload** でレイアウトを保存できます。
 - **コントローラーとアドオン：** ConsolePort と任意のアドオンを用意しています。利用できるものはゲームクライアントによって異なります。設定方法は下記を参照してください。
 - **2 画面の携帯型ゲーム機：** 独立した第 2 画面に、ミニマップ、チャット、クエスト、プレイヤーとターゲットの情報をリアルタイムで表示します。**Options > Controller > Second-screen controls** を有効にし、再接続には **Displays** を使用します。トラックパッド画面とキーボード画面も利用できます。

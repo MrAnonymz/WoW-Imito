@@ -141,8 +141,6 @@ Depolama ihtiyacı istemciye ve güncellemelere göre değişir. Sunucunuzun ger
 
 https://github.com/user-attachments/assets/42c25ccb-5174-4ab2-91b8-37bb56bfc82c
 
-**[Videoyu orijinal kalitesinde indir (3:53, MP4)](https://github.com/MrAnonymz/WoW-Imito/releases/download/imito-touch-ui-features/Imito-Touch-UI-Features-Music-Louder.mp4)**
-
 - **Imito Touch UI:** taşınabilir, yeniden boyutlandırılabilir kontroller ve ekrana sabitlenebilir sohbet. Kontrolleri öğrenmek için **Menu > Touch UI > Show tutorial** yolunu açın; **Save & reload** düzeninizi kaydeder.
 - **Kontrolcüler ve eklentiler:** ConsolePort ve isteğe bağlı eklentilerin kullanılabilirliği oyun istemcisine bağlıdır; kurulum ayrıntıları aşağıdadır.
 - **Çift ekranlı el konsolları:** ayrı bir ekranda canlı küçük harita, sohbet, görevler ve oyuncu/hedef bilgileri. **Options > Controller > Second-screen controls** seçeneğini etkinleştirin; yeniden bağlanmak için **Displays** seçeneğini kullanın. Dokunmatik yüzey ve klavye görünümleri de mevcuttur.

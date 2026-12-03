@@ -141,8 +141,6 @@ Der Speicherbedarf hängt vom Client und den Updates ab. Verwende den vollständ
 
 https://github.com/user-attachments/assets/42c25ccb-5174-4ab2-91b8-37bb56bfc82c
 
-**[Video in voller Qualität herunterladen (3:53, MP4)](https://github.com/MrAnonymz/WoW-Imito/releases/download/imito-touch-ui-features/Imito-Touch-UI-Features-Music-Louder.mp4)**
-
 - **Imito Touch UI:** verschiebbare und skalierbare Bedienelemente sowie ein anheftbarer Chat. Unter **Menu > Touch UI > Show tutorial** lernst du die Steuerung kennen; **Save & reload** speichert deine Anordnung.
 - **Controller und Addons:** ConsolePort und optionale Addons, deren Verfügbarkeit vom Spielclient abhängt; Einzelheiten zur Einrichtung findest du weiter unten.
 - **Handhelds mit zwei Bildschirmen:** Live-Minimap, Chat, Quests sowie Spieler- und Zielinformationen auf einem separaten Bildschirm. Aktiviere **Options > Controller > Second-screen controls**; mit **Displays** stellst du die Verbindung erneut her. Trackpad- und Tastaturansichten sind ebenfalls verfügbar.
