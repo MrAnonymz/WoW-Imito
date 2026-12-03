@@ -139,7 +139,9 @@ Lo spazio necessario varia in base al client e agli aggiornamenti. Usa il client
 
 ## Funzionalità e comandi
 
-https://github.com/user-attachments/assets/42c25ccb-5174-4ab2-91b8-37bb56bfc82c
+| Funzioni di Imito Touch UI | Guida alla configurazione di WoW Imito |
+| --- | --- |
+| [![Funzioni di Imito Touch UI on YouTube](https://i.ytimg.com/vi/hhpCpuW05fU/mqdefault.jpg)](https://www.youtube.com/watch?v=hhpCpuW05fU) | [![Guida alla configurazione di WoW Imito on YouTube](https://i.ytimg.com/vi/8TMx93QF6KE/mqdefault.jpg)](https://www.youtube.com/watch?v=8TMx93QF6KE) |
 
 - **Imito Touch UI:** comandi spostabili e ridimensionabili e chat fissabile sullo schermo. Apri **Menu > Touch UI > Show tutorial** per imparare a usare i comandi; **Save & reload** salva la disposizione.
 - **Controller e addon:** ConsolePort e addon opzionali, la cui disponibilità dipende dal client di gioco; i dettagli di configurazione sono riportati sotto.

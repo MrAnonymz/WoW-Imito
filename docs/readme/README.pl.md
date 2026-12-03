@@ -139,7 +139,9 @@ Zapotrzebowanie na miejsce zależy od klienta i aktualizacji. Potrzebujesz pełn
 
 ## Funkcje i sterowanie
 
-https://github.com/user-attachments/assets/42c25ccb-5174-4ab2-91b8-37bb56bfc82c
+| Funkcje Imito Touch UI | Konfiguracja WoW Imito krok po kroku |
+| --- | --- |
+| [![Funkcje Imito Touch UI on YouTube](https://i.ytimg.com/vi/hhpCpuW05fU/mqdefault.jpg)](https://www.youtube.com/watch?v=hhpCpuW05fU) | [![Konfiguracja WoW Imito krok po kroku on YouTube](https://i.ytimg.com/vi/8TMx93QF6KE/mqdefault.jpg)](https://www.youtube.com/watch?v=8TMx93QF6KE) |
 
 - **Imito Touch UI:** przesuwane elementy sterowania z możliwością zmiany rozmiaru oraz przypinany czat. Otwórz **Menu > Touch UI > Show tutorial**, aby poznać sterowanie; **Save & reload** zapisuje układ.
 - **Kontrolery i addony:** ConsolePort oraz opcjonalne addony, których dostępność zależy od klienta gry; szczegóły konfiguracji znajdziesz poniżej.

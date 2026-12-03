@@ -142,7 +142,9 @@ Storage needs vary by client and updates. Use the complete client required by yo
 
 ## Features & controls
 
-https://github.com/user-attachments/assets/42c25ccb-5174-4ab2-91b8-37bb56bfc82c
+| Imito Touch UI – features | WoW Imito – setup guide |
+| --- | --- |
+| [![Imito Touch UI – features on YouTube](https://i.ytimg.com/vi/hhpCpuW05fU/mqdefault.jpg)](https://www.youtube.com/watch?v=hhpCpuW05fU) | [![WoW Imito – setup guide on YouTube](https://i.ytimg.com/vi/8TMx93QF6KE/mqdefault.jpg)](https://www.youtube.com/watch?v=8TMx93QF6KE) |
 
 - **Imito Touch UI:** movable, resizable controls and pinnable chat. Open **Menu > Touch UI > Show tutorial** to learn the controls; **Save & reload** keeps your layout.
 - **Controllers & addons:** ConsolePort and optional addons, with availability depending on the game client; setup details below.

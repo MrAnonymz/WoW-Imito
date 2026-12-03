@@ -139,7 +139,9 @@ Depolama ihtiyacı istemciye ve güncellemelere göre değişir. Sunucunuzun ger
 
 ## Özellikler ve kontroller
 
-https://github.com/user-attachments/assets/42c25ccb-5174-4ab2-91b8-37bb56bfc82c
+| Imito Touch UI özellikleri | WoW Imito kurulum rehberi |
+| --- | --- |
+| [![Imito Touch UI özellikleri on YouTube](https://i.ytimg.com/vi/hhpCpuW05fU/mqdefault.jpg)](https://www.youtube.com/watch?v=hhpCpuW05fU) | [![WoW Imito kurulum rehberi on YouTube](https://i.ytimg.com/vi/8TMx93QF6KE/mqdefault.jpg)](https://www.youtube.com/watch?v=8TMx93QF6KE) |
 
 - **Imito Touch UI:** taşınabilir, yeniden boyutlandırılabilir kontroller ve ekrana sabitlenebilir sohbet. Kontrolleri öğrenmek için **Menu > Touch UI > Show tutorial** yolunu açın; **Save & reload** düzeninizi kaydeder.
 - **Kontrolcüler ve eklentiler:** ConsolePort ve isteğe bağlı eklentilerin kullanılabilirliği oyun istemcisine bağlıdır; kurulum ayrıntıları aşağıdadır.

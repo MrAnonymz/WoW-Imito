@@ -141,7 +141,9 @@
 
 ## الميزات والتحكم
 
-https://github.com/user-attachments/assets/42c25ccb-5174-4ab2-91b8-37bb56bfc82c
+| ميزات Imito Touch UI | دليل إعداد WoW Imito |
+| --- | --- |
+| [![ميزات Imito Touch UI on YouTube](https://i.ytimg.com/vi/hhpCpuW05fU/mqdefault.jpg)](https://www.youtube.com/watch?v=hhpCpuW05fU) | [![دليل إعداد WoW Imito on YouTube](https://i.ytimg.com/vi/8TMx93QF6KE/mqdefault.jpg)](https://www.youtube.com/watch?v=8TMx93QF6KE) |
 
 - **Imito Touch UI:** عناصر تحكم قابلة للتحريك وتغيير الحجم، مع إمكانية تثبيت نافذة الدردشة. افتح **Menu > Touch UI > Show tutorial** لتعلّم التحكم؛ يحفظ **Save & reload** ترتيب واجهتك.
 - **وحدات التحكم والإضافات:** يتوفر ConsolePort وإضافات اختيارية، ويختلف توفرها بحسب عميل اللعبة؛ تفاصيل الإعداد أدناه.

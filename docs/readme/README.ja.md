@@ -139,7 +139,9 @@ GitHub から APK をダウンロードし、SHA-256 を同じリリースの `S
 
 ## 機能と操作
 
-https://github.com/user-attachments/assets/42c25ccb-5174-4ab2-91b8-37bb56bfc82c
+| Imito Touch UI の機能 | WoW Imito のセットアップガイド |
+| --- | --- |
+| [![Imito Touch UI の機能 on YouTube](https://i.ytimg.com/vi/hhpCpuW05fU/mqdefault.jpg)](https://www.youtube.com/watch?v=hhpCpuW05fU) | [![WoW Imito のセットアップガイド on YouTube](https://i.ytimg.com/vi/8TMx93QF6KE/mqdefault.jpg)](https://www.youtube.com/watch?v=8TMx93QF6KE) |
 
 - **Imito Touch UI：** 移動やサイズ変更が可能な操作ボタンと、固定できるチャットを備えています。**Menu > Touch UI > Show tutorial** で操作方法を学べます。**Save & reload** でレイアウトを保存できます。
 - **コントローラーとアドオン：** ConsolePort と任意のアドオンを用意しています。利用できるものはゲームクライアントによって異なります。設定方法は下記を参照してください。

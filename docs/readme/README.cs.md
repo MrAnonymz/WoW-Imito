@@ -139,7 +139,9 @@ Potřebné místo se liší podle klienta a aktualizací. Použijte úplného kl
 
 ## Funkce a ovládání
 
-https://github.com/user-attachments/assets/42c25ccb-5174-4ab2-91b8-37bb56bfc82c
+| Funkce Imito Touch UI | Návod k nastavení WoW Imito |
+| --- | --- |
+| [![Funkce Imito Touch UI on YouTube](https://i.ytimg.com/vi/hhpCpuW05fU/mqdefault.jpg)](https://www.youtube.com/watch?v=hhpCpuW05fU) | [![Návod k nastavení WoW Imito on YouTube](https://i.ytimg.com/vi/8TMx93QF6KE/mqdefault.jpg)](https://www.youtube.com/watch?v=8TMx93QF6KE) |
 
 - **Imito Touch UI:** ovládací prvky lze přesouvat a měnit jejich velikost; chat lze připnout. Ovládání se naučíte v **Menu > Touch UI > Show tutorial**; **Save & reload** uloží vaše rozložení.
 - **Herní ovladače a addony:** ConsolePort a volitelné addony, jejichž dostupnost závisí na herním klientovi; podrobnosti o nastavení najdete níže.
