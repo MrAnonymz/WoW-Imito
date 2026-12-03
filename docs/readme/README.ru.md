@@ -139,9 +139,7 @@ WoW Imito использует общее хранилище Android для по
 
 ## Возможности и управление
 
-[![Видео о возможностях Imito Touch UI](../../assets/imito-touch-ui-features.jpg)](https://github.com/MrAnonymz/WoW-Imito/releases/download/imito-touch-ui-features/Imito-Touch-UI-Features-Music-Louder.mp4)
-
-**[Скачать видео о возможностях Imito Touch UI (3:53, MP4)](https://github.com/MrAnonymz/WoW-Imito/releases/download/imito-touch-ui-features/Imito-Touch-UI-Features-Music-Louder.mp4)**
+**[Скачать видео в полном качестве (3:53, MP4)](https://github.com/MrAnonymz/WoW-Imito/releases/download/imito-touch-ui-features/Imito-Touch-UI-Features-Music-Louder.mp4)**
 
 - **Imito Touch UI:** элементы управления можно перемещать и изменять их размер, а чат — закреплять. Откройте **Menu > Touch UI > Show tutorial**, чтобы освоить управление; **Save & reload** сохраняет расположение элементов.
 - **Контроллеры и аддоны:** ConsolePort и дополнительные аддоны, доступность которых зависит от игрового клиента; сведения о настройке приведены ниже.

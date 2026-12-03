@@ -141,9 +141,7 @@
 
 ## الميزات والتحكم
 
-[![فيديو يعرض ميزات Imito Touch UI](../../assets/imito-touch-ui-features.jpg)](https://github.com/MrAnonymz/WoW-Imito/releases/download/imito-touch-ui-features/Imito-Touch-UI-Features-Music-Louder.mp4)
-
-**[تنزيل فيديو ميزات Imito Touch UI (3:53, MP4)](https://github.com/MrAnonymz/WoW-Imito/releases/download/imito-touch-ui-features/Imito-Touch-UI-Features-Music-Louder.mp4)**
+**[تنزيل الفيديو بالجودة الأصلية (3:53, MP4)](https://github.com/MrAnonymz/WoW-Imito/releases/download/imito-touch-ui-features/Imito-Touch-UI-Features-Music-Louder.mp4)**
 
 - **Imito Touch UI:** عناصر تحكم قابلة للتحريك وتغيير الحجم، مع إمكانية تثبيت نافذة الدردشة. افتح **Menu > Touch UI > Show tutorial** لتعلّم التحكم؛ يحفظ **Save & reload** ترتيب واجهتك.
 - **وحدات التحكم والإضافات:** يتوفر ConsolePort وإضافات اختيارية، ويختلف توفرها بحسب عميل اللعبة؛ تفاصيل الإعداد أدناه.

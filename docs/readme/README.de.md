@@ -139,9 +139,7 @@ Der Speicherbedarf hängt vom Client und den Updates ab. Verwende den vollständ
 
 ## Funktionen und Steuerung
 
-[![Funktionsvideo zu Imito Touch UI](../../assets/imito-touch-ui-features.jpg)](https://github.com/MrAnonymz/WoW-Imito/releases/download/imito-touch-ui-features/Imito-Touch-UI-Features-Music-Louder.mp4)
-
-**[Funktionsvideo zu Imito Touch UI herunterladen (3:53, MP4)](https://github.com/MrAnonymz/WoW-Imito/releases/download/imito-touch-ui-features/Imito-Touch-UI-Features-Music-Louder.mp4)**
+**[Video in voller Qualität herunterladen (3:53, MP4)](https://github.com/MrAnonymz/WoW-Imito/releases/download/imito-touch-ui-features/Imito-Touch-UI-Features-Music-Louder.mp4)**
 
 - **Imito Touch UI:** verschiebbare und skalierbare Bedienelemente sowie ein anheftbarer Chat. Unter **Menu > Touch UI > Show tutorial** lernst du die Steuerung kennen; **Save & reload** speichert deine Anordnung.
 - **Controller und Addons:** ConsolePort und optionale Addons, deren Verfügbarkeit vom Spielclient abhängt; Einzelheiten zur Einrichtung findest du weiter unten.
