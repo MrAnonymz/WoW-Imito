@@ -44,6 +44,61 @@ Android のスマートフォン、タブレット、携帯型ゲーム機で、
 
 **[APK をダウンロード](https://github.com/MrAnonymz/WoW-Imito/releases/latest)** · **[最新のパッチノート](https://github.com/MrAnonymz/WoW-Imito/releases/latest)** · **[すべてのリリース](https://github.com/MrAnonymz/WoW-Imito/releases)**
 
+<a name="faq"></a>
+<details>
+<summary><strong>FAQ — ダウンロード・ログイン・セキュリティ</strong></summary>
+
+<details>
+<summary>APK が約 1 GB あるのはなぜですか？</summary>
+
+WoW Imito には、Android で WoW を動かすための Windows 互換ソフトウェアが含まれています。Wine、Box64、Linux ランタイム、グラフィックスと音声のライブラリ、タッチ UI の素材がパッケージの大部分を占めます。ゲームファイルは別途インストールします。展開したランタイムとゲームクライアント用の空き容量も確保してください。 WoW Forever 用の Battle.net ランチャーファイルも APK に含まれ、ダウンロード容量のかなりの部分を占めます。
+
+</details>
+
+<details>
+<summary>なぜ「すべてのファイルへのアクセス」を求められますか？</summary>
+
+WoW Imito は Android の共有ストレージを使い、端末や SD カードにある WoW フォルダーを検索し、ゲームファイルの読み込み、取り込み、更新を行います。選択したゲームフォルダー以外にも及ぶ権限のため、Android では「すべてのファイルへのアクセス」と表示されます。
+
+</details>
+
+<details>
+<summary>なぜ Android はこの提供元からのインストールを許可するよう求めますか？</summary>
+
+アプリ内のアップデーターは、Android のパッケージインストーラーを使って WoW Imito の新バージョンをインストールします。容量の小さい差分更新がある場合は、APK を再構成し、Android に渡す前に SHA-256 を確認します。GitHub から更新をダウンロードして手動でインストールすることもできます。
+
+</details>
+
+<details>
+<summary>ゲームのパスワードはどこに入力しますか？</summary>
+
+クラシッククライアントでは、選択したレルムのゲームクライアントのログイン画面を使います。WoW Forever では、アプリが開く Blizzard の Battle.net ランチャーでログインします。WoW Imito 専用のアカウントを作る必要はありません。コミュニティレルムごとに異なるパスワードを使用し、Battle.net のアカウント保護を有効にしておいてください。
+
+</details>
+
+<details>
+<summary>問題を報告すると、どのデータが送信されますか？</summary>
+
+報告には、端末モデル、アプリのバージョン、ゲームクライアント、不具合の情報などの診断データと、入力したメモが含まれます。アプリの報告中継サービスを経由して、公開の GitHub Issue として投稿されます。クラッシュの自動報告は初期設定で無効です。メモにパスワードや個人情報を書かないでください。
+
+</details>
+
+<details>
+<summary>ウイルス対策ソフトや AI 分析が APK に警告を出すのはなぜですか？</summary>
+
+広範なストレージアクセス、更新インストーラー、バイナリコンポーネント、ネイティブフックなどが検出対象になる場合があります。ネイティブフックは、ゲームの描画、ウィンドウ、入力を Android と連携させるために使われます。静的解析は確認すべきリスクを見つける手段です。動作中のすべての挙動を検証できるわけではなく、リスクの指摘だけで悪意のある APK とは判断できません。 Battle.net ランチャーは、バイナリ形式で配布されるプロプライエタリなコンポーネントの一例です。 [サードパーティーコンポーネントに関する通知](../../THIRD-PARTY-NOTICES.txt)
+
+</details>
+
+<details>
+<summary>ダウンロードしたファイルを確認するには？</summary>
+
+GitHub から APK をダウンロードし、SHA-256 を同じリリースの `SHA256SUMS.txt` と照合してください。Windows では `Get-FileHash .\WoW-Imito-Public.apk -Algorithm SHA256` を使えます。Android は APK の署名を検証し、更新の署名元がインストール済みアプリと一致することを確認します。信頼できるリリースと照合すれば、ファイルの完全性と配布元を確認できます。 [WoW Imito のリリース](https://github.com/MrAnonymz/WoW-Imito/releases)
+
+</details>
+
+</details>
+
 > [!IMPORTANT]
 > **不具合が見つかったら、WoW Imito の Settings > Report problem を開いてください。** 何が起きたか、そのとき何をしていたかを記入してください。原因の調査に役立つよう、アプリがデバイスとゲームの情報を報告に添付します。
 >

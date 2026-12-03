@@ -44,6 +44,61 @@ Uruchamiaj oryginalne i zmodyfikowane klienty **World of Warcraft** na telefonac
 
 **[Pobierz APK](https://github.com/MrAnonymz/WoW-Imito/releases/latest)** · **[Opis najnowszej aktualizacji](https://github.com/MrAnonymz/WoW-Imito/releases/latest)** · **[Wszystkie wydania](https://github.com/MrAnonymz/WoW-Imito/releases)**
 
+<a name="faq"></a>
+<details>
+<summary><strong>FAQ — Pobieranie, logowanie i bezpieczeństwo</strong></summary>
+
+<details>
+<summary>Dlaczego APK zajmuje około 1 GB?</summary>
+
+WoW Imito zawiera oprogramowanie zapewniające zgodność z Windows, dzięki któremu gra działa na Androidzie. Większość pakietu stanowią Wine, Box64, środowisko linuksowe, biblioteki grafiki i dźwięku oraz pliki interfejsu dotykowego. Pliki gry są instalowane oddzielnie. Zarezerwuj dodatkowe miejsce na rozpakowane środowisko i klienta gry. APK zawiera też pliki launchera Battle.net dla WoW Forever, które stanowią znaczną część pobieranego pakietu.
+
+</details>
+
+<details>
+<summary>Dlaczego aplikacja prosi o dostęp do wszystkich plików?</summary>
+
+WoW Imito używa pamięci współdzielonej Androida do wyszukiwania folderów WoW w telefonie lub na karcie SD oraz do odczytu, importowania i aktualizowania plików gry. Android nazywa to uprawnienie „Dostęp do wszystkich plików”, ponieważ obejmuje ono więcej niż wybrany folder gry.
+
+</details>
+
+<details>
+<summary>Dlaczego Android pyta o zgodę na instalowanie z tego źródła?</summary>
+
+Mechanizm aktualizacji korzysta z instalatora pakietów Androida do instalowania nowych wersji WoW Imito. Jeśli dostępna jest mniejsza aktualizacja różnicowa, aplikacja odtwarza z niej APK i sprawdza jego sumę SHA-256 przed przekazaniem go do Androida. Aktualizacje można też instalować ręcznie z GitHuba.
+
+</details>
+
+<details>
+<summary>Gdzie wpisuję hasło do gry?</summary>
+
+W klasycznych klientach logowanie odbywa się na ekranie logowania klienta gry dla wybranego serwera. W WoW Forever aplikacja otwiera do logowania launcher Battle.net firmy Blizzard. Samo WoW Imito nie wymaga osobnego konta. Używaj innego hasła dla każdego serwera społeczności i pozostaw włączone zabezpieczenia konta Battle.net.
+
+</details>
+
+<details>
+<summary>Jakie dane są wysyłane, gdy zgłaszam problem?</summary>
+
+Wysłane zgłoszenie zawiera dane diagnostyczne, takie jak model urządzenia, wersja aplikacji, klient gry i informacje o błędzie, a także Twoją notatkę. Usługa przekazująca zgłoszenia publikuje je jako publiczne zgłoszenia na GitHubie. Automatyczne raporty o awariach są domyślnie wyłączone. Nie wpisuj do notatki haseł ani danych osobowych.
+
+</details>
+
+<details>
+<summary>Dlaczego antywirus lub analiza AI mogą oznaczyć APK jako podejrzany?</summary>
+
+Skaner może wskazać szeroki dostęp do pamięci, instalator aktualizacji, komponenty binarne lub natywne hooki. Hooki pomagają połączyć grafikę, okna i sterowanie gry z Androidem. Analiza statyczna pozwala wskazać zagrożenia do sprawdzenia. Nie weryfikuje całego zachowania podczas działania, a sama ocena ryzyka nie dowodzi obecności złośliwego kodu. Launcher Battle.net to przykład zamkniętego komponentu dostarczanego jako plik binarny. [Informacje o komponentach zewnętrznych](../../THIRD-PARTY-NOTICES.txt)
+
+</details>
+
+<details>
+<summary>Jak zweryfikować pobrany plik?</summary>
+
+Pobierz APK ze strony GitHub i porównaj jego SHA-256 z plikiem `SHA256SUMS.txt` z tego samego wydania. W systemie Windows użyj `Get-FileHash .\WoW-Imito-Public.apk -Algorithm SHA256`. Android sprawdza podpis APK oraz to, czy aktualizacja ma taką samą tożsamość podpisującego jak zainstalowana aplikacja. Porównanie z zaufanym wydaniem pozwala sprawdzić integralność i pochodzenie pliku. [Wydania WoW Imito](https://github.com/MrAnonymz/WoW-Imito/releases)
+
+</details>
+
+</details>
+
 > [!IMPORTANT]
 > **Wystąpił błąd? W WoW Imito otwórz Settings > Report problem.** Opisz, co się stało i co wtedy robiłeś. Aplikacja dołącza do zgłoszenia informacje o urządzeniu i grze, które pomagają ustalić przyczynę problemu.
 >

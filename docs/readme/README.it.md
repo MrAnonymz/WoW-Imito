@@ -44,6 +44,61 @@ Esegui client originali e personalizzati di **World of Warcraft** su telefoni, t
 
 **[Scarica l’APK](https://github.com/MrAnonymz/WoW-Imito/releases/latest)** · **[Note dell’ultimo aggiornamento](https://github.com/MrAnonymz/WoW-Imito/releases/latest)** · **[Tutte le versioni](https://github.com/MrAnonymz/WoW-Imito/releases)**
 
+<a name="faq"></a>
+<details>
+<summary><strong>FAQ — Download, accesso e sicurezza</strong></summary>
+
+<details>
+<summary>Perché l’APK è grande circa 1 GB?</summary>
+
+WoW Imito include il software di compatibilità con Windows necessario per eseguire WoW su Android. Wine, Box64, l’ambiente Linux, le librerie grafiche e audio e i file dell’interfaccia touch occupano la maggior parte del pacchetto. I file di gioco si installano separatamente. Prevedi spazio aggiuntivo per l’ambiente estratto e il client di gioco. L’APK include anche i file del launcher Battle.net per WoW Forever, che rappresentano una parte considerevole del download.
+
+</details>
+
+<details>
+<summary>Perché l’app chiede l’accesso a tutti i file?</summary>
+
+WoW Imito usa lo spazio di archiviazione condiviso di Android per trovare le cartelle di WoW già presenti sul dispositivo o sulla scheda SD e per leggere, importare o aggiornare i file di gioco. Android chiama questo permesso “Accesso a tutti i file” perché si estende oltre la cartella di gioco selezionata.
+
+</details>
+
+<details>
+<summary>Perché Android chiede di consentire l’installazione da questa fonte?</summary>
+
+Il sistema di aggiornamento dell’app usa il programma di installazione di Android per installare le nuove versioni di WoW Imito. Quando è disponibile un aggiornamento differenziale più piccolo, l’app ricostruisce l’APK e verifica il suo SHA-256 prima di passarlo ad Android. Puoi anche installare gli aggiornamenti manualmente da GitHub.
+
+</details>
+
+<details>
+<summary>Dove inserisco la password di gioco?</summary>
+
+Per i client classici, accedi dalla schermata di login del client per il reame scelto. Per WoW Forever, accedi dal launcher Battle.net di Blizzard, che viene aperto dall’app. WoW Imito non richiede un account separato. Usa una password diversa per ogni reame della community e mantieni attive le protezioni dell’account Battle.net.
+
+</details>
+
+<details>
+<summary>Quali dati vengono inviati quando segnalo un problema?</summary>
+
+La segnalazione contiene dati diagnostici, come il modello del dispositivo, la versione dell’app, il client di gioco e informazioni sull’errore, oltre alla nota che aggiungi. Il servizio di inoltro dell’app la pubblica come segnalazione pubblica su GitHub. I report automatici degli arresti anomali sono disattivati per impostazione predefinita. Evita di inserire password o dati personali nella nota.
+
+</details>
+
+<details>
+<summary>Perché un antivirus o un’analisi IA potrebbe segnalare l’APK?</summary>
+
+Uno scanner può segnalare l’ampio accesso ai file, l’installazione degli aggiornamenti, i componenti binari o gli hook nativi. Questi hook aiutano a collegare grafica, finestre e comandi di gioco ad Android. Un’analisi statica può indicare rischi da approfondire. Non può verificare tutto il comportamento in esecuzione e un’indicazione di rischio da sola non dimostra che l’APK sia dannoso. Il launcher Battle.net è un esempio di componente proprietario distribuito in formato binario. [Note sui componenti di terze parti](../../THIRD-PARTY-NOTICES.txt)
+
+</details>
+
+<details>
+<summary>Come verifico il download?</summary>
+
+Scarica l’APK dalla pagina GitHub e confronta il suo SHA-256 con `SHA256SUMS.txt` della stessa versione. Su Windows, usa `Get-FileHash .\WoW-Imito-Public.apk -Algorithm SHA256`. Android controlla la firma dell’APK e verifica che gli aggiornamenti corrispondano alla firma dell’app installata. Il confronto con una versione attendibile permette di verificare integrità e provenienza. [Versioni di WoW Imito](https://github.com/MrAnonymz/WoW-Imito/releases)
+
+</details>
+
+</details>
+
 > [!IMPORTANT]
 > **Hai trovato un bug? Apri Settings > Report problem in WoW Imito.** Descrivi cosa è successo e cosa stavi facendo quando si è verificato il problema. L’app include nella segnalazione informazioni sul dispositivo e sul gioco per aiutare a individuare la causa.
 >

@@ -44,6 +44,61 @@
 
 **[APK’yı indir](https://github.com/MrAnonymz/WoW-Imito/releases/latest)** · **[Son güncellemenin notları](https://github.com/MrAnonymz/WoW-Imito/releases/latest)** · **[Tüm sürümler](https://github.com/MrAnonymz/WoW-Imito/releases)**
 
+<a name="faq"></a>
+<details>
+<summary><strong>SSS — İndirme, oturum açma ve güvenlik</strong></summary>
+
+<details>
+<summary>APK neden yaklaşık 1 GB?</summary>
+
+WoW Imito, WoW’u Android’de çalıştırmak için gereken Windows uyumluluk yazılımlarını içerir. Paketin büyük bölümünü Wine, Box64, Linux çalışma ortamı, grafik ve ses kitaplıkları ve dokunmatik arayüz dosyaları oluşturur. Oyun dosyaları ayrı kurulur. Açılan çalışma ortamı ve oyun istemcisi için ek depolama alanı ayırın. APK, indirme boyutunun önemli bir bölümünü oluşturan WoW Forever için Battle.net başlatıcı dosyalarını da içerir.
+
+</details>
+
+<details>
+<summary>Uygulama neden tüm dosyalara erişim istiyor?</summary>
+
+WoW Imito, telefonda veya SD kartta mevcut WoW klasörlerini bulmak ve oyun dosyalarını okumak, içe aktarmak ya da güncellemek için Android’in paylaşılan depolama alanını kullanır. İzin yalnızca seçilen oyun klasörünü kapsamadığı için Android bunu “Tüm dosyalara erişim” olarak adlandırır.
+
+</details>
+
+<details>
+<summary>Android neden bu kaynaktan yüklemeye izin vermemi istiyor?</summary>
+
+Uygulama içi güncelleyici, yeni WoW Imito sürümlerini kurmak için Android’in paket yükleyicisini kullanır. Daha küçük bir fark güncellemesi varsa uygulama APK’yı yeniden oluşturur ve Android’e vermeden önce SHA-256 değerini doğrular. Güncellemeleri GitHub’dan elle de kurabilirsiniz.
+
+</details>
+
+<details>
+<summary>Oyun parolamı nereye giriyorum?</summary>
+
+Klasik istemcilerde seçtiğiniz sunucunun oyun istemcisindeki oturum açma ekranını kullanın. WoW Forever için uygulamanın açtığı Blizzard Battle.net başlatıcısında oturum açın. WoW Imito ayrı bir hesap gerektirmez. Her topluluk sunucusu için farklı bir parola kullanın ve Battle.net hesap korumasını açık tutun.
+
+</details>
+
+<details>
+<summary>Sorun bildirirken hangi veriler gönderilir?</summary>
+
+Gönderilen rapor cihaz modeli, uygulama sürümü, oyun istemcisi ve hata bilgileri gibi tanılama verilerini ve eklediğiniz notu içerir. Uygulamanın rapor iletim hizmeti bunu GitHub’da herkese açık bir sorun kaydı olarak yayımlar. Otomatik çökme raporları varsayılan olarak kapalıdır. Nota parola veya kişisel bilgi eklemeyin.
+
+</details>
+
+<details>
+<summary>Bir antivirüs veya yapay zekâ incelemesi APK’yı neden işaretleyebilir?</summary>
+
+Bir tarayıcı geniş depolama erişimini, güncelleme yükleyicisini, ikili bileşenleri ya da yerel kancaları işaretleyebilir. Bu kancalar oyunun grafiklerini, pencerelerini ve girdilerini Android’e bağlamaya yardımcı olur. Statik tarama, incelenmesi gereken riskleri belirleyebilir. Çalışma sırasındaki tüm davranışları doğrulayamaz ve tek başına risk etiketi APK’nın zararlı olduğunu göstermez. Battle.net başlatıcısı, ikili dosya olarak dağıtılan kapalı kaynaklı bir bileşen örneğidir. [Üçüncü taraf bileşen bildirimleri](../../THIRD-PARTY-NOTICES.txt)
+
+</details>
+
+<details>
+<summary>İndirdiğim dosyayı nasıl doğrularım?</summary>
+
+APK’yı GitHub sayfasından indirin ve SHA-256 değerini aynı sürümün `SHA256SUMS.txt` dosyasıyla karşılaştırın. Windows’ta `Get-FileHash .\WoW-Imito-Public.apk -Algorithm SHA256` komutunu kullanabilirsiniz. Android APK imzasını kontrol eder ve güncellemelerin kurulu uygulamayla aynı imza kimliğine sahip olduğunu doğrular. Güvenilir bir sürümle karşılaştırma dosyanın bütünlüğünü ve kaynağını doğrular. [WoW Imito sürümleri](https://github.com/MrAnonymz/WoW-Imito/releases)
+
+</details>
+
+</details>
+
 > [!IMPORTANT]
 > **Bir hata mı buldunuz? WoW Imito’da Settings > Report problem yolunu açın.** Ne olduğunu ve sorun ortaya çıktığında ne yaptığınızı açıklayın. Uygulama, nedenin araştırılmasına yardımcı olmak için rapora cihaz ve oyun bilgilerini ekler.
 >

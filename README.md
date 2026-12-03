@@ -47,6 +47,61 @@ Run original and custom **World of Warcraft** clients on Android phones, tablets
 
 **[Download APK](https://github.com/MrAnonymz/WoW-Imito/releases/latest)** · **[Latest patch notes](https://github.com/MrAnonymz/WoW-Imito/releases/latest)** · **[All releases](https://github.com/MrAnonymz/WoW-Imito/releases)**
 
+<a name="faq"></a>
+<details>
+<summary><strong>FAQ — Download, sign-in and security</strong></summary>
+
+<details>
+<summary>Why is the APK about 1 GB?</summary>
+
+WoW Imito includes the Windows compatibility software needed to run WoW on Android. Wine, Box64, the Linux runtime, graphics and audio libraries, and Touch UI assets take up most of the package. The game files are installed separately. Allow extra space for the unpacked runtime and your game client. The APK also contains Battle.net launcher files for WoW Forever, a substantial part of the download.
+
+</details>
+
+<details>
+<summary>Why does the app ask for access to all files?</summary>
+
+WoW Imito uses Android’s shared storage to find existing WoW folders on your phone or SD card and to read, import or update game files. Android calls this permission “All files access” because it covers more than the chosen game folder.
+
+</details>
+
+<details>
+<summary>Why does Android ask to allow installation from this source?</summary>
+
+The in-app updater uses Android’s package installer to install new WoW Imito versions. When a smaller delta update is available, the app rebuilds the APK and checks its SHA-256 before handing it to Android. You can install updates manually from GitHub if you prefer.
+
+</details>
+
+<details>
+<summary>Where do I enter my game password?</summary>
+
+For classic clients, sign in on the login screen of the game client for your chosen realm. For WoW Forever, sign in through Blizzard’s Battle.net launcher opened by the app. WoW Imito itself has no separate account to create. Use a unique password for each community realm and keep Battle.net account protection enabled.
+
+</details>
+
+<details>
+<summary>What is sent when I report a problem?</summary>
+
+A submitted report contains diagnostic details such as your device model, app version, game client and information about the failure, plus any note you add. The app’s report relay delivers it as a public GitHub issue. Automatic crash reports are off by default. Keep passwords and personal details out of your note.
+
+</details>
+
+<details>
+<summary>Why might an antivirus or an AI review flag the APK?</summary>
+
+A scanner may flag broad storage access, the update installer, binary components, or native hooks. Those hooks help connect the game’s graphics, windows and input to Android. A static scan can surface risks worth checking. It cannot verify all runtime behavior, and a risk label alone does not establish that the APK is malicious. The Battle.net launcher is one example of a proprietary component shipped as a binary. [Third-party notices](THIRD-PARTY-NOTICES.txt)
+
+</details>
+
+<details>
+<summary>How can I verify the download?</summary>
+
+Download the APK from GitHub and compare its SHA-256 with `SHA256SUMS.txt` from the same release. On Windows, use `Get-FileHash .\WoW-Imito-Public.apk -Algorithm SHA256`. Android checks the APK signature and verifies that updates match the installed app’s signing identity. The signature and checksum verify integrity and origin when checked against a trusted release. [WoW Imito Releases](https://github.com/MrAnonymz/WoW-Imito/releases)
+
+</details>
+
+</details>
+
 > [!IMPORTANT]
 > **Found a bug? Open Settings > Report problem in WoW Imito.** Describe what happened and what you were doing when the problem occurred. The app includes device and game details in the report to help investigate the cause.
 >

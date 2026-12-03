@@ -44,6 +44,61 @@ Spouštějte původní i upravené klienty **World of Warcraft** na telefonech, 
 
 **[Stáhnout APK](https://github.com/MrAnonymz/WoW-Imito/releases/latest)** · **[Nejnovější poznámky k vydání](https://github.com/MrAnonymz/WoW-Imito/releases/latest)** · **[Všechna vydání](https://github.com/MrAnonymz/WoW-Imito/releases)**
 
+<a name="faq"></a>
+<details>
+<summary><strong>FAQ — Stažení, přihlášení a zabezpečení</strong></summary>
+
+<details>
+<summary>Proč má APK zhruba 1 GB?</summary>
+
+WoW Imito obsahuje software zajišťující kompatibilitu s Windows, aby hra mohla běžet na Androidu. Většinu balíčku tvoří Wine, Box64, linuxové prostředí, grafické a zvukové knihovny a soubory dotykového rozhraní. Herní soubory se instalují zvlášť. Počítej s dalším místem pro rozbalené prostředí i herního klienta. APK obsahuje také soubory spouštěče Battle.net pro WoW Forever, které tvoří značnou část stažených dat.
+
+</details>
+
+<details>
+<summary>Proč aplikace žádá přístup ke všem souborům?</summary>
+
+WoW Imito používá sdílené úložiště Androidu, aby našlo stávající složky WoW v telefonu nebo na SD kartě a mohlo číst, importovat či aktualizovat herní soubory. Android toto oprávnění označuje jako „Přístup ke všem souborům“, protože pokrývá víc než vybranou složku hry.
+
+</details>
+
+<details>
+<summary>Proč Android žádá o povolení instalace z tohoto zdroje?</summary>
+
+Aktualizátor používá správce balíčků Androidu k instalaci nových verzí WoW Imito. Pokud je k dispozici menší rozdílová aktualizace, aplikace z ní sestaví APK a před předáním Androidu ověří jeho SHA-256. Aktualizace můžeš instalovat i ručně z GitHubu.
+
+</details>
+
+<details>
+<summary>Kam zadávám heslo do hry?</summary>
+
+U klasických klientů se přihlašuješ na přihlašovací obrazovce herního klienta pro zvolený server. Pro WoW Forever aplikace otevře přihlašování v klientu Battle.net od Blizzardu. Samotné WoW Imito nevyžaduje vlastní účet. Pro každý komunitní server používej jedinečné heslo a nech zapnutou ochranu účtu Battle.net.
+
+</details>
+
+<details>
+<summary>Jaké údaje se odesílají při hlášení problému?</summary>
+
+Odeslané hlášení obsahuje diagnostické údaje, například model zařízení, verzi aplikace, herního klienta a informace o chybě, spolu s poznámkou, kterou přidáš. Služba pro příjem hlášení ho zveřejní na GitHubu jako issue. Automatická hlášení pádů jsou ve výchozím stavu vypnutá. Do poznámky neuváděj hesla ani osobní údaje.
+
+</details>
+
+<details>
+<summary>Proč může antivirus nebo analýza pomocí AI označit APK za podezřelé?</summary>
+
+Nástroj může upozornit na široký přístup k úložišti, instalaci aktualizací, binární součásti nebo nativní hooky. Hooky pomáhají propojit grafiku, okna a vstupy hry s Androidem. Statická analýza může upozornit na rizika, která stojí za prověření. Nedokáže ověřit veškeré chování za běhu a samotná známka rizika malware neprokazuje. Spouštěč Battle.net je příkladem proprietární součásti dodávané v binární podobě. [Informace o součástech třetích stran](../../THIRD-PARTY-NOTICES.txt)
+
+</details>
+
+<details>
+<summary>Jak ověřím stažený soubor?</summary>
+
+Stáhni APK ze stránky GitHub a porovnej jeho SHA-256 se souborem `SHA256SUMS.txt` ze stejného vydání. Ve Windows použij `Get-FileHash .\WoW-Imito-Public.apk -Algorithm SHA256`. Android kontroluje podpis APK a u aktualizací ověřuje, že odpovídá podpisové identitě nainstalované aplikace. Porovnání s důvěryhodným vydáním ověřuje neporušenost a původ souboru. [Vydání WoW Imito](https://github.com/MrAnonymz/WoW-Imito/releases)
+
+</details>
+
+</details>
+
 > [!IMPORTANT]
 > **Narazili jste na chybu? Ve WoW Imito otevřete Settings > Report problem.** Popište, co se stalo a co jste právě dělali, když se problém objevil. Aplikace do hlášení přidá údaje o zařízení a hře, které pomohou zjistit příčinu.
 >

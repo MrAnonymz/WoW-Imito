@@ -44,6 +44,61 @@ Ejecuta clientes originales y modificados de **World of Warcraft** en móviles, 
 
 **[Descargar APK](https://github.com/MrAnonymz/WoW-Imito/releases/latest)** · **[Últimas notas de versión](https://github.com/MrAnonymz/WoW-Imito/releases/latest)** · **[Todas las versiones](https://github.com/MrAnonymz/WoW-Imito/releases)**
 
+<a name="faq"></a>
+<details>
+<summary><strong>FAQ — Descarga, inicio de sesión y seguridad</strong></summary>
+
+<details>
+<summary>¿Por qué ocupa el APK alrededor de 1 GB?</summary>
+
+WoW Imito incluye el software de compatibilidad con Windows necesario para ejecutar WoW en Android. Wine, Box64, el entorno Linux, las bibliotecas de gráficos y sonido y los archivos de la interfaz táctil ocupan la mayor parte del paquete. Los archivos del juego se instalan por separado. Reserva espacio adicional para el entorno descomprimido y tu cliente de juego. El APK también incluye los archivos del lanzador Battle.net para WoW Forever, que ocupan una parte considerable de la descarga.
+
+</details>
+
+<details>
+<summary>¿Por qué pide la aplicación acceso a todos los archivos?</summary>
+
+WoW Imito usa el almacenamiento compartido de Android para encontrar carpetas de WoW en el dispositivo o en la tarjeta SD y para leer, importar o actualizar archivos del juego. Android llama a este permiso «Acceso a todos los archivos» porque va más allá de la carpeta de juego elegida.
+
+</details>
+
+<details>
+<summary>¿Por qué pregunta Android si permito instalar desde esta fuente?</summary>
+
+El actualizador de la aplicación usa el instalador de paquetes de Android para instalar nuevas versiones de WoW Imito. Si hay una actualización diferencial más pequeña, la aplicación reconstruye el APK y comprueba su SHA-256 antes de entregarlo a Android. También puedes instalar manualmente las actualizaciones desde GitHub.
+
+</details>
+
+<details>
+<summary>¿Dónde introduzco mi contraseña del juego?</summary>
+
+En los clientes clásicos, inicia sesión en la pantalla de acceso del cliente del reino que hayas elegido. Para WoW Forever, la aplicación abre el lanzador Battle.net de Blizzard para que inicies sesión. WoW Imito no requiere una cuenta propia. Usa una contraseña distinta para cada reino de la comunidad y mantén activada la protección de tu cuenta de Battle.net.
+
+</details>
+
+<details>
+<summary>¿Qué datos se envían cuando informo de un problema?</summary>
+
+El informe incluye información de diagnóstico, como el modelo del dispositivo, la versión de la aplicación, el cliente del juego y datos del fallo, además de la nota que añadas. El servicio de informes de la aplicación lo publica como una incidencia pública en GitHub. Los informes automáticos de cierres inesperados están desactivados de forma predeterminada. No incluyas contraseñas ni datos personales en la nota.
+
+</details>
+
+<details>
+<summary>¿Por qué un antivirus o un análisis con IA podría marcar el APK?</summary>
+
+Un escáner puede señalar el acceso amplio al almacenamiento, el instalador de actualizaciones, los componentes binarios o los hooks nativos. Estos hooks ayudan a conectar los gráficos, las ventanas y los controles del juego con Android. Un análisis estático puede detectar riesgos que conviene investigar. No puede verificar todo el comportamiento en ejecución y una etiqueta de riesgo por sí sola no demuestra que el APK sea malicioso. El lanzador Battle.net es un ejemplo de componente propietario distribuido en formato binario. [Avisos de componentes de terceros](../../THIRD-PARTY-NOTICES.txt)
+
+</details>
+
+<details>
+<summary>¿Cómo compruebo la descarga?</summary>
+
+Descarga el APK de GitHub y compara su SHA-256 con `SHA256SUMS.txt` de la misma versión. En Windows, usa `Get-FileHash .\WoW-Imito-Public.apk -Algorithm SHA256`. Android comprueba la firma del APK y verifica que las actualizaciones correspondan a la identidad de firma de la aplicación instalada. La comparación con una versión de confianza permite verificar la integridad y el origen del archivo. [Versiones de WoW Imito](https://github.com/MrAnonymz/WoW-Imito/releases)
+
+</details>
+
+</details>
+
 > [!IMPORTANT]
 > **¿Has encontrado un error? Abre Settings > Report problem en WoW Imito.** Describe qué ha ocurrido y qué estabas haciendo cuando apareció el problema. La aplicación incluye información del dispositivo y del juego en el informe para ayudar a investigar la causa.
 >

@@ -44,6 +44,61 @@
 
 **[下载 APK](https://github.com/MrAnonymz/WoW-Imito/releases/latest)** · **[最新更新说明](https://github.com/MrAnonymz/WoW-Imito/releases/latest)** · **[所有版本](https://github.com/MrAnonymz/WoW-Imito/releases)**
 
+<a name="faq"></a>
+<details>
+<summary><strong>常见问题 — 下载、登录与安全</strong></summary>
+
+<details>
+<summary>为什么 APK 大约有 1 GB？</summary>
+
+WoW Imito 包含在 Android 上运行 WoW 所需的 Windows 兼容软件。安装包的大部分空间用于 Wine、Box64、Linux 运行环境、图形与音频库以及触控界面资源。游戏文件需要另行安装。请为解包后的运行环境和游戏客户端预留额外空间。 APK 还包含 WoW Forever 使用的 Battle.net 启动器文件，占下载体积的相当一部分。
+
+</details>
+
+<details>
+<summary>为什么应用会请求访问所有文件？</summary>
+
+WoW Imito 使用 Android 的共享存储空间，在手机或 SD 卡上查找已有的 WoW 文件夹，并读取、导入或更新游戏文件。Android 将此权限称为“所有文件访问权限”，因为它的范围超出你选择的游戏文件夹。
+
+</details>
+
+<details>
+<summary>为什么 Android 会询问是否允许从此来源安装应用？</summary>
+
+应用内更新功能通过 Android 的软件包安装程序安装新版 WoW Imito。如果有体积较小的差分更新，应用会重建 APK，并在交给 Android 安装之前校验其 SHA-256。你也可以从 GitHub 下载并手动安装更新。
+
+</details>
+
+<details>
+<summary>在哪里输入游戏密码？</summary>
+
+使用经典客户端时，请在所选服务器对应的游戏客户端登录界面登录。使用 WoW Forever 时，请在应用打开的暴雪 Battle.net 启动器中登录。WoW Imito 本身无需单独注册账号。请为每个社区服务器使用不同的密码，并保持 Battle.net 账号保护功能开启。
+
+</details>
+
+<details>
+<summary>报告问题时会发送哪些数据？</summary>
+
+提交的报告包含设备型号、应用版本、游戏客户端和故障信息等诊断数据，也包含你添加的说明。报告会经应用的报告转发服务发布为公开的 GitHub Issue。自动崩溃报告默认关闭。请勿在说明中填写密码或个人信息。
+
+</details>
+
+<details>
+<summary>为什么杀毒软件或 AI 分析可能会标记这个 APK？</summary>
+
+扫描工具可能会标记范围较广的存储访问权限、更新安装程序、二进制组件或原生钩子。原生钩子用于将游戏的图形、窗口和输入接入 Android。静态分析可以提示值得核查的风险，但无法验证所有运行时行为。仅凭风险标签无法认定 APK 含有恶意代码。 Battle.net 启动器就是一个以二进制形式分发的专有组件。 [第三方组件声明](../../THIRD-PARTY-NOTICES.txt)
+
+</details>
+
+<details>
+<summary>如何验证下载的文件？</summary>
+
+从 GitHub 下载 APK，并将其 SHA-256 与同一发行版中的 `SHA256SUMS.txt` 对照。在 Windows 上可运行 `Get-FileHash .\WoW-Imito-Public.apk -Algorithm SHA256`。Android 会检查 APK 签名，并确认更新与已安装应用的签名身份一致。与可信发行版对照可以验证文件的完整性和来源。 [WoW Imito 发行版](https://github.com/MrAnonymz/WoW-Imito/releases)
+
+</details>
+
+</details>
+
 > [!IMPORTANT]
 > **遇到问题了吗？请在 WoW Imito 中打开 Settings > Report problem。** 请说明发生了什么，以及问题出现时你正在进行什么操作。应用会在报告中附上设备和游戏的详细信息，帮助查明原因。
 >
