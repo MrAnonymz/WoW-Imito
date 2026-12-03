@@ -119,11 +119,17 @@ Stáhni APK ze stránky GitHub a porovnej jeho SHA-256 se souborem `SHA256SUMS.t
 3. Vyberte nalezeného klienta a po výzvě potvrďte adresu jeho serveru. Přes **Game files** můžete složku vybrat ručně; server změníte v **Settings > Set realm**.
 4. Klepněte na **PLAY**, přihlaste se a vyberte svou postavu.
 
-**Návod k nastavení WoW Imito**
+<br>
 
-<a href="https://www.youtube.com/watch?v=8TMx93QF6KE">
-  <img src="https://i.ytimg.com/vi/8TMx93QF6KE/maxresdefault.jpg" alt="Návod k nastavení WoW Imito" width="720">
-</a>
+<h3 align="center">Návod k nastavení WoW Imito (video)</h3>
+
+<p align="center">
+  <a href="https://www.youtube.com/watch?v=8TMx93QF6KE">
+    <img src="https://i.ytimg.com/vi/8TMx93QF6KE/maxresdefault.jpg" alt="Návod k nastavení WoW Imito (video)" width="720">
+  </a>
+</p>
+
+<br>
 
 Aktualizace aplikace se nabízejí automaticky a využívají menší rozdílové balíčky, pokud jsou dostupné. Pro automatické stahování a instalaci zapněte **Options > Support > Automatically update WoW Imito**; Android může stále vyžadovat oprávnění nebo potvrzení. Klepnutím na název či verzi aplikace ve spouštěči zobrazíte poznámky k vydání i bez připojení k internetu.
 
@@ -145,9 +151,17 @@ Potřebné místo se liší podle klienta a aktualizací. Použijte úplného kl
 
 ## Funkce a ovládání
 
-<a href="https://www.youtube.com/watch?v=hhpCpuW05fU">
-  <img src="https://i.ytimg.com/vi/hhpCpuW05fU/maxresdefault.jpg" alt="Funkce Imito Touch UI" width="720">
-</a>
+<br>
+
+<h3 align="center">Funkce Imito Touch UI (video)</h3>
+
+<p align="center">
+  <a href="https://www.youtube.com/watch?v=hhpCpuW05fU">
+    <img src="https://i.ytimg.com/vi/hhpCpuW05fU/maxresdefault.jpg" alt="Funkce Imito Touch UI (video)" width="720">
+  </a>
+</p>
+
+<br>
 
 - **Imito Touch UI:** ovládací prvky lze přesouvat a měnit jejich velikost; chat lze připnout. Ovládání se naučíte v **Menu > Touch UI > Show tutorial**; **Save & reload** uloží vaše rozložení.
 - **Herní ovladače a addony:** ConsolePort a volitelné addony, jejichž dostupnost závisí na herním klientovi; podrobnosti o nastavení najdete níže.

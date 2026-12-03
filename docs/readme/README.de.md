@@ -119,11 +119,17 @@ Lade die APK unter GitHub herunter und vergleiche ihren SHA-256-Wert mit `SHA256
 3. Wähle den erkannten Client aus und bestätige die Serveradresse, wenn du dazu aufgefordert wirst. Mit **Game files** wählst du einen Ordner manuell aus; unter **Settings > Set realm** wechselst du den Server.
 4. Tippe auf **PLAY**, melde dich an und wähle deinen Charakter.
 
-**Einrichtung von WoW Imito**
+<br>
 
-<a href="https://www.youtube.com/watch?v=8TMx93QF6KE">
-  <img src="https://i.ytimg.com/vi/8TMx93QF6KE/maxresdefault.jpg" alt="Einrichtung von WoW Imito" width="720">
-</a>
+<h3 align="center">Einrichtung von WoW Imito (Video)</h3>
+
+<p align="center">
+  <a href="https://www.youtube.com/watch?v=8TMx93QF6KE">
+    <img src="https://i.ytimg.com/vi/8TMx93QF6KE/maxresdefault.jpg" alt="Einrichtung von WoW Imito (Video)" width="720">
+  </a>
+</p>
+
+<br>
 
 App-Updates werden automatisch angeboten. Falls verfügbar, werden kleinere Delta-Downloads verwendet. Aktiviere **Options > Support > Automatically update WoW Imito**, um Updates automatisch herunterzuladen und zu installieren; Android kann dennoch eine Berechtigung oder Bestätigung verlangen. Tippe im Launcher auf den Namen oder die Version der App, um die Versionshinweise offline zu lesen.
 
@@ -145,9 +151,17 @@ Der Speicherbedarf hängt vom Client und den Updates ab. Verwende den vollständ
 
 ## Funktionen und Steuerung
 
-<a href="https://www.youtube.com/watch?v=hhpCpuW05fU">
-  <img src="https://i.ytimg.com/vi/hhpCpuW05fU/maxresdefault.jpg" alt="Funktionen von Imito Touch UI" width="720">
-</a>
+<br>
+
+<h3 align="center">Funktionen von Imito Touch UI (Video)</h3>
+
+<p align="center">
+  <a href="https://www.youtube.com/watch?v=hhpCpuW05fU">
+    <img src="https://i.ytimg.com/vi/hhpCpuW05fU/maxresdefault.jpg" alt="Funktionen von Imito Touch UI (Video)" width="720">
+  </a>
+</p>
+
+<br>
 
 - **Imito Touch UI:** verschiebbare und skalierbare Bedienelemente sowie ein anheftbarer Chat. Unter **Menu > Touch UI > Show tutorial** lernst du die Steuerung kennen; **Save & reload** speichert deine Anordnung.
 - **Controller und Addons:** ConsolePort und optionale Addons, deren Verfügbarkeit vom Spielclient abhängt; Einzelheiten zur Einrichtung findest du weiter unten.

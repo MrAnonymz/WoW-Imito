@@ -119,11 +119,17 @@ GitHub から APK をダウンロードし、SHA-256 を同じリリースの `S
 3. 検出されたクライアントを選び、確認画面が表示されたらサーバーアドレスを確認します。フォルダーを手動で選ぶには **Game files**、サーバーを変更するには **Settings > Set realm** を使用します。
 4. **PLAY** をタップし、ログインしてキャラクターを選びます。
 
-**WoW Imito のセットアップガイド**
+<br>
 
-<a href="https://www.youtube.com/watch?v=8TMx93QF6KE">
-  <img src="https://i.ytimg.com/vi/8TMx93QF6KE/maxresdefault.jpg" alt="WoW Imito のセットアップガイド" width="720">
-</a>
+<h3 align="center">WoW Imito のセットアップガイド (動画)</h3>
+
+<p align="center">
+  <a href="https://www.youtube.com/watch?v=8TMx93QF6KE">
+    <img src="https://i.ytimg.com/vi/8TMx93QF6KE/maxresdefault.jpg" alt="WoW Imito のセットアップガイド (動画)" width="720">
+  </a>
+</p>
+
+<br>
 
 アプリの更新は自動で案内され、利用可能な場合はダウンロード量の少ない差分更新が使われます。自動ダウンロードとインストールを行うには、**Options > Support > Automatically update WoW Imito** を有効にしてください。Android 側で許可や確認が必要になる場合もあります。ランチャー内のアプリ名またはバージョンをタップすると、オフラインのパッチノートを読めます。
 
@@ -145,9 +151,17 @@ GitHub から APK をダウンロードし、SHA-256 を同じリリースの `S
 
 ## 機能と操作
 
-<a href="https://www.youtube.com/watch?v=hhpCpuW05fU">
-  <img src="https://i.ytimg.com/vi/hhpCpuW05fU/maxresdefault.jpg" alt="Imito Touch UI の機能" width="720">
-</a>
+<br>
+
+<h3 align="center">Imito Touch UI の機能 (動画)</h3>
+
+<p align="center">
+  <a href="https://www.youtube.com/watch?v=hhpCpuW05fU">
+    <img src="https://i.ytimg.com/vi/hhpCpuW05fU/maxresdefault.jpg" alt="Imito Touch UI の機能 (動画)" width="720">
+  </a>
+</p>
+
+<br>
 
 - **Imito Touch UI：** 移動やサイズ変更が可能な操作ボタンと、固定できるチャットを備えています。**Menu > Touch UI > Show tutorial** で操作方法を学べます。**Save & reload** でレイアウトを保存できます。
 - **コントローラーとアドオン：** ConsolePort と任意のアドオンを用意しています。利用できるものはゲームクライアントによって異なります。設定方法は下記を参照してください。

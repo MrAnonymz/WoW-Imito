@@ -119,11 +119,17 @@ Descarga el APK de GitHub y compara su SHA-256 con `SHA256SUMS.txt` de la misma 
 3. Selecciona el cliente detectado y confirma la dirección del servidor cuando se solicite. Usa **Game files** para seleccionar una carpeta manualmente o **Settings > Set realm** para cambiar de servidor.
 4. Pulsa **PLAY**, inicia sesión y elige tu personaje.
 
-**Guía de configuración de WoW Imito**
+<br>
 
-<a href="https://www.youtube.com/watch?v=8TMx93QF6KE">
-  <img src="https://i.ytimg.com/vi/8TMx93QF6KE/maxresdefault.jpg" alt="Guía de configuración de WoW Imito" width="720">
-</a>
+<h3 align="center">Guía de configuración de WoW Imito (vídeo)</h3>
+
+<p align="center">
+  <a href="https://www.youtube.com/watch?v=8TMx93QF6KE">
+    <img src="https://i.ytimg.com/vi/8TMx93QF6KE/maxresdefault.jpg" alt="Guía de configuración de WoW Imito (vídeo)" width="720">
+  </a>
+</p>
+
+<br>
 
 Las actualizaciones de la aplicación se ofrecen automáticamente y usan descargas delta más pequeñas cuando están disponibles. Activa **Options > Support > Automatically update WoW Imito** para descargar e instalar automáticamente; Android puede seguir solicitando permiso o confirmación. Toca el nombre o la versión de la aplicación en el lanzador para consultar las notas de versión sin conexión.
 
@@ -145,9 +151,17 @@ El espacio necesario varía según el cliente y las actualizaciones. Usa el clie
 
 ## Funciones y controles
 
-<a href="https://www.youtube.com/watch?v=hhpCpuW05fU">
-  <img src="https://i.ytimg.com/vi/hhpCpuW05fU/maxresdefault.jpg" alt="Funciones de Imito Touch UI" width="720">
-</a>
+<br>
+
+<h3 align="center">Funciones de Imito Touch UI (vídeo)</h3>
+
+<p align="center">
+  <a href="https://www.youtube.com/watch?v=hhpCpuW05fU">
+    <img src="https://i.ytimg.com/vi/hhpCpuW05fU/maxresdefault.jpg" alt="Funciones de Imito Touch UI (vídeo)" width="720">
+  </a>
+</p>
+
+<br>
 
 - **Imito Touch UI:** controles que puedes mover y redimensionar, y chat que puedes fijar. Abre **Menu > Touch UI > Show tutorial** para aprender a usar los controles; **Save & reload** guarda tu distribución.
 - **Mandos y addons:** ConsolePort y addons opcionales cuya disponibilidad depende del cliente del juego; más abajo encontrarás los detalles de configuración.

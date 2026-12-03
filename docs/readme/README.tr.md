@@ -119,11 +119,17 @@ APK’yı GitHub sayfasından indirin ve SHA-256 değerini aynı sürümün `SHA
 3. Bulunan istemciyi seçin ve istendiğinde sunucu adresini onaylayın. Bir klasörü elle seçmek için **Game files**, sunucuyu değiştirmek için **Settings > Set realm** seçeneğini kullanın.
 4. **PLAY** düğmesine dokunun, oturum açın ve karakterinizi seçin.
 
-**WoW Imito kurulum rehberi**
+<br>
 
-<a href="https://www.youtube.com/watch?v=8TMx93QF6KE">
-  <img src="https://i.ytimg.com/vi/8TMx93QF6KE/maxresdefault.jpg" alt="WoW Imito kurulum rehberi" width="720">
-</a>
+<h3 align="center">WoW Imito kurulum rehberi (video)</h3>
+
+<p align="center">
+  <a href="https://www.youtube.com/watch?v=8TMx93QF6KE">
+    <img src="https://i.ytimg.com/vi/8TMx93QF6KE/maxresdefault.jpg" alt="WoW Imito kurulum rehberi (video)" width="720">
+  </a>
+</p>
+
+<br>
 
 Uygulama güncellemeleri otomatik olarak sunulur; mevcut olduğunda daha küçük delta indirmeleri kullanılır. Güncellemelerin otomatik indirilip yüklenmesi için **Options > Support > Automatically update WoW Imito** seçeneğini etkinleştirin; Android yine de izin veya onay isteyebilir. Çevrimdışı güncelleme notlarını görmek için başlatıcıdaki uygulama adına veya sürümüne dokunun.
 
@@ -145,9 +151,17 @@ Depolama ihtiyacı istemciye ve güncellemelere göre değişir. Sunucunuzun ger
 
 ## Özellikler ve kontroller
 
-<a href="https://www.youtube.com/watch?v=hhpCpuW05fU">
-  <img src="https://i.ytimg.com/vi/hhpCpuW05fU/maxresdefault.jpg" alt="Imito Touch UI özellikleri" width="720">
-</a>
+<br>
+
+<h3 align="center">Imito Touch UI özellikleri (video)</h3>
+
+<p align="center">
+  <a href="https://www.youtube.com/watch?v=hhpCpuW05fU">
+    <img src="https://i.ytimg.com/vi/hhpCpuW05fU/maxresdefault.jpg" alt="Imito Touch UI özellikleri (video)" width="720">
+  </a>
+</p>
+
+<br>
 
 - **Imito Touch UI:** taşınabilir, yeniden boyutlandırılabilir kontroller ve ekrana sabitlenebilir sohbet. Kontrolleri öğrenmek için **Menu > Touch UI > Show tutorial** yolunu açın; **Save & reload** düzeninizi kaydeder.
 - **Kontrolcüler ve eklentiler:** ConsolePort ve isteğe bağlı eklentilerin kullanılabilirliği oyun istemcisine bağlıdır; kurulum ayrıntıları aşağıdadır.

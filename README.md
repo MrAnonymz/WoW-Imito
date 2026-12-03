@@ -122,11 +122,17 @@ Download the APK from GitHub and compare its SHA-256 with `SHA256SUMS.txt` from 
 3. Select the detected client and confirm its server address when prompted. Use **Game files** to select a folder manually or **Settings > Set realm** to change the server.
 4. Tap **PLAY**, sign in and choose your character.
 
-**WoW Imito – setup guide**
+<br>
 
-<a href="https://www.youtube.com/watch?v=8TMx93QF6KE">
-  <img src="https://i.ytimg.com/vi/8TMx93QF6KE/maxresdefault.jpg" alt="WoW Imito – setup guide" width="720">
-</a>
+<h3 align="center">WoW Imito – setup guide (video)</h3>
+
+<p align="center">
+  <a href="https://www.youtube.com/watch?v=8TMx93QF6KE">
+    <img src="https://i.ytimg.com/vi/8TMx93QF6KE/maxresdefault.jpg" alt="WoW Imito – setup guide (video)" width="720">
+  </a>
+</p>
+
+<br>
 
 App updates are offered automatically, using smaller delta downloads when available. Enable **Options > Support > Automatically update WoW Imito** for automatic downloads and installation; Android may still require permission or confirmation. Tap the app name/version in the launcher for offline patch notes.
 
@@ -148,9 +154,17 @@ Storage needs vary by client and updates. Use the complete client required by yo
 
 ## Features & controls
 
-<a href="https://www.youtube.com/watch?v=hhpCpuW05fU">
-  <img src="https://i.ytimg.com/vi/hhpCpuW05fU/maxresdefault.jpg" alt="Imito Touch UI – features" width="720">
-</a>
+<br>
+
+<h3 align="center">Imito Touch UI – features (video)</h3>
+
+<p align="center">
+  <a href="https://www.youtube.com/watch?v=hhpCpuW05fU">
+    <img src="https://i.ytimg.com/vi/hhpCpuW05fU/maxresdefault.jpg" alt="Imito Touch UI – features (video)" width="720">
+  </a>
+</p>
+
+<br>
 
 - **Imito Touch UI:** movable, resizable controls and pinnable chat. Open **Menu > Touch UI > Show tutorial** to learn the controls; **Save & reload** keeps your layout.
 - **Controllers & addons:** ConsolePort and optional addons, with availability depending on the game client; setup details below.

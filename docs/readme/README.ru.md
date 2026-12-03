@@ -119,11 +119,17 @@ WoW Imito использует общее хранилище Android для по
 3. Выберите найденный клиент и подтвердите адрес его сервера, когда появится запрос. Через **Game files** можно выбрать папку вручную, а через **Settings > Set realm** — изменить сервер.
 4. Нажмите **PLAY**, войдите в учётную запись и выберите персонажа.
 
-**Руководство по настройке WoW Imito**
+<br>
 
-<a href="https://www.youtube.com/watch?v=8TMx93QF6KE">
-  <img src="https://i.ytimg.com/vi/8TMx93QF6KE/maxresdefault.jpg" alt="Руководство по настройке WoW Imito" width="720">
-</a>
+<h3 align="center">Руководство по настройке WoW Imito (видео)</h3>
+
+<p align="center">
+  <a href="https://www.youtube.com/watch?v=8TMx93QF6KE">
+    <img src="https://i.ytimg.com/vi/8TMx93QF6KE/maxresdefault.jpg" alt="Руководство по настройке WoW Imito (видео)" width="720">
+  </a>
+</p>
+
+<br>
 
 Приложение автоматически предлагает обновления и, когда это возможно, скачивает меньшие по размеру разностные пакеты. Включите **Options > Support > Automatically update WoW Imito** для автоматической загрузки и установки; Android всё равно может потребовать разрешение или подтверждение. Нажмите на название или номер версии приложения в лаунчере, чтобы прочитать описание изменений без подключения к интернету.
 
@@ -145,9 +151,17 @@ WoW Imito использует общее хранилище Android для по
 
 ## Возможности и управление
 
-<a href="https://www.youtube.com/watch?v=hhpCpuW05fU">
-  <img src="https://i.ytimg.com/vi/hhpCpuW05fU/maxresdefault.jpg" alt="Возможности Imito Touch UI" width="720">
-</a>
+<br>
+
+<h3 align="center">Возможности Imito Touch UI (видео)</h3>
+
+<p align="center">
+  <a href="https://www.youtube.com/watch?v=hhpCpuW05fU">
+    <img src="https://i.ytimg.com/vi/hhpCpuW05fU/maxresdefault.jpg" alt="Возможности Imito Touch UI (видео)" width="720">
+  </a>
+</p>
+
+<br>
 
 - **Imito Touch UI:** элементы управления можно перемещать и изменять их размер, а чат — закреплять. Откройте **Menu > Touch UI > Show tutorial**, чтобы освоить управление; **Save & reload** сохраняет расположение элементов.
 - **Контроллеры и аддоны:** ConsolePort и дополнительные аддоны, доступность которых зависит от игрового клиента; сведения о настройке приведены ниже.
