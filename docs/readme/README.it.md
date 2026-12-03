@@ -139,6 +139,8 @@ Lo spazio necessario varia in base al client e agli aggiornamenti. Usa il client
 
 ## Funzionalità e comandi
 
+https://github.com/user-attachments/assets/42c25ccb-5174-4ab2-91b8-37bb56bfc82c
+
 **[Scarica il video in qualità originale (3:53, MP4)](https://github.com/MrAnonymz/WoW-Imito/releases/download/imito-touch-ui-features/Imito-Touch-UI-Features-Music-Louder.mp4)**
 
 - **Imito Touch UI:** comandi spostabili e ridimensionabili e chat fissabile sullo schermo. Apri **Menu > Touch UI > Show tutorial** per imparare a usare i comandi; **Save & reload** salva la disposizione.

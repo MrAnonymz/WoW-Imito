@@ -139,6 +139,8 @@ Zapotrzebowanie na miejsce zależy od klienta i aktualizacji. Potrzebujesz pełn
 
 ## Funkcje i sterowanie
 
+https://github.com/user-attachments/assets/42c25ccb-5174-4ab2-91b8-37bb56bfc82c
+
 **[Pobierz film w pełnej jakości (3:53, MP4)](https://github.com/MrAnonymz/WoW-Imito/releases/download/imito-touch-ui-features/Imito-Touch-UI-Features-Music-Louder.mp4)**
 
 - **Imito Touch UI:** przesuwane elementy sterowania z możliwością zmiany rozmiaru oraz przypinany czat. Otwórz **Menu > Touch UI > Show tutorial**, aby poznać sterowanie; **Save & reload** zapisuje układ.

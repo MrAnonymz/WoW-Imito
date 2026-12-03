@@ -139,6 +139,8 @@ Der Speicherbedarf hängt vom Client und den Updates ab. Verwende den vollständ
 
 ## Funktionen und Steuerung
 
+https://github.com/user-attachments/assets/42c25ccb-5174-4ab2-91b8-37bb56bfc82c
+
 **[Video in voller Qualität herunterladen (3:53, MP4)](https://github.com/MrAnonymz/WoW-Imito/releases/download/imito-touch-ui-features/Imito-Touch-UI-Features-Music-Louder.mp4)**
 
 - **Imito Touch UI:** verschiebbare und skalierbare Bedienelemente sowie ein anheftbarer Chat. Unter **Menu > Touch UI > Show tutorial** lernst du die Steuerung kennen; **Save & reload** speichert deine Anordnung.

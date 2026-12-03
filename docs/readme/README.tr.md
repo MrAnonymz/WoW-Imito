@@ -139,6 +139,8 @@ Depolama ihtiyacı istemciye ve güncellemelere göre değişir. Sunucunuzun ger
 
 ## Özellikler ve kontroller
 
+https://github.com/user-attachments/assets/42c25ccb-5174-4ab2-91b8-37bb56bfc82c
+
 **[Videoyu orijinal kalitesinde indir (3:53, MP4)](https://github.com/MrAnonymz/WoW-Imito/releases/download/imito-touch-ui-features/Imito-Touch-UI-Features-Music-Louder.mp4)**
 
 - **Imito Touch UI:** taşınabilir, yeniden boyutlandırılabilir kontroller ve ekrana sabitlenebilir sohbet. Kontrolleri öğrenmek için **Menu > Touch UI > Show tutorial** yolunu açın; **Save & reload** düzeninizi kaydeder.
