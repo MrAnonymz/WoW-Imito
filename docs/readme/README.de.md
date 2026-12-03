@@ -44,6 +44,8 @@ Starte originale und angepasste **World of Warcraft**-Clients auf Android-Smartp
 
 **[APK herunterladen](https://github.com/MrAnonymz/WoW-Imito/releases/latest)** · **[Neueste Versionshinweise](https://github.com/MrAnonymz/WoW-Imito/releases/latest)** · **[Alle Versionen](https://github.com/MrAnonymz/WoW-Imito/releases)**
 
+<br>
+
 <a name="faq"></a>
 <details>
 <summary><strong>FAQ — Download, Anmeldung und Sicherheit</strong></summary>
@@ -98,6 +100,8 @@ Lade die APK unter GitHub herunter und vergleiche ihren SHA-256-Wert mit `SHA256
 </details>
 
 </details>
+
+<br>
 
 > [!IMPORTANT]
 > **Einen Fehler gefunden? Öffne Settings > Report problem in WoW Imito.** Beschreibe, was passiert ist und was du gerade getan hast, als das Problem auftrat. Die App fügt dem Bericht Geräte- und Spieldaten hinzu, um die Suche nach der Ursache zu erleichtern.

@@ -44,6 +44,8 @@ Uruchamiaj oryginalne i zmodyfikowane klienty **World of Warcraft** na telefonac
 
 **[Pobierz APK](https://github.com/MrAnonymz/WoW-Imito/releases/latest)** · **[Opis najnowszej aktualizacji](https://github.com/MrAnonymz/WoW-Imito/releases/latest)** · **[Wszystkie wydania](https://github.com/MrAnonymz/WoW-Imito/releases)**
 
+<br>
+
 <a name="faq"></a>
 <details>
 <summary><strong>FAQ — Pobieranie, logowanie i bezpieczeństwo</strong></summary>
@@ -98,6 +100,8 @@ Pobierz APK ze strony GitHub i porównaj jego SHA-256 z plikiem `SHA256SUMS.txt`
 </details>
 
 </details>
+
+<br>
 
 > [!IMPORTANT]
 > **Wystąpił błąd? W WoW Imito otwórz Settings > Report problem.** Opisz, co się stało i co wtedy robiłeś. Aplikacja dołącza do zgłoszenia informacje o urządzeniu i grze, które pomagają ustalić przyczynę problemu.

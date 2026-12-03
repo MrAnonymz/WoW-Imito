@@ -44,6 +44,8 @@ Ejecuta clientes originales y modificados de **World of Warcraft** en móviles, 
 
 **[Descargar APK](https://github.com/MrAnonymz/WoW-Imito/releases/latest)** · **[Últimas notas de versión](https://github.com/MrAnonymz/WoW-Imito/releases/latest)** · **[Todas las versiones](https://github.com/MrAnonymz/WoW-Imito/releases)**
 
+<br>
+
 <a name="faq"></a>
 <details>
 <summary><strong>FAQ — Descarga, inicio de sesión y seguridad</strong></summary>
@@ -98,6 +100,8 @@ Descarga el APK de GitHub y compara su SHA-256 con `SHA256SUMS.txt` de la misma 
 </details>
 
 </details>
+
+<br>
 
 > [!IMPORTANT]
 > **¿Has encontrado un error? Abre Settings > Report problem en WoW Imito.** Describe qué ha ocurrido y qué estabas haciendo cuando apareció el problema. La aplicación incluye información del dispositivo y del juego en el informe para ayudar a investigar la causa.

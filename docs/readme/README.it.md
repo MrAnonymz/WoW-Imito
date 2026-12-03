@@ -44,6 +44,8 @@ Esegui client originali e personalizzati di **World of Warcraft** su telefoni, t
 
 **[Scarica l’APK](https://github.com/MrAnonymz/WoW-Imito/releases/latest)** · **[Note dell’ultimo aggiornamento](https://github.com/MrAnonymz/WoW-Imito/releases/latest)** · **[Tutte le versioni](https://github.com/MrAnonymz/WoW-Imito/releases)**
 
+<br>
+
 <a name="faq"></a>
 <details>
 <summary><strong>FAQ — Download, accesso e sicurezza</strong></summary>
@@ -98,6 +100,8 @@ Scarica l’APK dalla pagina GitHub e confronta il suo SHA-256 con `SHA256SUMS.t
 </details>
 
 </details>
+
+<br>
 
 > [!IMPORTANT]
 > **Hai trovato un bug? Apri Settings > Report problem in WoW Imito.** Descrivi cosa è successo e cosa stavi facendo quando si è verificato il problema. L’app include nella segnalazione informazioni sul dispositivo e sul gioco per aiutare a individuare la causa.

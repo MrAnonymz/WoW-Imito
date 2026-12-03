@@ -44,6 +44,8 @@
 
 **[下载 APK](https://github.com/MrAnonymz/WoW-Imito/releases/latest)** · **[最新更新说明](https://github.com/MrAnonymz/WoW-Imito/releases/latest)** · **[所有版本](https://github.com/MrAnonymz/WoW-Imito/releases)**
 
+<br>
+
 <a name="faq"></a>
 <details>
 <summary><strong>常见问题 — 下载、登录与安全</strong></summary>
@@ -98,6 +100,8 @@ WoW Imito 使用 Android 的共享存储空间，在手机或 SD 卡上查找已
 </details>
 
 </details>
+
+<br>
 
 > [!IMPORTANT]
 > **遇到问题了吗？请在 WoW Imito 中打开 Settings > Report problem。** 请说明发生了什么，以及问题出现时你正在进行什么操作。应用会在报告中附上设备和游戏的详细信息，帮助查明原因。

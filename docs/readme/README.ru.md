@@ -44,6 +44,8 @@
 
 **[Скачать APK](https://github.com/MrAnonymz/WoW-Imito/releases/latest)** · **[Изменения в последнем выпуске](https://github.com/MrAnonymz/WoW-Imito/releases/latest)** · **[Все выпуски](https://github.com/MrAnonymz/WoW-Imito/releases)**
 
+<br>
+
 <a name="faq"></a>
 <details>
 <summary><strong>FAQ — Загрузка, вход и безопасность</strong></summary>
@@ -98,6 +100,8 @@ WoW Imito использует общее хранилище Android для по
 </details>
 
 </details>
+
+<br>
 
 > [!IMPORTANT]
 > **Нашли ошибку? Откройте Settings > Report problem в WoW Imito.** Опишите, что произошло и что вы делали в момент возникновения проблемы. Приложение добавит в отчёт сведения об устройстве и игре, которые помогут выяснить причину.

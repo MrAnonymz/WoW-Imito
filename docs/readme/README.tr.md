@@ -44,6 +44,8 @@
 
 **[APK’yı indir](https://github.com/MrAnonymz/WoW-Imito/releases/latest)** · **[Son güncellemenin notları](https://github.com/MrAnonymz/WoW-Imito/releases/latest)** · **[Tüm sürümler](https://github.com/MrAnonymz/WoW-Imito/releases)**
 
+<br>
+
 <a name="faq"></a>
 <details>
 <summary><strong>SSS — İndirme, oturum açma ve güvenlik</strong></summary>
@@ -98,6 +100,8 @@ APK’yı GitHub sayfasından indirin ve SHA-256 değerini aynı sürümün `SHA
 </details>
 
 </details>
+
+<br>
 
 > [!IMPORTANT]
 > **Bir hata mı buldunuz? WoW Imito’da Settings > Report problem yolunu açın.** Ne olduğunu ve sorun ortaya çıktığında ne yaptığınızı açıklayın. Uygulama, nedenin araştırılmasına yardımcı olmak için rapora cihaz ve oyun bilgilerini ekler.

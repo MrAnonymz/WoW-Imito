@@ -44,6 +44,8 @@ Android のスマートフォン、タブレット、携帯型ゲーム機で、
 
 **[APK をダウンロード](https://github.com/MrAnonymz/WoW-Imito/releases/latest)** · **[最新のパッチノート](https://github.com/MrAnonymz/WoW-Imito/releases/latest)** · **[すべてのリリース](https://github.com/MrAnonymz/WoW-Imito/releases)**
 
+<br>
+
 <a name="faq"></a>
 <details>
 <summary><strong>FAQ — ダウンロード・ログイン・セキュリティ</strong></summary>
@@ -98,6 +100,8 @@ GitHub から APK をダウンロードし、SHA-256 を同じリリースの `S
 </details>
 
 </details>
+
+<br>
 
 > [!IMPORTANT]
 > **不具合が見つかったら、WoW Imito の Settings > Report problem を開いてください。** 何が起きたか、そのとき何をしていたかを記入してください。原因の調査に役立つよう、アプリがデバイスとゲームの情報を報告に添付します。

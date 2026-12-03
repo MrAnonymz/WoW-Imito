@@ -47,6 +47,8 @@ Run original and custom **World of Warcraft** clients on Android phones, tablets
 
 **[Download APK](https://github.com/MrAnonymz/WoW-Imito/releases/latest)** · **[Latest patch notes](https://github.com/MrAnonymz/WoW-Imito/releases/latest)** · **[All releases](https://github.com/MrAnonymz/WoW-Imito/releases)**
 
+<br>
+
 <a name="faq"></a>
 <details>
 <summary><strong>FAQ — Download, sign-in and security</strong></summary>
@@ -101,6 +103,8 @@ Download the APK from GitHub and compare its SHA-256 with `SHA256SUMS.txt` from 
 </details>
 
 </details>
+
+<br>
 
 > [!IMPORTANT]
 > **Found a bug? Open Settings > Report problem in WoW Imito.** Describe what happened and what you were doing when the problem occurred. The app includes device and game details in the report to help investigate the cause.

@@ -46,6 +46,8 @@
 
 **[تنزيل APK](https://github.com/MrAnonymz/WoW-Imito/releases/latest)** · **[أحدث ملاحظات الإصدار](https://github.com/MrAnonymz/WoW-Imito/releases/latest)** · **[جميع الإصدارات](https://github.com/MrAnonymz/WoW-Imito/releases)**
 
+<br>
+
 <a name="faq"></a>
 <details>
 <summary><strong>الأسئلة الشائعة — التنزيل وتسجيل الدخول والأمان</strong></summary>
@@ -100,6 +102,8 @@
 </details>
 
 </details>
+
+<br>
 
 > [!IMPORTANT]
 > **هل واجهت خطأً؟ افتح Settings > Report problem داخل WoW Imito.** اشرح ما حدث وما كنت تفعله عند ظهور المشكلة. يُرفق التطبيق تفاصيل الجهاز واللعبة بالبلاغ للمساعدة في معرفة السبب.

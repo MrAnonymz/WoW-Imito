@@ -44,6 +44,8 @@ Spouštějte původní i upravené klienty **World of Warcraft** na telefonech, 
 
 **[Stáhnout APK](https://github.com/MrAnonymz/WoW-Imito/releases/latest)** · **[Nejnovější poznámky k vydání](https://github.com/MrAnonymz/WoW-Imito/releases/latest)** · **[Všechna vydání](https://github.com/MrAnonymz/WoW-Imito/releases)**
 
+<br>
+
 <a name="faq"></a>
 <details>
 <summary><strong>FAQ — Stažení, přihlášení a zabezpečení</strong></summary>
@@ -98,6 +100,8 @@ Stáhni APK ze stránky GitHub a porovnej jeho SHA-256 se souborem `SHA256SUMS.t
 </details>
 
 </details>
+
+<br>
 
 > [!IMPORTANT]
 > **Narazili jste na chybu? Ve WoW Imito otevřete Settings > Report problem.** Popište, co se stalo a co jste právě dělali, když se problém objevil. Aplikace do hlášení přidá údaje o zařízení a hře, které pomohou zjistit příčinu.
