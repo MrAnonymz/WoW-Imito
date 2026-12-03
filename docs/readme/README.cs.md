@@ -139,6 +139,10 @@ Potřebné místo se liší podle klienta a aktualizací. Použijte úplného kl
 
 ## Funkce a ovládání
 
+[![Video s ukázkou funkcí Imito Touch UI](../../assets/imito-touch-ui-features.jpg)](https://github.com/MrAnonymz/WoW-Imito/releases/download/imito-touch-ui-features/Imito-Touch-UI-Features-Music-Louder.mp4)
+
+**[Stáhnout video s ukázkou funkcí Imito Touch UI (3:53, MP4)](https://github.com/MrAnonymz/WoW-Imito/releases/download/imito-touch-ui-features/Imito-Touch-UI-Features-Music-Louder.mp4)**
+
 - **Imito Touch UI:** ovládací prvky lze přesouvat a měnit jejich velikost; chat lze připnout. Ovládání se naučíte v **Menu > Touch UI > Show tutorial**; **Save & reload** uloží vaše rozložení.
 - **Herní ovladače a addony:** ConsolePort a volitelné addony, jejichž dostupnost závisí na herním klientovi; podrobnosti o nastavení najdete níže.
 - **Handheldy se dvěma displeji:** průběžně aktualizovaná minimapa, chat, úkoly a informace o hráči a cíli na samostatném displeji. Zapněte **Options > Controller > Second-screen controls**; k opětovnému připojení použijte **Displays**. K dispozici je také zobrazení touchpadu a klávesnice.

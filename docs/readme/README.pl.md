@@ -139,6 +139,10 @@ Zapotrzebowanie na miejsce zależy od klienta i aktualizacji. Potrzebujesz pełn
 
 ## Funkcje i sterowanie
 
+[![Prezentacja funkcji Imito Touch UI](../../assets/imito-touch-ui-features.jpg)](https://github.com/MrAnonymz/WoW-Imito/releases/download/imito-touch-ui-features/Imito-Touch-UI-Features-Music-Louder.mp4)
+
+**[Pobierz film z prezentacją funkcji Imito Touch UI (3:53, MP4)](https://github.com/MrAnonymz/WoW-Imito/releases/download/imito-touch-ui-features/Imito-Touch-UI-Features-Music-Louder.mp4)**
+
 - **Imito Touch UI:** przesuwane elementy sterowania z możliwością zmiany rozmiaru oraz przypinany czat. Otwórz **Menu > Touch UI > Show tutorial**, aby poznać sterowanie; **Save & reload** zapisuje układ.
 - **Kontrolery i addony:** ConsolePort oraz opcjonalne addony, których dostępność zależy od klienta gry; szczegóły konfiguracji znajdziesz poniżej.
 - **Konsole przenośne z dwoma ekranami:** aktualizowane na bieżąco minimapa, czat, zadania oraz informacje o postaci i celu na oddzielnym ekranie. Włącz **Options > Controller > Second-screen controls**; ponowne połączenie umożliwia **Displays**. Dostępne są również widoki touchpada i klawiatury.

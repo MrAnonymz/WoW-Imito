@@ -139,6 +139,10 @@ WoW Imito 使用 Android 的共享存储空间，在手机或 SD 卡上查找已
 
 ## 功能与操作
 
+[![Imito Touch UI 功能演示](../../assets/imito-touch-ui-features.jpg)](https://github.com/MrAnonymz/WoW-Imito/releases/download/imito-touch-ui-features/Imito-Touch-UI-Features-Music-Louder.mp4)
+
+**[下载 Imito Touch UI 功能演示视频 (3:53，MP4)](https://github.com/MrAnonymz/WoW-Imito/releases/download/imito-touch-ui-features/Imito-Touch-UI-Features-Music-Louder.mp4)**
+
 - **Imito Touch UI：** 控件可移动、可调整大小，聊天窗口可固定。打开 **Menu > Touch UI > Show tutorial** 学习操作；使用 **Save & reload** 保存布局。
 - **手柄与插件：** 提供 ConsolePort 和可选插件，具体可用内容取决于游戏客户端；设置详情见下文。
 - **双屏掌机：** 在独立的第二屏幕上实时显示小地图、聊天、任务及玩家/目标信息。启用 **Options > Controller > Second-screen controls**；使用 **Displays** 重新连接。还可切换到触控板和键盘视图。

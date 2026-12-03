@@ -139,6 +139,10 @@ Lo spazio necessario varia in base al client e agli aggiornamenti. Usa il client
 
 ## Funzionalità e comandi
 
+[![Video delle funzionalità di Imito Touch UI](../../assets/imito-touch-ui-features.jpg)](https://github.com/MrAnonymz/WoW-Imito/releases/download/imito-touch-ui-features/Imito-Touch-UI-Features-Music-Louder.mp4)
+
+**[Scarica il video delle funzionalità di Imito Touch UI (3:53, MP4)](https://github.com/MrAnonymz/WoW-Imito/releases/download/imito-touch-ui-features/Imito-Touch-UI-Features-Music-Louder.mp4)**
+
 - **Imito Touch UI:** comandi spostabili e ridimensionabili e chat fissabile sullo schermo. Apri **Menu > Touch UI > Show tutorial** per imparare a usare i comandi; **Save & reload** salva la disposizione.
 - **Controller e addon:** ConsolePort e addon opzionali, la cui disponibilità dipende dal client di gioco; i dettagli di configurazione sono riportati sotto.
 - **Console portatili a doppio schermo:** minimappa, chat, missioni e informazioni su giocatore e bersaglio in tempo reale su uno schermo separato. Attiva **Options > Controller > Second-screen controls**; usa **Displays** per riconnetterti. Sono disponibili anche le viste trackpad e tastiera.

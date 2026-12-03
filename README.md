@@ -142,6 +142,10 @@ Storage needs vary by client and updates. Use the complete client required by yo
 
 ## Features & controls
 
+[![Imito Touch UI features video](assets/imito-touch-ui-features.jpg)](https://github.com/MrAnonymz/WoW-Imito/releases/download/imito-touch-ui-features/Imito-Touch-UI-Features-Music-Louder.mp4)
+
+**[Download the Imito Touch UI features video (3:53, MP4)](https://github.com/MrAnonymz/WoW-Imito/releases/download/imito-touch-ui-features/Imito-Touch-UI-Features-Music-Louder.mp4)**
+
 - **Imito Touch UI:** movable, resizable controls and pinnable chat. Open **Menu > Touch UI > Show tutorial** to learn the controls; **Save & reload** keeps your layout.
 - **Controllers & addons:** ConsolePort and optional addons, with availability depending on the game client; setup details below.
 - **Dual-screen handhelds:** live minimap, chat, quests and player/target information on a separate display. Enable **Options > Controller > Second-screen controls**; use **Displays** to reconnect. Trackpad and keyboard views are also available.
