@@ -119,6 +119,12 @@ WoW Imito 使用 Android 的共享存储空间，在手机或 SD 卡上查找已
 3. 选择检测到的客户端，并在出现提示时确认服务器地址。使用 **Game files** 手动选择文件夹，或通过 **Settings > Set realm** 更改服务器。
 4. 点击 **PLAY**，登录并选择角色。
 
+**WoW Imito 安装与设置指南**
+
+<a href="https://www.youtube.com/watch?v=8TMx93QF6KE">
+  <img src="https://i.ytimg.com/vi/8TMx93QF6KE/maxresdefault.jpg" alt="WoW Imito 安装与设置指南" width="720">
+</a>
+
 应用会自动提示更新，并在有可用增量更新时下载较小的更新包。启用 **Options > Support > Automatically update WoW Imito** 可自动下载和安装；Android 仍可能要求授予权限或确认。点击启动界面中的应用名称或版本号，即可查看离线更新说明。
 
 <details>
@@ -139,9 +145,9 @@ WoW Imito 使用 Android 的共享存储空间，在手机或 SD 卡上查找已
 
 ## 功能与操作
 
-| Imito Touch UI 功能 | WoW Imito 安装与设置指南 |
-| --- | --- |
-| [![Imito Touch UI 功能 on YouTube](https://i.ytimg.com/vi/hhpCpuW05fU/mqdefault.jpg)](https://www.youtube.com/watch?v=hhpCpuW05fU) | [![WoW Imito 安装与设置指南 on YouTube](https://i.ytimg.com/vi/8TMx93QF6KE/mqdefault.jpg)](https://www.youtube.com/watch?v=8TMx93QF6KE) |
+<a href="https://www.youtube.com/watch?v=hhpCpuW05fU">
+  <img src="https://i.ytimg.com/vi/hhpCpuW05fU/maxresdefault.jpg" alt="Imito Touch UI 功能" width="720">
+</a>
 
 - **Imito Touch UI：** 控件可移动、可调整大小，聊天窗口可固定。打开 **Menu > Touch UI > Show tutorial** 学习操作；使用 **Save & reload** 保存布局。
 - **手柄与插件：** 提供 ConsolePort 和可选插件，具体可用内容取决于游戏客户端；设置详情见下文。

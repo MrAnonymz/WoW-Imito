@@ -121,6 +121,12 @@
 3. اختر العميل الذي عثر عليه التطبيق، وأكّد عنوان خادمه عند ظهور الطلب. استخدم **Game files** لاختيار مجلد يدويًا، أو **Settings > Set realm** لتغيير الخادم.
 4. اضغط **PLAY**، ثم سجّل الدخول واختر شخصيتك.
 
+**دليل إعداد WoW Imito**
+
+<a href="https://www.youtube.com/watch?v=8TMx93QF6KE">
+  <img src="https://i.ytimg.com/vi/8TMx93QF6KE/maxresdefault.jpg" alt="دليل إعداد WoW Imito" width="720">
+</a>
+
 يعرض التطبيق تحديثاته تلقائيًا، ويستخدم تنزيلات تفاضلية أصغر حجمًا عند توفرها. فعّل **Options > Support > Automatically update WoW Imito** لتنزيل التحديثات وتثبيتها تلقائيًا؛ قد يظل Android بحاجة إلى إذن أو تأكيد. اضغط اسم التطبيق أو رقم إصداره في واجهة التشغيل لقراءة ملاحظات الإصدار دون اتصال.
 
 <details>
@@ -141,9 +147,9 @@
 
 ## الميزات والتحكم
 
-| ميزات Imito Touch UI | دليل إعداد WoW Imito |
-| --- | --- |
-| [![ميزات Imito Touch UI on YouTube](https://i.ytimg.com/vi/hhpCpuW05fU/mqdefault.jpg)](https://www.youtube.com/watch?v=hhpCpuW05fU) | [![دليل إعداد WoW Imito on YouTube](https://i.ytimg.com/vi/8TMx93QF6KE/mqdefault.jpg)](https://www.youtube.com/watch?v=8TMx93QF6KE) |
+<a href="https://www.youtube.com/watch?v=hhpCpuW05fU">
+  <img src="https://i.ytimg.com/vi/hhpCpuW05fU/maxresdefault.jpg" alt="ميزات Imito Touch UI" width="720">
+</a>
 
 - **Imito Touch UI:** عناصر تحكم قابلة للتحريك وتغيير الحجم، مع إمكانية تثبيت نافذة الدردشة. افتح **Menu > Touch UI > Show tutorial** لتعلّم التحكم؛ يحفظ **Save & reload** ترتيب واجهتك.
 - **وحدات التحكم والإضافات:** يتوفر ConsolePort وإضافات اختيارية، ويختلف توفرها بحسب عميل اللعبة؛ تفاصيل الإعداد أدناه.

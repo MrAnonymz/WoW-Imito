@@ -119,6 +119,12 @@ Pobierz APK ze strony GitHub i porównaj jego SHA-256 z plikiem `SHA256SUMS.txt`
 3. Wybierz wykrytego klienta i potwierdź adres jego serwera, gdy pojawi się odpowiedni monit. W **Game files** możesz ręcznie wybrać folder, a w **Settings > Set realm** zmienić serwer.
 4. Dotknij **PLAY**, zaloguj się i wybierz swoją postać.
 
+**Konfiguracja WoW Imito krok po kroku**
+
+<a href="https://www.youtube.com/watch?v=8TMx93QF6KE">
+  <img src="https://i.ytimg.com/vi/8TMx93QF6KE/maxresdefault.jpg" alt="Konfiguracja WoW Imito krok po kroku" width="720">
+</a>
+
 Aktualizacje aplikacji są proponowane automatycznie. Gdy to możliwe, pobierane są mniejsze pakiety różnicowe. Włącz **Options > Support > Automatically update WoW Imito**, aby pobieranie i instalacja odbywały się automatycznie; Android może nadal wymagać uprawnienia lub potwierdzenia. Dotknij nazwy lub numeru wersji aplikacji w launcherze, aby przeczytać opis aktualizacji bez połączenia z internetem.
 
 <details>
@@ -139,9 +145,9 @@ Zapotrzebowanie na miejsce zależy od klienta i aktualizacji. Potrzebujesz pełn
 
 ## Funkcje i sterowanie
 
-| Funkcje Imito Touch UI | Konfiguracja WoW Imito krok po kroku |
-| --- | --- |
-| [![Funkcje Imito Touch UI on YouTube](https://i.ytimg.com/vi/hhpCpuW05fU/mqdefault.jpg)](https://www.youtube.com/watch?v=hhpCpuW05fU) | [![Konfiguracja WoW Imito krok po kroku on YouTube](https://i.ytimg.com/vi/8TMx93QF6KE/mqdefault.jpg)](https://www.youtube.com/watch?v=8TMx93QF6KE) |
+<a href="https://www.youtube.com/watch?v=hhpCpuW05fU">
+  <img src="https://i.ytimg.com/vi/hhpCpuW05fU/maxresdefault.jpg" alt="Funkcje Imito Touch UI" width="720">
+</a>
 
 - **Imito Touch UI:** przesuwane elementy sterowania z możliwością zmiany rozmiaru oraz przypinany czat. Otwórz **Menu > Touch UI > Show tutorial**, aby poznać sterowanie; **Save & reload** zapisuje układ.
 - **Kontrolery i addony:** ConsolePort oraz opcjonalne addony, których dostępność zależy od klienta gry; szczegóły konfiguracji znajdziesz poniżej.

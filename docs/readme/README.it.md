@@ -119,6 +119,12 @@ Scarica l’APK dalla pagina GitHub e confronta il suo SHA-256 con `SHA256SUMS.t
 3. Seleziona il client rilevato e conferma l’indirizzo del server quando richiesto. Usa **Game files** per selezionare manualmente una cartella o **Settings > Set realm** per cambiare server.
 4. Tocca **PLAY**, accedi e scegli il tuo personaggio.
 
+**Guida alla configurazione di WoW Imito**
+
+<a href="https://www.youtube.com/watch?v=8TMx93QF6KE">
+  <img src="https://i.ytimg.com/vi/8TMx93QF6KE/maxresdefault.jpg" alt="Guida alla configurazione di WoW Imito" width="720">
+</a>
+
 Gli aggiornamenti dell’app vengono proposti automaticamente e, quando disponibili, utilizzano download delta più piccoli. Attiva **Options > Support > Automatically update WoW Imito** per scaricarli e installarli automaticamente; Android potrebbe comunque richiedere un’autorizzazione o una conferma. Tocca il nome o la versione dell’app nel launcher per leggere le note degli aggiornamenti offline.
 
 <details>
@@ -139,9 +145,9 @@ Lo spazio necessario varia in base al client e agli aggiornamenti. Usa il client
 
 ## Funzionalità e comandi
 
-| Funzioni di Imito Touch UI | Guida alla configurazione di WoW Imito |
-| --- | --- |
-| [![Funzioni di Imito Touch UI on YouTube](https://i.ytimg.com/vi/hhpCpuW05fU/mqdefault.jpg)](https://www.youtube.com/watch?v=hhpCpuW05fU) | [![Guida alla configurazione di WoW Imito on YouTube](https://i.ytimg.com/vi/8TMx93QF6KE/mqdefault.jpg)](https://www.youtube.com/watch?v=8TMx93QF6KE) |
+<a href="https://www.youtube.com/watch?v=hhpCpuW05fU">
+  <img src="https://i.ytimg.com/vi/hhpCpuW05fU/maxresdefault.jpg" alt="Funzioni di Imito Touch UI" width="720">
+</a>
 
 - **Imito Touch UI:** comandi spostabili e ridimensionabili e chat fissabile sullo schermo. Apri **Menu > Touch UI > Show tutorial** per imparare a usare i comandi; **Save & reload** salva la disposizione.
 - **Controller e addon:** ConsolePort e addon opzionali, la cui disponibilità dipende dal client di gioco; i dettagli di configurazione sono riportati sotto.

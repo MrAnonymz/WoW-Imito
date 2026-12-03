@@ -119,6 +119,12 @@ Descarga el APK de GitHub y compara su SHA-256 con `SHA256SUMS.txt` de la misma 
 3. Selecciona el cliente detectado y confirma la dirección del servidor cuando se solicite. Usa **Game files** para seleccionar una carpeta manualmente o **Settings > Set realm** para cambiar de servidor.
 4. Pulsa **PLAY**, inicia sesión y elige tu personaje.
 
+**Guía de configuración de WoW Imito**
+
+<a href="https://www.youtube.com/watch?v=8TMx93QF6KE">
+  <img src="https://i.ytimg.com/vi/8TMx93QF6KE/maxresdefault.jpg" alt="Guía de configuración de WoW Imito" width="720">
+</a>
+
 Las actualizaciones de la aplicación se ofrecen automáticamente y usan descargas delta más pequeñas cuando están disponibles. Activa **Options > Support > Automatically update WoW Imito** para descargar e instalar automáticamente; Android puede seguir solicitando permiso o confirmación. Toca el nombre o la versión de la aplicación en el lanzador para consultar las notas de versión sin conexión.
 
 <details>
@@ -139,9 +145,9 @@ El espacio necesario varía según el cliente y las actualizaciones. Usa el clie
 
 ## Funciones y controles
 
-| Funciones de Imito Touch UI | Guía de configuración de WoW Imito |
-| --- | --- |
-| [![Funciones de Imito Touch UI on YouTube](https://i.ytimg.com/vi/hhpCpuW05fU/mqdefault.jpg)](https://www.youtube.com/watch?v=hhpCpuW05fU) | [![Guía de configuración de WoW Imito on YouTube](https://i.ytimg.com/vi/8TMx93QF6KE/mqdefault.jpg)](https://www.youtube.com/watch?v=8TMx93QF6KE) |
+<a href="https://www.youtube.com/watch?v=hhpCpuW05fU">
+  <img src="https://i.ytimg.com/vi/hhpCpuW05fU/maxresdefault.jpg" alt="Funciones de Imito Touch UI" width="720">
+</a>
 
 - **Imito Touch UI:** controles que puedes mover y redimensionar, y chat que puedes fijar. Abre **Menu > Touch UI > Show tutorial** para aprender a usar los controles; **Save & reload** guarda tu distribución.
 - **Mandos y addons:** ConsolePort y addons opcionales cuya disponibilidad depende del cliente del juego; más abajo encontrarás los detalles de configuración.

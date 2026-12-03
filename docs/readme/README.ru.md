@@ -119,6 +119,12 @@ WoW Imito использует общее хранилище Android для по
 3. Выберите найденный клиент и подтвердите адрес его сервера, когда появится запрос. Через **Game files** можно выбрать папку вручную, а через **Settings > Set realm** — изменить сервер.
 4. Нажмите **PLAY**, войдите в учётную запись и выберите персонажа.
 
+**Руководство по настройке WoW Imito**
+
+<a href="https://www.youtube.com/watch?v=8TMx93QF6KE">
+  <img src="https://i.ytimg.com/vi/8TMx93QF6KE/maxresdefault.jpg" alt="Руководство по настройке WoW Imito" width="720">
+</a>
+
 Приложение автоматически предлагает обновления и, когда это возможно, скачивает меньшие по размеру разностные пакеты. Включите **Options > Support > Automatically update WoW Imito** для автоматической загрузки и установки; Android всё равно может потребовать разрешение или подтверждение. Нажмите на название или номер версии приложения в лаунчере, чтобы прочитать описание изменений без подключения к интернету.
 
 <details>
@@ -139,9 +145,9 @@ WoW Imito использует общее хранилище Android для по
 
 ## Возможности и управление
 
-| Возможности Imito Touch UI | Руководство по настройке WoW Imito |
-| --- | --- |
-| [![Возможности Imito Touch UI on YouTube](https://i.ytimg.com/vi/hhpCpuW05fU/mqdefault.jpg)](https://www.youtube.com/watch?v=hhpCpuW05fU) | [![Руководство по настройке WoW Imito on YouTube](https://i.ytimg.com/vi/8TMx93QF6KE/mqdefault.jpg)](https://www.youtube.com/watch?v=8TMx93QF6KE) |
+<a href="https://www.youtube.com/watch?v=hhpCpuW05fU">
+  <img src="https://i.ytimg.com/vi/hhpCpuW05fU/maxresdefault.jpg" alt="Возможности Imito Touch UI" width="720">
+</a>
 
 - **Imito Touch UI:** элементы управления можно перемещать и изменять их размер, а чат — закреплять. Откройте **Menu > Touch UI > Show tutorial**, чтобы освоить управление; **Save & reload** сохраняет расположение элементов.
 - **Контроллеры и аддоны:** ConsolePort и дополнительные аддоны, доступность которых зависит от игрового клиента; сведения о настройке приведены ниже.
