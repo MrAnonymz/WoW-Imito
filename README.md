@@ -21,6 +21,7 @@
 <table align="center">
   <thead><tr><th>Supporter</th></tr></thead>
   <tbody><tr><td><strong>Amunkyinatuxedo9</strong></td></tr></tbody>
+  <tbody><tr><td><strong>Michael Dennis</strong></td></tr></tbody>
 </table>
 <p align="center">Also check out LOTRO Imito - https://github.com/MrAnonymz/LOTRO-Imito</p>
 
