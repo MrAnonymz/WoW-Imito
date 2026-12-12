@@ -37,6 +37,7 @@ public final class ClientLibrary {
     private volatile int scanGeneration;
     private boolean autoAttempted,permissionPending,selecting,libraryChecked;
     private String remembered="";
+    private AlertDialog activeDialog;
     public ClientLibrary(Activity activity,Executor worker,BooleanSupplier busy,Supplier<AlertDialog.Builder> dialogs,Runnable changed) {
         this.activity=activity;this.worker=worker;this.busy=busy;this.dialogs=dialogs;this.changed=changed;
         state=activity.getSharedPreferences("imito_client_library",0);settings=PreferenceManager.getDefaultSharedPreferences(activity);
@@ -46,8 +47,13 @@ public final class ClientLibrary {
             if(savedPaths.size()<32){savedPaths.add(path);clients.put(path,state.getString("label:"+path,"WoW client"));}
     }
     public boolean working(){return (refreshing && !passiveScan)||selecting||folders.busy();}
-    public void chooseFolder(){if(!disposed&&!busy.getAsBoolean()&&!working())folders.start();}
-    public void dispose(){disposed=true;}
+    public void chooseFolder(){if(!disposed&&!busy.getAsBoolean()){cancelDiscovery();if(!working())folders.start();}}
+    public void dispose(){disposed=true;cancelDiscovery();if(activeDialog!=null){activeDialog.dismiss();activeDialog=null;}}
+    public void cancelDiscovery(){
+        if(!refreshing)return;
+        scanGeneration++;passiveScan=false;refreshing=false;finding=false;
+        if(!disposed)changed.run();
+    }
     public void cancelPassiveScan(){
         if(!passiveScan)return;
         scanGeneration++;passiveScan=false;refreshing=false;finding=false;
@@ -97,7 +103,7 @@ public final class ClientLibrary {
         SharedPreferences.Editor editor=state.edit().putStringSet("paths",new HashSet<>(savedPaths));
         for(Map.Entry<String,String> item:clients.entrySet())editor.putString("label:"+item.getKey(),item.getValue());editor.apply();}
     public void resume() {
-        if(disposed || busy.getAsBoolean())return;
+        if(disposed || busy.getAsBoolean() || (activeDialog!=null && activeDialog.isShowing()))return;
         folders.resume();
         rememberSelection();
         if(permissionPending || state.getBoolean("awaiting_access",false)) {
@@ -150,9 +156,12 @@ public final class ClientLibrary {
         if(working())play.setEnabled(false);
     }
     public void show() {
-        if(disposed || busy.getAsBoolean() || working())return;
+        if(disposed || busy.getAsBoolean())return;
+        if(refreshing && finding)cancelDiscovery();
+        if(working())return;
         rememberSelection();
         if(!libraryChecked){refresh(true,false);return;}
+        if(activeDialog!=null && activeDialog.isShowing())activeDialog.dismiss();
         List<String> paths=new ArrayList<>(clients.keySet());
         if(ForeverClient.available()){
             for(String path:foreverInstallations)if(!path.equals(configuredForeverRoot))paths.add(path);
@@ -203,12 +212,19 @@ public final class ClientLibrary {
                 indicator.setImportantForAccessibility(View.IMPORTANT_FOR_ACCESSIBILITY_NO);
                 row.addView(indicator,new LinearLayout.LayoutParams(dp(40),dp(40)));
                 row.setContentDescription(label+(active?", selected":"")+", "+detail);
+                row.setClickable(true);
+                row.setOnClickListener(v->{
+                    if(picker[0]!=null)picker[0].dismiss();
+                    if(ForeverClient.ID.equals(path))chooseForever();else choose(new File(path));
+                });
                 return row;
             }
-        },(d,w)->{d.dismiss();if(ForeverClient.ID.equals(paths.get(w)))chooseForever();else choose(new File(paths.get(w)));});
+        },null);
         else box.setMessage("No complete clients available. Reconnect their storage or add the complete game files.");
         picker[0]=box.setPositiveButton("Find clients",(d,w)->findClients())
                 .setNegativeButton("Close",null).create();
+        activeDialog=picker[0];
+        picker[0].setOnDismissListener(d->{if(activeDialog==picker[0])activeDialog=null;});
         picker[0].show();
     }
     private int dp(int value){return Math.round(value*activity.getResources().getDisplayMetrics().density);}
@@ -296,47 +312,62 @@ public final class ClientLibrary {
             }
         }
         Runnable search=()->{
+            Map<String,String> found=new LinkedHashMap<>();
+            Set<String> modernFound=new LinkedHashSet<>();
             String associated="";
-            if(ForeverClient.available()&&com.winlator.wowmobile.official.ForeverExternalStorage.configured(activity.getFilesDir()))try{
-                File root=com.winlator.wowmobile.official.ForeverExternalStorage.gameFolder(activity.getFilesDir(),false).getParentFile();
-                if(root!=null){associated=root.getCanonicalPath();if(!modernSaved.contains(root))modernSaved.add(0,root);}
-            }catch(IOException|SecurityException unavailable){} // Keep the private association when its card is absent.
-            ClientDiscovery.Validator modernValidator=ForeverClient.available()?root->
-                    com.winlator.wowmobile.official.ForeverInstallation.forSelection(root,
-                            new GameFolder(root).getWowExe()) != null : null;
-            ClientDiscovery.Result result=ClientDiscovery.refresh(roots,saved,modernSaved,ClientLibrary::validate,modernValidator,()->disposed || generation!=scanGeneration);
-            Map<String,String> found=new LinkedHashMap<>();for(File file:result.clients)found.put(file.getPath(),label(file));
-            Set<String> modernFound=new LinkedHashSet<>();for(File file:result.foreverInstallations)modernFound.add(file.getPath());
-            final String associatedRoot=associated;
-            activity.runOnUiThread(()->{
-                if(generation!=scanGeneration)return;
-                refreshing=false;finding=false;passiveScan=false;if(disposed||activity.isDestroyed()||activity.isFinishing())return;
-                if(!selectionAtStart.equals(selected())){libraryChecked=false;changed.run();return;}
-                clients.clear();clients.putAll(found);foreverInstallations.clear();foreverInstallations.addAll(modernFound);
-                configuredForeverRoot=associatedRoot;remembered=selectionAtStart;libraryChecked=true;save();changed.run();
-                if(busy.getAsBoolean())return;
-                if(findNew && found.size()==1 && modernFound.isEmpty() && !selectionAvailable())choose(new File(found.keySet().iterator().next()));
-                else if(showResults) {
-                    // The built-in Forever entry is available before files are found.
-                    boolean hasMatches=!found.isEmpty() || !modernFound.isEmpty();
-                    if(hasMatches || (!findNew && ForeverClient.available()))show();
-                    else {
-                        AlertDialog.Builder noMatches=dialogs.get().setTitle("Find clients").setMessage(result.limited?
-                                "Quick search finished. No complete client found in the folders checked. Use Game files to select a folder manually.":
-                                "No complete WoW client found. Add your client using Game files.")
-                                .setPositiveButton("Game files",(d,w)->chooseFolder())
-                                .setNegativeButton("Close",null);
-                        if(ForeverClient.available())noMatches.setNeutralButton("Choose client",(d,w)->show());
-                        noMatches.show();
+            boolean limited=false;
+            boolean ok=false;
+            try {
+                if(ForeverClient.available()&&com.winlator.wowmobile.official.ForeverExternalStorage.configured(activity.getFilesDir()))try{
+                    File root=com.winlator.wowmobile.official.ForeverExternalStorage.gameFolder(activity.getFilesDir(),false).getParentFile();
+                    if(root!=null){associated=root.getCanonicalPath();if(!modernSaved.contains(root))modernSaved.add(0,root);}
+                }catch(IOException|SecurityException unavailable){} // Keep the private association when its card is absent.
+                ClientDiscovery.Validator modernValidator=ForeverClient.available()?root->
+                        com.winlator.wowmobile.official.ForeverInstallation.forSelection(root,
+                                new GameFolder(root).getWowExe()) != null : null;
+                ClientDiscovery.Result result=ClientDiscovery.refresh(roots,saved,modernSaved,ClientLibrary::validate,modernValidator,()->disposed || generation!=scanGeneration);
+                for(File file:result.clients)found.put(file.getPath(),label(file));
+                for(File file:result.foreverInstallations)modernFound.add(file.getPath());
+                limited=result.limited;
+                ok=true;
+            } finally {
+                final String associatedRoot=associated;
+                final boolean scanLimited=limited,scanOk=ok;
+                activity.runOnUiThread(()->{
+                    if(generation!=scanGeneration)return;
+                    refreshing=false;finding=false;passiveScan=false;
+                    if(disposed||activity.isDestroyed()||activity.isFinishing())return;
+                    if(!scanOk){changed.run();return;}
+                    if(findNew)autoAttempted=true;
+                    if(!selectionAtStart.equals(selected())){libraryChecked=false;changed.run();return;}
+                    clients.clear();clients.putAll(found);foreverInstallations.clear();foreverInstallations.addAll(modernFound);
+                    configuredForeverRoot=associatedRoot;remembered=selectionAtStart;libraryChecked=true;save();changed.run();
+                    if(busy.getAsBoolean())return;
+                    if(findNew && found.size()==1 && modernFound.isEmpty() && !selectionAvailable())choose(new File(found.keySet().iterator().next()));
+                    else if(showResults) {
+                        // The built-in Forever entry is available before files are found.
+                        boolean hasMatches=!found.isEmpty() || !modernFound.isEmpty();
+                        if(hasMatches || (!findNew && ForeverClient.available()))show();
+                        else {
+                            AlertDialog.Builder noMatches=dialogs.get().setTitle("Find clients").setMessage(scanLimited?
+                                    "Quick search finished. No complete client found in the folders checked. Use Game files to select a folder manually.":
+                                    "No complete WoW client found. Add your client using Game files.")
+                                    .setPositiveButton("Game files",(d,w)->chooseFolder())
+                                    .setNegativeButton("Close",null);
+                            if(ForeverClient.available())noMatches.setNeutralButton("Choose client",(d,w)->show());
+                            noMatches.show();
+                        }
                     }
-                }
-            });
+                });
+            }
         };
-        if(passiveScan)new Thread(search,"Imito-client-discovery").start();
+        if(findNew)new Thread(search,"Imito-client-discovery").start();
         else worker.execute(search);
     }
     public void choose(File root) {
-        if(disposed||busy.getAsBoolean()||working())return;
+        if(disposed||busy.getAsBoolean())return;
+        cancelDiscovery();
+        if(working())return;
         selecting=true;changed.run();String previous=selected();
         worker.execute(()->{
             String failure=null,path=null,realm="";
@@ -376,9 +407,11 @@ public final class ClientLibrary {
         String message=ImitoLanguage.label(activity,"Use this existing Forever folder without copying it? Battle.net will handle sign-in, verification and updates. Files on external storage will be kept when you remove app setup.");
         if(game.executable==null)message+="\n\n"+ImitoLanguage.label(activity,"Battle.net must finish downloading or repair the Windows ARM64 client before you can play.");
         message+="\n\n"+ImitoLanguage.label(activity,"If Battle.net asks where the game is installed, choose Locate game and select:")+"\nC:\\Program Files (x86)\\World of Warcraft";
-        dialogs.get().setTitle("Use existing Forever folder?").setMessage(message)
+        AlertDialog confirm=dialogs.get().setTitle("Use existing Forever folder?").setMessage(message)
                 .setNegativeButton("Cancel",null).setPositiveButton("Use folder",(dialog,which)->{
-                    if(disposed||busy.getAsBoolean()||working()||!previous.equals(selected()))return;
+                    if(disposed||busy.getAsBoolean())return;
+                    cancelDiscovery();
+                    if(working()||!previous.equals(selected()))return;
                     List<File> volumes=new ArrayList<>();volumes.add(Environment.getExternalStorageDirectory());
                     StorageManager manager=activity.getSystemService(StorageManager.class);
                     if(manager!=null)for(StorageVolume volume:manager.getStorageVolumes())if(volume.getDirectory()!=null)volumes.add(volume.getDirectory());
@@ -397,10 +430,15 @@ public final class ClientLibrary {
                             if(error!=null)dialogs.get().setTitle("WoW Forever").setMessage(error).setPositiveButton("Close",null).show();
                         });
                     });
-                }).show();
+                }).create();
+        activeDialog=confirm;
+        confirm.setOnDismissListener(d->{if(activeDialog==confirm)activeDialog=null;});
+        confirm.show();
     }
     private void chooseForever() {
-        if(!ForeverClient.available()||disposed||busy.getAsBoolean()||working())return;
+        if(!ForeverClient.available()||disposed||busy.getAsBoolean())return;
+        cancelDiscovery();
+        if(working())return;
         String unsupported=ForeverClient.unavailableReason(activity);
         if(unsupported!=null){dialogs.get().setTitle("WoW Forever").setMessage(unsupported)
                 .setPositiveButton("Close",null).show();return;}
