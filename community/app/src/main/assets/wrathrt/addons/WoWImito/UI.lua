@@ -165,7 +165,11 @@ local MENU = {
         ToggleFriendsFrame(3)
     end },
     { "Talents", "Interface\\Icons\\Ability_Marksmanship", function()
-        levelPanel(SHOW_TALENT_LEVEL, "Talents", ToggleTalentFrame)
+        -- Run the client's own talent key binding: custom clients (CoA) open their
+        -- talent window there, while their ToggleTalentFrame only opens pet talents.
+        levelPanel(SHOW_TALENT_LEVEL, "Talents", function()
+            if RunBinding then RunBinding("TOGGLETALENTS") else ToggleTalentFrame() end
+        end)
     end },
     { "Achievements", "Interface\\Icons\\Achievement_General", function()
         if not CanShowAchievementUI() or not HasCompletedAnyAchievement() then
