@@ -1,0 +1,8 @@
+# WoW Imito 1.5.18
+
+- Fixed a VirGL rendering freeze that could occur when entering the world on affected Mali devices.
+- Automatic client search now recognizes the Spanish WoW Vanilla 1.12.2 client, build 6005.
+- Improved graphics diagnostics for black or stalled frames in WoW Forever on affected Mali GPUs.
+- Removed two unused 32-bit Wine programs from the WoW Forever runtime.
+- Repeated reports without a description for the same confirmed crash now reuse the existing report.
+- Reports now preserve startup errors when the runtime closes before the first game frame.

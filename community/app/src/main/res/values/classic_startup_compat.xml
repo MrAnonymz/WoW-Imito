@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="classic_startup_try_compatibility">Restart with compatibility graphics</string>
+    <string name="classic_startup_compatibility_profile">Compatibility graphics</string>
+    <string name="imito_classic_low_memory_after_exit">Available device memory was low when the game stopped. Close other apps before trying again.</string>
+</resources>

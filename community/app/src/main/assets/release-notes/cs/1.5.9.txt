@@ -1,0 +1,13 @@
+# WoW Imito 1.5.9
+
+- Po krátkém výpadku se joystick a tlačítka automatického běhu a přepínání chůze a běhu znovu zobrazí společně, jakmile aplikace rozpozná průběh hry. Jediný poškozený pixel v signálu ovládání je už neskryje.
+- Ve Wrathu se po opětovném otevření mapy ve stejné oblasti obnoví značky úkolů.
+- Tlačítka schopností ve Forever si v boji zachovají stránku kouzel, i když hra omezí přístup ke skrytému panelu.
+- Při instalaci Battle.net zůstávají viditelné malé dialogy i první přihlašovací okno. Uložené předvolby se zachovají.
+- Upravili jsme dekódování textur ve Forever na tabletech s Immortalis-G720 a vykreslování snímků ve Wrathu u dotčených ovladačů Mali-G720.
+- U klasických klientů s Vortek a DXVK 1.10.3 nechává kompilace shaderů při vstupu do rušných oblastí více času procesoru pro hru.
+- Po přihlášení do světa je chat zavřený. Po jeho otevření se použije uložené nastavení připnutí.
+- Herní soubory najdou rozbalené klienty i v hluboko vnořených složkách a na SD kartách. Průvodce vysvětluje, jak použít klienta přímo z jeho složky.
+- Wrath a další klasické klienty teď vytvářejí spojení Wine v aktivním profilu Androidu, včetně Zabezpečené složky Samsung.
+
+Pokud se problém v 1.5.9 opakuje, pošlete hned po něm nové hlášení z aplikace a uveďte číslo původního hlášení.

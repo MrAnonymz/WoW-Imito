@@ -1,0 +1,46 @@
+# WoW Imito 1.5.2
+
+## Consolas portátiles con dos pantallas
+
+- Añadida la visualización en tiempo real del minimapa, el chat, las misiones seguidas y la información del jugador y del objetivo en una segunda pantalla independiente.
+- La interfaz del juego se adapta al espacio disponible en la segunda pantalla, con paneles legibles y fondos discretos.
+- Alterna entre la interfaz del juego, los controles de objetivos, el panel táctil y el teclado. Puedes volver a abrir el selector de pantalla después de cancelar o desconectar.
+- La interfaz de la pantalla principal se restaura al desconectar o cambiar los ajustes de pantalla.
+
+## Touch UI
+
+- La acción de sacar y guardar las armas se ha trasladado del menú del juego a un pequeño botón con una espada. Muévelo y cambia su tamaño en Touch UI; después, guarda la distribución.
+- La sección Amigos se ha trasladado al menú del juego y se ha actualizado el tutorial.
+- Añadidos un icono de engranaje y un menú del juego más ancho y adaptable, con hasta tres columnas, para reducir el desplazamiento.
+- Añadidos controles táctiles para quitar glifos y eliminar objetos, con confirmación antes de hacerlo.
+- Se corrigieron los iconos de acción vacíos cuando una macro hace referencia a una textura no disponible en el cliente seleccionado.
+
+## WoW Forever
+
+- Ahora se puede seleccionar una instalación existente de WoW Forever en el almacenamiento interno o en una tarjeta SD. Battle.net se encarga de la verificación y las actualizaciones; al eliminar la instalación y configuración locales de la aplicación, se conservan los archivos del juego seleccionados.
+- Las instalaciones existentes de WoW Forever ahora aparecen en la búsqueda automática de clientes.
+
+## Controladores gráficos
+
+- Se añadió la importación de controladores Vulkan compatibles para Android (.zip y .wcp) por separado para cada cliente clásico, con comprobaciones de compatibilidad y la opción de volver a la selección automática.
+
+## Idiomas
+
+- Añadido el español para la aplicación e Imito Touch UI. Selecciona Español en Opciones; el inglés sigue siendo el idioma predeterminado.
+- Las notas de la versión disponibles sin conexión se muestran ahora en el idioma elegido en la aplicación.
+- Se han completado las traducciones de los mensajes de carga, los diálogos, las guías de mandos y la interfaz táctil en todos los idiomas compatibles.
+- Las traducciones se han elaborado con ayuda de IA. Comunica cualquier expresión incorrecta mediante Informar de un problema o creando una issue en GitHub.
+
+## Correcciones
+
+- Corregido el inicio de los clientes originales cuando la ruta del cargador del entorno de ejecución no coincide con la instalación actual de la aplicación o el perfil de Android.
+- Aplicado el mismo tratamiento del cargador a los procesos secundarios de Wine.
+- Corregido el fallo de inicio después de desactivar complementos opcionales como NotPlater en Wrath y The Burning Crusade.
+- Se detectan las bibliotecas obligatorias del cliente que faltan o no son válidas antes de iniciar el juego.
+- Se detecta si el juego se cierra antes de mostrar el primer fotograma, en lugar de seguir esperando al escritorio de Wine.
+- Mejorados los informes de inicio con las fases de carga y detalles concisos sobre fallos de bibliotecas y gráficos.
+- Mejorada la apertura del teclado al iniciar sesión y en los nuevos campos de texto de los complementos. Cuando la apertura automática no está disponible, aparece un botón de teclado que se puede mover, situado inicialmente en la esquina superior izquierda.
+- Corregidas las rutas de la caché gráfica de los clientes originales. El inicio sigue siendo posible cuando el almacenamiento opcional de la caché no está disponible.
+- Se corrigió la falta de funciones gráficas en dispositivos que utilizan la alternativa de renderizado VirGL.
+- Se corrigieron errores de sincronización gráfica que podían dejar a los clientes originales esperando durante el inicio.
+- Se corrigió la aparición de cursores no deseados al jugar con controles táctiles, manteniendo el control con ratón y mando.

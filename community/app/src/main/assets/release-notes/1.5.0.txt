@@ -1,0 +1,26 @@
+# WoW Imito 1.5.0
+
+## Highlights
+
+- **World of Warcraft - Forever is now playable in WoW Imito**, with Imito Touch UI and the official Battle.net login, download and updates.
+- **Forever requires a device with 8 GB RAM or more.**
+- **Please be patient:** installing or launching Battle.net for the first time may take a few minutes.
+- **ECO mode at 30–40 FPS is strongly recommended for Forever** to help reduce CPU/GPU load and device temperatures. RAM savings depend on the scene and settings.
+
+## Changes
+
+- **HD by default**, fitted to the device screen, with **85% scene render scale** where supported.
+- Added display-shaped resolution choices, including lower resolutions and the supported native display size.
+- Added **Remove** beside Forever in the client picker to free its local storage.
+- Expanded **Eco mode** with reduced scene rendering and background activity. Forever starts with **Eco 40 FPS**; your choice is remembered.
+- Added a **coffee button** for players who feel generous and would like to support development.
+- Improved addon installation on storage that changes folder-name capitalization.
+- Improved report delivery and added **Save file**, with recent performance, memory and temperature readings.
+
+## Performance
+
+HD resolution, Low graphics, 85% render scale, ECO off.
+
+| Device | Client | Standing | Camera movement |
+| --- | --- | ---: | ---: |
+| S26 | World of Warcraft - Forever | 46.0 FPS | 55.9 FPS |

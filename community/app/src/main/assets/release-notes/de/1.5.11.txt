@@ -1,0 +1,10 @@
+# WoW Imito 1.5.11
+
+- Wrath: Questmarkierungen lassen sich auf der Touch-Karte umschalten. Erlernte Reittiere können im Zauberbuch ausgewählt und einem Aktionsplatz zugewiesen werden.
+- Die Grafikauswahl für betroffene Mali-G720-Treiber wurde korrigiert, bei denen in Wrath schwarze Kacheln und in Forever Texturfehler auftraten.
+- Klassische Clients verarbeiten nur die Texturübertragungen der eingereichten Befehle und verwenden dieselbe Speicherabbildung für mehrere Detailstufen.
+- Forever: Hängt die Erstinstallation von Battle.net, lädt „Neu laden“ ein frisches Installationsprogramm und versucht es erneut. Die Spieldaten bleiben erhalten.
+- Die Touch-Seiten A, B und C zeigen die Plätze 1–11 der Hauptleiste, der unteren linken und der unteren rechten Leiste. Leiste 4 erscheint unten mittig, Leiste 5 oben mittig. Zusätzliche Leisten lassen sich in den Spieloptionen aktivieren. Ziehe die Nummer zum Verschieben oder tippe darauf, um Zauber, Makros oder Gegenstände zuzuweisen. Leiste 6 ist in Clients mit entsprechender Unterstützung verfügbar.
+- Das Flackern des Joysticks und der Touch-Tasten nach dem Verschieben oder Ändern ihrer Größe wurde behoben. Bei unvollständigen Layoutdaten behält das HUD die zuletzt bestätigten Positionen bei, ohne die GPU erneut auszulesen.
+- Für Leiste 4 und 5 lassen sich Nahrung und Gegenstände direkt aus den Taschen auswählen. In Forever öffnet die Platzauswahl auch das Berufsbuch und die Reittiersammlung.
+- Die Einführung begrüßt neue Spieler und zeigt, wo sie Feedback geben können. Die Schaltfläche oben in den Versionshinweisen öffnet WoW Imito auf GitHub.

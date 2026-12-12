@@ -1,0 +1,8 @@
+# WoW Imito 1.5.21
+
+- WoW Forever, desteklenen Mali-G1 Ultra cihazların grafik ayarlarında PanVK r10 seçeneğini sunuyor. Aynı GPU'ya sahip Galaxy Tab S12+ üzerinde tekrarlanan testlerde dünyaya girişteki donma giderildi. Bu seçenek OPPO Find X9 Pro'da deneme aşamasında.
+- Etkilenen Moto G 5G (2024) cihazlarda Vulkan oyun yüzeyini hazırladığı hâlde ilk kareyi gösteremezse WotLK uyumlu grafik moduyla yeniden başlatılabilir.
+- WoW Forever başlangıç boyunca algılanan Vulkan profilini kullanıyor ve sorun raporlarında gösterilemeyen kareler hakkında daha fazla ayrıntı veriyor.
+- WoW Forever'da geçici bir güçlendirme veya zayıflatma etkisi belirdiğinde ya da sona erdiğinde 4. eylem çubuğu yerinde kalır.
+
+Yeni destekçimiz Michael Dennis'e özel teşekkürler. Güzel bir latte, bu sürüm ve düzeltmeleri üzerinde çalışmayı özellikle keyifli kıldı.

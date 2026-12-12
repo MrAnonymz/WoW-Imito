@@ -1,0 +1,1 @@
+-- Generated from device display bounds by Imito.

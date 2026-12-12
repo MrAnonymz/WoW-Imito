@@ -1,0 +1,32 @@
+# WoW Imito 1.5.12
+
+- Actualizaciones de Rebuffed: menor uso de memoria al comprobar listas grandes, evitando el fallo por falta de memoria reproducido en las pruebas.
+- Rebuffed: la solución del problema con el registro de fotogramas ahora admite el componente oficial actual del cliente.
+- Controles táctiles: el puntero se prepara al pulsar un botón de hechizo u objeto para mejorar la respuesta al primer toque.
+- Forever: se vuelven a conectar los botones de acción que aparecen después de cargar la interfaz táctil.
+- Las barras de acción adicionales evitan los iconos de beneficios y perjuicios aunque cambien de tamaño o visibilidad.
+- Se reconocen correctamente las barras adicionales desactivadas al activar las tres barras usadas por las páginas táctiles A, B y C.
+- La detección gráfica puede continuar mediante un servicio vinculado si Android bloquea el inicio de un servicio en segundo plano.
+- Forever: Reload puede detener y reiniciar el instalador de Battle.net controlado por la aplicación si su cierre normal se bloquea.
+- Forever: ampliada la decodificación precisa de texturas a las versiones afectadas de Mali-G615 y del controlador PanVK.
+- Corregidas las imágenes antiguas que permanecían en ventanas de juego redirigidas al sustituir, redimensionar o liberar la textura de renderizado.
+- Eliminada una herramienta de scripts de 32 bits no utilizada del entorno Forever tras una detección de Windows Defender; la actualización también elimina sus antiguos enlaces gestionados.
+- Se evita volver al lanzador cuando termina un proceso temporal pero otro proceso del juego de la misma sesión sigue activo.
+- Forever: corregida la pérdida del aviso de cierre del juego, que podía dejar la pantalla negra tras cerrarse la ventana del juego.
+- Forever: corregidas las zonas negras y los restos de fotogramas anteriores con la combinación afectada de Mali-G1-Ultra y el controlador PanVK.
+- Forever: corregidos los fotogramas antiguos que aparecían ocasionalmente con el controlador Xclipse afectado; ahora se espera a que Vulkan termine de dibujar antes de copiar la imagen.
+- Clientes clásicos: corregido un cierre al iniciar durante la consulta de la memoria de la GPU a través de Vortek.
+- Se eliminaron del paquete público de la aplicación los archivos de desarrollo innecesarios.
+- Los informes ahora incluyen errores concretos al iniciar Wine y los contadores existentes de renderizado y Touch UI para identificar fallos antes de entrar al mundo.
+- Las barras de acción 4 y 5 usan una sola fila centrada con botones un poco más grandes. Corregido el desplazamiento de las barras sobre los controles táctiles al abrir el libro de hechizos o las bolsas.
+- Se añadió el regreso a WoW Imito tras actualizar, con una notificación para abrirlo cuando Android requiere un toque.
+- Touch UI: corregidos los textos superpuestos del chat y la etiqueta de profesiones que faltaba. El chat fijado aparece por defecto encima del joystick; los iconos de las barras adicionales se escalan junto con sus marcos.
+- Forever: confirma tu cuenta de WoW una vez; después, el juego se iniciará automáticamente cuando Battle.net la restaure. Puedes volver a elegirla desde Ajustes.
+- Clientes clásicos: la selección automática evita el PanVK incluido que corrompe las texturas en la combinación de Mali-G52 y controlador reportada.
+- Archivos del juego: descarga clientes completos de OctoWoW, Triumvirate y Grimfall desde fuentes oficiales, con progreso en segundo plano, pausa y reanudación.
+- Antes de una descarga nueva se ofrecen los clientes existentes en el teléfono o la tarjeta SD. Las actualizaciones normales usan el cliente elegido y conservan sus ajustes.
+- Ventanas de la aplicación: botones mejor distribuidos, acciones principales más claras y traducciones completadas en Archivos del juego, selección de cliente y almacenamiento.
+- Forever: añadida una medida de sincronización de fotogramas para la pantalla de inicio de sesión negra o parpadeante en la combinación Mali-G720/PanVK reportada.
+- La guía de la aplicación ahora muestra la descarga del cliente completo y coincide con los nuevos botones de Archivos del juego.
+
+Si un problema continúa tras actualizar a 1.5.12, envía un nuevo informe desde esa versión y describe lo ocurrido.

@@ -1,4 +1,12 @@
 *.apk
+.venv/
+venv/
+*.pfx
+*.pem
+*.key
+*.p12
+.env
+.env.*
 *.apk.idsig
 *.jks
 *.keystore

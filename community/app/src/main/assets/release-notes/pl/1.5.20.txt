@@ -1,0 +1,9 @@
+# WoW Imito 1.5.20
+
+- Na konfiguracji Mali-G77, której dotyczy problem, WoW Imito ponawia uruchomienie WotLK z inną konfiguracją grafiki, jeśli gra zakończy działanie przed wyświetleniem pierwszej klatki w Vulkanie.
+- Przypięty czat wraca po wejściu do świata. Możesz zapisać maksymalnie trzy układy dotykowe i przywrócić je na innej postaci na tym samym koncie gry.
+- Klawiatura fizyczna działa także na urządzeniach zgłaszających się jako kontroler. Podczas krótkiej przerwy w odczycie klatek dotyk w miejscu joysticka nie obraca już kamery.
+- Przewodnik kontrolera dla klasycznych klientów pomaga włączyć opcjonalne dodatki ConsolePort.
+- Klienta z folderu aplikacji można wybrać przy ograniczonym dostępie do pamięci. Po przekroczeniu czasu inicjalizacji Battle.net dostępna jest opcja ponowienia.
+- Jeśli strona logowania Battle.net nie może się otworzyć, program uruchamiający wyświetli opcję ponownego wczytania.
+- Raporty dokładniej opisują start launchera, zakończenie procesu gry, przerwy w obrazie w Forever i rozmiar powierzchni gry w klasycznych klientach.

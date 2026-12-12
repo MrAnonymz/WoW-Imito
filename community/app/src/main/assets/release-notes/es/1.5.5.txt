@@ -1,0 +1,14 @@
+# WoW Imito 1.5.5
+
+## Correcciones rápidas
+
+- Corregidos los bloqueos y las transferencias incompletas en la comunicación con el juego, que podían provocar que el juego o los controles dejaran de responder.
+- Corregidas las solicitudes de funciones Vulkan no admitidas durante el inicio de los gráficos.
+- Corregidos los formatos de los búferes de ventana y las disposiciones de las imágenes Vulkan durante la presentación de fotogramas.
+- Mejorada la liberación de recursos tras errores de asignación de memoria o de conexión con el entorno de ejecución.
+- Añadida información más precisa sobre los errores de inicio de Vulkan a los informes de problemas.
+
+## Interfaz táctil e idioma
+
+- Añadida la selección de idioma al iniciar la aplicación por primera vez. Se conserva el idioma elegido anteriormente.
+- Añadido «Reiniciar tutorial» a los ajustes de la interfaz táctil. Se conservan los controles guardados y las ranuras de hechizos.

@@ -1,0 +1,233 @@
+-- Forever-scoped API adapters; shared source remains unchanged.
+local CreateFrame = WoWImitoForever.CreateFrame or CreateFrame
+local GetAddOnInfo = WoWImitoForever.GetAddOnInfo or GetAddOnInfo
+local GetNumAddOns = WoWImitoForever.GetNumAddOns or GetNumAddOns
+local IsAddOnLoaded = WoWImitoForever.IsAddOnLoaded or IsAddOnLoaded
+local LoadAddOn = WoWImitoForever.LoadAddOn or LoadAddOn
+local EnableAddOn = WoWImitoForever.EnableAddOn or EnableAddOn
+local DisableAddOn = WoWImitoForever.DisableAddOn or DisableAddOn
+local GetContainerItemInfo = WoWImitoForever.GetContainerItemInfo or GetContainerItemInfo
+local GetContainerItemLink = WoWImitoForever.GetContainerItemLink or GetContainerItemLink
+local GetContainerNumSlots = WoWImitoForever.GetContainerNumSlots or GetContainerNumSlots
+local GetContainerItemCooldown = WoWImitoForever.GetContainerItemCooldown or GetContainerItemCooldown
+local PickupContainerItem = WoWImitoForever.PickupContainerItem or PickupContainerItem
+local ContainerIDToInventoryID = WoWImitoForever.ContainerIDToInventoryID or ContainerIDToInventoryID
+local GetItemInfo = WoWImitoForever.GetItemInfo or GetItemInfo
+local GetItemCount = WoWImitoForever.GetItemCount or GetItemCount
+local GetItemCooldown = WoWImitoForever.GetItemCooldown or GetItemCooldown
+local GetItemSpell = WoWImitoForever.GetItemSpell or GetItemSpell
+local IsUsableItem = WoWImitoForever.IsUsableItem or IsUsableItem
+local PickupItem = WoWImitoForever.PickupItem or PickupItem
+local GetSpellInfo = WoWImitoForever.GetSpellInfo or GetSpellInfo
+local GetNumSpellTabs = WoWImitoForever.GetNumSpellTabs or GetNumSpellTabs
+local GetSpellTabInfo = WoWImitoForever.GetSpellTabInfo or GetSpellTabInfo
+local GetSpellName = WoWImitoForever.GetSpellName or GetSpellName
+local PickupSpell = WoWImitoForever.PickupSpell or PickupSpell
+local IsPassiveSpell = WoWImitoForever.IsPassiveSpell or IsPassiveSpell
+local SpellIsTargeting = WoWImitoForever.SpellIsTargeting or SpellIsTargeting
+local SpellCanTargetItem = WoWImitoForever.SpellCanTargetItem or SpellCanTargetItem
+local getglobal = WoWImitoForever.getglobal or getglobal
+local CooldownFrame_SetTimer = WoWImitoForever.CooldownFrame_SetTimer or CooldownFrame_SetTimer
+local PlaySound = WoWImitoForever.PlaySound or PlaySound
+local GetActionTexture = WoWImitoForever.GetActionTexture or GetActionTexture
+local IsUsableAction = WoWImitoForever.IsUsableAction or IsUsableAction
+local HasAction = WoWImitoForever.HasAction or HasAction
+local IsCurrentAction = WoWImitoForever.IsCurrentAction or IsCurrentAction
+local IsAutoRepeatAction = WoWImitoForever.IsAutoRepeatAction or IsAutoRepeatAction
+local GetActionBarPage = WoWImitoForever.GetActionBarPage or GetActionBarPage
+local GetBonusBarOffset = WoWImitoForever.GetBonusBarOffset or GetBonusBarOffset
+local GetActionCount = WoWImitoForever.GetActionCount or GetActionCount
+local GetActionCooldown = WoWImitoForever.GetActionCooldown or GetActionCooldown
+local IsActionInRange = WoWImitoForever.IsActionInRange or IsActionInRange
+local GetPlayerMapPosition = WoWImitoForever.GetPlayerMapPosition or GetPlayerMapPosition
+-- Imported display preferences only; applied once per new mobile character.
+WoWImito.TitanDefaults = {
+    ["Plugins"] = {
+        ["Repair"] = {
+            ["ShowColoredText"] = false,
+            ["IgnoreThrown"] = false,
+            ["AutoRepair"] = false,
+            ["DiscountFriendly"] = false,
+            ["ShowIcon"] = 1,
+            ["ShowDiscounts"] = true,
+            ["ShowDurabilityFrame"] = 1,
+            ["ShowUndamaged"] = false,
+            ["ShowPercentage"] = false,
+            ["DiscountRevered"] = false,
+            ["ShowInventory"] = 1,
+            ["UseGuildBank"] = false,
+            ["ShowRepairCost"] = 1,
+            ["ShowLabelText"] = 1,
+            ["ShowCosts"] = true,
+            ["DiscountExalted"] = false,
+            ["ShowMostDmgPer"] = 1,
+            ["ShowItems"] = true,
+            ["AutoRepairReport"] = false,
+            ["DiscountHonored"] = false,
+            ["ShowPopup"] = false,
+            ["ShowMostDamaged"] = false,
+        },
+        ["AuxAutoHide"] = {
+            ["DisplayOnRightSide"] = 1,
+            ["ForceBar"] = "AuxBar",
+        },
+        ["LDBT_X-Perl UnitFrames"] = {
+            ["ShowColoredText"] = false,
+            ["ShowIcon"] = 1,
+            ["ShowRegularText"] = 1,
+            ["DisplayOnRightSide"] = 1,
+            ["ShowLabelText"] = 1,
+        },
+        ["Ammo"] = {
+            ["ShowAmmoName"] = false,
+            ["ShowColoredText"] = 1,
+            ["ShowIcon"] = 1,
+            ["ShowLabelText"] = 1,
+        },
+        ["Coords"] = {
+            ["ShowColoredText"] = 1,
+            ["ShowZoneText"] = false,
+            ["ShowLabelText"] = 1,
+            ["ShowIcon"] = 1,
+            ["CoordsFormat3"] = false,
+            ["CoordsFormat1"] = 1,
+            ["CoordsFormat2"] = false,
+            ["ShowCoordsOnMap"] = 1,
+            ["ShowLocOnMiniMap"] = 1,
+        },
+        ["TitanRegen"] = {
+            ["ShowPercentage"] = false,
+            ["ShowColoredText"] = false,
+            ["ShowHPRegen"] = 1,
+            ["ShowMPRegen"] = 1,
+            ["ShowLabelText"] = 1,
+        },
+        ["Performance"] = {
+            ["ShowAddonMemory"] = false,
+            ["ShowMemory"] = false,
+            ["AddonMemoryType"] = 1,
+            ["ShowLatency"] = 1,
+            ["ShowLabelText"] = 1,
+            ["ShowIcon"] = 1,
+            ["ShowAddonIncRate"] = false,
+            ["ShowColoredText"] = 1,
+            ["NumOfAddons"] = 5,
+            ["ShowFPS"] = false,
+        },
+        ["LootType"] = {
+            ["RandomRoll"] = 100,
+            ["ShowIcon"] = 1,
+            ["ShowDungeonDiff"] = false,
+            ["DungeonDiffType"] = "AUTO",
+            ["ShowLabelText"] = 1,
+        },
+        ["LDBT_AtlasLoot"] = {
+            ["ShowColoredText"] = false,
+            ["ShowIcon"] = 1,
+            ["ShowRegularText"] = 1,
+            ["DisplayOnRightSide"] = 1,
+            ["ShowLabelText"] = 1,
+        },
+        ["Volume"] = {
+            ["VolumeInboundChat"] = 1,
+            ["VolumeMaster"] = 1,
+            ["VolumeSFX"] = 0.5,
+            ["OverrideBlizzSettings"] = false,
+            ["VolumeMusic"] = 0.5,
+            ["VolumeOutboundChat"] = 1,
+            ["VolumeAmbience"] = 0.5,
+        },
+        ["AutoHide"] = {
+            ["DisplayOnRightSide"] = 1,
+            ["ForceBar"] = "Bar",
+        },
+        ["Clock"] = {
+            ["OffsetHour"] = 0,
+            ["HideGameTimeMinimap"] = false,
+            ["DisplayOnRightSide"] = 1,
+            ["ShowColoredText"] = false,
+            ["Format"] = "12H",
+            ["TimeMode"] = "Server",
+            ["ShowLabelText"] = false,
+        },
+        ["LDBT_BagnonLauncher"] = {
+            ["ShowColoredText"] = false,
+            ["ShowIcon"] = 1,
+            ["ShowRegularText"] = 1,
+            ["DisplayOnRightSide"] = 1,
+            ["ShowLabelText"] = 1,
+        },
+        ["XP"] = {
+            ["ShowSimpleNumOfKills"] = false,
+            ["ShowIcon"] = false,
+            ["ShowSimpleRested"] = false,
+            ["ShowSimpleToLevel"] = false,
+            ["ShowLabelText"] = false,
+            ["ShowSimpleNumOfGains"] = false,
+            ["DisplayType"] = "ShowXPPerHourSession",
+        },
+        ["Bag"] = {
+            ["ShowColoredText"] = 1,
+            ["CountProfBagSlots"] = false,
+            ["CountShardBagSlots"] = false,
+            ["ShowUsedSlots"] = 1,
+            ["CountAmmoPouchSlots"] = false,
+            ["ShowIcon"] = 1,
+            ["ShowDetailedInfo"] = false,
+            ["ShowLabelText"] = 1,
+        },
+    },
+    ["Panel"] = {
+        ["HideTipsInCombat"] = false,
+        ["LogAdjust"] = false,
+        ["ButtonAlign"] = 2,
+        ["Scale"] = 1,
+        ["ScreenAdjust"] = false,
+        ["ButtonSpacing"] = 20,
+        ["AuxDoubleBar"] = 1,
+        ["BothBars"] = false,
+        ["AuxTransparency"] = 0.7,
+        ["TicketAdjust"] = 1,
+        ["AutoHide"] = false,
+        ["TexturePath"] = "Interface\\AddOns\\Titan\\Artwork\\",
+        ["VersionShown"] = 1,
+        ["TooltipTrans"] = 1,
+        ["AuxScreenAdjust"] = false,
+        ["AuxButtonAlign"] = 1,
+        ["LockButtons"] = false,
+        ["BagAdjust"] = 1,
+        ["Buttons"] = {
+            [1] = "Coords",
+            [2] = "GoldTracker",
+            [3] = "Clock",
+            [4] = "Volume",
+            [5] = "AutoHide",
+            [6] = "Bag",
+            [7] = "AuxAutoHide",
+            [8] = "Repair",
+            [9] = "Performance",
+        },
+        ["FrameStrata"] = "DIALOG",
+        ["DoubleBar"] = 1,
+        ["FontName"] = "Friz Quadrata TT",
+        ["ToolTipsShown"] = 1,
+        ["DisableTooltipFont"] = 1,
+        ["Transparency"] = 0.7,
+        ["AuxAutoHide"] = false,
+        ["Position"] = 1,
+        ["Location"] = {
+            [1] = "Bar",
+            [2] = "Bar",
+            [3] = "Bar",
+            [4] = "Bar",
+            [5] = "Bar",
+            [6] = "Bar",
+            [7] = "AuxBar",
+            [8] = "Bar",
+            [9] = "Bar",
+        },
+        ["TooltipFont"] = 1,
+        ["MinimapAdjust"] = false,
+        ["FontSize"] = 14,
+    },
+}

@@ -1,0 +1,10 @@
+# WoW Imito 1.5.13
+
+- Risolte le interruzioni dei comandi della telecamera e del puntatore alla chiusura di altre finestre del launcher.
+- Forever: i comandi touch ripristinano l'input quando il gioco perde il focus della tastiera.
+- I pulsanti touch spostati o ingranditi ora hanno la precedenza sul tracciamento delle missioni sottostante.
+- Triumvirate: installazione e verifica più rapide di migliaia di piccoli file; i download interrotti conservano i file completati.
+- I download dei client mostrano ora il numero di file completati e non tornano più al messaggio di controllo dello spazio dopo ogni file.
+- I download e gli aggiornamenti di Triumvirate usano ora il CDN ufficiale attuale, risolvendo il problema di QuestLogExt.dll mancante che ne impediva il completamento.
+- Risolto un blocco dell’immagine in VirGL/Gladio: errori OpenGL precedenti causavano lo scarto di nuovi fotogrammi validi.
+- Le segnalazioni ora conservano lo stato dei controlli grafici falliti e gli errori filtrati di installazione di Battle.net, senza dati dell’account.

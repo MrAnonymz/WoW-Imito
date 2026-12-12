@@ -1,0 +1,10 @@
+# WoW Imito 1.5.13
+
+- Başlatıcının diğer pencereleri kapatıldığında kamera ve işaretçi kontrolünün kesilmesi düzeltildi.
+- Forever: oyun klavye odağını kaybettiğinde dokunmatik kontroller girişi yeniden etkinleştirir.
+- Taşınan veya büyütülen dokunmatik düğmeler artık altlarındaki görev takibinden önce dokunuşları alır.
+- Triumvirate: binlerce küçük dosyanın kurulumu ve denetimi hızlandırıldı; kesilen indirmelerde tamamlanmış dosyalar korunur.
+- İstemci indirmeleri artık tamamlanan dosya sayısını gösterir ve her dosyadan sonra depolama denetimi mesajına dönmez.
+- Triumvirate indirmeleri ve güncellemeleri artık güncel resmî CDN kullanıyor. Tamamlanmayı engelleyen eksik QuestLogExt.dll sorunu düzeltildi.
+- Önceki OpenGL hatalarının geçerli yeni kareleri yanlışlıkla atmasına bağlı VirGL/Gladio görüntü donması düzeltildi.
+- Raporlar artık başarısız grafik kontrollerinin durumunu ve filtrelenmiş Battle.net kurulum hatalarını hesap bilgileri olmadan saklar.

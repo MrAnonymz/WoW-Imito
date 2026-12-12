@@ -1,0 +1,13 @@
+# WoW Imito 1.5.9
+
+- Kısa bir kesintiden sonra uygulama oyun dünyasında olduğunu algılar algılamaz joystick, otomatik koşu ve yürüme/koşma düğmeleri birlikte geri gelir. Kontrol sinyalindeki tek bir bozuk piksel artık bu düğmeleri gizlemez.
+- Wrath’ta aynı bölgenin haritasını tekrar açtığında görev işaretleri geri gelir.
+- Forever’da oyun gizli bir panele erişimi kısıtladığında yetenek düğmeleri savaş sırasında büyü sayfasını korur.
+- Battle.net kurulumu sırasında küçük iletişim pencereleri ve ilk oturum açma ekranı görünür kalır. Kayıtlı tercihler korunur.
+- Immortalis-G720 tabletlerde Forever’ın doku çözme yöntemi ve etkilenen Mali-G720 sürücülerinde Wrath’ın kare sunumu değiştirildi.
+- Vortek ve DXVK 1.10.3 kullanan klasik istemcilerde gölgelendirici derlemesi, kalabalık alanlara girerken oyuna daha fazla işlemci zamanı bırakır.
+- Oyun dünyasına girdiğinde sohbet kapalıdır. Sohbeti açtığında kayıtlı sabitleme tercihin uygulanır.
+- Arama, iç içe klasörlerdeki ve SD karttaki istemcileri de bulur. Başlatıcı rehberi, istemciyi bulunduğu yerden kullanmayı gösterir.
+- Wrath ve diğer klasik istemciler Wine bağlantısını etkin Android profilinde kurar. Samsung Güvenli Klasör de buna dahildir.
+
+Sorun 1.5.9 sürümünde tekrarlanırsa hemen uygulamadan yeni bir rapor gönder ve önceki raporun numarasını belirt.

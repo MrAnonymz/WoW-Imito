@@ -1,0 +1,32 @@
+# WoW Imito 1.5.17
+
+- La disattivazione e riattivazione degli add-on facoltativi conserva i file importati e personalizzati.
+- La verifica degli aggiornamenti dell’app viene ripetuta dopo problemi temporanei di connessione.
+- Forever controlla la dimensione delle pagine di memoria prima di avviare il gioco e riprova dopo errori temporanei.
+- Quando il download termina nella sessione Battle.net aperta, Forever ECO applica un solo limite FPS in primo piano.
+- Il joystick riprende a funzionare più facilmente quando Android restituisce ripetutamente fotogrammi illeggibili.
+- Corretto un errore Lua nella visualizzazione della postura o forma attiva in Forever.
+- Corretto lo spostamento a destra della barra 4 in sella dopo un ripristino della posizione in MoveAnything.
+- Corretti i clic del mouse che Android invia senza un evento separato del pulsante.
+- In Forever, la conferma della risoluzione resta al centro delle impostazioni durante il ridimensionamento della finestra di gioco.
+- Corretto il blocco della rotazione della telecamera quando un altro comando touch cambia posizione.
+- Corretto il blocco sulla schermata di caricamento quando Wine sposta la finestra di gioco dopo il primo fotogramma.
+- Corretto un problema per cui WoW Forever poteva selezionare una finestra nascosta invece dell’immagine di gioco visibile.
+- Corretto il monitoraggio del nuovo processo di Battle.net dopo il riavvio del launcher durante un download.
+- Migliorate le segnalazioni di Forever relative agli errori Lua, alla chiusura dei processi di gioco e al caricamento dell’accesso tramite Google.
+- Aggiunta la guida all’accesso a Battle.net quando la pagina di Google non si carica in WoW Forever.
+- Corretta la schermata di caricamento dei client classici quando il ridimensionamento rivela un fotogramma di gioco già renderizzato.
+- I client classici avvisano prima dell’avvio se Android dispone di pochissima memoria.
+- Le segnalazioni di prestazioni e di altri problemi ora richiedono una breve descrizione prima dell’invio.
+- I rapporti dei client classici distinguono i driver grafici di sistema, inclusi e importati.
+- Il tutorial touch mostra come assegnare l’attacco automatico in mischia a uno slot touch.
+- I rapporti dei client classici includono l’ultima misurazione della memoria residente del processo di gioco.
+- Corretta la riduzione della vista dei client classici quando un fotogramma viene reindirizzato a una piccola finestra ausiliaria.
+- I rapporti di arresto anomalo dei client classici omettono il normale riavvio del processo Android all’uscita dal gioco.
+- VirGL ricollega la sorgente dei fotogrammi se il framebuffer salvato diventa incompleto.
+- All'avvio di Vulkan il client classico ripete la richiesta se il driver restituisce un elenco incompleto di estensioni.
+- I rapporti di arresto anomalo del client classico distinguono gli errori di accesso alla memoria da quelli di istruzione privilegiata in Wine.
+- OctoWoW può verificare e riparare i file di gioco anche se le dimensioni e la data di modifica coincidono con una verifica precedente.
+- ConsolePort conserva le modifiche ai tasti effettuate con il controller inattivo ed evita riscritture inutili alla disconnessione.
+- I rapporti di arresto anomalo dei client classici conservano l'ultimo campione di pressione della memoria e lo stato dell'attività quando il gioco viene terminato.
+- La versione 1.5.16 scarica un aggiornamento più piccolo. Le versioni precedenti scaricano l’APK completo.

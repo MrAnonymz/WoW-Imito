@@ -1,0 +1,1274 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="imito_l_d2bf59972de6" formatted="false">アクションバー %s</string>
+    <string name="imito_l_0df9565aac93" formatted="false">騎乗動物</string>
+    <string name="imito_l_60d40d9b2a83" formatted="false">クエスト</string>
+    <string name="imito_l_89cf784f1348" formatted="false">呪文を割り当て</string>
+    <string name="imito_l_769239f13d47" formatted="false">操作を選択</string>
+    <string name="imito_l_d25d24870fbd" formatted="false">割り当てを終了</string>
+    <string name="imito_l_36f92e7f0555" formatted="false">空のアイテム枠</string>
+    <string name="imito_l_cde36a79cedf" formatted="false">空の呪文枠</string>
+    <string name="imito_l_9a7227031b0a" formatted="false">呪文、アイテム、マクロをここにドラッグしてください。</string>
+    <string name="imito_l_3b0cc2e6b064" formatted="false">習得済みのアクティブな呪文を選んでください。</string>
+    <string name="imito_l_693dd5cd90b1" formatted="false">習得済みのアクティブな専門技能を選んでください。</string>
+    <string name="imito_l_ba790cd0f6c0" formatted="false">呪文、マクロ、アイテムを選び、枠をタップ</string>
+    <string name="imito_l_04e2e5916562" formatted="false">呪文、専門技能、マクロ、アイテムを選び、枠をタップ</string>
+    <string name="imito_l_e978c7a0d0f5" formatted="false">バッグ内の使用できるアイテムを選んでください。</string>
+    <string name="imito_l_2e07b2222f4e" formatted="false">空にしたい枠をタップ</string>
+    <string name="imito_l_66360be80845" formatted="false">枠を空にしました。別の枠か「完了」をタップしてください。</string>
+    <string name="imito_l_f90749316b04" formatted="false">A・B・Cのいずれかの呪文枠をタップしてください。</string>
+    <string name="imito_l_4963ed18e730" formatted="false">呪文枠をタップしてください。A/B/Cでセットを切り替えます。</string>
+    <string name="imito_l_1099a74cbded" formatted="false">食べ物やアイテムは3つのアイテム枠のいずれかに入れてください。</string>
+    <string name="imito_l_4f78cc250802" formatted="false">アクションの割り当ては戦闘終了後に行ってください。</string>
+    <string name="imito_l_13f6ea79d0aa" formatted="false">アイテムの割り当ては戦闘終了後に行ってください。</string>
+    <string name="imito_l_4ddf46390c1d" formatted="false">呪文の割り当ては戦闘終了後に行ってください。</string>
+    <string name="imito_l_9f47b23f57a3" formatted="false">戦闘終了後にUIを変更してください。</string>
+    <string name="imito_l_f0a130069dc9" formatted="false">戦闘終了後にUIサイズを変更してください。</string>
+    <string name="imito_l_fbb8a4179a00" formatted="false">戦闘終了後にアクションを編集してください。</string>
+    <string name="imito_l_1cf08d18b521" formatted="false">戦闘中は操作設定を変更できません。</string>
+    <string name="imito_l_94ca2408ebcd" formatted="false">操作ボタンを移動する前に戦闘を終了してください。</string>
+    <string name="imito_l_9a6c00e588f0" formatted="false">配置はタッチUIで編集してください。</string>
+    <string name="imito_l_50ef49819ad4" formatted="false">先にマクロを選んでください。</string>
+    <string name="imito_l_0e92765ab4d4" formatted="false">先に呪文かマクロを選んでください。</string>
+    <string name="imito_l_2a5e909db7c5" formatted="false">先にマクロを選ぶか作成してください。</string>
+    <string name="imito_l_84a2a1d1e4be" formatted="false">乗り物のアクションはゲーム側で設定されます。</string>
+    <string name="imito_l_363b296b8dce" formatted="false">専門技能は戦闘終了後に利用できます。</string>
+    <string name="imito_l_b36863b0e9aa" formatted="false">専門技能は戦闘中以外に利用できます。</string>
+    <string name="imito_l_ad9da7f9dc9e" formatted="false">アドオンの変更は戦闘終了後に行えます。</string>
+    <string name="imito_l_769e1beb02f0" formatted="false">アドオンの変更は戦闘中以外に行えます。</string>
+    <string name="imito_l_726184b60fc0" formatted="false">アドオンでMoveAnythingを有効にし、変更を適用してUIを再読み込みしてください。</string>
+    <string name="imito_l_f812d89774a1" formatted="false">タッチUIを有効にし、戦闘中以外にチュートリアルを開始してください。</string>
+    <string name="imito_l_4dc8cb7d5c39" formatted="false">戦闘終了後にアイテムの詳細を確認してください。</string>
+    <string name="imito_l_4c4e50eb637f" formatted="false">戦闘中はクイック枠を使用してください。アイテムの設定は戦闘終了後に行えます。</string>
+    <string name="imito_l_c9686edd2d33" formatted="false">バッグから食べ物やポーションなど、使用できるアイテムを選んでください。</string>
+    <string name="imito_l_2e516d87e8d8" formatted="false">このアイテムはバッグにありません。</string>
+    <string name="imito_l_9497d1c18095" formatted="false">アイテムが変わったか、処理中です。もう一度タップしてください。</string>
+    <string name="imito_l_af300adc86af" formatted="false">選択したバッグが変わったか、処理中です。もう一度タップしてください。</string>
+    <string name="imito_l_2bcc10273e5d" formatted="false">バッグ枠が変わったか、処理中です。もう一度選んでください。</string>
+    <string name="imito_l_aabfa0c39afa" formatted="false">他のアイテムウィンドウを閉じ、アイテムを選び直してください。</string>
+    <string name="imito_l_3775594916f2" formatted="false">先に商人、銀行、取引のウィンドウを閉じてください。</string>
+    <string name="imito_l_c3f7fbbd513b" formatted="false">現在の操作を終えてからバッグを装備してください。</string>
+    <string name="imito_l_10e1557642f7" formatted="false">先に持っているアイテムを置くか、操作をキャンセルしてください。</string>
+    <string name="imito_l_df791d16905b" formatted="false">先に持っているものを置くか、操作をキャンセルしてください。</string>
+    <string name="imito_l_588d264d7d71" formatted="false">空の持ち物枠か装備枠をタップしてアイテムを置いてください。</string>
+    <string name="imito_l_806a741e7c8a" formatted="false">カーソルがアイテムを持っています。バッグに置くか、通常の操作でキャンセルしてください。</string>
+    <string name="imito_l_c64cd2031ed4" formatted="false">チャットを開き、もう一度リンクを挿入してください。</string>
+    <string name="imito_l_3de57ff244fb" formatted="false">チャットを開いて言語を選んでください。</string>
+    <string name="imito_l_f07215fa20f8" formatted="false">利用できるキャラクター言語がありません。</string>
+    <string name="imito_l_6126bc9ac531" formatted="false">このキャラクターでは、その言語を利用できなくなりました。</string>
+    <string name="imito_l_6a507d31eb3c" formatted="false">クエストログは空です。</string>
+    <string name="imito_l_a38fe7162143" formatted="false">このクエストはクエストログにありません。</string>
+    <string name="imito_l_a558ca503cec" formatted="false">アドオンの選択を保存しました。次に「プレイ」を押したときに、選択したパッケージを準備します。</string>
+    <string name="imito_l_0c34de3120a1" formatted="false">アドオン選択の更新を完了できませんでした。ストレージへのアクセスを確認して、もう一度お試しください。</string>
+    <string name="imito_l_e6a252e81e2c" formatted="false">このクライアントのアドオン設定を読み取れませんでした。</string>
+    <string name="imito_l_fcbd551179fa" formatted="false">アドオンを管理する前にWoW Foreverをインストールしてください。</string>
+    <string name="imito_l_1a6eaad5f98f" formatted="false">アドオンフォルダーを開く</string>
+    <string name="imito_l_5f28a4ce7d0a" formatted="false">ストレージプロバイダーに対応したAndroidのファイルアプリを開き、場所の一覧からWoW Imitoを選んでください。</string>
+    <string name="imito_l_5b4ecd0a2e29" formatted="false">先にゲームクライアントを選んでください。</string>
+    <string name="imito_l_9aceb1b4f3c5" formatted="false">このクライアントを保存できません。もう一度お試しください。</string>
+    <string name="imito_l_2bc7eee1f0e1" formatted="false">一部のファイルを削除できませんでした。もう一度お試しください。</string>
+    <string name="imito_l_0ad6b4b3c089" formatted="false">完全なWoWクライアントが見つかりませんでした。「ゲームファイル」から追加してください。</string>
+    <string name="imito_l_c6f6714af7a8" formatted="false">クイック検索が完了しました。確認したフォルダーに完全なクライアントは見つかりませんでした。「ゲームファイル」でフォルダーを手動選択してください。</string>
+    <string name="imito_l_adfc64e01839" formatted="false">クライアントが入っているストレージを再接続して、もう一度お試しください。</string>
+    <string name="imito_l_add8ce4e51b2" formatted="false">オリジナルのWoW</string>
+    <string name="imito_l_e5a8a2334e3c" formatted="false">Rebuffed：安全モード</string>
+    <string name="imito_l_a0174bbdf6e4" formatted="false">Rebuffed：フルモード</string>
+    <string name="imito_l_2c1a26112237" formatted="false">Android / 汎用</string>
+    <string name="imito_l_8f369f5b28e2" formatted="false">Odin 2 / Odinモード</string>
+    <string name="imito_l_c17b560ee5b5" formatted="false">Odin 2 / Xboxモード</string>
+    <string name="imito_l_907f5a1fa3c1" formatted="false">Battle.netを開く</string>
+    <string name="imito_l_524cd777b3c1" formatted="false">保存済みログインを削除</string>
+    <string name="imito_l_fedce010cffc" formatted="false">アカウントを切り替え</string>
+    <string name="imito_l_6ad8b1690df4" formatted="false">保存済みのログイン情報を削除しました。</string>
+    <string name="imito_l_a0c61a21e471" formatted="false">ゲームアカウントにログインしてください。</string>
+    <string name="imito_l_b48905ac98aa" formatted="false">このクライアントの更新を確認できませんでした。接続を確認して、もう一度お試しください。</string>
+    <string name="imito_l_7425ebc5f6c6" formatted="false">プレイする前に、このクライアントの中断された更新を完了してください。</string>
+    <string name="imito_l_ec4596354ef9" formatted="false">%sの更新を確認中…</string>
+    <string name="imito_l_eb2572cfe14b" formatted="false">この更新をインストールするには、%.2f GiBの空き容量を確保してください。</string>
+    <string name="imito_l_ab20521acd48" formatted="false">選択したクライアントが変更されました。再開する前にもう一度選択してください。</string>
+    <string name="imito_l_854cd6e1c0cd" formatted="false">更新する前にゲームを終了してください。</string>
+    <string name="imito_l_7ddc00558c08" formatted="false">この更新は、選択したクライアント用ではありません。</string>
+    <string name="imito_l_e244da30b7af" formatted="false">ゲームクライアントのコンポーネント</string>
+    <string name="imito_l_db31f3e8a0e9" formatted="false">更新ファイルの検証に失敗しました。「再開」をタップしてやり直してください。</string>
+    <string name="imito_l_518950c1c2f0" formatted="false">ゲームファイルの検証に失敗しました。「再開」をタップしてやり直してください。</string>
+    <string name="imito_l_b0ea39754a1f" formatted="false">接続できません。「再開」をタップして、もう一度お試しください。</string>
+    <string name="imito_l_1b96c1438922" formatted="false">安全なダウンロード接続を確立できませんでした。ネットワークと端末の日付を確認してください。</string>
+    <string name="imito_l_4793a9408071" formatted="false">ダウンロードに失敗しました。接続と空き容量を確認してから「再開」をタップしてください。</string>
+    <string name="imito_l_e4ea53a05238" formatted="false">空き容量が不足しています。あと%.1f GiB確保してください。</string>
+    <string name="imito_l_5a9b0328919f" formatted="false">この更新に必要な空き容量が不足しています。%.2f GiBの空き容量が必要です。</string>
+    <string name="imito_l_c83b168a5595" formatted="false">ダウンロードに失敗しました。ストレージを確認して「再開」をタップしてください。</string>
+    <string name="imito_l_89c69e769dea" formatted="false">ダウンロードが中断されました。ZIPのリンク、ネットワーク、ストレージを確認してから「再開」をタップしてください。</string>
+    <string name="imito_l_8ab10c71facc" formatted="false">共有のClientフォルダーにダウンロードするには、「ゲームファイル」で「すべてのファイルへのアクセス」を許可してください。</string>
+    <string name="imito_l_efdcc36cca67" formatted="false">ZIPサーバーに接続中…</string>
+    <string name="imito_l_6ff80f367878" formatted="false">サイズ不明 - %sを展開中</string>
+    <string name="imito_l_b0b47d01a067" formatted="false">プレイを続ける</string>
+    <string name="imito_l_43133e307ebe" formatted="false">サーバーアドレスを保存できません。</string>
+    <string name="imito_l_de3189fa62c4" formatted="false">サーバーアドレスを保存できませんでした。もう一度お試しください。</string>
+    <string name="imito_l_a194c063d988" formatted="false">サーバーのホスト名またはIPv4アドレスを入力してください。必要に応じてポートも指定できます。ウェブサイトのURLは入力しないでください。</string>
+    <string name="imito_l_ed46d154fb25" formatted="false">更新リストをダウンロード中…</string>
+    <string name="imito_l_3b1cc1c3837f" formatted="false">WoW Imito のダウンロード</string>
+    <string name="imito_l_0a507c7fd967" formatted="false">アプリのフォルダー</string>
+    <string name="imito_l_115c6093c04d" formatted="false">アプリのフォルダーを選ぶか、別の場所のフォルダーへのアクセスを許可してください。</string>
+    <string name="imito_l_646652b66b2d" formatted="false">設定を保持するため、現在のアプリをアンインストールしないでください。</string>
+    <string name="imito_l_e5fd348318a5" formatted="false">ログイン情報を保存しました。再入力せずにプレイを再試行できます。</string>
+    <string name="imito_l_dbe879967daf" formatted="false">このクライアントのサーバーアドレスを確認するか、別のアドレスを入力してください。</string>
+    <string name="imito_l_89b1110f8b42" formatted="false">Androidの設定でWoW Imitoによる更新のインストールを許可してください。</string>
+    <string name="imito_l_d013efd5fd44" formatted="false">WoWクライアントのフォルダーを選ぶには、ストレージへのアクセスを許可してください。</string>
+    <string name="imito_l_fe074390c63e" formatted="false">内蔵ストレージとSDカードでWoWクライアントを探すには、ストレージへのアクセスを許可してください。</string>
+    <string name="imito_l_558b95148833" formatted="false">Androidが更新を準備しています。インストール時にWoW Imitoは終了します。</string>
+    <string name="imito_l_bacb3ae1bc2c" formatted="false">アプリの更新</string>
+    <string name="imito_l_cada4215d344" formatted="false">更新をインストール</string>
+    <string name="imito_l_572b4e4107ee" formatted="false">更新をインストール中</string>
+    <string name="imito_l_4cafe226d70d" formatted="false">更新はインストールされていません</string>
+    <string name="imito_l_71fddde4e39e" formatted="false">Androidのインストーラーを開けませんでした。</string>
+    <string name="imito_l_d1e69949dec4" formatted="false">アプリを更新できませんでした。</string>
+    <string name="imito_l_66a002e95245" formatted="false">ダウンロードした更新をインストールできます。</string>
+    <string name="imito_l_183bc8f6b89a" formatted="false">選択を保存できませんでした。もう一度お試しください。</string>
+    <string name="imito_l_e56aa8c010e6" formatted="false">WoWクライアントを探す</string>
+    <string name="imito_l_16ebfffa6fd1" formatted="false">ゲームの更新を完了</string>
+    <string name="imito_l_80f810aa591c" formatted="false">ゲームの更新</string>
+    <string name="imito_l_fd10f03bc8b0" formatted="false">標準グラフィック設定</string>
+    <string name="imito_l_c9172607e1fd" formatted="false">低スペック設定</string>
+    <string name="imito_l_5d7ec41c7ae7" formatted="false">ゲームは最新です。</string>
+    <string name="imito_l_02f088a5524a" formatted="false">ログイン情報はこの端末に安全に保存されています。</string>
+    <string name="imito_l_5dce076bbd1c" formatted="false">プレイをタップし、このサーバーのアカウントでゲーム内からログインしてください。</string>
+    <string name="imito_l_fea57eeab62c" formatted="false">サーバーから案内されたrealmlistアドレスを入力し、ゲーム内でログインしてください。</string>
+    <string name="imito_l_40d85e69a024" formatted="false">完全なクライアントがありません。保存先を接続し直すか、ゲームファイルをすべて追加してください。</string>
+    <string name="imito_l_630b0c531b73" formatted="false">このフォルダーにアクセスできません。別のフォルダーを選ぶか、ストレージのアクセス権を確認してください。</string>
+    <string name="imito_l_82ce4350b78e" formatted="false">WoW Imitoの開発継続にご協力ください。ご支援ありがとうございます！</string>
+    <string name="imito_l_a4070906d04b" formatted="false">寄付ページを開くブラウザーがありません。</string>
+    <string name="imito_l_804c5b0a8ac4" formatted="false">レポートを準備中…</string>
+    <string name="imito_l_43149eb23c90" formatted="false">レルムを保存しました。</string>
+    <string name="imito_l_786d73968b8a" formatted="false">文字の描画設定を保存しました。次回の起動時に適用します。</string>
+    <string name="imito_l_d5022462391f" formatted="false">WoW Imitoの更新</string>
+    <string name="imito_l_d6d85ae7b104" formatted="false">クライアントを準備中</string>
+    <string name="imito_l_80bc4fd9c9e2" formatted="false">ダウンロードして展開中</string>
+    <string name="imito_l_dcea72088dff" formatted="false">ダウンロードを一時停止しました。</string>
+    <string name="imito_l_e8ea57004e45" formatted="false">ダウンロードが中断されました。「再開」をタップしてください。</string>
+    <string name="imito_l_0c2e76b8ad2d" formatted="false">ダウンロード中はアプリを離れてもかまいません。</string>
+    <string name="imito_l_05800780acd3" formatted="false">ダウンロード：最大 %.2f GiB。\nダウンロード中はアプリを離れてもかまいません。</string>
+    <string name="imito_l_2b345aa422ba" formatted="false">更新をキャンセル</string>
+    <string name="imito_l_c0fe938fbe15" formatted="false">キャンセルを再試行</string>
+    <string name="imito_l_30f4798efd65" formatted="false">ゲームレポート</string>
+    <string name="imito_l_c4dc542b511f" formatted="false">何が起きましたか？</string>
+    <string name="imito_l_8976ef8e973c" formatted="false">ゲームがクラッシュした</string>
+    <string name="imito_l_fe431aa6fd46" formatted="false">ゲームがフリーズした</string>
+    <string name="imito_l_ffc85be02d55" formatted="false">低FPS／カクつき</string>
+    <string name="imito_l_fbc5706642d1" formatted="false">アドオンのエラー</string>
+    <string name="imito_l_f97e9da0e3b8" formatted="false">その他</string>
+    <string name="imito_l_5342e09f2729" formatted="false">有効にする</string>
+    <string name="imito_l_06a77353be8d" formatted="false">最も近い項目を選んでください。送信前に詳細を追加できます。</string>
+    <string name="imito_l_0f497858236d" formatted="false">先にゲームクライアントを選んでください。</string>
+    <string name="imito_l_4c1a34239a0b" formatted="false">自動レポートを無効にしました。送信済みのレポートは公開されたままです。</string>
+    <string name="imito_l_af6195ceb1b2" formatted="false">今後のゲームセッションの自動レポートを有効にしました。</string>
+    <string name="imito_l_776f33873e38" formatted="false">レポートをエクスポートできませんでした。</string>
+    <string name="imito_l_33c7ec8e9cdc" formatted="false">共有を開けませんでした。</string>
+    <string name="imito_l_5e91ac121db2" formatted="false">共有ウィンドウを開けませんでした。</string>
+    <string name="imito_l_2b9798cc9b97" formatted="false">ファイル選択を開けませんでした。代わりに共有を使ってください。</string>
+    <string name="imito_l_df09236649d2" formatted="false">クラッシュレポートを読めませんでした。クライアントフォルダーへのアクセスを確認してください。</string>
+    <string name="imito_l_452cfd57086f" formatted="false">セカンドスクリーン</string>
+    <string name="imito_l_7a32d7fe4e18" formatted="false">この画面に操作パネルを開けませんでした。ゲームは現在の画面に残ります。</string>
+    <string name="imito_l_eda5e1c0e3ed" formatted="false">ConsolePortを利用できません</string>
+    <string name="imito_l_fbab18e6e913" formatted="false">任意のアドオン</string>
+    <string name="imito_l_7973dd56f16a" formatted="false">選択していないパッケージは削除し、再インストールしません。キャラクター設定とImitoの操作設定は保持します。</string>
+    <string name="imito_l_cb58d553f633" formatted="false">Foreverのアドオン</string>
+    <string name="imito_l_1d57a0df1bfa" formatted="false">Battle.netを開いています…</string>
+    <string name="imito_l_76b9346fb32a" formatted="false">Battle.netを準備中…</string>
+    <string name="imito_l_8b3b15a590d4" formatted="false">Battle.netを読み込み中…</string>
+    <string name="imito_l_77ab51bbb15c" formatted="false">WoW Foreverを起動中…</string>
+    <string name="imito_l_87fb55133db8" formatted="false">Foreverのセットアップを削除しますか？</string>
+    <string name="imito_l_96800518d7ac" formatted="false">WoW Foreverを削除しますか？</string>
+    <string name="imito_l_487f9c333a2f" formatted="false">セットアップを削除</string>
+    <string name="imito_l_8481f9fcafab" formatted="false">WoW Foreverを削除中…</string>
+    <string name="imito_l_71969b7618a1" formatted="false">WoW Foreverを削除しました</string>
+    <string name="imito_l_ffa530f8c7ea" formatted="false">WoW Foreverを削除できませんでした</string>
+    <string name="imito_l_e1cf4657c990" formatted="false">端末内のゲームファイルを削除しています。</string>
+    <string name="imito_l_05fbd71d17f3" formatted="false">端末内のファイルを削除しました。</string>
+    <string name="imito_l_8c583636636e" formatted="false">この端末からWoW Forever、Battle.net、ローカル設定、保存済みのログイン情報を削除しますか？</string>
+    <string name="imito_l_499025694892" formatted="false">他のWoWクライアントやサーバーに保存されたキャラクターは削除しません。再びForeverを遊ぶには再ダウンロードとログインが必要です。</string>
+    <string name="imito_l_93ee778e4def" formatted="false">更新を確認しています…</string>
+    <string name="imito_l_116738fcc3c6" formatted="false">更新を準備しています…</string>
+    <string name="imito_l_5527a769c865" formatted="false">完全版の更新をダウンロードしています…</string>
+    <string name="imito_l_69495f20b80a" formatted="false">%s をダウンロードしています</string>
+    <string name="imito_l_54dde5eafd65" formatted="false">再ダウンロード</string>
+    <string name="imito_l_003977f0b57d" formatted="false">今すぐダウンロード</string>
+    <string name="imito_l_22499848a016" formatted="false">コード %s</string>
+    <string name="imito_l_50ecf3165cc0" formatted="false">Android で更新を自動インストールできませんでした。</string>
+    <string name="imito_l_6dcbd9aaf6f1" formatted="false">Android で更新をインストールできませんでした。</string>
+    <string name="imito_l_a52e5ab727ce" formatted="false">Android が更新をキャンセルしています。WoW Imito を閉じても構いません。</string>
+    <string name="imito_l_def574b4b7f9" formatted="false">この更新をインストールするには、内部ストレージの空き容量を増やす必要があります。</string>
+    <string name="imito_l_48a4f41e3f3a" formatted="false">Android がこの更新の署名を拒否しました。</string>
+    <string name="imito_l_6a7824231530" formatted="false">設定を保持するため、現在のアプリはアンインストールしないでください。再試行するか、完全版の更新を再ダウンロードできます。</string>
+    <string name="imito_l_3838402e97d1" formatted="false">更新をダウンロードできませんでした。接続とストレージを確認してから、もう一度お試しください。</string>
+    <string name="imito_l_c153de542d6d" formatted="false">アプリのダウンロードを開始できませんでした。</string>
+    <string name="imito_l_1c684cb352a1" formatted="false">更新を検証できませんでした。もう一度ダウンロードしてください。</string>
+    <string name="imito_l_2bbce23e4ea4" formatted="false">この更新をダウンロードする前に、内部ストレージの空き容量を増やしてください。</string>
+    <string name="imito_l_1102b7fde1a5" formatted="false">更新用のストレージを準備できませんでした。</string>
+    <string name="imito_l_eff303568ea1" formatted="false">更新の進行状況を保存できませんでした。</string>
+    <string name="imito_l_780a64bc0c89" formatted="false">ダウンロードした更新が不完全か、破損しています。</string>
+    <string name="imito_l_eb70999affdb" formatted="false">この APK は、このアプリに対応する署名付きの更新ではありません。</string>
+    <string name="imito_l_a49879cbdb0b" formatted="false">低スペック向け設定を適用しました。解像度: %s。</string>
+    <string name="imito_l_39e0daa35498" formatted="false">画質を低に設定しました。解像度: %s。</string>
+    <string name="imito_l_70d983389e51" formatted="false">インストールに必要な内部ストレージが不足しています。必要: 2.00 GiB、空き: %.2f GiB。ゲームファイルは SD カードに保存したままで構いません。</string>
+    <string name="imito_l_569ca49f4aaf" formatted="false">インストール</string>
+    <string name="imito_l_ac20a57bfde0" formatted="false">非表示</string>
+    <string name="imito_l_e213c161d5ce" formatted="false">許可</string>
+    <string name="imito_l_2e99a1bc1965" formatted="false">アプリを閉じる</string>
+    <string name="imito_l_d8ffa5d97730" formatted="false">更新内容</string>
+    <string name="imito_l_9012e045c2e6" formatted="false">新しいバージョン %s を利用できます</string>
+    <string name="imito_l_22236ec18d7b" formatted="false">ストレージを利用できません。</string>
+    <string name="imito_l_c096fe5ed9cc" formatted="false">更新が完了しました。タップしてWoW Imitoを開きます。</string>
+    <string name="imito_l_fc465aa60374" formatted="false">グラフィックスドライバー</string>
+    <string name="imito_l_39702ddc78da" formatted="false">グラフィックスドライバー：%1$s</string>
+    <string name="imito_l_a73528317046" formatted="false">このクライアントにのみ適用されます。自動では、端末に推奨されるドライバーを使用します。</string>
+    <string name="imito_l_0b392f2f25ab" formatted="false">信頼できるAndroid用Vulkanドライバーパッケージ（.zipまたは対応する.wcp）を選択してください。使用前に互換性を確認します。</string>
+    <string name="imito_l_93df8676075d" formatted="false">ドライバーをインポート…</string>
+    <string name="imito_l_0c4763b99d8c" formatted="false">Turnip を使う場合は、X11 または AdrenoTools 向けの Android 用 ZIP を選択してください。</string>
+    <string name="imito_l_1f50a5766bc3" formatted="false">自動選択に戻す</string>
+    <string name="imito_l_b3e303601bb5" formatted="false">ファイル選択機能を利用できません。</string>
+    <string name="imito_l_521a68b48110" formatted="false">ドライバーの互換性を確認中…</string>
+    <string name="imito_l_300b72c850a6" formatted="false">ドライバーの選択を適用中…</string>
+    <string name="imito_l_6ce2dd83fc16" formatted="false">グラフィックスドライバーをリセットできませんでした。もう一度お試しください。</string>
+    <string name="imito_l_5601ffabc5ba" formatted="false">カスタムドライバー</string>
+    <string name="imito_l_36fecdeaeeac" formatted="false">カスタムVulkanドライバーは従来のクライアントでのみ利用できます。</string>
+    <string name="imito_l_e1e8fa9564fc" formatted="false">グラフィックスドライバーを変更する前に、ゲームを終了するか、現在の処理が完了するまでお待ちください。</string>
+    <string name="imito_l_0bbee1bf5cbc" formatted="false">これは有効なAndroid用Vulkanドライバーパッケージではありません。</string>
+    <string name="imito_l_a58400a487b8" formatted="false">このパッケージには実行環境のコンポーネントが含まれており、対応するAndroid用Vulkanドライバーではありません。</string>
+    <string name="imito_l_3291bdca82d7" formatted="false">このドライバーは、このAndroidバージョン、プロセッサー、またはメモリページサイズに対応していません。</string>
+    <string name="imito_l_a04ba17c7e44" formatted="false">このドライバーはVulkanと表示の確認に合格しませんでした。以前のドライバーは変更されていません。</string>
+    <string name="imito_l_55884881f49d" formatted="false">グラフィックスドライバーをインポートできませんでした。ストレージへのアクセスを確認して、もう一度お試しください。</string>
+    <string name="imito_l_e665887c2ff4" formatted="false">選択したドライバーを再度インポートして確認するか、自動選択に戻してください。</string>
+    <string name="imito_l_1d1be9a82c23" formatted="false">アップデートせずにプレイ</string>
+    <string name="imito_l_d0db8b5e364b" formatted="false">オプション</string>
+    <string name="imito_l_7d9eb7acb13e" formatted="false">閉じる</string>
+    <string name="imito_l_19766ed6ccb2" formatted="false">キャンセル</string>
+    <string name="imito_l_565339bc4d33" formatted="false">OK</string>
+    <string name="imito_l_11a6767d5674" formatted="false">完了</string>
+    <string name="imito_l_76900f1bfd16" formatted="false">戻る</string>
+    <string name="imito_l_1ff57a29d7c9" formatted="false">次へ</string>
+    <string name="imito_l_28d03596d24e" formatted="false">スキップ</string>
+    <string name="imito_l_1509f561f241" formatted="false">保存</string>
+    <string name="imito_l_daee7606b339" formatted="false">リセット</string>
+    <string name="imito_l_c3812fc4acb8" formatted="false">削除</string>
+    <string name="imito_l_e2d0a54968ea" formatted="false">削除</string>
+    <string name="imito_l_942087cc2d41" formatted="false">再試行</string>
+    <string name="imito_l_436e61016e26" formatted="false">プレイ</string>
+    <string name="imito_l_f53a7ab988e2" formatted="false">プレイ</string>
+    <string name="imito_l_5c412a262086" formatted="false">ゲーム</string>
+    <string name="imito_l_a874fca87cdd" formatted="false">グラフィック</string>
+    <string name="imito_l_2316810a5de3" formatted="false">キーボード</string>
+    <string name="imito_l_31df66dc9f06" formatted="false">コントローラー</string>
+    <string name="imito_l_be91940b79f4" formatted="false">サポート</string>
+    <string name="imito_l_53de38dec81e" formatted="false">問題を報告</string>
+    <string name="imito_l_1cf163dcff91" formatted="false">ゲームファイル</string>
+    <string name="imito_l_1360d633b8e6" formatted="false">クライアントを検索</string>
+    <string name="imito_l_8bf716b1267e" formatted="false">クライアントを選択</string>
+    <string name="imito_l_6fc4a3535451" formatted="false">使用するゲーム</string>
+    <string name="imito_l_4e1c5c5010c0" formatted="false">サーバーを設定</string>
+    <string name="imito_l_90dab7caecf4" formatted="false">サーバーを確認</string>
+    <string name="imito_l_16199408c1b3" formatted="false">このクライアントを使用</string>
+    <string name="imito_l_416af2eda28e" formatted="false">アドオンを管理</string>
+    <string name="imito_l_fb1c9bb29360" formatted="false">Battle.netアカウント</string>
+    <string name="imito_l_9793dc5d2828" formatted="false">WoWアカウントを切り替え</string>
+    <string name="imito_l_169ddbe5f0a8" formatted="false">Battle.netからログアウト</string>
+    <string name="imito_l_e8ec0d9d0dcf" formatted="false">クライアントを自動検索</string>
+    <string name="imito_l_a4fe65264ef7" formatted="false">言語</string>
+    <string name="imito_l_7ac4ee0cbaec" formatted="false">言語：%1$s</string>
+    <string name="imito_l_3400d717d1e5" formatted="false">アプリとImito Touch UIの言語を選択します。ゲームクライアントの言語は変更されません。</string>
+    <string name="imito_l_e660f8034378" formatted="false">パフォーマンスとグラフィック</string>
+    <string name="imito_l_a467a96e2435" formatted="false">エコモード</string>
+    <string name="imito_l_d1a54a07b127" formatted="false">エコモード（%1$d FPS）</string>
+    <string name="imito_l_fd19c5ecb67b" formatted="false">エコモード上限：%1$d FPS</string>
+    <string name="imito_l_9bd3a08da26d" formatted="false">グラフィック設定を初期化</string>
+    <string name="imito_l_774e9eb96d92" formatted="false">低スペック向け設定</string>
+    <string name="imito_l_c098b25dd92d" formatted="false">テキストの描画</string>
+    <string name="imito_l_d6eafe823591" formatted="false">ダウンロード</string>
+    <string name="imito_l_c1c1009d3f37" formatted="false">更新</string>
+    <string name="imito_l_3dd175d52e10" formatted="false">%1$sを更新</string>
+    <string name="imito_l_c91ee0f2799d" formatted="false">寄付する</string>
+    <string name="imito_l_b79cac926e0b" formatted="false">ヘルプ</string>
+    <string name="imito_l_49c266baaaa7" formatted="false">検索</string>
+    <string name="imito_l_31e392d1c037" formatted="false">適用</string>
+    <string name="imito_l_73b6e48a1b55" formatted="false">後で</string>
+    <string name="imito_l_6b808f0a7fde" formatted="false">チュートリアルを開始</string>
+    <string name="imito_l_bdc090ec61e3" formatted="false">再読み込み</string>
+    <string name="imito_l_aea6cb62ff19" formatted="false">ジョイスティックで移動します。画面の何もない場所をドラッグするとカメラが回ります。タップで選択、ダブルタップで操作します。ターゲットボタンで敵を切り替え、ジャンプボタンで跳びます。</string>
+    <string name="imito_l_8fa33b629466" formatted="false">A / B / Cでアクションページを切り替えます。呪文枠には習得済みの呪文、専門技能、マクロを割り当てます。食べ物やポーションなどは3つのアイテム枠へ入れます。割り当ての変更は戦闘中以外に行ってください。</string>
+    <string name="imito_l_70602b19059d" formatted="false">メニューからゲームのウィンドウとタッチUI設定を開けます。チャットの「入力」でキーボードを表示します。一覧やクエスト本文はスワイプでスクロールします。「メニュー &gt; タッチUI &gt; チュートリアルを開始」でガイドを再開できます。</string>
+    <string name="imito_l_82f3d136d4c9" formatted="false">初回の設定</string>
+    <string name="imito_l_144a6b15703d" formatted="false">**1. 接続：**BluetoothまたはUSBでコントローラーをAndroid端末に接続します。</string>
+    <string name="imito_l_8bb5a1312005" formatted="false">**2. コントローラー入力を有効化：**「オプション &gt; コントローラー」で有効にします。</string>
+    <string name="imito_l_2d132e6c5e86" formatted="false">**3. アドオン（AddOns）を開く：**ゲーム内で /imito を入力するか、キャラクター選択画面から開きます。**ConsolePort**を有効にして、UIを再読み込みします。</string>
+    <string name="imito_l_65ed8aa1d6bc" formatted="false">**4. WoW Imito Inputは有効のままにしてください。**コントローラーとキーボードを併用するために必要です。オリジナルのVanillaとTBCでは、**WoW Imito Touch UI / ImitoLegacy**も有効のままにしてください。ConsolePort Legacyはその入力連携機能を利用します。</string>
+    <string name="imito_l_592f46b4173c" formatted="false">インターフェースの選択</string>
+    <string name="imito_l_ce4a1e8be857" formatted="false">ConsolePortとWoW Imito Touch UIは、どちらかを選んで使う操作インターフェースです。VanillaとTBCでは、ConsolePortを有効にするとタッチ操作用のアクションバーが非表示になります。ConsolePortを無効にしてUIを再読み込みすると元に戻ります。</string>
+    <string name="imito_l_7448b3bd6e0b" formatted="false">ConsolePortは任意のアドオンで、初期設定では無効です。コントローラーの接続や切断によって、選択済みのアドオンが変わることはありません。再読み込み後も呪文の割り当てや設定は保持されます。</string>
+    <string name="imito_l_67e469539371" formatted="false">ボタン表示を合わせる</string>
+    <string name="imito_l_028be5bdc829" formatted="false">まず「オプション &gt; コントローラー &gt; ボタン表記」で**自動**を選びます。実際のボタンと表示が異なる場合は、使用する機器を手動で選んでください。アクションの割り当てはConsolePortの**Bindings**で変更します。</string>
+    <string name="imito_l_390e9c49c9db" formatted="false">オリジナルの **Vanilla 1.12.1 / TBC 2.4.3**では、戦闘していないときに呪文、アイテム、マクロをコントローラーのスロットにドラッグします。修飾ボタンを押しながら操作すると、そのレイヤーに割り当てられます。これらのスロットはゲーム本来のアクションバーを使用します。旧クライアント向けガイドは、アクションバーの**ConsolePort**ボタンか **/cp** コマンドで開けます。</string>
+    <string name="imito_l_a3295a42058f" formatted="false">移動とアクション</string>
+    <string name="imito_l_6414f67f4dc8" formatted="false">**左スティック：**移動。**右スティック：**カメラを回転。</string>
+    <string name="imito_l_36b796d81bfa" formatted="false">**A / Cross：**基本レイヤーではジャンプ。</string>
+    <string name="imito_l_17de9f6eba67" formatted="false">**LT / L2とRT / R2：**片方または両方のトリガーを押し続けると、別のアクションレイヤーを選択できます。</string>
+    <string name="imito_l_dd2c28308c75" formatted="false">**前面ボタン、バンパー、方向キー：**ConsolePortに表示されているアクションを使用。</string>
+    <string name="imito_l_46e978d0c193" formatted="false">ショートカット</string>
+    <string name="imito_l_0e43fc307a90" formatted="false">以下の組み合わせではXboxのボタン名を使用しています。</string>
+    <string name="imito_l_c65c8fa0af71" formatted="false">**View / Share / Create：**バッグ。**Menu / Options：**ゲームメニュー。</string>
+    <string name="imito_l_d0f081d809da" formatted="false">**LT + LB：**次の敵を選択。</string>
+    <string name="imito_l_0c901eb9c1f7" formatted="false">**LT + Menu：**自動走行。**RT + Menu：**パーティーまたはレイドのメンバーを選択。</string>
+    <string name="imito_l_7eb5aef8df76" formatted="false">**両方のトリガー + Menu：**チャット。</string>
+    <string name="imito_l_4191aa3ab6ee" formatted="false">**両方のトリガー + A：**ユーティリティリング。左スティックを動かしてからAを離すと選択できます。</string>
+    <string name="imito_l_477b4e91d783" formatted="false">上記のメンバー選択とユーティリティリングのショートカットは、Wrath/Foreverのアドオン用です。**ConsolePort Legacy**では、これらの位置を通常のアクションスロットとして使用します。</string>
+    <string name="imito_l_839565de1cce" formatted="false">ウィンドウとフリーカーソル</string>
+    <string name="imito_l_99fb087f52e2" formatted="false">ウィンドウ内では左スティックで項目を移動し、右スティックでカーソルを動かします。**R3**でフリーカーソルをオン・オフに切り替えます。</string>
+    <string name="imito_l_d94ab1b49a8d" formatted="false">オリジナルの**VanillaとTBC**では、ウィンドウをカーソルで直接操作します。左スティックでスクロール、右スティックでカーソル移動、Aでクリック、Bで閉じます。</string>
+    <string name="imito_l_bfb360966d50" formatted="false">**A：**クリックまたはドラッグ。**X：**右クリック。</string>
+    <string name="imito_l_41a3cdd78c6b" formatted="false">**B：**戻る。**Y：**Androidキーボード。</string>
+    <string name="imito_l_407ab2fbfe72" formatted="false">**左スティック：**フリーカーソルモードではスクロール。</string>
+    <string name="imito_l_7e302eeda64d" formatted="false">**DualSenseタッチパッド：**カーソルの移動、またはプレイ中のカメラ回転。タップや押し込みによるクリックは、カーソルモードでのみ有効です。</string>
+    <string name="imito_l_e2d463f5b49b" formatted="false">宝石と修飾ボタンを使ったクリック</string>
+    <string name="imito_l_966e615284ea" formatted="false">ConsolePortを使用する場合は、**R3**でフリーカーソルを有効にします。ソケット付きアイテムにカーソルを合わせ、**LT / L2（Shift）**を押しながら **X / Square（右クリック）**を押してください。Xを先に離し、その後LTを離します。ConsolePortの修飾ボタンをLB/LTまたはLB/RBに変更している場合は、代わりに **LB / L1**を押し続けてください。</string>
+    <string name="imito_l_928cd2deef10" formatted="false">ConsolePortを使用しない場合は、バッグを開くか **View / Share / Create**を押してカーソルを表示し、**LT / L2**を押しながら **X / Square**を押します。通常のゲーム操作中は、LTは引き続きジャンプとして機能します。</string>
+    <string name="imito_l_7c1dd70ac0c2" formatted="false">タッチUIでは、アイテムをタップして**宝石をはめ込む**を選びます。装備中のアイテムの場合は、その装備スロットをタップしてから**宝石をはめ込む**を選んでください。ソケット画面でバッグから宝石を持ち上げてソケットに入れ、ゲーム側のボタンで確定します。</string>
+    <string name="imito_l_456f1a6556f0" formatted="false">Odin 2</string>
+    <string name="imito_l_5815a9a5a159" formatted="false">OdinとXboxの純正ファームウェアモードに対応しています。トリガーはAnalog、Digital、Bothの各モードを使用できます。</string>
+    <string name="imito_l_1819b22eaa23" formatted="false">Xboxモードでは前面ボタンの文字が異なります。「自動」でファームウェアモードを識別できない場合は、対応する **Odin 2**のボタン表示を選んでください。M1/M2にはファームウェアの割り当てが適用されます。</string>
+    <string name="imito_l_f1eb07da85fe" formatted="false">Android用Razer Kishi V2</string>
+    <string name="imito_l_49f36aa3fa1b" formatted="false">USB-Cで直接接続します。ABXY、L1/R1、L2/R2、L3/R3はAndroid標準の入力を使用します。</string>
+    <string name="imito_l_23d3abe94208" formatted="false">M1/M2の割り当て変更にNexusを利用できますが、必須ではありません。WoW Imitoでは、Nexusの **Virtual Controller modeを無効**にしてください。Nexus/ShareはAndroid専用に予約されている場合があります。必要に応じてKishiのボタン表示を手動で選んでください。</string>
+    <string name="imito_l_0679a6387e38" formatted="false">その他のAndroidコントローラー</string>
+    <string name="imito_l_53fb9ebf62d4" formatted="false">Xbox、DualShock、DualSense、Backbone、GameSir、8BitDoなどのAndroid HIDゲームパッドは、標準のボタンと軸入力を使用します。</string>
+    <string name="imito_l_8d2e3090a05b" formatted="false">**Android/HID**または互換性のある **X-input**モードを使用してください。画面タッチへの割り当て機能や仮想マウスのオーバーレイは無効にします。ボタンを再割り当てしている場合やサードパーティー製PlayStationコントローラーの場合は、ボタン表示を手動で選んでください。</string>
+    <string name="imito_l_6876ab2ee6bd" formatted="false">Guide/Home、追加の背面ボタン、振動の利用可否は、Androidが提供する機能によって異なります。</string>
+    <string name="imito_l_831d0f72d242" formatted="false">はじめに</string>
+    <string name="imito_l_d452583a74d0" formatted="false">ボタン</string>
+    <string name="imito_l_3171372fdc35" formatted="false">機器別のヒント</string>
+    <string name="imito_l_55490a4bf3a8" formatted="false">上</string>
+    <string name="imito_l_b86d11af7918" formatted="false">下</string>
+    <string name="imito_l_58eb9032e3bb" formatted="false">左</string>
+    <string name="imito_l_dcc839a4015c" formatted="false">ビュー</string>
+    <string name="imito_l_29887a5ff984" formatted="false">シェア</string>
+    <string name="imito_l_a0252691b5dc" formatted="false">三角</string>
+    <string name="imito_l_b93d3bcecff5" formatted="false">丸</string>
+    <string name="imito_l_1fc0e7076bb4" formatted="false">バツ</string>
+    <string name="imito_l_c11092bc0861" formatted="false">四角</string>
+    <string name="imito_l_546d3268c8ee" formatted="false">コントローラーのチャット</string>
+    <string name="imito_l_8fe421efa183" formatted="false">コントローラーのレイヤー%s、アクション%s</string>
+    <string name="imito_l_9ed054976959" formatted="false">呪文 %s - %s</string>
+    <string name="imito_l_0b6182b74aad" formatted="false">アイテム %s - %s</string>
+    <string name="imito_l_4f3a9bd00397" formatted="false">クラス</string>
+    <string name="imito_l_8f0d1b30eba5" formatted="false">ペット</string>
+    <string name="imito_l_4cd548f3cc29" formatted="false">攻撃</string>
+    <string name="imito_l_641d1ef657bd" formatted="false">追従</string>
+    <string name="imito_l_08fd1de4b04d" formatted="false">待機</string>
+    <string name="imito_l_4ad0cc8ec008" formatted="false">攻撃的</string>
+    <string name="imito_l_892ad8f258bc" formatted="false">防御的</string>
+    <string name="imito_l_78c04330e989" formatted="false">消極的</string>
+    <string name="imito_l_18e556f7feed" formatted="false">支配</string>
+    <string name="imito_l_c218e58cb1ce" formatted="false">トーテム</string>
+    <string name="imito_l_a62394ba4acc" formatted="false">乗り物</string>
+    <string name="imito_l_d274b1bb8a2c" formatted="false">WoW 3.3.5aのサーバーアドレスを入力してください。他のサーバーでは、そのサーバーのアカウントを使ってゲーム内でログインします。独自のクライアントファイルが必要なサーバーもあります。</string>
+    <string name="imito_l_0b6d7bd99a2a" formatted="false">インストールされているバージョンのリリースノートは利用できません。</string>
+    <string name="imito_l_9150c834ed48" formatted="false">Battle.net、保存されたログイン情報、選択したForeverフォルダーへのリンクを削除しますか？</string>
+    <string name="imito_l_fc153324ae23" formatted="false">外部ストレージのファイルは保持されます。他のWoWクライアントやサーバーに保存されているキャラクターは削除されません。</string>
+    <string name="imito_l_879e1cfd8125" formatted="false">Battle.net · アプリのストレージ</string>
+    <string name="imito_l_572246d71fae" formatted="false">8 GB以上の物理RAMが必要です</string>
+    <string name="imito_l_bf451c748837" formatted="false">アプリのストレージ / クライアント</string>
+    <string name="imito_l_8701c297a21e" formatted="false">内部ストレージ</string>
+    <string name="imito_l_c95521535ba8" formatted="false">WoW ForeverとBattle.netを削除</string>
+    <string name="imito_l_2eee42306797" formatted="false">ゲームサーバーのアドレス</string>
+    <string name="imito_l_98025033a226" formatted="false">WoW Imitoのタッチ操作</string>
+    <string name="imito_l_c40c747ee79e" formatted="false">ゲーム情報</string>
+    <string name="imito_l_5a3452eb50bc" formatted="false">画面</string>
+    <string name="imito_l_27445f6ab61d" formatted="false">ターゲット</string>
+    <string name="imito_l_2fb10776286d" formatted="false">タッチパッド</string>
+    <string name="imito_l_acfc5be785a9" formatted="false">接続解除</string>
+    <string name="imito_l_707407ae3291" formatted="false">画面 %d（%d x %d）</string>
+    <string name="imito_l_fe52b4369bb1" formatted="false">この2つ目の画面を接続した状態でゲームを起動すると、ゲーム情報がここにリアルタイムで表示されます。</string>
+    <string name="imito_l_da3389d0d60e" formatted="false">左クリック / ドラッグ</string>
+    <string name="imito_l_883361d5d682" formatted="false">右</string>
+    <string name="imito_l_c2721de778cf" formatted="false">上にスクロール</string>
+    <string name="imito_l_707065cc7879" formatted="false">下にスクロール</string>
+    <string name="imito_l_85bc0f95858d" formatted="false">自分</string>
+    <string name="imito_l_46cf87dab082" formatted="false">メンバー 1</string>
+    <string name="imito_l_6db2585f102c" formatted="false">メンバー 2</string>
+    <string name="imito_l_1c092aadb8cf" formatted="false">メンバー 3</string>
+    <string name="imito_l_ad126a0cad17" formatted="false">メンバー 4</string>
+    <string name="imito_l_fe0548e48566" formatted="false">次の敵</string>
+    <string name="imito_l_149d7223044a" formatted="false">前の敵</string>
+    <string name="imito_l_e33073da0611" formatted="false">ターゲット解除</string>
+    <string name="imito_l_2e544a292f69" formatted="false">Shift</string>
+    <string name="imito_l_e2ee2909fe27" formatted="false">Ctrl</string>
+    <string name="imito_l_c91da2e0203b" formatted="false">Alt</string>
+    <string name="imito_l_b5d4045c3f46" formatted="false">ABC</string>
+    <string name="imito_l_9491fc41c391" formatted="false">記号</string>
+    <string name="imito_l_52f878edb34f" formatted="false">Esc</string>
+    <string name="imito_l_90ddf1963abb" formatted="false">Tab</string>
+    <string name="imito_l_20eac5aae274" formatted="false">スペース</string>
+    <string name="imito_l_292fffe328d0" formatted="false">Backspace</string>
+    <string name="imito_l_dc8659db6d41" formatted="false">Enter</string>
+    <string name="imito_l_b3e322d06a9b" formatted="false">2つ目の画面のタッチパッド：タップでクリック、2本指でスクロール</string>
+    <string name="imito_l_1376aac6cb6b" formatted="false">ポインター移動 · 2本指でスクロール</string>
+    <string name="imito_l_ebf7f0651073" formatted="false">リアルタイムのゲーム情報。タップで操作、上下にドラッグしてスクロールできます。</string>
+    <string name="imito_l_f421edbd1a55" formatted="false">2つ目の画面を選択します。ドラッグするとボタンを移動できます。</string>
+    <string name="imito_l_068351b9877c" formatted="false">独立した2つ目の画面にミニマップ、チャット、追跡中のクエストをリアルタイムで表示します。パーティーメンバーの選択、タッチパッド、キーボードも利用できます。初期設定ではオフです。ゲームを起動する前に2つ目の画面を接続してください。</string>
+    <string name="imito_l_5b0624aadf07" formatted="false">%1$s を使用しますか？</string>
+    <string name="imito_l_bee2ce95d8a6" formatted="false">選択は保存されます。設定から変更できます。</string>
+    <string name="imito_l_ed5a760c30e5" formatted="false">別のアカウントを選ぶ</string>
+    <string name="imito_l_ed317470e83f" formatted="false">ゲームファイルを検出しました</string>
+    <string name="imito_l_0dd1a307d174" formatted="false">選択した Forever フォルダーにアクセスできません。ストレージを接続し直して、もう一度お試しください。</string>
+    <string name="imito_l_457983ef75e7" formatted="false">別のインストール先を選ぶ前に、Forever のローカルセットアップを削除してください。外部ストレージのファイルは保持されます。</string>
+    <string name="imito_l_c926def94290" formatted="false">内部ストレージまたは SD カード内のゲームフォルダーを選んでください。ストレージのルートフォルダーは選べません。</string>
+    <string name="imito_l_72b5c36aefa6" formatted="false">選択した Forever フォルダーを接続できませんでした。ゲームファイルは変更されていません。</string>
+    <string name="imito_l_dc12fbf3c797" formatted="false">Forever の保存先の選択が無効です。</string>
+    <string name="imito_l_08f214b4b556" formatted="false">Android/data と Android/obb 以外の場所にあるゲームフォルダーを選んでください。</string>
+    <string name="imito_l_07a7189d9456" formatted="false">Forever フォルダーが移動されたか、別の場所を参照しています。もう一度選択してください。</string>
+    <string name="imito_l_4742a63f02ed" formatted="false">選択した Forever フォルダーは読み取り専用です。Battle.net で更新できるように、ストレージへのアクセスを許可してください。</string>
+    <string name="imito_l_54ff02ee50c9" formatted="false">Forever のインストール先へのリンクが、現在の選択と一致しません。</string>
+    <string name="imito_l_42269551ba9a" formatted="false">既存の Forever のインストールは置き換えません。</string>
+    <string name="imito_l_1edda1e06d88" formatted="false">既存の Forever のインストールは置き換えません。別のフォルダーを使う場合は、先にローカルセットアップを削除してください。</string>
+    <string name="imito_l_8ec36d1db722" formatted="false">保存された Forever の保存先設定が無効です。</string>
+    <string name="imito_l_b06c61c7e5e9" formatted="false">選択した Forever のパスが長すぎるか、無効です。</string>
+    <string name="imito_l_ffb679d01c12" formatted="false">アプリ専用ストレージ内の Forever のパスが無効です。</string>
+    <string name="imito_l_fa6546b41875" formatted="false">リンクではなく、Forever の元のフォルダーを選んでください。</string>
+    <string name="imito_l_66d5f10f615f" formatted="false">.build.info と Data が入っている World of Warcraft フォルダーを選んでください。</string>
+    <string name="imito_l_fb711a860faf" formatted="false">このフォルダーには認識可能な WoW Forever のデータがありません。.build.info と Data が入っている World of Warcraft フォルダーを選んでください。</string>
+    <string name="imito_l_1a03a2e8f1fb" formatted="false">Forever の Data フォルダーが見つかりません。インストール一式が入ったフォルダーを選んでください。</string>
+    <string name="imito_l_aebcf05a182f" formatted="false">Battle.net、保存済みのログイン情報、選択した Forever フォルダーへのリンクを削除しますか？\n\n外部ストレージのファイルは保持されます。他の WoW クライアントやサーバーに保存されたキャラクターは削除されません。</string>
+    <string name="imito_l_8edc21470aee" formatted="false">アプリのローカルセットアップを削除しています。外部ストレージのファイルは保持されます。</string>
+    <string name="imito_l_4bd060897b8a" formatted="false">アプリのローカルセットアップを削除しました。外部ストレージのファイルは保持されています。</string>
+    <string name="imito_l_5bfe440e4997" formatted="false">Battle.net · 選択したゲームフォルダー</string>
+    <string name="imito_l_7a5f03b5e3a3" formatted="false">既存の Forever フォルダーをコピーせずに使用しますか？ログイン、検証、更新は Battle.net が行います。アプリのローカルセットアップを削除しても、外部ストレージのファイルは保持されます。</string>
+    <string name="imito_l_b8f224bcd6e6" formatted="false">プレイするには、Battle.net で Windows ARM64 クライアントのダウンロードを完了するか、修復する必要があります。</string>
+    <string name="imito_l_ef70eb205c81" formatted="false">Battle.net でゲームのインストール先を尋ねられたら、インストール済みのゲームを探す項目を選び、次の場所を指定してください：</string>
+    <string name="imito_l_eabfcc6e5bf3" formatted="false">既存の Forever フォルダーを使用しますか？</string>
+    <string name="imito_l_901c4981e278" formatted="false">フォルダーを使用</string>
+    <string name="imito_l_1432897a6136" formatted="false">レガシー</string>
+    <string name="imito_l_9f9feade761d" formatted="false">コレクション</string>
+    <string name="imito_l_76f5ad6722c4" formatted="false">ハウジング</string>
+    <string name="imito_l_e74475faca85" formatted="false">冒険ガイド</string>
+    <string name="imito_l_d00aae6b7fbf" formatted="false">ショップ</string>
+    <string name="imito_l_fac71e1cd51d" formatted="false">レガシーの進行状況画面を開きます。</string>
+    <string name="imito_l_588696e50a4d" formatted="false">コレクション一覧を開きます。</string>
+    <string name="imito_l_6097ea6ff412" formatted="false">ハウジング画面を開きます。</string>
+    <string name="imito_l_c169692a8b9a" formatted="false">ゲームの冒険ガイドを開きます。</string>
+    <string name="imito_l_a06c7e3bda8c" formatted="false">ゲーム内ショップを開きます。</string>
+    <string name="imito_l_848671b553e6" formatted="false">既定のグラフィックスドライバー</string>
+    <string name="imito_l_2dffcd68b4b7" formatted="false">PanVK r10（試験的）</string>
+    <string name="imito_l_38ab4bfec727" formatted="false">PanVK r10 を利用できませんでした。既定のグラフィックスドライバーで起動します。</string>
+    <string name="imito_l_311d026477f7" formatted="false">同梱されているランチャー用フォントが見つかりません。</string>
+    <string name="imito_l_70b5a0be864f" formatted="false">必要な Windows ライブラリが見つかりません。</string>
+    <string name="imito_l_734efe184ab8" formatted="false">必要な Windows ライブラリが見つかりません：%s</string>
+    <string name="imito_l_b87502a9650b" formatted="false">ストレージのルートをゲームのインストール先にはできません。</string>
+    <string name="imito_l_2db501afceaa" formatted="false">Battle.net / WoW Forever が実行中です。タップすると戻ります。</string>
+    <string name="imito_l_5eaad4ad58bd" formatted="false">Battle.net が時間内に終了しませんでした。ダウンロードは継続しています。</string>
+    <string name="imito_l_8210b9f26f7b" formatted="false">Battle.net のダウンロードで HTTP %s が返されました。</string>
+    <string name="imito_l_8c3b42209b6b" formatted="false">Battle.net 環境の初期化がタイムアウトしました。もう一度お試しください。</string>
+    <string name="imito_l_8f45ed3f4cfe" formatted="false">Battle.net はまだインストール中です。先にセットアップの完了を待ってください。</string>
+    <string name="imito_l_b5f6766cdab8" formatted="false">Battle.net の再読み込みが中断されました。</string>
+    <string name="imito_l_7570574d705e" formatted="false">ビルドのメタデータが許容サイズを超えました。</string>
+    <string name="imito_l_66b5c6aec9b6" formatted="false">Forever のグラフィック設定を構成できません。</string>
+    <string name="imito_l_fdf0b8db7ad6" formatted="false">Forever のアドオンフォルダーを作成できません。</string>
+    <string name="imito_l_dbdfad81300a" formatted="false">Forever のディレクトリを作成できません。</string>
+    <string name="imito_l_f20e292053b4" formatted="false">Eco 設定を準備できません。</string>
+    <string name="imito_l_8c816061cc51" formatted="false">Forever のアドオンを準備できません。</string>
+    <string name="imito_l_9bcffd2af2e0" formatted="false">Forever のドライブを準備できません。</string>
+    <string name="imito_l_986276168ea4" formatted="false">アドオン設定を準備できません。</string>
+    <string name="imito_l_46ee6c472e7e" formatted="false">Forever の Windows 環境を準備できません。</string>
+    <string name="imito_l_2cc3f784d437" formatted="false">Forever のランタイムを準備できません。</string>
+    <string name="imito_l_eb8255603fda" formatted="false">Forever のゲームディレクトリを読み取れません。</string>
+    <string name="imito_l_7814e1d314f3" formatted="false">ゲームの表示設定を復元できません。</string>
+    <string name="imito_l_77f4b72c046a" formatted="false">Forever のエミュレーターを更新できません。</string>
+    <string name="imito_l_06bd33e994b7" formatted="false">Battle.net を再読み込みする前に WoW Forever を終了してください。</string>
+    <string name="imito_l_79310fd77f50" formatted="false">ダウンロードをキャンセルしました。</string>
+    <string name="imito_l_a2712bdba6a1" formatted="false">既存の Battle.net データには復旧が必要です。上書きは行いません。</string>
+    <string name="imito_l_c641b5f7f578" formatted="false">既存の Forever のドライブマッピングを確認する必要があります。</string>
+    <string name="imito_l_52831638d522" formatted="false">Forever のアドオンファイルが大きすぎます。</string>
+    <string name="imito_l_af890e20ed46" formatted="false">Forever のアドオンフォルダーがゲームの外部を参照しています。</string>
+    <string name="imito_l_eacdcb956568" formatted="false">Forever のアドオンパッケージが大きすぎます。</string>
+    <string name="imito_l_c6dbdf39f866" formatted="false">Forever の表示設定がゲームフォルダーの外部を参照しています。</string>
+    <string name="imito_l_71fbe07b55c8" formatted="false">Forever には、既存のクライアントのフォルダーとは別のフォルダーが必要です。</string>
+    <string name="imito_l_34f7c4f796d7" formatted="false">このランタイムでは、完全な Windows ARM64 版 Forever 実行ファイルが必要です。</string>
+    <string name="imito_l_11c666916238" formatted="false">Forever の設定がゲームフォルダーの外部を参照しています。</string>
+    <string name="imito_l_f790a095f871" formatted="false">Forever の現在のビルド構成が見つかりません。Battle.net で修復してください。</string>
+    <string name="imito_l_b316b1c14a69" formatted="false">Forever のゲームフォルダーまたは CASC データフォルダーが見つかりません。Battle.net でセットアップを続けてください。</string>
+    <string name="imito_l_792b7a53bc9d" formatted="false">Battle.net の Play ボタンの上で、WoW1 (EU) や WoW2 (EU) などの WoW アカウントと地域を選択してから、Play を押してください。Battle.net はこの選択を記憶します。</string>
+    <string name="imito_l_5b6bbb7d1a91" formatted="false">Battle.net のダウンロードが不完全です。</string>
+    <string name="imito_l_f9a9b1e61222" formatted="false">Forever のアドオンパッケージが不完全です。</string>
+    <string name="imito_l_293bf4f37f92" formatted="false">Battle.net のインストーラーが無効です。</string>
+    <string name="imito_l_00edc42d8ec2" formatted="false">Eco の復元記録が無効です。</string>
+    <string name="imito_l_537ba306189a" formatted="false">Eco の復元値が無効です。</string>
+    <string name="imito_l_209c2254213e" formatted="false">Eco の設定ファイルが無効です。</string>
+    <string name="imito_l_09fdad313443" formatted="false">Forever のアドオン項目が無効です。</string>
+    <string name="imito_l_e679b1b1a1ac" formatted="false">Forever のランタイムマニフェストが無効です。</string>
+    <string name="imito_l_85d8c4907d60" formatted="false">Forever のタッチ操作パッケージが無効です。</string>
+    <string name="imito_l_246d5992ceb8" formatted="false">公式インストーラーのリダイレクトが無効です。</string>
+    <string name="imito_l_de4158a2d28d" formatted="false">Forever のエミュレーターのバージョン情報が見つかりません。</string>
+    <string name="imito_l_72aeee4f62c6" formatted="false">Forever のテクスチャ互換ライブラリが見つかりません。</string>
+    <string name="imito_l_181c4fb69e5c" formatted="false">Imito Wine のパスブリッジが見つかりません。</string>
+    <string name="imito_l_3e92a76085df" formatted="false">ネイティブ表示に必要な依存コンポーネントが見つかりません。</string>
+    <string name="imito_l_fe459f388a7d" formatted="false">.build.info が見つからないか、大きすぎます。</string>
+    <string name="imito_l_1c5d47890a12" formatted="false">ARM64 実行ファイルの名前が複数見つかりました。</string>
+    <string name="imito_l_f00629e38f99" formatted="false">Forever のフォルダーが選択されていません。</string>
+    <string name="imito_l_898280fda13e" formatted="false">Forever のインストール先が選択されていません。</string>
+    <string name="imito_l_fc3efe0408f9" formatted="false">Battle.net のプロフィールメニューを開き、Log Out を選択してください。その後、別の Battle.net アカウントでログインできます。</string>
+    <string name="imito_l_cdf67b157120" formatted="false">ランタイムのメタデータが大きすぎます。</string>
+    <string name="imito_l_b072cca84b2a" formatted="false">セッションが停止しました。</string>
+    <string name="imito_l_12201e202cc9" formatted="false">テキスト欄をタップしてから「キーボード」をタップ</string>
+    <string name="imito_l_9ebe5cc99877" formatted="false">Forever の実行ファイルが見つからないか、不完全です。</string>
+    <string name="imito_l_48ce675eaacb" formatted="false">Forever のインストールフォルダーを利用できません。</string>
+    <string name="imito_l_70a7a7d9be3c" formatted="false">Forever の統合ランタイムは、このデバイスのメモリページサイズでまだ検証されていません。</string>
+    <string name="imito_l_f3b9502d853b" formatted="false">Forever のランタイムが停止しました（コード %s）。</string>
+    <string name="imito_l_4c56ee4d6c5a" formatted="false">Windows ARM64 版 Forever クライアントがインストールされていません。</string>
+    <string name="imito_l_6fcbf250beb1" formatted="false">ランタイムを起動できませんでした。</string>
+    <string name="imito_l_b40a965e6250" formatted="false">このフォルダーには別の WoW クライアントが既に存在します。</string>
+    <string name="imito_l_60d340640215" formatted="false">公式インストーラーのサイズが想定と異なります。</string>
+    <string name="imito_l_389afa37c694" formatted="false">Forever の Eco アドオンのパスが安全ではありません。</string>
+    <string name="imito_l_185377c8479d" formatted="false">Forever の Eco 設定のパスが安全ではありません。</string>
+    <string name="imito_l_58e1b240edb7" formatted="false">続行する前に WoW Forever と Battle.net を終了してください。</string>
+    <string name="imito_l_cedcd2100047" formatted="false">Forever の保存先が無効です。</string>
+    <string name="imito_l_9c2b5646ecab" formatted="false">「呪文枠の2列目」をオフとオンの両方で試してください。追加の枠を隠しても割り当ては保存されます。\n\n最後に1列か2列を表示した状態で「保存」をタップしてください。</string>
+    <string name="imito_l_8dc01606d345" formatted="false">両方の設定を試しました。1列か2列を表示し、「保存」をタップしてください。隠した枠の呪文は維持されます。</string>
+    <string name="imito_l_2ebcead72386" formatted="false">「保存」で新しいサイズを保存してください。保存後にガイドが続きます。</string>
+    <string name="imito_l_a3b3bc2cbc24" formatted="false">「保存」で新しい位置を保存してください。保存後にガイドが続きます。</string>
+    <string name="imito_l_019918c12e2f" formatted="false">%1$sで画質を最低にします。エコ設定は維持されます。</string>
+    <string name="imito_l_99df812186bf" formatted="false">タッチ操作を順番に案内します。\n\n移動、呪文やアイテムの割り当て、チャット、UIの配置を試してみましょう。\n\n今すぐ始めるか、後で「メニュー &gt; タッチUI」から戻れます。</string>
+    <string name="imito_l_ebbcdb405812" formatted="false">片方または両方のトリガーを押すと4つのアクション層を使えます。戦闘中以外に呪文、アイテム、マクロを枠へドラッグしてください。枠はゲーム標準のアクションバーと共有します。</string>
+    <string name="imito_l_20c58981f89a" formatted="false">A / Cross：ジャンプ。View / Share：バッグ。Menu / Options：ゲームメニュー。LT + LB：ターゲット。LT + Menu：自動移動。両トリガー + Menu：チャット。変更した修飾キー配置ではアプリで選んだショルダーボタンを使います。</string>
+    <string name="imito_l_094974a2c4e1" formatted="false">ウィンドウ内：右スティックでカーソル移動、左でスクロール、Aでクリック、Xで右クリック、Bで閉じる、Yでキーボード。R3でカーソルを切り替えます。</string>
+    <string name="imito_l_3389facac97e" formatted="false">アドオンでConsolePortを無効にして再読み込みすると、タッチUIに戻ります。</string>
+    <string name="imito_l_7b47361aad19" formatted="false">基本</string>
+    <string name="imito_l_8ba8e47c7b5c" formatted="false">WoW Foreverには8GB以上の物理RAMが必要です。RAM拡張は含みません。他のWoWクライアントは引き続き使えます。</string>
+    <string name="imito_l_3ade4f6125a0" formatted="false">この端末のRAMを確認できませんでした。WoW Foreverには8GB以上の物理RAMが必要です。他のクライアントは使えます。</string>
+    <string name="imito_l_f239d1b5d52a" formatted="false">AndroidのファイルアプリでWoW Imitoを開くと、自分のアドオンフォルダーをコピー・編集・削除できます。先にゲームとBattle.netを閉じ、このクライアント用のアドオンを使ってください。</string>
+    <string name="imito_l_b4112cb1da24" formatted="false">WoW Imitoの操作アドオンはアプリが管理します。アカウントやログインのファイルは共有しません。</string>
+    <string name="imito_l_8bc19e816e08" formatted="false">オリジナルWoWは標準の文字描画を使います。Rebuffedでは拡張描画の安全モードまたは完全モードを選べます。</string>
+    <string name="imito_l_5ab9af533934" formatted="false">次回の起動時に適用します。標準グラフィック設定と低スペック設定でも、この選択は変わりません。</string>
+    <string name="imito_l_d4f83c3dcd40" formatted="false">3D描画の解像度とバックグラウンド処理を抑えます。HDのUIは鮮明なままです。プレイ後にグラフィック設定を戻します。</string>
+    <string name="imito_l_b95d5422795a" formatted="false">パーティーメンバーやターゲットを選びます。ワールド内で文字入力中でないときに使えます。</string>
+    <string name="imito_l_652bcc3a4784" formatted="false">アイテム</string>
+    <string name="imito_l_f957656cfd9e" formatted="false">バッグを交換</string>
+    <string name="imito_l_c69334032dc1" formatted="false">使用中</string>
+    <string name="imito_l_c6c094bc0054" formatted="false">空き</string>
+    <string name="imito_l_134cc91467a9" formatted="false">バッグを装備…</string>
+    <string name="imito_l_56c5f41dafd0" formatted="false">バッグを装備</string>
+    <string name="imito_l_885fd3041d12" formatted="false">装備</string>
+    <string name="imito_l_c36d819e7bc6" formatted="false">使用</string>
+    <string name="imito_l_a2d2f83783ab" formatted="false">使用／読む</string>
+    <string name="imito_l_9fa53e792497" formatted="false">クイックスロットに登録…</string>
+    <string name="imito_l_07733a243d18" formatted="false">バッグスロット%s — %s</string>
+    <string name="imito_l_d07d9cce9fd8" formatted="false">%s — クイックスロット%s</string>
+    <string name="imito_l_569611d44eb2" formatted="false">バッグスロットを選んでください。交換する場合は確認が表示されます。</string>
+    <string name="imito_l_1b1e27cbb1b0" formatted="false">セットA・B・Cのいずれかからアイテムスロットを選んでください。</string>
+    <string name="imito_l_412d27af9f32" formatted="false">%sを%sに交換しますか？</string>
+    <string name="imito_l_550212dba407" formatted="false">このアイテムは使用中です。もう一度お試しください。</string>
+    <string name="imito_l_a6c0c294816f" formatted="false">別のアイテムを移動する前に、現在の操作を完了してください。</string>
+    <string name="imito_l_8afd6733ccd5" formatted="false">先に取引を完了するか、銀行を閉じてください。</string>
+    <string name="imito_l_cccd0ab05492" formatted="false">売却するには、商人の購入タブを開いてください。</string>
+    <string name="imito_l_b1fa10f7693c" formatted="false">このアイテムを使うには商人の画面を閉じるか、「売却」を選んでください。</string>
+    <string name="imito_l_6e51ce7ce97f" formatted="false">このウィンドウには%sが必要です。%s</string>
+    <string name="imito_l_89d6d533bbe1" formatted="false">クライアントのAddOnsファイルを確認してください。</string>
+    <string name="imito_l_9af909291a3f" formatted="false">タレントはレベル10で利用可能になります。</string>
+    <string name="imito_l_d4633398b372" formatted="false">このクライアントでは、このウィンドウを利用できません。</string>
+    <string name="imito_l_b9d69a0ef576" formatted="false">ファイルを確認</string>
+    <string name="imito_l_41c96e64b3f4" formatted="false">ゲームファイルを確認しました。</string>
+    <string name="imito_l_402618139e2f" formatted="false">サインインのヘルプ</string>
+    <string name="imito_l_932fe96eaf6f" formatted="false">Google のサインインページが読み込まれない場合は、再読み込みをタップしてください。その後、既存の Battle.net アカウントのメールアドレスとパスワードでサインインしてください。パスワードが必要な場合は、ブラウザーで Battle.net のアカウント復旧を利用してください。</string>
+    <string name="imito_l_71c61fac3dfd" formatted="false">どこでゲームが重くなり、そのとき何をしていましたか？</string>
+    <string name="imito_l_83775ed8713f" formatted="false">何が起きましたか？その直前に何をしましたか？</string>
+    <string name="imito_l_619d55589e2e" formatted="false">送信前に短い説明を入力してください。</string>
+    <string name="imito_l_12fceb49a96c" formatted="false">メモリ不足</string>
+    <string name="imito_l_a330c2786496" formatted="false">それでも起動する</string>
+    <string name="imito_l_3b1a4a0a8e5a" formatted="false">Android の空きメモリがごくわずかです。他のアプリを閉じてもう一度プレイをタップするか、そのままゲームの起動を試してください。</string>
+    <string name="imito_l_bd5b50c9b55e" formatted="false">4 KB のメモリページが必要です</string>
+    <string name="imito_l_f1519806a901" formatted="false">WoW Forever には、4 KB のメモリページを使用する Android が必要です。他の WoW クライアントは引き続き利用できます。</string>
+    <string name="imito_l_ca9adbf1c6a4" formatted="false">|cffffd67bコマンド入力欄|rをタップしてマクロを入力してください。\n\n|cffffd67b/startattack [harm,nodead]|r を試してみましょう。スロットをタップすると、選択中の敵に近接自動攻撃を開始します。</string>
+    <string name="imito_l_7a32bb5ffdcb" formatted="false">**3. ConsolePort を選択**：**任意のアドオン**で選び、**適用**、**プレイ**の順に押すとインストールされます。キャラクター選択画面で**アドオン**を開き、ConsolePort を有効にします。</string>
+    <string name="imito_l_508e44e58573" formatted="false">ゲームが終了しました。もう一度プレイを押すか、問題を報告してください。</string>
+    <string name="imito_l_bf9b6c433668" formatted="false">Battle.net を再読み込みし、ウィンドウが開くまで待ってください。この画面のまま進まない場合は閉じて、メイン画面から問題を報告してください。</string>
+    <string name="imito_l_c29b6f60677d" formatted="false">WoW UI＋タッチ移動</string>
+    <string name="imito_l_8e701e2e6557" formatted="false">Touch UI レイアウトのバックアップ</string>
+    <string name="imito_l_bb8406b7cbba" formatted="false">レイアウトをエクスポート</string>
+    <string name="imito_l_bb0d4c9b8125" formatted="false">レイアウトをインポート</string>
+    <string name="imito_l_eb6dd3164d5f" formatted="false">キャラクターのレイアウトが見つかりません。まず Touch UI を有効にしてゲームに入ってください。</string>
+    <string name="imito_l_adbdf6966a3d" formatted="false">Touch UI レイアウトのバックアップを保存しました。</string>
+    <string name="imito_l_97bade378973" formatted="false">レイアウトは既に適用されているか、一致するキャラクターが見つかりませんでした。</string>
+    <string name="imito_l_482632b553be" formatted="false">一致するキャラクター：%1$d。スキップ：%2$d。インポートすると、該当キャラクターのレイアウトとアカウントに保存されたレイアウトのコピーが置き換わります。</string>
+    <string name="imito_l_355c013becc7" formatted="false">Touch UI のレイアウトを復元しました。</string>
+    <string name="imito_l_c45185e1f3c3" formatted="false">レイアウトのバックアップを開けません。ゲームを終了し、選択したファイルを確認してください。</string>
+    <string name="imito_l_27a2c106c338" formatted="false">中断された Touch UI レイアウトのインポートを復旧できませんでした。ローカルで変更されたファイルは保持されています。</string>
+    <string name="imito_l_9480cc58cc83" formatted="false">カメラパッド（ドラッグで回転）</string>
+    <string name="imito_l_d550abb6bdba" formatted="false">CoA64（Box64）を使用</string>
+    <string name="imito_l_233504921d33" formatted="false">CoA64 のクライアントファイルを読み込めません。Ascension.exe を使用するには、この設定をオフにしてください。</string>
+    <string name="imito_l_30ab8ec9f106" formatted="false">CoA64 には有効な 64 ビット版の %1$s が必要です。Ascension.exe を使用するには、この設定をオフにしてください。</string>
+    <string name="imito_l_3a9694f38fde" formatted="false">Adreno 850 向け Turnip をダウンロード</string>
+    <string name="imito_l_72bbd63dad52" formatted="false">インポートの中断後にレイアウトファイルが変更されました。現在のレイアウトを保持するには、オプションで Touch UI レイアウトのバックアップを開いてください。</string>
+    <string name="imito_l_4dacd1520d11" formatted="false">インポートの中断後に変更されたレイアウトファイルがあります。ほかのファイルは復元されました。変更を保持して復旧を完了しますか？</string>
+    <string name="imito_l_932f4beb5cde" formatted="false">現在のレイアウトを保持</string>
+    <string name="imito_l_bf3833bcea08" formatted="false">現在のレイアウトを保持しました。ゲームを起動できます。</string>
+    <string name="imito_l_d1271223201b" formatted="false">このクライアントのレイアウトインポートは中断されています。オプションで Touch UI レイアウトのバックアップを開き、復旧を完了してください。</string>
+    <string name="imito_l_4c68c488f059" formatted="false">ファイルを保持してロックを解除</string>
+    <string name="imito_l_deabc032d0b3" formatted="false">レイアウトを復元するには、インポートを開始したアプリのエディションを開いてください。そのデータが利用できない場合は、現在のファイルを保持してクライアントのロックを解除できます。一部のレイアウトは既に変更されている可能性があります。ロックを解除すると自動復旧が取り消されます。</string>
+    <string name="imito_l_81c0df1bbada" formatted="false">自動復旧を取り消しました。現在のファイルは保持されています。</string>
+    <string name="imito_l_513b692c691e" formatted="false">クライアントフォルダーを読み取れません。</string>
+    <string name="imito_l_194fbbb42fda" formatted="false">Rebuffed の更新リストに不明なコンポーネントがあります。</string>
+    <string name="imito_l_a909e4a91b83" formatted="false">アイテムを削除...</string>
+    <string name="imito_l_a163ad6edb08" formatted="false">バッグのスロットをタップするとアイテムを移動または入れ替えられます。装備スロットをタップすると装備できます。</string>
+    <string name="imito_l_74e59b12c243" formatted="false">グリフを解除...</string>
+    <string name="imito_l_6c925412a650" formatted="false">現在のタレント構成で使用中のグリフを選んでください。</string>
+    <string name="imito_l_70d7fac94c14" formatted="false">現在の操作を完了してからグリフを解除してください。</string>
+    <string name="imito_l_03c628c9e56f" formatted="false">解除したいグリフをタップしてください。</string>
+    <string name="imito_l_94c6a899b2b2" formatted="false">ゲームを準備中</string>
+    <string name="imito_l_b97afc0fe07c" formatted="false">ゲームファイルをダウンロード中</string>
+    <string name="imito_l_42738ac2bf50" formatted="false">ゲームファイルを確認中</string>
+    <string name="imito_l_af7a40748182" formatted="false">セットアップを完了中</string>
+    <string name="imito_l_10c1282fcb73" formatted="false">ダウンロードを一時停止中</string>
+    <string name="imito_l_7e3ecb6ac9bf" formatted="false">ダウンロードが中断されました</string>
+    <string name="imito_l_f510fae70e6f" formatted="false">ゲームをダウンロードできません</string>
+    <string name="imito_l_edc8c1345d15" formatted="false">残り時間を計算中…</string>
+    <string name="imito_l_ac41be3cb896" formatted="false">残り1分未満</string>
+    <string name="imito_l_498331f88a85" formatted="false">残り約%1$d分</string>
+    <string name="imito_l_412146d452e9" formatted="false">残り約%1$d時間%2$d分</string>
+    <string name="imito_l_69c770fea1a0" formatted="false">WoW Imitoを開いています</string>
+    <string name="imito_l_a248a7ddc93c" formatted="false">ゲームを起動できませんでした。もう一度お試しください。</string>
+    <string name="imito_l_308f3237ca9e" formatted="false">グラフィックドライバーを準備できませんでした。もう一度お試しください。</string>
+    <string name="imito_l_147cb2830419" formatted="false">このアプリについて</string>
+    <string name="imito_l_7e8340cc171e" formatted="false">公開版</string>
+    <string name="imito_l_9be2a7db268d" formatted="false">ゲームのログイン画面でログインしてください。アカウント欄やパスワード欄をタップして入力します。Androidの戻るボタンでキーボードを閉じます。</string>
+    <string name="imito_l_fa1865b0218b" formatted="false">WoWクライアントはご自身で用意してください。ゲームファイルや既定のダウンロードリンクは含みません。「ゲームファイル」でクライアントを選ぶか、自分のZIPをダウンロードします。設定でサーバーを指定し、ゲーム内またはクライアントが要求するログイン画面でログインしてください。</string>
+    <string name="imito_l_2bbb1d28d1e8" formatted="false">サードパーティーのコンポーネントには、それぞれのライセンスとクレジットが適用されます。</string>
+    <string name="imito_l_982e779d5dcb" formatted="false">画質を低、解像度を%sに戻しますか？</string>
+    <string name="imito_l_f93ac17bc505" formatted="false">解像度%s、最低画質で草、血の演出、戦闘の数値表示を無効にしますか？ネームプレートが重なる場合があります。</string>
+    <string name="imito_l_729dd71e2189" formatted="false">エコ設定は維持します。標準設定に戻すと通常の低画質と%sになります。</string>
+    <string name="imito_l_f6d17cbe5d41" formatted="false">ダウンロードしたクライアントにWow.exeがありません。カスタムサーバーには標準のWoW 3.3.5a実行ファイルが必要です。</string>
+    <string name="imito_l_8c36da84a48c" formatted="false">WoWクライアントを検索中…</string>
+    <string name="imito_l_ea8bc193a8e5" formatted="false">クライアントを確認中…</string>
+    <string name="imito_l_7ffb66c2766a" formatted="false">タッチ操作を準備中…</string>
+    <string name="imito_l_94dff302d974" formatted="false">ゲームと画面の設定を適用中…</string>
+    <string name="imito_l_88bf641d83e4" formatted="false">The Burning Crusadeの操作を準備中…</string>
+    <string name="imito_l_37568ba63b81" formatted="false">WoWのタッチ操作を準備中…</string>
+    <string name="imito_l_0213409fdfe8" formatted="false">アドオンを準備中 %1$s/%2$s - %3$s</string>
+    <string name="imito_l_7600f7445bea" formatted="false">グラフィック機能を確認中…</string>
+    <string name="imito_l_c003672e7f3b" formatted="false">Battle.netを起動中…</string>
+    <string name="imito_l_c643721ca83c" formatted="false">Battle.netをインストール中…</string>
+    <string name="imito_l_01b1f49aaa21" formatted="false">Battle.netを再読み込み中 · ダウンロードは継続します…</string>
+    <string name="imito_l_8b00b3201a3c" formatted="false">終了中…</string>
+    <string name="imito_l_57e88608dc68" formatted="false">WoW Forever · インストールを完了中…</string>
+    <string name="imito_l_11c09ed5b7ff" formatted="false">WoW Foreverの更新を確認してください%1$s</string>
+    <string name="imito_l_99749bccb72f" formatted="false">WoW Forever · ダウンロードを一時停止しました%1$s</string>
+    <string name="imito_l_32f0ebd45001" formatted="false">WoW Foreverをダウンロード中%1$s · %2$s MB/s</string>
+    <string name="imito_l_faaaab27960e" formatted="false">ログインしてください · ゲームをダウンロード中%1$s · %2$s MB/s</string>
+    <string name="imito_l_c9c67e9698f2" formatted="false">Battle.netを読み込み中 · ダウンロードは継続中%1$s · %2$s MB/s</string>
+    <string name="imito_l_83be0a10175b" formatted="false">WoW Forever · インストール済み</string>
+    <string name="imito_l_21fbdfd1607a" formatted="false">Battle.netにログインしてください</string>
+    <string name="imito_l_f4f8e9189e43" formatted="false">Battle.net · WoW Foreverを確認中</string>
+    <string name="imito_l_7b3ffd811a38" formatted="false">Battle.netの読み込みに予想以上の時間がかかっています</string>
+    <string name="imito_l_8a5e7b77422b" formatted="false">WoW Forever · ゲームファイルを修復中%1$s</string>
+    <string name="imito_l_107df413b8f5" formatted="false">WoW Forever · ゲームファイルをスキャン中%1$s</string>
+    <string name="imito_l_1df618e6bd38" formatted="false">WoW Forever · ダウンロードを準備中%1$s</string>
+    <string name="imito_l_d99ba2b9c664" formatted="false">WoW Forever · 初期化中%1$s</string>
+    <string name="imito_l_31b12e032eb7" formatted="false">WoW Forever · 準備中%1$s</string>
+    <string name="imito_l_8a577424a298" formatted="false">WoW Forever · ダウンロード中%1$s</string>
+    <string name="imito_l_fcb38bf98605" formatted="false">WoW Forever · インストール中%1$s</string>
+    <string name="imito_l_8022afff014d" formatted="false">WoW Forever · 完了%1$s</string>
+    <string name="imito_l_bb802808fc59" formatted="false">WoW Forever · 待機中%1$s</string>
+    <string name="imito_l_b8905b3b83a1" formatted="false">WoW Forever · 一時停止中%1$s</string>
+    <string name="imito_l_3700ad782610" formatted="false">WoW Forever · スキャン中%1$s</string>
+    <string name="imito_l_f1d74822c589" formatted="false">WoW Forever · 検証中%1$s</string>
+    <string name="imito_l_075f90bb8c80" formatted="false">プロフィールメニュー &gt; Log Out</string>
+    <string name="imito_l_975e19546afb" formatted="false">Playボタンの上でWoWアカウントを選んでください</string>
+    <string name="imito_l_2c2be10244aa" formatted="false">WoW Forever · 8 GBのRAMが必要です</string>
+    <string name="imito_l_ae379f3bbbcc" formatted="false">ゲームの起動に通常より時間がかかっています。</string>
+    <string name="imito_l_90e5b0ba5ca8" formatted="false">そのまま待つか、起動をキャンセルして設定の「問題を報告」を利用できます。</string>
+    <string name="imito_l_b9ad2e4e8954" formatted="false">待機を続ける</string>
+    <string name="imito_l_bac12ce8d833" formatted="false">起動をキャンセル</string>
+    <string name="imito_l_7514e4fa65ff" formatted="false">ゲームの起動を待っています。いつでも起動をキャンセルできます。</string>
+    <string name="imito_l_f8b932fc23a0" formatted="false">起動をキャンセル中…</string>
+    <string name="imito_l_bbb7b7a9d1cb" formatted="false">ゲームを起動中</string>
+    <string name="imito_l_3f75e7e6587a" formatted="false">ゲームの最初のフレームを待っています</string>
+    <string name="imito_l_b3aed5a829c4" formatted="false">ゲームのフレームを受信しました</string>
+    <string name="imito_l_f673b7302083" formatted="false">ゲームの実行環境を準備中</string>
+    <string name="imito_l_fd30e8ef4268" formatted="false">経過時間：%1$s秒 - アーカイブの内容と空き容量を確認中。</string>
+    <string name="imito_l_ab80b355aa3b" formatted="false">展開後の合計サイズは不明です。必要な空き容量20 GiBを確認しました。%.2f GiB展開済み。</string>
+    <string name="imito_l_8c844e9abc31" formatted="false">現在：|cffffffff%s|r\n再読み込み後：|cffffd100%s|r</string>
+    <string name="imito_l_ccfc53fcbd49" formatted="false">アドオン</string>
+    <string name="imito_l_162fa2b2f650" formatted="false">チャット言語：%s</string>
+    <string name="imito_l_df106af3711c" formatted="false">UIサイズ：%s</string>
+    <string name="imito_l_15a2c420aec7" formatted="false">コントローラーUIを読み込めませんでした：%s</string>
+    <string name="imito_l_7a7ad3cc857d" formatted="false">タッチUIを読み込めませんでした：%s</string>
+    <string name="imito_l_f5e874c584b4" formatted="false">%sはまだ利用できません。</string>
+    <string name="imito_l_ed7b37714a43" formatted="false">サーバーを保存しました：%s</string>
+    <string name="imito_l_0b545a58df53" formatted="false">設定の変更、ログアウト、ゲーム終了。</string>
+    <string name="imito_l_e68e60c40e50" formatted="false">アドオンを有効にして、適用・再読み込み。</string>
+    <string name="imito_l_11ce2cb082ac" formatted="false">操作ボタンのサイズ・位置・左右反転とガイドの開始。</string>
+    <string name="imito_l_c749db997adb" formatted="false">その他のゲームウィンドウを移動。</string>
+    <string name="imito_l_6c9a46006b2d" formatted="false">登録した呪文やマクロを入れ替え・解除。</string>
+    <string name="imito_l_f11730f9ab10" formatted="false">キャラクターを育てるタレントを選択。</string>
+    <string name="imito_l_2e3c9c794619" formatted="false">現在地を確認。ピンチ操作で拡大・縮小。</string>
+    <string name="imito_l_66c6e5e4de6b" formatted="false">ギルドメンバーと情報を表示。</string>
+    <string name="imito_l_63fde864d592" formatted="false">ダンジョンに行くグループを検索。</string>
+    <string name="imito_l_67446e8e3799" formatted="false">一緒に冒険するプレイヤーを探す。</string>
+    <string name="imito_l_f11c6ce85120" formatted="false">装備・能力値・ステータスを確認。</string>
+    <string name="imito_l_20c7e8bb5c48" formatted="false">覚えた呪文を確認し、スロットに登録。</string>
+    <string name="imito_l_cbd8a6b6b1b1" formatted="false">受注したクエストを確認・追跡・放棄。</string>
+    <string name="imito_l_78226fdb7c1d" formatted="false">チャットの下書きにクエストを挿入。</string>
+    <string name="imito_l_c39190362b10" formatted="false">装備している武器を構える・しまう。</string>
+    <string name="imito_l_438108ebc114" formatted="false">キャラクターが話せる言語を選択。</string>
+    <string name="imito_l_88109a5d1067" formatted="false">マクロを作成して呪文スロットに登録。</string>
+    <string name="imito_l_e6accdfb9087" formatted="false">製作・採集・専門技能を開く。</string>
+    <string name="imito_l_1c05cd99b1a4" formatted="false">PvPの設定・チーム・参加待ちを確認。</string>
+    <string name="imito_l_83b9f8d81aa7" formatted="false">PvPの設定とバトルグラウンドの参加待ちを確認。</string>
+    <string name="imito_l_f36ed9b20823" formatted="false">アイテムの使用・装備・比較・リンク。</string>
+    <string name="imito_l_403d3fd18777" formatted="false">フレンドの確認、ささやきの送信、プレイヤーの招待。</string>
+    <string name="imito_l_e66fc62abac5" formatted="false">レイドグループとメンバーを管理。</string>
+    <string name="imito_l_940956b7671c" formatted="false">レイドグループを探して参加。</string>
+    <string name="imito_l_72cf8a223765" formatted="false">各勢力での評判を確認。</string>
+    <string name="imito_l_c44657f458e0" formatted="false">所持しているトークンと通貨を表示。</string>
+    <string name="imito_l_e2fc002b9c08" formatted="false">達成した実績や目標を確認。</string>
+    <string name="imito_l_80f6a428040e" formatted="false">予定されているイベントを確認・管理。</string>
+    <string name="imito_l_84f5cb314abd" formatted="false">ゲームのヘルプとサポートを開く。</string>
+    <string name="imito_l_15981304f884" formatted="false">クライアントをダウンロード</string>
+    <string name="imito_l_58d0c9958ff9" formatted="false">ダウンロード前に端末とSDカードを確認しています。</string>
+    <string name="imito_l_e56e9359c64e" formatted="false">既存のクライアント</string>
+    <string name="imito_l_0449b57682a5" formatted="false">既存のクライアントを使用</string>
+    <string name="imito_l_024bf14c217a" formatted="false">既存のクライアントを使用します。必要な更新のみダウンロードします。</string>
+    <string name="imito_l_3d1c138df7a5" formatted="false">ダウンロードを再開しますか？完了したファイルは保持されます。</string>
+    <string name="imito_l_64df08a90959" formatted="false">該当するクライアントが見つかりません。コピー済みの場合はそのフォルダを選んでください。新しいコピーが必要な場合のみダウンロードしてください。</string>
+    <string name="imito_l_15bb395509aa" formatted="false">新しいクライアントをダウンロード</string>
+    <string name="imito_l_b90c5ba4ca4a" formatted="false">ダウンロードはバックグラウンドで続きます。アプリを最小化できます。</string>
+    <string name="imito_l_c10a5961a856" formatted="false">公式ダウンロード一覧を確認中…</string>
+    <string name="imito_l_0971e75f4a7b" formatted="false">このフォルダは既に存在します。「ゲームファイル」で既存のクライアントを選んでください。</string>
+    <string name="imito_l_07919ae1187b" formatted="false">既存のクライアントが見つかりました。「ゲームファイル」で選んでください。新しいコピーはダウンロードしていません。</string>
+    <string name="imito_l_7eb409f77298" formatted="false">インストール用の領域を含め、%.2f GiBの空き容量が必要です。</string>
+    <string name="imito_l_c47510a5f451" formatted="false">ダウンロードが中断されました。接続と空き容量を確認し、「再開」をタップしてください。</string>
+    <string name="imito_l_8c8bee8d134d" formatted="false">まず「ゲームファイル」でストレージへのアクセスを許可してください。</string>
+    <string name="imito_l_14b983a06fad" formatted="false">ダウンロード前にゲームを終了してください。</string>
+    <string name="imito_l_984efa46504a" formatted="false">クライアントのファイルをダウンロード中</string>
+    <string name="imito_l_b7d842f44e91" formatted="false">ファイルと空き容量を確認中…</string>
+    <string name="imito_l_9597f24dcea2" formatted="false">ゲームフォルダを選択</string>
+    <string name="imito_l_a69c4dece144" formatted="false">ストレージ</string>
+    <string name="imito_l_15ab574345cf" formatted="false">ダウンロード中</string>
+    <string name="imito_l_fcae5c55df71" formatted="false">ダウンロードしたクライアントを削除しますか？</string>
+    <string name="imito_l_c34b658fa93a" formatted="false">ゲームフォルダへのアクセス</string>
+    <string name="imito_l_3664e8f0165e" formatted="false">Android設定を開く</string>
+    <string name="imito_l_cb46643d1aaf" formatted="false">クライアントを確認中</string>
+    <string name="imito_l_0a28a3a23c57" formatted="false">WoWクライアントを識別中…</string>
+    <string name="imito_l_2dcca4b2e59e" formatted="false">%1$s からアプリが記録したダウンロードを削除しますか？手動でコピー・変更したファイルと設定は保持されます。他のフォルダには影響しません。</string>
+    <string name="imito_l_46a44e9c53e7" formatted="false">ZIPファイルへのHTTPまたはHTTPSの直接リンクを入力してください。</string>
+    <string name="imito_l_4aecd73e6535" formatted="false">ユーザー名やパスワードを含まないHTTPまたはHTTPSのZIP直接リンクを入力してください。</string>
+    <string name="imito_l_d09332037631" formatted="false">ファイルを削除する前にダウンロードを一時停止してください。</string>
+    <string name="imito_l_f6be2f7de252" formatted="false">このフォルダにはアクセスできません。Android/dataおよびAndroid/obb以外のフォルダを選んでください。</string>
+    <string name="imito_l_aa5f3da24b36" formatted="false">「ゲームファイル」で対応クライアントを選んでください。</string>
+    <string name="imito_l_16f118f06cdf" formatted="false">クライアントのダウンロードが完了していません。</string>
+    <string name="imito_l_7be3a2cdc610" formatted="false">SDカード / 外部ストレージ（%1$s）</string>
+    <string name="imito_l_0da695fedde1" formatted="false">ダウンロードフォルダが無効です。</string>
+    <string name="imito_l_133f51112bb9" formatted="false">ダウンロードフォルダを読み取れません。</string>
+    <string name="imito_l_8fd5a2039e9e" formatted="false">「ゲームファイル」で端末やSDカード上のクライアントを選択するか、対応クライアントをダウンロードするか、ZIPの直接リンクを入力してください。</string>
+    <string name="imito_l_fb821ba8ef5f" formatted="false">ダウンロードはバックグラウンドで続きます。既存のクライアントを複製せずに使用します。準備ができたら「プレイ」を選びます。「設定 &gt; 接続先を設定」でサーバーを指定し、ゲーム内でログインしてください。</string>
+    <string name="imito_l_5f2d704d6e96" formatted="false">このアプリにゲームファイルは含まれていません。「ゲームファイル」から既存のクライアントを選択するか、ZIPの直接リンクを使うか、対応クライアントを公式配信元からダウンロードできます。</string>
+    <string name="imito_l_6b6d379dd1e8" formatted="false">対応クライアントを選ぶと公式配信元からダウンロードできます。先に既存のクライアントがないか確認します。ダウンロードはバックグラウンドで続きます。</string>
+    <string name="imito_l_f8d132d3846d" formatted="false">セクションテーブルが不完全です</string>
+    <string name="imito_l_038e8d29b954" formatted="false">セクションデータが不完全です</string>
+    <string name="imito_l_cb824fd9b04e" formatted="false">同梱アドオンのチェックを外すと無効になり、ファイルは保持されます。</string>
+    <string name="imito_l_9b0e3602cbfc" formatted="false">設定フォルダーを作成できません。</string>
+    <string name="imito_l_00b4162d32dc" formatted="false">テスト用の計測機能を無効にできません。</string>
+    <string name="imito_l_e5e5eb669861" formatted="false">タッチ操作をインストールできません：%s</string>
+    <string name="imito_l_32b4a551a029" formatted="false">ゲーム設定を読み取れません。</string>
+    <string name="imito_l_7add09dd2e36" formatted="false">ゲーム設定の読み取りまたは準備ができません。ストレージへのアクセスを確認して、もう一度お試しください。</string>
+    <string name="imito_l_330ffbadfc99" formatted="false">ゲーム設定の読み書きができません。</string>
+    <string name="imito_l_90e60c101e76" formatted="false">ゲームサーバー設定の読み書きができません。</string>
+    <string name="imito_l_47db6434bb7f" formatted="false">ゲームサーバー設定を読み取れません。</string>
+    <string name="imito_l_018933e538df" formatted="false">テスト用の計測機能を安全に無効にできません。</string>
+    <string name="imito_l_3a2004b241dc" formatted="false">準備状況を安全に保存できません。</string>
+    <string name="imito_l_0bf169cb852d" formatted="false">サーバーアドレスを安全に保存できません。</string>
+    <string name="imito_l_7dc5eedfa4b6" formatted="false">フレームペーシング設定を保存できません。</string>
+    <string name="imito_l_8794a6bd2150" formatted="false">ゲーム設定を保存できません。ストレージへのアクセスと空き容量を確認してください。</string>
+    <string name="imito_l_a0083ebe273c" formatted="false">グラフィック設定のリセット状況を保存できません。</string>
+    <string name="imito_l_f0bf532cacee" formatted="false">準備状況を保存できません。ストレージへのアクセスと空き容量を確認してください。</string>
+    <string name="imito_l_50e52386ac11" formatted="false">要求された EULA と利用規約への同意を保存できません。</string>
+    <string name="imito_l_4324c3281342" formatted="false">サーバーアドレスを保存できません。</string>
+    <string name="imito_l_fc564bd22801" formatted="false">クライアントファイルを読み取れません。</string>
+    <string name="imito_l_e24a5a3da72b" formatted="false">インストールセッションを保存できませんでした。</string>
+    <string name="imito_l_22298438bb4a" formatted="false">Rebuffed のアーカイブが不完全です：%s。クライアント全体のコピーを完了してください。</string>
+    <string name="imito_l_90caf0045fc0" formatted="false">Rebuffed のコンテンツマニフェストが無効です。</string>
+    <string name="imito_l_dd73a1d98d54" formatted="false">Rebuffed のコンテンツマニフェストが無効です。先に PC でクライアント全体を更新してください。</string>
+    <string name="imito_l_572074f67ff3" formatted="false">Rebuffed のコンテンツマニフェストにあるアーカイブ名が無効です。</string>
+    <string name="imito_l_c2fedea0afb7" formatted="false">ゲームアーカイブが無効です：%s</string>
+    <string name="imito_l_7e91f000ef54" formatted="false">ゲーム設定が無効です。</string>
+    <string name="imito_l_fd7b0fcf0b49" formatted="false">クライアントのコンポーネントが見つからないか、不完全です：%s</string>
+    <string name="imito_l_467337d26506" formatted="false">ゲームデータが見つからないか、不完全です：%s</string>
+    <string name="imito_l_2116450033f6" formatted="false">必要なクライアントライブラリが見つからないか、無効です：%s。プレイする前に、同じ完全なゲームクライアントから復元してください。</string>
+    <string name="imito_l_7515729b9efc" formatted="false">完全な WoW クライアントが見つかりません。ゲームの実行ファイルと Data が入っているフォルダーを選択してください。</string>
+    <string name="imito_l_73ef2f551d86" formatted="false">Wow.exe または Ascension.exe と Data が入っているフォルダーを選択してください。</string>
+    <string name="imito_l_c0ca11fbb83a" formatted="false">Data フォルダーに言語ファイルがありません。</string>
+    <string name="imito_l_5aa93faf4984" formatted="false">TBC クライアントに言語アーカイブがありません。</string>
+    <string name="imito_l_eaea0c4fcf9c" formatted="false">クライアントの Data フォルダーがありません。完全なゲームファイルをコピーするか、保存先のストレージを再接続してください。</string>
+    <string name="imito_l_9b30472d575f" formatted="false">クライアントの Data 言語フォルダーがありません。</string>
+    <string name="imito_l_4cd33d05b72d" formatted="false">ダウンロードしたゲームの準備ができていません。</string>
+    <string name="imito_l_d32f791c69d1" formatted="false">ゲームの実行ファイルのインポートテーブルが無効です。完全なクライアントを復元してください。</string>
+    <string name="imito_l_57820d435891" formatted="false">ゲームフォルダーは読み書きできる必要があります。</string>
+    <string name="imito_l_e9d3159aa51f" formatted="false">ゲームフォルダーは読み書きできる必要があります。ストレージへのアクセスを確認してください。</string>
+    <string name="imito_l_fa4e5a5bedd2" formatted="false">このクライアントでは、この文字描画オプションを利用できません。</string>
+    <string name="imito_l_feca541b73af" formatted="false">不明なゲーム実行ファイル</string>
+    <string name="imito_l_f38cbde6065e" formatted="false">rebuffed.dll を認識できません。完全な Frostmourne Rebuffed クライアントを使用してください。</string>
+    <string name="imito_l_5a83d6394546" formatted="false">設定パスが安全ではありません。</string>
+    <string name="imito_l_a3e9a3fd985b" formatted="false">一時パスが安全ではありません。</string>
+    <string name="imito_l_59ea515ddf7c" formatted="false">未対応の Rebuffed アーカイブヘッダーです：%s</string>
+    <string name="imito_l_8b8177f77c64" formatted="false">更新が中断されました。</string>
+    <string name="imito_l_ebc884bf370e" formatted="false">更新のサイズが変わりました。</string>
+    <string name="imito_l_5876b1b0f581" formatted="false">オリジナルの WoW クライアント（1.12.1 / 1.12.2、2.4.3、3.3.5a）を使用してください。</string>
+    <string name="imito_l_92c86d29390c" formatted="false">Wow.exe（CoA の場合は Ascension.exe）と完全な Data フォルダーが必要です。</string>
+    <string name="imito_l_052daa868046" formatted="false">インストールセッションが変更されました。</string>
+    <string name="imito_l_3e54dc6b1f8b" formatted="false">更新のチェックサムが変更されました。</string>
+    <string name="imito_l_3d4805519f6c" formatted="false">無効な %s ビットクライアントコンポーネント：%s</string>
+    <string name="imito_l_37f35da92ebc" formatted="false">診断情報とメモはGitHubで公開されます。パスワードや個人情報は含めないでください。</string>
+    <string name="imito_l_a223cdf9b960" formatted="false">自動レポートを有効にしますか？</string>
+    <string name="imito_l_d3531ffede85" formatted="false">ランチャーに戻ると新しいクラッシュ情報を送信します。</string>
+    <string name="imito_l_ff487b469c71" formatted="false">レポートを保存し、報告サービスが利用可能になったら送信します。</string>
+    <string name="imito_l_ff7be98a112b" formatted="false">送信前に問題を選び、メモを追加してください。</string>
+    <string name="imito_l_034c0bf4c77d" formatted="false">ランチャーに戻ったとき、新しいクラッシュを報告するか選びます。</string>
+    <string name="imito_l_7aa98c0a1681" formatted="false">Androidで診断ファイルを保存または共有します。</string>
+    <string name="imito_l_c35b7c980353" formatted="false">問題の報告や診断レポートの管理を行います。</string>
+    <string name="imito_l_57cb2dba0fd7" formatted="false">自動レポート：オン</string>
+    <string name="imito_l_5e7bf14c0fcf" formatted="false">自動レポート：オフ</string>
+    <string name="imito_l_06a8400d6479" formatted="false">レポートファイルをエクスポート</string>
+    <string name="imito_l_556d19d720a5" formatted="false">レポートをエクスポート</string>
+    <string name="imito_l_7b059e7887ca" formatted="false">ゲームレポート</string>
+    <string name="imito_l_ef23cb3f9029" formatted="false">何が起きましたか？（任意）</string>
+    <string name="imito_l_15415b4e785e" formatted="false">送信用に保存</string>
+    <string name="imito_l_3664895579f0" formatted="false">エクスポート</string>
+    <string name="imito_l_ea7e47778b32" formatted="false">レポートを開く</string>
+    <string name="imito_l_2ef6d23987a5" formatted="false">開発者にレポートを送信しました。</string>
+    <string name="imito_l_f8f8d286e29f" formatted="false">受信しました。GitHubの確認を待っています。</string>
+    <string name="imito_l_c66c0afeda38" formatted="false">送信できませんでした。代わりにレポートをエクスポートできます。</string>
+    <string name="imito_l_22f6099fce36" formatted="false">レポートの有効期限が切れました。新しく作成してください。</string>
+    <string name="imito_l_17f5b2380e22" formatted="false">自動送信をキャンセルしました。</string>
+    <string name="imito_l_1569d39b1e1c" formatted="false">保存しました。報告サービスの更新を待っています。</string>
+    <string name="imito_l_7a147dd2f369" formatted="false">保存しました。ランチャーで送信を再開します。</string>
+    <string name="imito_l_175546b1ab11" formatted="false">レポートを保存しました。ランチャーに戻ると送信を再試行します。</string>
+    <string name="imito_l_e7ee7d336c89" formatted="false">レポートを準備できませんでした。もう一度お試しください。</string>
+    <string name="imito_l_bad785f83037" formatted="false">レポートを保存できませんでした。もう一度お試しください。</string>
+    <string name="imito_l_f0ef4a99c182" formatted="false">利用できるブラウザーがありません。</string>
+    <string name="imito_l_13c648a52f83" formatted="false">診断ファイルを端末に保存するか、共有に使うアプリを選んでください。</string>
+    <string name="imito_l_74a883a037bc" formatted="false">設定</string>
+    <string name="imito_l_bfd402b2f6f3" formatted="false">ログイン</string>
+    <string name="imito_l_bbd173ef813f" formatted="false">ゲームサーバー</string>
+    <string name="imito_l_045d9ab45d0b" formatted="false">ゲームアカウント</string>
+    <string name="imito_l_8dc4d9048323" formatted="false">ゲームの解像度</string>
+    <string name="imito_l_02b14109907d" formatted="false">次回起動時にこのクライアントに適用されます。高い解像度には、より高い処理性能が必要です。</string>
+    <string name="imito_l_2c0b6a3fc4f8" formatted="false">次回起動時の解像度を%1$sに保存しました。</string>
+    <string name="imito_l_0e32a5bbc8e6" formatted="false">クライアントとレルム</string>
+    <string name="imito_l_bcbabf142675" formatted="false">選択中のクライアントを更新</string>
+    <string name="imito_l_256c5c044b73" formatted="false">公式ランチャーでアカウントを選ぶか、ログアウトしてください。選択が終わるまでゲームは起動しません。</string>
+    <string name="imito_l_e93d39dd0728" formatted="false">ランチャーを開いたときに検索します。無効にした場合は検索ボタンを使ってください。</string>
+    <string name="imito_l_a2ce5fe8cf61" formatted="false">30、40、50、60 FPSから選べます。ランチャーでエコモードを有効にすると、この上限が適用されます。</string>
+    <string name="imito_l_ab241b19785a" formatted="false">低画質と標準解像度に戻します。適用前に確認します。</string>
+    <string name="imito_l_cb77934aae52" formatted="false">640 x 360で画質を最低にします。エコ設定は維持されます。</string>
+    <string name="imito_l_76d476223029" formatted="false">ゲーム内での文字入力</string>
+    <string name="imito_l_67218fc5aaa3" formatted="false">画面キーボードを自動表示</string>
+    <string name="imito_l_6b7f5267b287" formatted="false">ゲームの入力欄をタップするとキーボードを開きます。物理キーボードを使う場合は無効にできます。</string>
+    <string name="imito_l_87cf4f2f7df6" formatted="false">入力欄を自動拡大</string>
+    <string name="imito_l_f3429ca028e4" formatted="false">画面キーボードの表示中、入力中のテキスト欄を拡大します。</string>
+    <string name="imito_l_214708c4e8ac" formatted="false">コントローラーでプレイ</string>
+    <string name="imito_l_f32dcaaa2919" formatted="false">Bluetooth／USBコントローラー</string>
+    <string name="imito_l_a3542cd337c6" formatted="false">Androidに接続したコントローラーを使います。ゲームのアドオンメニューでConsolePortを選ぶと、専用UIが表示されます。</string>
+    <string name="imito_l_8d36a6a8bab4" formatted="false">ボタン表記：%1$s</string>
+    <string name="imito_l_94a7cbc8de13" formatted="false">ボタン表記</string>
+    <string name="imito_l_d461a493a375" formatted="false">自動</string>
+    <string name="imito_l_15009806447d" formatted="false">ConsolePort修飾ボタン：%1$s</string>
+    <string name="imito_l_2ded4105603d" formatted="false">ConsolePortアクションレイヤー</string>
+    <string name="imito_l_cf74e573d267" formatted="false">ConsolePortのレイヤー切り替えに使うショルダーボタンを2つ選びます。残り2つのアクション割り当ては維持されます。次回のゲーム起動時に適用されます。</string>
+    <string name="imito_l_72a0fd0fc5fb" formatted="false">コントローラーガイド</string>
+    <string name="imito_l_87372789f37c" formatted="false">セカンド画面で操作</string>
+    <string name="imito_l_31c4d4ed7321" formatted="false">ゲーム起動時に2枚目の画面を選びます。パーティーメンバー選択、トラックパッド、キーボードは同じゲームセッションを操作します。初期設定では無効で、次回起動時に適用されます。</string>
+    <string name="imito_l_d67c05cd35c4" formatted="false">プロジェクトを支援</string>
+    <string name="imito_l_4ff547c5a3da" formatted="false">StripeまたはBuy Me a Coffeeで開発を支援できます。</string>
+    <string name="imito_l_5808deaecd58" formatted="false">アプリの更新</string>
+    <string name="imito_l_1a41a90e05a6" formatted="false">WoW Imitoを自動更新</string>
+    <string name="imito_l_95d45cfef343" formatted="false">新しいアプリをダウンロードし、ランチャーからインストールします。Wi-Fiまたはモバイルデータを使用する場合があります。Android側でインストールの許可や確認が必要な場合があります。</string>
+    <string name="imito_l_149678faf218" formatted="false">ヘルプとアプリ情報</string>
+    <string name="imito_l_713d1b8a259a" formatted="false">ウィンドウ上部の「問題を報告」から、選択中のクライアントのレポートを確認できます。</string>
+    <string name="imito_l_4993686ed817" formatted="false">WoW Imitoについて</string>
+    <string name="imito_l_aa98147ac67a" formatted="false">起動中…</string>
+    <string name="imito_l_3288a5a29ff9" formatted="false">端末を確認中…</string>
+    <string name="imito_l_8bcaee3c780f" formatted="false">更新を確認中…</string>
+    <string name="imito_l_6146e390d0ee" formatted="false">ゲームファイルを確認中…</string>
+    <string name="imito_l_2a0c5055806a" formatted="false">ゲームファイルを更新中…</string>
+    <string name="imito_l_1b01b7043c34" formatted="false">接続を待機中…</string>
+    <string name="imito_l_5f04ae9ed6a8" formatted="false">接続中…</string>
+    <string name="imito_l_c0c677726434" formatted="false">ゲームファイルを準備中…</string>
+    <string name="imito_l_d93fcfd4f361" formatted="false">アドオンを準備中…</string>
+    <string name="imito_l_c67ac0bce9e1" formatted="false">グラフィック設定を初期化中…</string>
+    <string name="imito_l_610fbac4586e" formatted="false">更新を一時停止しました。</string>
+    <string name="imito_l_e3a051c43f3e" formatted="false">更新を完了してからプレイしてください。</string>
+    <string name="imito_l_858e4ba7a29f" formatted="false">一時停止</string>
+    <string name="imito_l_d640c7421da0" formatted="false">再開</string>
+    <string name="imito_l_0747c96a23db" formatted="false">再開</string>
+    <string name="imito_l_a59981d65720" formatted="false">エコモードのFPS上限</string>
+    <string name="imito_l_c65d9ff6580d" formatted="false">「ゲームファイル」からWoWクライアントを選んでください。</string>
+    <string name="imito_l_6b04c114eb0c" formatted="false">ゲームクライアントを選択</string>
+    <string name="imito_l_caece0c6a771" formatted="false">保存先を選択</string>
+    <string name="imito_l_281d05fc8b8d" formatted="false">クライアントを利用できません</string>
+    <string name="imito_l_898cb8edbee4" formatted="false">このクライアントは自動更新に対応していません。</string>
+    <string name="imito_l_864cca2e47bb" formatted="false">先にWoW ForeverとBattle.netを終了してから、この項目を開き直してください。</string>
+    <string name="imito_l_675ab5ba732f" formatted="false">更新フォルダーが安全ではありません。</string>
+    <string name="imito_l_bf7362c95f4f" formatted="false">先に前のクライアントの更新を完了してください。</string>
+    <string name="imito_l_63cff62d941b" formatted="false">更新のチェックサムが一致しません。再開してファイルをダウンロードし直してください。</string>
+    <string name="imito_l_3f055f952ccc" formatted="false">この提供元のチャンク履歴がありません。</string>
+    <string name="imito_l_ac70f5d8294e" formatted="false">更新パーツのチェックサムが一致しません。再開してやり直してください。</string>
+    <string name="imito_l_5b7154f62576" formatted="false">更新のバイト範囲が正しくありません。</string>
+    <string name="imito_l_d3e738b5ec91" formatted="false">更新サーバーを一時的に利用できません。</string>
+    <string name="imito_l_a7e3d5031416" formatted="false">更新サーバーからHTTP %sが返されました。</string>
+    <string name="imito_l_be8b98fbd9b8" formatted="false">更新データのエンコーディングが想定と異なります。</string>
+    <string name="imito_l_3b752d5be503" formatted="false">更新応答のサイズが正しくありません。</string>
+    <string name="imito_l_760aabd58f4c" formatted="false">更新データが想定したサイズを超えています。</string>
+    <string name="imito_l_798b23f80b89" formatted="false">更新の転送が中断されました。</string>
+    <string name="imito_l_57e5a4cc1ff5" formatted="false">更新リストが大きすぎます。</string>
+    <string name="imito_l_aef60f6ef7b9" formatted="false">更新リストの転送が中断されました。</string>
+    <string name="imito_l_b175639dd548" formatted="false">更新の確認に失敗しました（HTTP %s）。</string>
+    <string name="imito_l_b80f4156d9fe" formatted="false">更新のチェックサムが一致しません。再開してやり直してください。</string>
+    <string name="imito_l_f105f1f7a7d8" formatted="false">更新のリダイレクトが無効です。</string>
+    <string name="imito_l_6ad2fe4088e2" formatted="false">更新のリダイレクト回数が多すぎます。</string>
+    <string name="imito_l_0cdd7b48207e" formatted="false">検証中にクライアントファイルが変更されました。</string>
+    <string name="imito_l_6852b5176778" formatted="false">更新の検証範囲が無効です。</string>
+    <string name="imito_l_d75b4e01cdb5" formatted="false">更新サーバーから必要な検証範囲が提供されませんでした。</string>
+    <string name="imito_l_ba0013b71b27" formatted="false">更新の検証が中断されました。</string>
+    <string name="imito_l_74a1c573825c" formatted="false">更新の検証範囲が大きすぎます。</string>
+    <string name="imito_l_08284805de7b" formatted="false">更新フォルダーを作成できません。</string>
+    <string name="imito_l_4feb98e343c7" formatted="false">更新状態が無効です。</string>
+    <string name="imito_l_31db69aefe06" formatted="false">更新状態が安全ではありません。</string>
+    <string name="imito_l_356688fbc394" formatted="false">このRebuffed更新リストには対応していません。</string>
+    <string name="imito_l_5623bc67b088" formatted="false">Rebuffedのコンポーネントが無効です。</string>
+    <string name="imito_l_33c0b3d7374d" formatted="false">Rebuffedのアーカイブリストが無効です。</string>
+    <string name="imito_l_34a522752911" formatted="false">Rebuffedのアーカイブ名が無効です。</string>
+    <string name="imito_l_d8b2bcd4afad" formatted="false">Rebuffedのチャンネルが重複しています。</string>
+    <string name="imito_l_0fe2667178af" formatted="false">このクライアントの更新チャンネルを利用できません。</string>
+    <string name="imito_l_f30291cbc1fc" formatted="false">Rebuffedの更新項目が無効です。</string>
+    <string name="imito_l_c8596e71b8d2" formatted="false">Rebuffed更新のチェックサムが無効です。</string>
+    <string name="imito_l_6ced0fd61dfb" formatted="false">Rebuffed更新のサイズが無効です。</string>
+    <string name="imito_l_80ac5917b7d8" formatted="false">このRebuffed更新コンポーネントには対応していません。</string>
+    <string name="imito_l_508a277c6f6f" formatted="false">更新に予約済みのアーカイブ項目が含まれています。</string>
+    <string name="imito_l_6986005fd79f" formatted="false">更新リストのサイズが無効です。</string>
+    <string name="imito_l_11e99e19e53e" formatted="false">アーカイブ項目が重複しています。</string>
+    <string name="imito_l_107b35238439" formatted="false">更新リストがクライアントのサイズ制限を超えています。</string>
+    <string name="imito_l_4f30d8fe2b75" formatted="false">Rebuffedの更新リストが不完全です。</string>
+    <string name="imito_l_1c37713ad441" formatted="false">サーバーで別の更新が公開されました。もう一度お試しください。</string>
+    <string name="imito_l_dc26786c5eaf" formatted="false">必要なゲームアーカイブがありません。先に完全なクライアントを追加してください。</string>
+    <string name="imito_l_4ccdeb7d6818" formatted="false">先に前の更新を完了してください。</string>
+    <string name="imito_l_2faf44a2edfa" formatted="false">想定外の一時配置アーカイブがすでに存在します。</string>
+    <string name="imito_l_f9b0e20c0fab" formatted="false">クライアントアーカイブの検証に失敗しました。再開してやり直してください。</string>
+    <string name="imito_l_aa7c2312eb9c" formatted="false">さらに新しい更新があります。再開して更新を完了してください。</string>
+    <string name="imito_l_1b8be9b801d1" formatted="false">更新中にクライアントアーカイブが変更されました。</string>
+    <string name="imito_l_7781effff5df" formatted="false">更新パーツが安全ではありません。</string>
+    <string name="imito_l_863e06e25956" formatted="false">このクライアントを更新する前に、両方のアプリ版でゲームを終了してください。</string>
+    <string name="imito_l_447784e51a1e" formatted="false">このクライアントは使用中です。ゲームを終了するか、更新が終わるまでお待ちください。</string>
+    <string name="imito_l_1aafebb3422d" formatted="false">「プレイ」を押す前に、中断されたクライアントの更新を完了してください。</string>
+    <string name="imito_l_65413b42b64a" formatted="false">起動中にゲームクライアントが変更されました。</string>
+    <string name="imito_l_eb4e965ee409" formatted="false">クライアントの準備が完了していません。</string>
+    <string name="imito_l_6623d0cb87d2" formatted="false">不明な更新提供元です。</string>
+    <string name="imito_l_57c79f30245c" formatted="false">この更新形式には、より新しいバージョンのアプリが必要です。</string>
+    <string name="imito_l_08e13ca0a285" formatted="false">更新バージョンが無効です。</string>
+    <string name="imito_l_c203b6228c34" formatted="false">Epochの更新元が想定と異なります。</string>
+    <string name="imito_l_facb23c02f13" formatted="false">CoAの更新元が想定と異なります。</string>
+    <string name="imito_l_1aa4a060a615" formatted="false">Epochのファイル提供元が想定と異なります。</string>
+    <string name="imito_l_d3e344860f2d" formatted="false">更新ファイル数が無効です。</string>
+    <string name="imito_l_4e4f271d042b" formatted="false">更新パスが重複しています。</string>
+    <string name="imito_l_4b5988e767b4" formatted="false">更新サイズが無効です。</string>
+    <string name="imito_l_a7f1fbe72f12" formatted="false">更新URLが無効です。</string>
+    <string name="imito_l_adaec2f1fcdb" formatted="false">更新パーツ数が多すぎます。</string>
+    <string name="imito_l_75e13bc1d52c" formatted="false">更新パーツの配置が無効です。</string>
+    <string name="imito_l_4a8bc4b9d4e1" formatted="false">更新パーツが不完全です。</string>
+    <string name="imito_l_3c653b8ae99d" formatted="false">クライアント更新が誤っているか、空です。</string>
+    <string name="imito_l_8bd5b5047c42" formatted="false">クライアント更新リストが無効です。</string>
+    <string name="imito_l_6607bd3e7af4" formatted="false">更新アドレスは信頼されていません。</string>
+    <string name="imito_l_546bb69428d9" formatted="false">更新パスが安全ではありません。</string>
+    <string name="imito_l_4d8ff1caecea" formatted="false">クライアントのファイル名を一意に識別できません。</string>
+    <string name="imito_l_975cefb46473" formatted="false">クライアントのリンク先パスが安全ではありません。</string>
+    <string name="imito_l_a3a86568f895" formatted="false">更新チェックサムが無効です。</string>
+    <string name="imito_l_22250ae7e5d4" formatted="false">ゲームメニュー</string>
+    <string name="imito_l_42baa5f7a5b4" formatted="false">アドオン</string>
+    <string name="imito_l_fec89304c833" formatted="false">タッチUI</string>
+    <string name="imito_l_ff6e890f5f50" formatted="false">ウィンドウを移動</string>
+    <string name="imito_l_7c10fb0010f2" formatted="false">アクションスロットを編集</string>
+    <string name="imito_l_e8871b70ebfa" formatted="false">タレント</string>
+    <string name="imito_l_be176b0015c4" formatted="false">マップ</string>
+    <string name="imito_l_298ffc494f63" formatted="false">ギルド</string>
+    <string name="imito_l_e34fbdd935dd" formatted="false">ダンジョン検索</string>
+    <string name="imito_l_7483b7a27a41" formatted="false">グループ検索</string>
+    <string name="imito_l_1405a63e8a78" formatted="false">キャラクター</string>
+    <string name="imito_l_5960a44a15a4" formatted="false">スペルブック</string>
+    <string name="imito_l_9acbec706e2d" formatted="false">クエストログ</string>
+    <string name="imito_l_8088c0050d02" formatted="false">クエストのリンク</string>
+    <string name="imito_l_65fed07c6998" formatted="false">武器を構える／しまう</string>
+    <string name="imito_l_77580c446273" formatted="false">チャット言語</string>
+    <string name="imito_l_866dcd98eca7" formatted="false">マクロ</string>
+    <string name="imito_l_56dfcde1fcc6" formatted="false">専門技能</string>
+    <string name="imito_l_9e6daa4df4e6" formatted="false">バトルグラウンド／アリーナ</string>
+    <string name="imito_l_2485b7550f91" formatted="false">バトルグラウンド</string>
+    <string name="imito_l_71eeea390fa8" formatted="false">バッグ</string>
+    <string name="imito_l_bd104d1b98d0" formatted="false">フレンド</string>
+    <string name="imito_l_7dabeb6342b3" formatted="false">レイド</string>
+    <string name="imito_l_588d1688c4bf" formatted="false">レイド検索</string>
+    <string name="imito_l_d11e6e7899fe" formatted="false">評判</string>
+    <string name="imito_l_3ac1a9ec4fa7" formatted="false">通貨</string>
+    <string name="imito_l_74cf2bc63fe1" formatted="false">実績</string>
+    <string name="imito_l_d5d0a30b517e" formatted="false">カレンダー</string>
+    <string name="imito_l_99af6606ff9d" formatted="false">メニュー</string>
+    <string name="imito_l_460b3a7da007" formatted="false">チャット</string>
+    <string name="imito_l_3f00927a7193" formatted="false">入力</string>
+    <string name="imito_l_f6f4688ff23d" formatted="false">送信</string>
+    <string name="imito_l_04451160559e" formatted="false">タップして入力</string>
+    <string name="imito_l_3b6aba0409c6" formatted="false">固定：オン</string>
+    <string name="imito_l_826ebc1007c3" formatted="false">固定：オフ</string>
+    <string name="imito_l_02206a295efb" formatted="false">キャラクターの言語</string>
+    <string name="imito_l_cde31665674a" formatted="false">クエストをチャットにリンク</string>
+    <string name="imito_l_b94639b25e14" formatted="false">騎乗解除</string>
+    <string name="imito_l_b56af9edf975" formatted="false">ムービーをスキップ</string>
+    <string name="imito_l_0487472135c5" formatted="false">アイテム詳細／比較</string>
+    <string name="imito_l_05dacf14ef51" formatted="false">使用／装備</string>
+    <string name="imito_l_6ecc3df6bffd" formatted="false">移動</string>
+    <string name="imito_l_2ec1e2815946" formatted="false">売却</string>
+    <string name="imito_l_a0499725f37b" formatted="false">クイックスロットに登録</string>
+    <string name="imito_l_ef4221ef570d" formatted="false">呪文スロットに登録</string>
+    <string name="imito_l_9ac0f63014cf" formatted="false">操作ボタンに登録</string>
+    <string name="imito_l_d3396c176974" formatted="false">チャットにリンク</string>
+    <string name="imito_l_1bded57a4b12" formatted="false">装備中のアイテムを移動</string>
+    <string name="imito_l_36a06330afab" formatted="false">宝石をはめ込む</string>
+    <string name="imito_l_c0611842c7e3" formatted="false">装備中のアイテム</string>
+    <string name="imito_l_abb8fd53815a" formatted="false">選択中のアイテム</string>
+    <string name="imito_l_613efb765fea" formatted="false">現在の装備</string>
+    <string name="imito_l_451b37c93f38" formatted="false">選択したスロットを解除</string>
+    <string name="imito_l_2c338eb5798a" formatted="false">呪文スロットの2段目</string>
+    <string name="imito_l_ae368bdbbfb8" formatted="false">保存して再読み込み</string>
+    <string name="imito_l_eef8b44e9bc7" formatted="false">適用してUIを再読み込み</string>
+    <string name="imito_l_49ba63e89af6" formatted="false">移動操作</string>
+    <string name="imito_l_9ee0ca3e24d6" formatted="false">ジャンプ</string>
+    <string name="imito_l_978354db0c00" formatted="false">ターゲット</string>
+    <string name="imito_l_33beb414f967" formatted="false">自動移動</string>
+    <string name="imito_l_00417195b1e2" formatted="false">小さく</string>
+    <string name="imito_l_b05e2520a37f" formatted="false">大きく</string>
+    <string name="imito_l_90fade6fb78e" formatted="false">左右反転</string>
+    <string name="imito_l_2e2a17849c24" formatted="false">配置をリセット</string>
+    <string name="imito_l_35b9edf8ce49" formatted="false">レイアウトのコピーを作成</string>
+    <string name="imito_l_3c9cf03b4f6d" formatted="false">レイアウトのコピーを復元</string>
+    <string name="imito_l_a1830ef94534" formatted="false">レイアウト枠 1</string>
+    <string name="imito_l_ba5eff4282fe" formatted="false">レイアウト枠 2</string>
+    <string name="imito_l_0fdad8225d9a" formatted="false">レイアウト枠 3</string>
+    <string name="imito_l_3385542543ec" formatted="false">保存するとレイアウトのコピーが保持されます。</string>
+    <string name="imito_l_86a79b84f0b3" formatted="false">ドラッグで移動します。サイズを変えるには操作ボタンをタップしてください。</string>
+    <string name="imito_l_a6c7a84baa67" formatted="false">完了</string>
+    <string name="imito_l_cae7d57bc067" formatted="false">終了</string>
+    <string name="imito_l_3420ac0cbf90" formatted="false">WoW Imitoへようこそ</string>
+    <string name="imito_l_8eab0f09df01" formatted="false">経験値</string>
+    <string name="imito_l_560d13bb951c" formatted="false">接続してプレイ</string>
+    <string name="imito_l_cdb0d49d4452" formatted="false">起動を再試行</string>
+    <string name="imito_l_623b3f16d237" formatted="false">一度ログインすると、ログイン情報がこの端末に安全に保存されます。「プレイ」でキャラクター選択画面を開けます。</string>
+    <string name="imito_l_d09d52de75d4" formatted="false">WoW Imito タッチUI</string>
+    <string name="imito_l_92d9f0b7b3ba" formatted="false">4方向旋回ジョイスティック</string>
+    <string name="imito_l_a754adf9bab3" formatted="false">チャットを固定</string>
+    <string name="imito_l_ab675d0abfe7" formatted="false">固定チャット</string>
+    <string name="imito_l_5cbce0f88013" formatted="false">標準サイズ</string>
+    <string name="imito_l_8bb1aac84839" formatted="false">操作ボタンをタップするとサイズを変更できます。</string>
+    <string name="imito_l_24bfe67c862d" formatted="false">歩く／走る</string>
+    <string name="imito_l_7ac9a5987d0d" formatted="false">%s：|cffffd56a%s|r</string>
+    <string name="imito_l_a57b08a480b8" formatted="false">前へ</string>
+    <string name="imito_l_64aee8c6cbd0" formatted="false">プレイヤー</string>
+    <string name="imito_l_e84b48b5ab15" formatted="false">アイテム詳細</string>
+    <string name="imito_l_e87c3e4e4316" formatted="false">アクセスを許可</string>
+    <string name="imito_l_30cbaeca91c8" formatted="false">このフォルダーを使用</string>
+    <string name="imito_l_330cc4388c52" formatted="false">標準サーバーを使用</string>
+    <string name="imito_l_d8b8392e2c54" formatted="false">再試行</string>
+    <string name="imito_l_2a6f7e3ba15d" formatted="false">ファイルを保存</string>
+    <string name="imito_l_ade4b0ac61fa" formatted="false">ギルドに参加すると、メンバー一覧やギルド情報を確認できます。</string>
+    <string name="imito_l_ed662ee3509a" formatted="false">最初の実績を獲得すると、実績画面が開けるようになります。</string>
+    <string name="imito_l_bb47773a6a64" formatted="false">%sはレベル%sで利用可能になります。</string>
+    <string name="imito_l_3fcc798fd988" formatted="false">CPU命令変換の設定が無効です。</string>
+    <string name="imito_l_d862c7a8a3a7" formatted="false">テクスチャ互換性の設定が無効です。</string>
+    <string name="imito_l_5408534ad6af" formatted="false">任意アドオンが無効です。</string>
+    <string name="imito_l_8d0531f61425" formatted="false">スキル1</string>
+    <string name="imito_l_c0f10c231aaa" formatted="false">スキル2</string>
+    <string name="imito_l_c23328e40095" formatted="false">スキル3</string>
+    <string name="imito_l_20938e45298f" formatted="false">スキル4</string>
+    <string name="imito_l_5ced119e8fd0" formatted="false">スキル5</string>
+    <string name="imito_l_0dc1cbd0cf0c" formatted="false">スキル6</string>
+    <string name="imito_l_2b47ff5f9de2" formatted="false">スキル7</string>
+    <string name="imito_l_c87402dd5d2b" formatted="false">スキル8</string>
+    <string name="imito_l_7381f44c9b65" formatted="false">スキル9</string>
+    <string name="imito_l_f10938058d8a" formatted="false">スキル10</string>
+    <string name="imito_l_c51665bc6d32" formatted="false">スキル11</string>
+    <string name="imito_l_c5ddfeffb275" formatted="false">アイテム1</string>
+    <string name="imito_l_0a937478f9bd" formatted="false">アイテム2</string>
+    <string name="imito_l_aabe5e23ad25" formatted="false">アイテム3</string>
+    <string name="imito_l_6e09cb3f01d2" formatted="false">呪文書で習得済みのアクティブな呪文をタップしてください。\n\n次に光っている呪文枠をタップすると割り当てられます。使用中の枠にも上書きできます。</string>
+    <string name="imito_l_c66b4139d6d8" formatted="false">呪文書を閉じ、アクション編集が開いていたら「完了」をタップしてください。割り当て済みの枠をタップすると呪文を使えます。\n\n外すには「メニュー &gt; アクションスロットを編集」で枠を選び、「選択したスロットを解除」をタップします。\n\n習得した呪文は失われません。</string>
+    <string name="imito_l_325240f00a48" formatted="false">A / B / Cをタップするとページが切り替わります。\n\n呪文枠と3つのアイテム枠は同時に切り替わります。</string>
+    <string name="imito_l_30d849097a66" formatted="false">「呪文枠の2列目」をオフとオンの両方で試してください。追加の枠を隠しても割り当ては保存されます。\n\n最後に1列か2列を表示した状態で「保存して再読み込み」をタップしてください。</string>
+    <string name="imito_l_8e9d82206ef8" formatted="false">「バッグ」ボタンをタップしてください。\n\n持ち物を操作している間も呪文の操作は使えます。</string>
+    <string name="imito_l_4da0895bef55" formatted="false">バッグのアイテムをタップすると操作を選べます。\n\n「詳細 / 比較」で装備中のアイテムと能力値を並べて表示します。\n「使用 / 装備」で使用または装備します。\n「移動」で持ち上げます。商人の前では「売却」も使えます。</string>
+    <string name="imito_l_18f20c89aadf" formatted="false">1. バッグを開き、食べ物や使用できるアイテムをタップします。\n2. 「クイック枠に割り当て」を選びます。\n3. 3つのアイテム枠から1つ選びます。\n\n試してみてください。食べ物は呪文枠ではなく、ここに割り当てます。</string>
+    <string name="imito_l_5222507ba9b4" formatted="false">アイテムが入った枠をタップすると使用します。\n\n後で使いたい場合は「スキップ」をタップしてください。</string>
+    <string name="imito_l_6a5acd35c7f0" formatted="false">1. マクロを作成して保存します。\n2. マクロを選び、「操作に割り当て」（または「呪文枠に割り当て」）をタップします。\n3. 呪文枠をタップします。\n\n試してみるか、マクロを使わない場合はスキップしてください。</string>
+    <string name="imito_l_a677594ccdcb" formatted="false">「チャット」、次に「入力」をタップするとキーボードが開きます。\n\nチャットボタンが光っている場合、未読の個人・パーティー・ギルドメッセージがあります。</string>
+    <string name="imito_l_5a968df4b2a0" formatted="false">アイテムの操作を開き、「チャットにリンク」を選んでください。\n\n下書きにリンクを追加するだけで、送信はしません。</string>
+    <string name="imito_l_a2f59e7ab0ef" formatted="false">「メニュー &gt; フレンド」を開くとソーシャル一覧を表示できます。\n\nパーティーやレイドの設定はメニューからも開けます。</string>
+    <string name="imito_l_38d9ec916219" formatted="false">名前欄をタップし、マクロに「練習」など短い名前を付けてください。</string>
+    <string name="imito_l_56ac7ceb07df" formatted="false">マクロ用のアイコンをタップしてください。</string>
+    <string name="imito_l_1c2f687a8ce1" formatted="false">「OK」をタップしてマクロを作成してください。</string>
+    <string name="imito_l_1dbdc229033a" formatted="false">「新規」でマクロを作成するか、既存のものを選んでください。</string>
+    <string name="imito_l_816197566493" formatted="false">この練習はスキップできます。</string>
+    <string name="imito_l_a04e377eecde" formatted="false">コマンド欄をタップし、マクロを入力してください。</string>
+    <string name="imito_l_6d9f5a7fc100" formatted="false">練習として /stopcasting を使うと、詠唱中の呪文を中断するボタンを作れます。</string>
+    <string name="imito_l_22ccd2905224" formatted="false">「%s」をタップしてください。\n\n呪文枠を選ぶ前にマクロが保存されます。</string>
+    <string name="imito_l_6b3997514142" formatted="false">光っているチャットボタンをタップしてください。</string>
+    <string name="imito_l_ed40dc1102a2" formatted="false">「入力」をタップしてキーボードを開いてください。</string>
+    <string name="imito_l_16bef83c2d87" formatted="false">チュートリアルがメッセージを送信することはありません。</string>
+    <string name="imito_l_2b3c45d98bc5" formatted="false">両方の設定を試しました。1列か2列を表示し、「保存して再読み込み」をタップしてください。隠した枠の呪文は維持されます。</string>
+    <string name="imito_l_2390a2d3968f" formatted="false">「呪文枠の2列目」をオフにして追加の枠を隠してください。</string>
+    <string name="imito_l_45c9b4719b40" formatted="false">「呪文枠の2列目」をオンにして追加の枠を表示してください。</string>
+    <string name="imito_l_63fb8c634055" formatted="false">隠した枠の割り当ては維持されます。保存する前に両方の設定を試してください。</string>
+    <string name="imito_l_c69eff79fa49" formatted="false">「保存して再読み込み」で新しいサイズを保存してください。再読み込み後にガイドが続きます。</string>
+    <string name="imito_l_9356efbb93ad" formatted="false">「%s」を1回タップしてボタンサイズを変更してください。\n\n移動ジョイスティックのサイズは変わりません。</string>
+    <string name="imito_l_a9d579182e34" formatted="false">「保存して再読み込み」で新しい位置を保存してください。再読み込み後にガイドが続きます。</string>
+    <string name="imito_l_e31cd67e5fc8" formatted="false">光っている移動コントロールを使いやすい位置にドラッグしてください。</string>
+    <string name="imito_l_b3e342ebe766" formatted="false">ここに進捗と休息ボーナスを表示します。</string>
+    <string name="imito_l_7684c0d6a0c2" formatted="false">もう一度XPバーをタップして詳細を閉じてください。</string>
+    <string name="imito_l_a6049a3be46b" formatted="false">これはキャラクター固有の操作パネルです。</string>
+    <string name="imito_l_3755f17ea0e0" formatted="false">もう一度クラス／ペットボタンをタップしてパネルを閉じてください。</string>
+    <string name="imito_l_32ed3d742d78" formatted="false">先に「完了」をタップしてアクション編集を終了してください。</string>
+    <string name="imito_l_1d1b9557700f" formatted="false">ウィンドウのXをタップして操作ボタンを表示してください。</string>
+    <string name="imito_l_275c47fd9fa7" formatted="false">先に「閉じる」をタップしてマップから戻ってください。</string>
+    <string name="imito_l_16584052fd33" formatted="false">OK</string>
+    <string name="imito_l_83b12c2216ef" formatted="false">クリア</string>
+    <string name="imito_l_31e06f7d89fe" formatted="false">チャット</string>
+    <string name="imito_l_32b9ad6bde35" formatted="false">呪文書</string>
+    <string name="imito_l_9fcb84022cc3" formatted="false">マクロウィンドウ</string>
+    <string name="imito_l_9efc55642d5e" formatted="false">クエストログ</string>
+    <string name="imito_l_1b381334cb8c" formatted="false">先に「閉じる / X」で「%s」を閉じてください。</string>
+    <string name="imito_l_7db9f52590a6" formatted="false">強調表示された「%s」をタップしてください。</string>
+    <string name="imito_l_85ca9170c71f" formatted="false">メニューを上にスワイプして「%s」を探してください。</string>
+    <string name="imito_l_93d7c08384fc" formatted="false">メニューを下にスワイプして「%s」を探してください。</string>
+    <string name="imito_l_cc369add5146" formatted="false">光っているメニューボタンをタップしてください。</string>
+    <string name="imito_l_c95a55c31288" formatted="false">光っている呪文枠をタップして呪文を割り当ててください。</string>
+    <string name="imito_l_ea6e273d6b7e" formatted="false">光っている呪文枠をタップしてマクロを割り当ててください。</string>
+    <string name="imito_l_0b4bf6a9ada7" formatted="false">呪文を選択しました。Xをタップして光る枠を表示してください。</string>
+    <string name="imito_l_62684009faa1" formatted="false">マクロを選択しました。Xをタップして光る枠を表示してください。</string>
+    <string name="imito_l_026d0f237748" formatted="false">先に「閉じる」をタップしてチャットを閉じてください。</string>
+    <string name="imito_l_986f21cda46f" formatted="false">もう一度メニューをタップして閉じ、操作画面に戻ってください。</string>
+    <string name="imito_l_984eebfc2d3d" formatted="false">「呪文を割り当て」をタップすると、唱えずに呪文を選べます。</string>
+    <string name="imito_l_7d50b109e9ed" formatted="false">習得済みのアクティブな呪文をタップして選んでください。</string>
+    <string name="imito_l_b24214e76c2b" formatted="false">枠を空にする前に「完了」をタップして、持っている呪文をキャンセルしてください。</string>
+    <string name="imito_l_b926a303ba13" formatted="false">呪文書のXをタップしてください。アクション編集は開いたままにします。</string>
+    <string name="imito_l_ce3651752ea2" formatted="false">「クリア」をタップして選択中の枠の割り当てを外してください。</string>
+    <string name="imito_l_eef14a5c5834" formatted="false">習得した呪文は失われません。</string>
+    <string name="imito_l_55a3528e7ec8" formatted="false">割り当て済みの呪文枠をタップして選んでください。</string>
+    <string name="imito_l_41f3713a3583" formatted="false">アクション編集が開いているため、呪文を使わずに枠を選択します。</string>
+    <string name="imito_l_efe278dc05f3" formatted="false">「閉じる」をタップし、バッグを開いてください。</string>
+    <string name="imito_l_04c28bb656aa" formatted="false">ここにアイテムの能力値を表示します。装備は現在身に着けているものと比較できます。</string>
+    <string name="imito_l_0651696b980a" formatted="false">終わったら「閉じる」をタップしてください。</string>
+    <string name="imito_l_649277a64275" formatted="false">アイテム枠を選んでください。A・B・Cの3ページがあります。</string>
+    <string name="imito_l_642e4e1c9a34" formatted="false">「チャットにリンク」でアイテムを下書きに追加してください。</string>
+    <string name="imito_l_3953c8712997" formatted="false">クイック枠を選んでください。ボタンにページと枠番号を表示しています。</string>
+    <string name="imito_l_b6ce246015da" formatted="false">「詳細 / 比較」をタップしてください。</string>
+    <string name="imito_l_7c7d658026b9" formatted="false">「クイック枠に割り当て」をタップしてください。</string>
+    <string name="imito_l_a11e1e1547fd" formatted="false">このアイテムは割り当てられません。「キャンセル」をタップし、食べ物など使用できるアイテムを選んでください。</string>
+    <string name="imito_l_ae1aa0813210" formatted="false">バッグボタンをタップしてください。</string>
+    <string name="imito_l_8a6c3af679ea" formatted="false">「完了」でアクション編集を終了し、バッグを開き直してください。</string>
+    <string name="imito_l_1c304f0cca84" formatted="false">バッグ内のアイテムをタップしてください。</string>
+    <string name="imito_l_e8cd7a7867f0" formatted="false">バッグ内の食べ物、ポーションなど使用できるアイテムをタップしてください。</string>
+    <string name="imito_l_d4aa5d2811e7" formatted="false">バッグが空の場合は「スキップ」をタップしてください。</string>
+    <string name="imito_l_276c37294b36" formatted="false">|cffffd67bジョイスティックをドラッグ|rして、数歩動いてみましょう。\n\n|cffb7cbd9指を離す|rと止まります。</string>
+    <string name="imito_l_29637856ea9d" formatted="false">|cffffd67b画面内の何もない場所をドラッグ|rしてカメラを回してみましょう。\n\n|cffffd67b2本の指|rを広げたりつまんだりすると、カメラの距離を変えられます。</string>
+    <string name="imito_l_64eae0179170" formatted="false">|cff9edbff青い矢印|rをタップするとジャンプします。</string>
+    <string name="imito_l_9123d4dc1356" formatted="false">|cffff9f8f赤い照準|rをタップして近くの敵を選ぶか、ワールド内のNPCをタップしてください。\n\n|cffffd67bNPCをダブルタップ|rすると会話し、クエストやショップを開けます。</string>
+    <string name="imito_l_0024009deb11" formatted="false">|cffffd67b自動移動|rをタップすると、ジョイスティックを押さえずに移動を続けます。</string>
+    <string name="imito_l_303a556f8b64" formatted="false">|cffffd67bW / R|rをタップして、歩きと走りを切り替えます。</string>
+    <string name="imito_l_85237b5c9fe4" formatted="false">もう一度|cffffd67b自動移動|rをタップすると止まります。</string>
+    <string name="imito_l_69f2bbead057" formatted="false">もう一度|cffffd67bW / R|rをタップして、元の移動方法に戻しましょう。</string>
+    <string name="imito_l_a3298758e916" formatted="false">|cff7ce6a0できました！次のステップへ進みます…|r</string>
+    <string name="imito_l_b69a0d5234da" formatted="false">|cffffd67bこの操作を試すか、「スキップ」で先に進めます。|r</string>
+    <string name="imito_l_3b8059b41830" formatted="false">チュートリアルをリセット</string>
+    <string name="imito_l_2af31f69caed" formatted="false">キャラクターを動かす</string>
+    <string name="imito_l_19f9c9778a7d" formatted="false">周りを見渡す</string>
+    <string name="imito_l_a141a1cccae2" formatted="false">ターゲットを選ぶ</string>
+    <string name="imito_l_1f76822bc231" formatted="false">移動を続ける</string>
+    <string name="imito_l_aa6cc1255ae1" formatted="false">歩く・走る</string>
+    <string name="imito_l_ed9526404ea9" formatted="false">最初の呪文を登録する</string>
+    <string name="imito_l_8b4626b78cbb" formatted="false">スロットから呪文を外す</string>
+    <string name="imito_l_9770bc978215" formatted="false">3組のアクション</string>
+    <string name="imito_l_39d5ca2c0803" formatted="false">呪文スロットの2段目を切り替える</string>
+    <string name="imito_l_36bf0ec39528" formatted="false">バッグを開く</string>
+    <string name="imito_l_c1292308795f" formatted="false">装備を確認・比較する</string>
+    <string name="imito_l_2fb58b9e2f1a" formatted="false">食べ物・ポーション・その他のアイテム</string>
+    <string name="imito_l_95af14b1c98c" formatted="false">クイックスロットのアイテムを使う</string>
+    <string name="imito_l_7bd0c547f601" formatted="false">マクロを登録する</string>
+    <string name="imito_l_2e72bb4052a6" formatted="false">チャットを開いて入力する</string>
+    <string name="imito_l_fec15abd0fc2" formatted="false">アイテムをチャットにリンクする</string>
+    <string name="imito_l_419887bddcce" formatted="false">フレンドとパーティー</string>
+    <string name="imito_l_bf4643db6317" formatted="false">ゲームメニューを使う</string>
+    <string name="imito_l_6f5b8a5b0c28" formatted="false">ジョイスティックを移動する</string>
+    <string name="imito_l_dfef4b84b55e" formatted="false">操作ボタンのサイズを変える</string>
+    <string name="imito_l_0eea96c0b828" formatted="false">クエストログを確認する</string>
+    <string name="imito_l_f5987201727b" formatted="false">クエストログを閉じる</string>
+    <string name="imito_l_8e15f62c684e" formatted="false">ワールドマップを開く</string>
+    <string name="imito_l_2a25dd7fb517" formatted="false">マップを操作する</string>
+    <string name="imito_l_184596c6f272" formatted="false">クラス・ペット操作</string>
+    <string name="imito_l_cfba76de8442" formatted="false">準備完了</string>
+    <string name="imito_l_20b232c5b955" formatted="false">AIによる翻訳には誤りが含まれる場合があります。不自然・不正確な表現は「問題を報告」またはGitHubのissueからお知らせください。</string>
+    <string name="imito_l_d24df298dd44" formatted="false">「メニュー」をタップし、一覧をスワイプして他の項目も確認してください。\n\nアドオン、タッチUI、呪文、タレント、クエスト、マップ、専門技能など、そのゲーム版の機能を開けます。</string>
+    <string name="imito_l_8ed48b75fe0c" formatted="false">移動コントロールを使いやすい場所にドラッグし、「保存」をタップしてください。\n\n今すぐ試してみてください。保存した位置は再起動後も維持されます。</string>
+    <string name="imito_l_40c6e61ae680" formatted="false">「メニュー &gt; タッチUI」で他の設定を調整できます。\n\n「小さく / 大きく」でボタンサイズを変更します。各コントロールを個別にドラッグするか、「左右反転」「配置をリセット」を使ってください。\n\n「保存」で変更を保存します。</string>
+    <string name="imito_l_7291c6a26cf8" formatted="false">クエストログには受注済みのクエストが表示されます。選択して内容を読む、目標を追跡する、放棄することができます。</string>
+    <string name="imito_l_0af7e426b97c" formatted="false">クエストログのXをタップしてゲーム画面に戻ってください。</string>
+    <string name="imito_l_7eb35f8d1d63" formatted="false">ゲームメニューからワールドマップを開いてください。</string>
+    <string name="imito_l_5aefc217bea9" formatted="false">2本指のピンチ操作で拡大・縮小し、ドラッグで地図を移動できます。\n\n終わったらマップの「閉じる」をタップしてください。</string>
+    <string name="imito_l_98c775d23f35" formatted="false">XPバーをタップすると次のレベルまでの進捗を確認できます。</string>
+    <string name="imito_l_3df69c369a70" formatted="false">クラス／ペットボタンをタップして操作パネルを開いてください。</string>
+    <string name="imito_l_0d5540d00791" formatted="false">1回タップ＝左クリック。\nダブルタップ＝右クリック。\n2本指を広げるとズームイン。\n2本指を閉じるとズームアウト。\n\n「メニュー &gt; タッチUI &gt; チュートリアルを開始」からやり直せます。\n\nアゼロスを楽しんでください！</string>
+    <string name="imito_l_1810407f5ab7" formatted="false">クイック操作</string>
+    <string name="imito_l_44f1a0c64c53" formatted="false">フォーカスを設定</string>
+    <string name="imito_l_3a41ec8fd827" formatted="false">習得済みのマウントがありません</string>
+    <string name="imito_l_272fe7c36d40" formatted="false">キャラクター専用マクロに空きがありません。</string>
+    <string name="imito_l_766e174b6856" formatted="false">フォーカスマクロを作成できませんでした。</string>
+    <string name="wrathrt_phase_preparing" formatted="false">ゲームを準備中</string>
+    <string name="wrathrt_phase_downloading" formatted="false">ゲームファイルをダウンロード中</string>
+    <string name="wrathrt_phase_verifying" formatted="false">ゲームファイルを確認中</string>
+    <string name="wrathrt_phase_installing" formatted="false">セットアップを完了中</string>
+    <string name="wrathrt_phase_paused" formatted="false">ダウンロードを一時停止中</string>
+    <string name="wrathrt_phase_interrupted" formatted="false">ダウンロードが中断されました</string>
+    <string name="wrathrt_phase_error" formatted="false">ゲームをダウンロードできません</string>
+    <string name="wrathrt_eta_pending" formatted="false">残り時間を計算中…</string>
+    <string name="wrathrt_eta_short" formatted="false">残り1分未満</string>
+    <string name="wrathrt_eta_minutes" formatted="false">残り約%1$d分</string>
+    <string name="wrathrt_eta_hours" formatted="false">残り約%1$d時間%2$d分</string>
+    <string name="wrathrt_play" formatted="false">プレイ</string>
+    <string name="wrathrt_account" formatted="false">ゲームファイル</string>
+    <string name="wrathrt_continue" formatted="false">再開</string>
+    <string name="wrathrt_launching" formatted="false">WoW Imitoを開いています</string>
+    <string name="wrathrt_start_failed" formatted="false">ゲームを起動できませんでした。もう一度お試しください。</string>
+    <string name="wrathrt_graphics_prepare_failed" formatted="false">グラフィックドライバーを準備できませんでした。もう一度お試しください。</string>
+    <string name="wrathrt_touch_help" formatted="false">ゲームのログイン画面でログインしてください。アカウント欄やパスワード欄をタップして入力します。Androidの戻るボタンでキーボードを閉じます。\n\nジョイスティックで移動します。画面の何もない場所をドラッグするとカメラが回ります。タップで選択、ダブルタップで操作します。ターゲットボタンで敵を切り替え、ジャンプボタンで跳びます。\n\nA / B / Cでアクションページを切り替えます。呪文枠には習得済みの呪文、専門技能、マクロを割り当てます。食べ物やポーションなどは3つのアイテム枠へ入れます。割り当ての変更は戦闘中以外に行ってください。\n\nメニューからゲームのウィンドウとタッチUI設定を開けます。チャットの「入力」でキーボードを表示します。一覧やクエスト本文はスワイプでスクロールします。「メニュー &gt; タッチUI &gt; チュートリアルを開始」でガイドを再開できます。</string>
+    <string name="tour_official_download_body" formatted="false">対応クライアントを選ぶと公式配信元からダウンロードできます。先に既存のクライアントがないか確認します。ダウンロードはバックグラウンドで続きます。</string>
+    <string name="imito_distribution_title" formatted="false">このアプリについて</string>
+    <string name="imito_distribution_notice" formatted="false">このアプリにゲームファイルは含まれていません。「ゲームファイル」から既存のクライアントを選択するか、ZIPの直接リンクを使うか、対応クライアントを公式配信元からダウンロードできます。\n\nサードパーティーのコンポーネントには、それぞれのライセンスとクレジットが適用されます。</string>
+    <string name="wow_play" formatted="false">プレイ</string>
+    <string name="wow_use_this_folder" formatted="false">このフォルダーを使用</string>
+    <string name="wow_status_select_folder" formatted="false">「ゲームファイル」からWoWクライアントを選んでください。</string>
+    <string name="wow_resolution" formatted="false">ゲームの解像度</string>
+    <string name="wow_save" formatted="false">保存</string>
+    <string name="wow_download_note" formatted="false">「ゲームファイル」で端末やSDカード上のクライアントを選択するか、対応クライアントをダウンロードするか、ZIPの直接リンクを入力してください。</string>
+    <string name="wow_help_title" formatted="false">WoW Imitoのタッチ操作</string>
+    <string name="wow_close" formatted="false">閉じる</string>
+    <string name="remove" formatted="false">削除</string>
+    <string name="shortcuts" formatted="false">ショートカット</string>
+    <string name="starting_up" formatted="false">起動中…</string>
+    <string name="keyboard" formatted="false">キーボード</string>
+    <string name="ok" formatted="false">OK</string>
+    <string name="cancel" formatted="false">キャンセル</string>
+    <string name="settings" formatted="false">設定</string>
+    <string name="enable" formatted="false">有効にする</string>
+    <string name="options" formatted="false">オプション</string>
+    <string name="export" formatted="false">エクスポート</string>
+    <string name="reset" formatted="false">リセット</string>
+    <string name="language" formatted="false">言語</string>
+    <string name="player" formatted="false">プレイヤー</string>
+</resources>

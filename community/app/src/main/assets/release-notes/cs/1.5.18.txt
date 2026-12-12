@@ -1,0 +1,8 @@
+# WoW Imito 1.5.18
+
+- Opravili jsme zamrzání obrazu ve VirGL, ke kterému mohlo dojít při vstupu do světa na dotčených zařízeních s Mali.
+- Automatické vyhledávání klientů nyní rozpozná španělského klienta WoW Vanilla 1.12.2, sestavení 6005.
+- Vylepšili jsme diagnostiku černého nebo zamrzlého obrazu ve WoW Forever na dotčených GPU Mali.
+- Z běhového prostředí WoW Forever jsme odstranili dva nepoužívané 32bitové programy Wine.
+- Opakované hlášení bez popisu ke stejnému potvrzenému pádu nyní použije již vytvořené hlášení.
+- Hlášení nyní zachovávají chyby spuštění, když se běhové prostředí ukončí před vykreslením prvního snímku hry.

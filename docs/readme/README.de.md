@@ -46,6 +46,15 @@ Starte originale und angepasste **World of Warcraft**-Clients auf Android-Smartp
 
 <br>
 
+<!-- community -->
+## Quellcode und Beiträge
+
+Du möchtest den Joystick verbessern oder eine Übersetzung korrigieren? Erstelle einen Fork, baue eine separate Entwicklungs-APK und sende einen Pull Request. Die Community-Version zeigt Diagnosedaten lokal an. Die Lizenz beschränkt die Weitergabe von eigenem Projektcode. Lizenzen Dritter gelten weiterhin.
+
+**[Quellcode](../../community/)** · **[Bauanleitung](../../BUILDING.md)** · **[Mitmachen](../../CONTRIBUTING.md)** · **[Lizenz](../../LICENSE.md)**
+
+<br>
+
 <a name="faq"></a>
 <details>
 <summary><strong>FAQ — Download, Anmeldung und Sicherheit</strong></summary>

@@ -1,0 +1,46 @@
+# WoW Imito 1.5.2
+
+## Handheldy se dvěma obrazovkami
+
+- Na samostatné druhé obrazovce lze nově živě zobrazovat minimapu, chat, sledované úkoly a informace o hráči a cíli.
+- HUD se přizpůsobuje dostupnému prostoru na druhé obrazovce a nabízí dobře čitelné panely s decentním pozadím.
+- Přepínej mezi HUD, výběrem cílů, touchpadem a klávesnicí. Výběr obrazovky lze znovu otevřít i po zrušení nebo odpojení.
+- Při odpojení nebo změně nastavení obrazovek se obnoví rozhraní na hlavní obrazovce.
+
+## Touch UI
+
+- Tasení a zasunutí zbraní se přesunulo z herního menu na malé tlačítko s mečem. V Touch UI ho můžeš přesunout a změnit jeho velikost, poté rozložení ulož.
+- Položka Přátelé se přesunula do herního menu a průvodce byl aktualizován.
+- Přibyla ikona ozubeného kola a širší přizpůsobivé herní menu až se třemi sloupci, které omezuje nutnost posouvání.
+- Přidáno dotykové ovládání pro odstranění glyfů a smazání předmětů s potvrzením před provedením.
+- Opraveny prázdné ikony akcí, když makro odkazuje na texturu, která ve vybraném klientovi není dostupná.
+
+## WoW Forever
+
+- Nově lze vybrat existující instalaci WoW Forever v interním úložišti nebo na SD kartě. Ověření a aktualizace zajišťuje Battle.net; při odstranění místní instalace a nastavení aplikace zůstanou vybrané herní soubory zachované.
+- Existující instalace WoW Forever se nyní zobrazují při automatickém hledání klientů.
+
+## Grafické ovladače
+
+- Pro klasické klienty lze jednotlivě importovat kompatibilní ovladače Vulkan pro Android (.zip a .wcp), s kontrolou kompatibility a možností návratu k automatickému výběru.
+
+## Jazyky
+
+- Přibyla španělština pro aplikaci i Imito Touch UI. V Možnostech vyber Español; výchozím jazykem zůstává angličtina.
+- Offline poznámky k vydání se nyní zobrazují v jazyce zvoleném v aplikaci.
+- Doplněny překlady hlášek načítání, dialogů, návodů k ovladačům a dotykového rozhraní ve všech podporovaných jazycích.
+- Překlady vznikly s pomocí AI. Nesprávné formulace prosím nahlas přes Nahlásit problém nebo vytvořením issue na GitHubu.
+
+## Opravy
+
+- Opraveno spouštění původních klientů, pokud cesta k zavaděči běhového prostředí neodpovídá aktuální instalaci aplikace nebo profilu Androidu.
+- Stejné zpracování zavaděče se nyní používá i pro podřízené procesy Wine.
+- Opraveno selhání spuštění po vypnutí volitelných addonů, například NotPlater, ve Wrath a The Burning Crusade.
+- Před spuštěním hry se rozpoznají chybějící nebo neplatné povinné knihovny klienta.
+- Rozpozná se ukončení hry před zobrazením prvního snímku, aby aplikace dál nečekala na plochu Wine.
+- Hlášení problémů při spuštění nově obsahují fáze načítání a stručné informace o chybách knihoven a grafiky.
+- Vylepšeno otevírání klávesnice při přihlašování a v nově vytvořených textových polích doplňků. Pokud automatické otevření není dostupné, zobrazí se přesouvatelné tlačítko klávesnice s výchozím umístěním v levém horním rohu.
+- Opraveny cesty ke grafické cache původních klientů. Hru lze spustit i v případě, že volitelné úložiště cache není dostupné.
+- Opraveny chybějící grafické funkce na zařízeních využívajících záložní vykreslování VirGL.
+- Opraveny chyby synchronizace grafiky, kvůli kterým mohli původní klienti zůstat při spouštění ve stavu čekání.
+- Opraveno nechtěné zobrazování kurzoru při dotykovém hraní; ovládání myší a ovladačem zůstává zachováno.

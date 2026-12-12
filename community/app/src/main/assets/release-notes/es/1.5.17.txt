@@ -1,0 +1,32 @@
+# WoW Imito 1.5.17
+
+- Desactivar y volver a activar los complementos opcionales conserva los archivos importados y personalizados.
+- La comprobación de actualizaciones de la aplicación se reintenta tras problemas temporales de conexión.
+- Forever comprueba el tamaño de página de memoria antes de iniciar el juego y reintenta tras fallos temporales.
+- Al terminar la descarga en la sesión abierta de Battle.net, Forever ECO aplica un solo límite de FPS en primer plano.
+- El joystick se recupera mejor cuando Android devuelve repetidamente fotogramas ilegibles.
+- Corregido un error de Lua al mostrar la actitud o forma activa en Forever.
+- Se corrigió el desplazamiento de la barra de acción 4 hacia la derecha al montar tras restablecer su posición en MoveAnything.
+- Se corrigieron los clics del ratón que Android envía sin un evento de botón separado.
+- En Forever, la confirmación de resolución permanece centrada sobre el panel de ajustes al cambiar el tamaño de la ventana del juego.
+- Se corrigió la interrupción del giro de la cámara cuando cambiaba de posición otro control táctil.
+- Se corrigió el bloqueo en la pantalla de carga cuando Wine mueve la ventana del juego tras dibujar el primer fotograma.
+- Se corrigió un problema por el que WoW Forever podía elegir una ventana oculta en lugar de la imagen visible del juego.
+- Se corrigió el seguimiento del nuevo proceso de Battle.net tras recargar el lanzador durante una descarga.
+- Se mejoraron los informes de Forever sobre errores de Lua, cierres de procesos del juego y carga del inicio de sesión con Google.
+- Añadida ayuda de inicio de sesión en Battle.net cuando la página de Google no carga en WoW Forever.
+- Se corrigió la pantalla de carga de los clientes clásicos cuando un cambio de tamaño muestra un fotograma del juego ya renderizado.
+- Los clientes clásicos avisan antes de iniciarse si Android tiene muy poca memoria disponible.
+- Los informes de rendimiento y otros problemas piden ahora una descripción breve antes del envío.
+- Los informes de clientes clásicos distinguen entre los controladores gráficos del sistema, incluidos e importados.
+- El tutorial táctil explica cómo asignar el ataque automático cuerpo a cuerpo a un botón táctil.
+- Los informes de clientes clásicos incluyen la última medición de memoria residente del proceso del juego.
+- Se corrigió la reducción de la vista del cliente clásico cuando un fotograma se redirige a una ventana auxiliar diminuta.
+- Los informes de fallos de clientes clásicos omiten el reinicio normal del proceso de Android al salir del juego.
+- VirGL vuelve a conectar la fuente de imagen si el búfer de fotogramas queda incompleto.
+- Al iniciar Vulkan, el cliente clásico repite la consulta si el controlador devuelve una lista de extensiones incompleta.
+- Los informes de fallos del cliente clásico distinguen entre errores de acceso a memoria y de instrucciones privilegiadas en Wine.
+- OctoWoW puede verificar y reparar los archivos del juego aunque su tamaño y fecha de modificación coincidan con una comprobación anterior.
+- ConsolePort conserva los cambios de teclado hechos con el mando inactivo y evita reescribir asignaciones al cerrar sesión.
+- Los informes de fallos de clientes clásicos conservan la última muestra de presión de memoria y el estado de la actividad del juego al terminarse el proceso a la fuerza.
+- La versión 1.5.16 descarga una actualización más pequeña. Las versiones anteriores descargan el APK completo.

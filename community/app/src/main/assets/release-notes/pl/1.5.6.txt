@@ -1,0 +1,48 @@
+# WoW Imito 1.5.6
+
+## Grafika i uruchamianie
+
+- Naprawiono uruchamianie WotLK na Mali-G52 r1, gdy dołączony sterownik Vulkan przechodzi wstępny test, ale nie może wyświetlić gry przez Direct3D. Program uruchamiający automatycznie wybiera działający profil graficzny.
+- Naprawiono czarne kafelki na ekranie logowania WotLK przy korzystaniu z wadliwej wersji sterownika Mali-G925. Aplikacja automatycznie wybiera działający profil graficzny.
+- Naprawiono czarny ekran przed pierwszą klatką na Mali-G57. Vanilla na Galaxy A15 wchodzi do świata gry z dołączonym sterownikiem PanVK.
+- Naprawiono zamianę czerwonego i niebieskiego kanału na Mali-G615.
+- Gdy PanVK utraci urządzenie po pierwszej klatce, aplikacja sprawdza inny układ bufora. Jeśli test się nie powiedzie, przy kolejnym uruchomieniu wybierze następny profil zgodności.
+- Poprawiono synchronizację współdzielonych tekstur w VirGL. Vortek czeka na zakończenie odczytu tekstury poprzedniej klatki przed ponownym użyciem bufora.
+- Poprawiono uruchamianie VirGL i obsługę poleceń w grze, gdy Android odmawia utworzenia lub przywrócenia kontekstu graficznego. Nieudane polecenie nie wysyła już żądania synchronizacji.
+- Vortek ponownie wykorzystuje ukończone polecenia kopiowania klatek i zwalnia zasoby po nieudanej alokacji przy odtwarzaniu obrazu.
+- Naprawiono odrzucanie zgodnych pakietów Turnip na Adreno. Pięć sprawdzonych pakietów przechodzi teraz import i test uruchomienia Vulkan.
+- Po błędzie grafiki aplikacja może przy kolejnym uruchomieniu wypróbować inny profil. Zaimportowany sterownik zostaje zachowany.
+- Usunięto awarię przy uruchamianiu, gdy sterownik Vulkan zwracał inną liczbę rozszerzeń przy drugim zapytaniu.
+- Naprawiono uszkadzanie danych przy przekazywaniu nazwy i opisu sterownika Vulkan z Androida do klienta Windows.
+- Naprawiono ładowanie pomocniczych bibliotek graficznych na telefonach ze stronami pamięci 4 KB. Te same biblioteki obsługują strony 16 KB.
+
+## Ekran i wydajność
+
+- TBC i WotLK na słabszych urządzeniach zaczynają od 800 × 450. W grze można wybrać wyższą rozdzielczość, także zgodną z proporcjami ekranu telefonu.
+- Vanilla zachowuje wybraną rozdzielczość po ponownym uruchomieniu.
+- Na urządzeniach Galaxy S26, na których po aktualizacji pozostał starszy profil zapasowy, przywrócono szybszy profil DXVK.
+- Na Galaxy S26 z Xclipse 960 opcjonalny tryb Eco 60 FPS w Forever skaluje scenę 3D niezależnie od interfejsu. Domyślnym trybem pozostaje Eco 40.
+- Na słabszych urządzeniach Vanilla uruchamia się w 800 × 480 z wyłączoną roślinnością przy ziemi. Zapisane ustawienia rozdzielczości i gęstości roślinności mają pierwszeństwo.
+- Menu Vanilla na szerokich ekranach pokazywało tylko jedną rozdzielczość. Teraz zawiera obsługiwane tryby 4:3, 16:9 i tryby wypełniające ekran.
+
+## Sterowanie dotykowe i kontrolery
+
+- Naprawiono znikanie joysticka dotykowego w postaci ducha. W WotLK można zamknąć czat nad komunikatem przy zwłokach, zachować szkic wiadomości i znowu się poruszać.
+- Przywrócono skakanie kontrolerem w Vanilla i OctoWoW. Zaklęcie, przedmiot lub makro trzymane na kursorze można teraz przypisać do wybranej warstwy, naciskając przycisk z przodu kontrolera.
+- W TBC przytrzymanie modyfikatora kontrolera przy dotknięciu przycisku przypisania zaklęcia wybiera właściwe pole. Przycisk nie zasłania już karty demona czarnoksiężnika.
+- Otwarcie menu lub toreb w TBC nie otwiera już czatu. W Vanilla i TBC przesunięto podpowiedzi kontrolera zasłaniające inne przyciski.
+- Naprawiono aktywację ConsolePort w WotLK. Lewy drążek, kamera i przyciski akcji działają w grze.
+- Przycisk klawiatury umożliwia wpisanie tekstu w oknie usuwania postaci w WotLK.
+- Mapa, menu, plecak i czat mają stonowane kolory. Dobywanie i chowanie broni, wybór celu oraz skok mają nowe ikony.
+- But oznacza chód lub bieg, a dwa ślady stóp z literą A oznaczają automatyczny bieg. Przycisk pisania pozostaje czytelny w niższej rozdzielczości.
+
+## Forever i dźwięk
+
+- Naprawiono znikanie sterowania dotykowego w Forever, gdy walka ograniczała dostęp do liczników akcji, czasów odnowienia lub sprawdzania zasięgu.
+- Ze sprawdzoną wersją sterownika Adreno 829 Forever może przekazywać tekstury bezpośrednio do Vulkan, jeśli sterownik i warstwy graficzne obsługują formaty skompresowane.
+- Naprawiono przepełnienie licznika odtwarzania po około trzech godzinach dźwięku stereo.
+
+## Urządzenia z dwoma ekranami
+
+- Na urządzeniach z dwoma ekranami grasz na ekranie głównym. Na drugim widzisz minimapę aktualizowaną na żywo, czat, dziennik zadań oraz informacje o swojej postaci i aktualnym celu.
+- Jeśli drugi ekran jest dotykowy, możesz na nim wybierać członków grupy, przesuwać wskaźnik na gładziku, przewijać dwoma palcami i pisać na klawiaturze ekranowej.

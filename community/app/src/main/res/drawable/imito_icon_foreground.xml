@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Unframed ice artwork. The text is inside the safe circle; the decorative
+     background continues into the system mask instead of enclosing a small badge. -->
+<inset xmlns:android="http://schemas.android.com/apk/res/android" android:inset="17.5%">
+    <bitmap android:src="@drawable/imito_icon_adaptive" android:gravity="fill" android:filter="true"/>
+</inset>

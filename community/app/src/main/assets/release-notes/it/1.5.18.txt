@@ -1,0 +1,8 @@
+# WoW Imito 1.5.18
+
+- Risolto un blocco del rendering VirGL che poteva verificarsi entrando nel mondo di gioco sui dispositivi Mali interessati.
+- La ricerca automatica ora riconosce il client spagnolo di WoW Vanilla 1.12.2, build 6005.
+- Migliorata la diagnostica dello schermo nero o dell’immagine bloccata in WoW Forever sulle GPU Mali interessate.
+- Rimossi due programmi Wine a 32 bit non utilizzati dall’ambiente di esecuzione di WoW Forever.
+- Le segnalazioni ripetute senza descrizione per lo stesso arresto anomalo confermato riutilizzano la segnalazione esistente.
+- Le segnalazioni ora conservano gli errori di avvio quando l’ambiente di esecuzione si chiude prima del primo fotogramma di gioco.

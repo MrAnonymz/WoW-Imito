@@ -1,0 +1,10 @@
+# WoW Imito 1.5.11
+
+- Wrath: puedes mostrar u ocultar los marcadores de misiones en el mapa táctil y elegir una montura aprendida en el libro de hechizos para asignarla a una casilla de acción.
+- Se corrigió la selección del perfil gráfico en los controladores Mali-G720 afectados por cuadros negros en Wrath y fallos de texturas en Forever.
+- Los clientes clásicos solo procesan las cargas de texturas de los comandos enviados y reutilizan el mismo mapeo de memoria para varios niveles de detalle.
+- Forever: si la primera instalación de Battle.net se atasca, pulsa Recargar para descargar un instalador nuevo y reintentar sin borrar los datos del juego.
+- Las páginas táctiles A, B y C muestran las casillas 1–11 de la barra principal, la inferior izquierda y la inferior derecha. La barra 4 aparece abajo en el centro y la 5 arriba en el centro. Activa las barras adicionales en los ajustes del juego. Arrastra su número para moverlas o tócalo para asignar un hechizo, macro u objeto. La barra 6 está disponible en los clientes que la incluyen.
+- Se corrigió el parpadeo del joystick y de los controles táctiles después de moverlos o cambiar su tamaño. Si el juego envía una distribución incompleta, la interfaz conserva las últimas posiciones confirmadas sin volver a leer la GPU.
+- En las barras 4 y 5 puedes elegir comida y objetos directamente de las bolsas. En Forever también puedes abrir el libro de profesiones y la colección de monturas desde el selector de casilla.
+- La guía da la bienvenida a los nuevos jugadores e indica dónde enviar comentarios. El botón de la parte superior de las notas de la versión abre WoW Imito en GitHub.

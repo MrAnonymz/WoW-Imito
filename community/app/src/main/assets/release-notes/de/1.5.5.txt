@@ -1,0 +1,14 @@
+# WoW Imito 1.5.5
+
+## Schnellkorrekturen
+
+- Fehler bei der Kommunikation mit dem Spiel behoben, durch die Übertragungen blockiert oder unvollständig wurden und das Spiel oder die Steuerung hängen bleiben konnten.
+- Anfragen nach nicht unterstützten Vulkan-Funktionen beim Start der Grafik korrigiert.
+- Vulkan-Pufferformate und Bildlayouts bei der Bildausgabe korrigiert.
+- Die Ressourcenfreigabe nach fehlgeschlagener Speicherzuweisung oder Verbindung zur Laufzeitumgebung verbessert.
+- Problemberichte enthalten jetzt genauere Angaben zu Vulkan-Startfehlern.
+
+## Touch UI und Sprache
+
+- Beim ersten Start wird jetzt eine Sprachauswahl angezeigt. Bereits gewählte Sprachen bleiben erhalten.
+- „Tutorial zurücksetzen“ zu den Touch-UI-Einstellungen hinzugefügt. Gespeicherte Steuerelemente und Zauberplätze bleiben erhalten.

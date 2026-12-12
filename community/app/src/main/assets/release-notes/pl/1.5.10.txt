@@ -1,0 +1,5 @@
+# WoW Imito 1.5.10
+
+- W sekcji Pliki gry najpierw wybierasz, czy chcesz użyć folderu gry na urządzeniu, czy pobrać klienta z linku do pliku ZIP.
+- Wyszukiwanie zainstalowanych klientów sprawdza teraz pamięć wewnętrzną i karty SD. Możesz też samodzielnie wskazać folder gry.
+- Przewodnik wyróżnia po jednym elemencie na każdym kroku. Pokazuje, gdzie wybrać folder, wkleić link do pliku ZIP i rozpocząć pobieranie.

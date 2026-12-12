@@ -1,0 +1,10 @@
+# WoW Imito 1.5.13
+
+- Opraveno přerušení ovládání kamery a ukazatele při zavření nesouvisejícího okna launcheru.
+- Forever: dotykové ovládání obnoví vstup, když herní okno ztratí zaměření klávesnice.
+- Přesunutá nebo zvětšená dotyková tlačítka mají přednost před seznamem úkolů pod nimi.
+- Triumvirate: rychlejší instalace a kontrola tisíců malých souborů; přerušené stahování zachová dokončené soubory.
+- Stahování klientů nyní zobrazuje počet hotových souborů a po každém souboru se již nevrací k hlášce o kontrole místa.
+- Stahování a aktualizace Triumvirate nyní používají aktuální oficiální CDN; opraven chybějící QuestLogExt.dll, který bránil dokončení.
+- Opraveno zamrznutí obrazu ve VirGL/Gladio, kdy dřívější chyba OpenGL způsobila nesprávné zahazování platných nových snímků.
+- Hlášení nyní uchovávají stav neúspěšné kontroly grafiky a filtrované chyby instalace Battle.net, bez údajů o účtu.

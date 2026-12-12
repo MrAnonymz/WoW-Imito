@@ -46,6 +46,15 @@
 
 <br>
 
+<!-- community -->
+## 源代码与贡献
+
+想修复摇杆问题或改进翻译？请先 Fork 仓库，构建独立的开发版 APK，再提交拉取请求。社区版可在设备上预览诊断信息。许可证限制对项目原创代码的再分发，第三方组件仍适用各自的许可证。
+
+**[源代码](../../community/)** · **[构建指南](../../BUILDING.md)** · **[参与贡献](../../CONTRIBUTING.md)** · **[许可证](../../LICENSE.md)**
+
+<br>
+
 <a name="faq"></a>
 <details>
 <summary><strong>常见问题 — 下载、登录与安全</strong></summary>

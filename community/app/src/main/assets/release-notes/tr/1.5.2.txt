@@ -1,0 +1,46 @@
+# WoW Imito 1.5.2
+
+## Çift ekranlı el konsolları
+
+- Ayrı bir ikinci ekranda mini harita, sohbet, görev takibi ve oyuncu/hedef bilgilerinin canlı gösterimi eklendi.
+- Oyun arayüzü, okunaklı paneller ve sade arka planlarla ikinci ekrandaki kullanılabilir alana uyum sağlar.
+- Oyun arayüzü, hedef kontrolleri, dokunmatik yüzey ve klavye arasında geçiş yapabilirsin. İptal ettikten veya bağlantıyı kestikten sonra ekran seçiciyi yeniden açabilirsin.
+- Bağlantı kesildiğinde veya ekran ayarları değiştirildiğinde ana ekran arayüzü geri yüklenir.
+
+## Touch UI
+
+- Silahları çekme ve yerine koyma işlevi oyun menüsünden küçük bir kılıç düğmesine taşındı. Touch UI içinde düğmeyi taşıyıp boyutunu değiştirebilir, ardından düzenini kaydedebilirsin.
+- Arkadaşlar bölümü oyun menüsüne taşındı ve öğretici güncellendi.
+- Bir dişli simgesi ve kaydırma ihtiyacını azaltan, en fazla üç sütunlu, daha geniş ve ekrana uyum sağlayan bir oyun menüsü eklendi.
+- Glifleri kaldırmak ve eşyaları silmek için, işlemden önce onay isteyen dokunmatik kontroller eklendi.
+- Bir makro seçili istemcide bulunmayan bir dokuya başvurduğunda eylem simgelerinin boş görünmesi düzeltildi.
+
+## WoW Forever
+
+- Dahili depolamada veya SD kartta bulunan mevcut WoW Forever kurulumunu seçme desteği eklendi. Doğrulama ve güncellemeleri Battle.net yönetir; uygulamanın yerel kurulumunu kaldırdığında seçilen oyun dosyaları korunur.
+- Mevcut WoW Forever kurulumları artık otomatik istemci aramasında bulunuyor.
+
+## Grafik sürücüleri
+
+- Klasik istemciler için uyumlu Android Vulkan sürücülerini (.zip ve .wcp) her istemciye ayrı ayrı içe aktarma seçeneği eklendi. Uyumluluk kontrol edilir ve otomatik seçime geri dönülebilir.
+
+## Diller
+
+- Uygulamaya ve Imito Touch UI'a İspanyolca eklendi. Seçenekler'den Español'u seç; varsayılan dil İngilizce olarak kalır.
+- Çevrimdışı sürüm notları artık uygulamada seçilen dilde gösterilir.
+- Desteklenen tüm dillerde yükleme mesajları, iletişim kutuları, kontrolcü kılavuzları ve dokunmatik arayüz çevirileri tamamlandı.
+- Çeviriler yapay zekâ yardımıyla hazırlanmıştır. Hatalı ifadeleri Sorun bildir üzerinden veya GitHub'da bir issue açarak bildir.
+
+## Düzeltmeler
+
+- Çalışma ortamı yükleyicisinin yolu mevcut Android uygulama kurulumu veya profiliyle eşleşmediğinde orijinal istemcilerin başlatılamaması düzeltildi.
+- Aynı yükleyici işlemleri Wine alt süreçlerine de uygulandı.
+- Wrath ve The Burning Crusade'de NotPlater gibi isteğe bağlı eklentiler kapatıldıktan sonra oluşan başlatma hatası düzeltildi.
+- Eksik veya geçersiz zorunlu istemci kütüphaneleri oyun başlatılmadan önce algılanır.
+- İlk kareyi göstermeden kapanan oyunlar artık algılanır; Wine masaüstünün yüklenmesi beklenmeye devam edilmez.
+- Başlatma raporlarına yükleme aşamaları ile kütüphane ve grafik hatalarına ilişkin kısa ayrıntılar eklendi.
+- Giriş yaparken ve eklentilerin yeni oluşturduğu metin alanlarında klavyenin açılması iyileştirildi. Otomatik açılma kullanılamadığında, başlangıçta sol üst köşede yer alan ve taşınabilen bir klavye düğmesi gösterilir.
+- Orijinal istemcilerin grafik önbelleği yolları düzeltildi. İsteğe bağlı önbellek depolama alanı kullanılamadığında da oyun başlatılabilir.
+- VirGL yedek görüntüleme yolunu kullanan cihazlarda eksik grafik özellikleri düzeltildi.
+- Orijinal istemcilerin başlatılırken beklemede kalmasına neden olabilen grafik senkronizasyon hataları düzeltildi.
+- Dokunmatik oynanış sırasında istenmeyen imleçlerin görünmesi düzeltildi; fare ve oyun kumandası kontrolleri korundu.

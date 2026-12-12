@@ -1,0 +1,9 @@
+# WoW Imito 1.5.20
+
+- Na dotčené konfiguraci s Mali-G77 zkusí WoW Imito spustit WotLK s jiným grafickým nastavením, pokud hra skončí před prvním snímkem ve Vulkanu.
+- Připnutý chat se po vstupu do světa znovu zobrazí. Až tři dotyková rozložení lze uložit a obnovit u jiné postavy na stejném herním účtu.
+- Fyzická klávesnice funguje i na zařízeních, která se hlásí také jako ovladač. Při krátkém výpadku čtení snímků už dotyk v oblasti joysticku nerozpohybuje kameru.
+- Průvodce ovladačem pro klasické klienty pomáhá zapnout volitelné doplňky ConsolePort.
+- Klienta ze složky aplikace lze vybrat s omezeným přístupem k úložišti. Po vypršení limitu inicializace Battle.net nabídne nový pokus.
+- Pokud se přihlašovací stránka Battle.net neotevře, spouštěč nabídne její opětovné načtení.
+- Hlášení problémů lépe zachytí start spouštěče, ukončení procesu hry, výpadky snímků ve Forever a velikost herní plochy při hraní v klasických klientech.

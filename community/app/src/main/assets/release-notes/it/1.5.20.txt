@@ -1,0 +1,9 @@
+# WoW Imito 1.5.20
+
+- Sulla configurazione Mali-G77 interessata, WoW Imito riprova ad avviare WotLK con una configurazione grafica diversa se il gioco si chiude prima del primo fotogramma in Vulkan.
+- La chat fissata riappare all'ingresso nel mondo. Puoi salvare fino a tre disposizioni touch e ripristinarle su un altro personaggio dello stesso account di gioco.
+- La tastiera fisica funziona anche sui dispositivi che si presentano come controller. Durante una breve interruzione della lettura dei fotogrammi, il tocco nell'area del joystick non muove più la telecamera.
+- La guida ai controller dei client classici aiuta ad attivare gli addon facoltativi ConsolePort.
+- Puoi scegliere un client dalla cartella dell’app con accesso limitato alla memoria. Dopo il timeout di inizializzazione, Battle.net consente di riprovare.
+- Se la pagina di accesso a Battle.net non si apre, il launcher propone di ricaricarla.
+- Le segnalazioni includono dati più chiari sull'avvio del launcher, sulla chiusura del gioco, sulle interruzioni dei fotogrammi in Forever e sulle dimensioni della superficie di gioco nei client classici.

@@ -1,0 +1,7 @@
+# WoW Imito 1.5.19
+
+- WoW Forever – risolto un errore della barra delle azioni touch che poteva impedire ai pulsanti di rispondere passando tra A, B e C o entrando in combattimento.
+- Client classici – per due combinazioni di driver segnalate per Adreno 710 e 730, la modalità automatica prova il driver Turnip incluso dopo un controllo grafico riuscito. In questo tentativo resta in uso DXVK 1.10.3.
+- WoW Vanilla e TBC – risolta un’incompatibilità Lua nella diagnostica di Imito Touch UI che impediva il caricamento dello script in Vanilla.
+- Le segnalazioni distinguono meglio gli errori delle azioni protette in WoW Forever e mostrano l’esito del controllo di Turnip e il livello di ripiego per i profili Adreno interessati.
+- La pagina GitHub ora include le domande frequenti su installazione, accesso e sicurezza e i video sulla configurazione e su Touch UI con sottotitoli in tutte le 11 lingue.

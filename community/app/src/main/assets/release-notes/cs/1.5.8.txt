@@ -1,0 +1,7 @@
+# WoW Imito 1.5.8
+
+- Krátký průvodce spouštěčem ukáže, jak přidat nebo přepnout klienta, přečíst si změny a nahlásit problém. Znovu ho spustíš v možnostech.
+- Průvodce ukáže také složku pro zkopírování klienta, stažení z přímého odkazu na ZIP a doporučený úsporný limit 40 FPS.
+- Všichni klienti mají upravené dotykové ikony pro automatický běh, chůzi a zasunutí zbraně.
+- Ve Forever se opět načítá joystick, herní nabídka i chat.
+- Ve Vanille a OctoWoW dotykové ovládání sleduje tlačítka alchymie i po přesunutí okna. Opakované klepnutí na množství nebo výrobu funguje jako levé kliknutí.

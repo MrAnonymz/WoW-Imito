@@ -1,0 +1,14 @@
+# WoW Imito 1.5.5
+
+## Szybkie poprawki
+
+- Naprawiono blokowanie i niepełne przesyłanie danych podczas komunikacji z grą, które mogły powodować zawieszanie gry lub brak reakcji sterowania.
+- Poprawiono żądania nieobsługiwanych funkcji Vulkan podczas uruchamiania grafiki.
+- Poprawiono formaty buforów okna i układy obrazów Vulkan podczas wyświetlania klatek.
+- Usprawniono zwalnianie zasobów po błędach przydzielania pamięci lub połączenia ze środowiskiem uruchomieniowym.
+- Raporty problemów zawierają teraz dokładniejsze informacje o błędach uruchamiania Vulkan.
+
+## Interfejs dotykowy i język
+
+- Przy pierwszym uruchomieniu pojawia się teraz wybór języka. Wcześniejszy wybór pozostaje zachowany.
+- Do ustawień interfejsu dotykowego dodano przycisk „Zresetuj samouczek”. Zapisane ustawienia sterowania i sloty zaklęć pozostają zachowane.

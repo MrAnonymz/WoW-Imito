@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="classic_startup_try_compatibility">Uruchom ponownie z grafiką zgodności</string>
+    <string name="classic_startup_compatibility_profile">Grafika zgodności</string>
+    <string name="imito_classic_low_memory_after_exit">W chwili zatrzymania gry było mało wolnej pamięci. Przed kolejną próbą zamknij inne aplikacje.</string>
+</resources>

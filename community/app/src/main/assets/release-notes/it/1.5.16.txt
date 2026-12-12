@@ -1,0 +1,6 @@
+# WoW Imito 1.5.16
+
+- Avanzamento dell’invio chiaro, conferma di consegna e collegamento alla segnalazione inviata.
+- Controlla l’ultima segnalazione o riprova l’invio senza duplicati. In caso di problemi di connessione, l’invio viene ritentato finché il launcher è aperto.
+- Forever: rimosso il percorso di installazione obsoleto. Il launcher Battle.net già pronto mantiene gli account esistenti e i propri aggiornamenti.
+- Rimossa la documentazione inutilizzata degli addon inclusi.

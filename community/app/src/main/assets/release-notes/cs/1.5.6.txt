@@ -1,0 +1,48 @@
+# WoW Imito 1.5.6
+
+## Grafika a spuštění
+
+- Opraveno spouštění WotLK na Mali-G52 r1, když přibalený ovladač Vulkan projde úvodní kontrolou, ale nedokáže zobrazit hru přes Direct3D. Spouštěč automaticky vybere funkční grafický profil.
+- Opraveny černé čtverce na přihlašovací obrazovce WotLK s dotčeným ovladačem Mali-G925. Spouštěč automaticky vybere funkční grafický profil.
+- Opravena černá obrazovka před prvním snímkem na Mali-G57. Vanilla na Galaxy A15 s přibaleným ovladačem PanVK přejde až do herního světa.
+- Opraveny prohozené červené a modré kanály na Mali-G615.
+- Pokud PanVK po prvním snímku ztratí zařízení, aplikace vyzkouší jiné rozložení vyrovnávací paměti. Když ani to neprojde kontrolou, při dalším spuštění použije další kompatibilní profil.
+- Opravena synchronizace sdílených textur ve VirGL. Vortek před dalším použitím vyrovnávací paměti počká na dočtení textury předchozího snímku.
+- Opraveno spouštění VirGL a zpracování herních příkazů, pokud Android odmítne vytvořit nebo obnovit grafický kontext. Neúspěšný příkaz již neodesílá synchronizační požadavek.
+- Vortek znovu používá dokončené příkazy ke kopírování snímků a při obnově obrazu uklízí prostředky po neúspěšné alokaci.
+- Opraveno odmítání kompatibilních balíčků Turnip pro Adreno. Pět dotčených balíčků nyní projde importem i zkouškou spuštění Vulkanu.
+- Po chybě grafiky může aplikace při dalším spuštění vyzkoušet jiný profil. Importovaný ovladač zůstane uložený.
+- Opraven pád při spuštění, když ovladač Vulkan při druhém dotazu vrátil jiný počet rozšíření.
+- Opraveno poškození dat při předávání názvu a popisu ovladače Vulkan z Androidu klientovi Windows.
+- Opraveno načítání pomocných grafických knihoven na telefonech se stránkami paměti 4 KB. Podporovány jsou i stránky 16 KB.
+
+## Obraz a výkon
+
+- TBC a WotLK na slabších zařízeních začínají v rozlišení 800 × 450. Ve hře lze vybrat vyšší rozlišení včetně režimů s poměrem stran telefonu.
+- Vanilla po restartu zachová zvolené rozlišení.
+- Na dotčených Galaxy S26 se po aktualizaci obnoví rychlejší profil DXVK, pokud zůstal aktivní starší záložní profil.
+- Ve Forever na Galaxy S26 s Xclipse 960 volitelný režim Eco 60 FPS mění rozlišení 3D scény nezávisle na rozhraní. Výchozí zůstává Eco 40.
+- Na slabších zařízeních začíná Vanilla v rozlišení 800 × 480 s vypnutou přízemní vegetací. Uložené rozlišení a hustota vegetace mají přednost.
+- Opravena nabídka Vanilla, která na širokých displejích zobrazovala jen jednu možnost. Nabízí podporované režimy 4:3, 16:9 i rozlišení celého displeje.
+
+## Dotykové ovládání a ovladače
+
+- Opraveno mizení joysticku v podobě ducha. Ve WotLK lze nad výzvou u těla zavřít chat, zachovat rozepsanou zprávu a znovu se pohybovat.
+- Obnoveno skákání pomocí ovladače ve Vanilla a OctoWoW. Kouzlo, předmět nebo makro na kurzoru nyní přiřadíte stisknutím tlačítka na čelní straně ovladače do vybrané vrstvy.
+- V TBC lze držet modifikátor na ovladači a klepnutím přiřadit kouzlo do správného slotu. Tlačítko přiřazení už nepřekrývá kartu démona warlocka.
+- V TBC otevření nabídky nebo tašek už neotevírá chat. Ve Vanilla a TBC jsme přesunuli nápovědu ovladače, která překrývala další prvky.
+- Opravena aktivace ConsolePort ve WotLK. Ve hře funguje levá páčka, kamera i akční tlačítka.
+- Tlačítkem klávesnice lze zadat text v dialogu pro smazání postavy ve WotLK.
+- Mapa, menu, batoh a chat mají tlumenější barvy. Tasení a zasunutí zbraně, výběr cíle a skok mají nové ikony.
+- Chůzi a běh označuje bota, automatický běh dvě stopy s písmenem A. Tlačítko pro psaní je čitelné i v nižším rozlišení.
+
+## Forever a zvuk
+
+- Opraveno mizení dotykových prvků ve Forever, když boj omezil přístup k počtům použití, dobám obnovy nebo dosahu akcí.
+- S ověřenou verzí ovladače Adreno 829 může Forever předat nahrávání textur přímo Vulkanu, pokud komprimované formáty podporuje ovladač i grafické vrstvy.
+- Opraveno přetečení ukazatele přehrávání po zhruba třech hodinách stereofonního zvuku.
+
+## Zařízení se dvěma displeji
+
+- Na zařízeních se dvěma displeji hraješ na hlavním displeji. Na druhém vidíš živou minimapu, chat, deník úkolů a údaje o své postavě a aktuálním cíli.
+- Pokud je druhý displej dotykový, můžeš na něm vybírat členy skupiny, na touchpadu ovládat kurzor a posouvat obsah dvěma prsty nebo psát na obrazovkové klávesnici.

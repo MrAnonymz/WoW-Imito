@@ -1,0 +1,9 @@
+# WoW Imito 1.5.22
+
+- WoW Forever oculta toda la banda de estado de Touch UI desde el primer fotograma y corrige los bloques de color de la parte inferior.
+- La guía de mandos de Forever explica cómo usar la Touch UI integrada y muestra la asignación de botones.
+- Touch UI libera la entrada de las ventanas de juego ocultas y se reconecta cuando vuelve la ventana. Los menús y el chat ocultos ya no bloquean los toques.
+- En el perfil gráfico afectado del OPPO Find X9 Pro, el iniciador indica dónde probar el controlador opcional PanVK r10. Se respeta la selección anterior.
+- Si Battle.net acepta la solicitud automática de inicio y el juego no aparece, la app indica que pulses Jugar en Battle.net. Los informes distinguen la carga del iniciador, las solicitudes de inicio y los fallos tempranos de los clientes clásicos.
+- Los clientes clásicos detectan mejor el movimiento del ratón externo. Si quedaba poca memoria libre cuando el juego se cerró, el iniciador sugiere cerrar otras apps.
+- Vanilla y OctoWoW tienen un interruptor de sombras en Opciones → Gráficos. Los valores estándar activan las sombras y el modo para equipos modestos sigue desactivándolas.

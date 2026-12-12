@@ -46,6 +46,15 @@
 
 <br>
 
+<!-- community -->
+## Kaynak kodu ve katkılar
+
+Oyun çubuğunu düzeltmek veya çeviriyi geliştirmek ister misin? Projeyi çatalla, ayrı bir geliştirme APK’sı derle ve bir pull request gönder. Topluluk sürümünde tanılama verilerini cihazında önizleyebilirsin. Lisans, projenin özgün kodunun yeniden dağıtımını sınırlar. Üçüncü taraf lisansları geçerliliğini korur.
+
+**[Kod](../../community/)** · **[Derleme](../../BUILDING.md)** · **[Katkıda bulun](../../CONTRIBUTING.md)** · **[Lisans](../../LICENSE.md)**
+
+<br>
+
 <a name="faq"></a>
 <details>
 <summary><strong>SSS — İndirme, oturum açma ve güvenlik</strong></summary>

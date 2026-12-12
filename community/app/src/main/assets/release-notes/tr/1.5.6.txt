@@ -1,0 +1,48 @@
+# WoW Imito 1.5.6
+
+## Grafikler ve başlatma
+
+- Mali-G52 r1 üzerinde, yerleşik Vulkan sürücüsü ilk denetimi geçtiği hâlde Direct3D ile görüntü veremediğinde WotLK’nin açılmaması düzeltildi. Başlatıcı çalışan grafik profilini otomatik olarak seçer.
+- Etkilenen Mali-G925 sürücüsünde WotLK giriş ekranındaki siyah kareler düzeltildi. Başlatıcı, çalışan grafik profilini otomatik olarak seçer.
+- Mali-G57’de ilk kareden önce görülen siyah ekran düzeltildi. Galaxy A15’te Vanilla, uygulamayla gelen PanVK sürücüsüyle oyun dünyasına girebiliyor.
+- Mali-G615’te kırmızı ve mavi renk kanallarının yer değiştirmesi düzeltildi.
+- PanVK ilk kareden sonra aygıtı kaybederse başlatıcı başka bir tampon düzenini sınar. Bu düzen de testi geçemezse sonraki açılışta bir sonraki uyumluluk profili kullanılır.
+- VirGL’de paylaşılan dokuların eşzamanlaması düzeltildi. Vortek, arabelleği yeniden kullanmadan önce önceki karenin dokusunun okunmasını bekliyor.
+- Android grafik bağlamının oluşturulmasını veya geri yüklenmesini reddettiğinde VirGL’nin açılışı ve oyun içi komut işleme düzeltildi. Başarısız komutlar artık eşzamanlama isteği göndermiyor.
+- Vortek tamamlanan kare kopyalama komutlarını yeniden kullanıyor ve görüntü yeniden oluşturulurken bellek ayırma başarısız olursa ayrılmış kaynakları serbest bırakıyor.
+- Adreno için uyumlu Turnip paketlerinin reddedilmesi düzeltildi. Etkilenen beş paket artık içe aktarma ve Vulkan başlatma testini geçiyor.
+- Bir grafik hatasından sonra uygulama sonraki açılışta başka bir profil deneyebiliyor. İçe aktardığınız sürücü korunuyor.
+- Vulkan sürücüsü ikinci sorguda farklı sayıda uzantı döndürdüğünde oluşan açılış çökmesi düzeltildi.
+- Vulkan sürücüsünün adı ve açıklaması Android’den Windows istemcisine aktarılırken oluşan veri bozulması giderildi.
+- Yardımcı grafik kitaplıklarının 4 KB bellek sayfaları kullanan telefonlarda yüklenmesi düzeltildi. Aynı kitaplıklar 16 KB sayfaları da destekliyor.
+
+## Ekran ve performans
+
+- Daha zayıf cihazlarda TBC ve WotLK ilk kez 800 × 450 çözünürlükte açılıyor. Oyun içinden, telefonun ekran oranına uygun seçenekler dahil daha yüksek çözünürlükler seçilebiliyor.
+- Vanilla yeniden başlatıldığında seçtiğiniz çözünürlüğü koruyor.
+- Güncellemeden sonra eski yedek profili kullanmaya devam eden Galaxy S26 cihazlarda daha hızlı DXVK profili geri getirildi.
+- Xclipse 960 kullanan Galaxy S26’da Forever’ın isteğe bağlı Eco 60 FPS modu, 3B sahneyi arayüzden bağımsız ölçeklendiriyor. Varsayılan ayar Eco 40.
+- Düşük donanımlı cihazlarda Vanilla, 800 × 480 çözünürlükte ve yer bitki örtüsü kapalı olarak başlar. Kayıtlı çözünürlük ve bitki örtüsü yoğunluğu ayarları önceliklidir.
+- Vanilla’nın geniş ekranlarda yalnızca bir çözünürlük göstermesi düzeltildi. Menü artık desteklenen 4:3, 16:9 ve ekranı dolduran modları içeriyor.
+
+## Dokunmatik kontroller ve oyun kolları
+
+- Hayalet formunda dokunmatik joystick’in kaybolması düzeltildi. WotLK’ta ceset bildirimi açıkken sohbeti kapatıp taslağınızı koruyarak hareket etmeye devam edebilirsiniz.
+- Vanilla ve OctoWoW’da oyun koluyla zıplama geri getirildi. İmleçteki büyüyü, eşyayı veya makroyu seçili katmana atamak için oyun kolunun ön yüzündeki bir düğmeye basabilirsin.
+- TBC’de oyun kolunun değiştirici tuşunu basılı tutup büyü atama düğmesine dokunduğunuzda büyü doğru yuvaya atanıyor. Düğme artık büyücünün iblis sekmesini örtmüyor.
+- TBC’de menüyü veya çantaları açmak artık sohbeti açmıyor. Vanilla ve TBC’de diğer düğmeleri örten oyun kolu ipuçlarının konumu değiştirildi.
+- WotLK’ta ConsolePort’un etkinleşmesi düzeltildi. Sol çubuk, kamera ve eylem düğmeleri oyun içinde çalışıyor.
+- Klavye düğmesiyle WotLK karakter silme penceresine metin girebilirsiniz.
+- Harita, menü, sırt çantası ve sohbet simgelerinde daha yumuşak renkler kullanılıyor. Silahı çekme veya kınına koyma, hedef seçme ve zıplama simgeleri yenilendi.
+- Yürüme/koşma bir çizme, otomatik koşu ise iki ayak izi ve A harfiyle gösterilir. Yaz düğmesi düşük çözünürlükte de okunur.
+
+## Forever ve ses
+
+- Çatışmada eylem sayıları, bekleme süreleri veya menzil bilgilerine erişim kısıtlandığında Forever’ın dokunmatik kontrollerinin kaybolması düzeltildi.
+- Doğrulanan Adreno 829 sürücüsünde, sürücü ve grafik katmanları sıkıştırılmış biçimleri destekliyorsa Forever dokuları doğrudan Vulkan’a aktarabilir.
+- Yaklaşık üç saatlik stereo ses sonrasında oynatma konumu sayacının taşması düzeltildi.
+
+## Çift ekranlı cihazlar
+
+- Çift ekranlı cihazlarda oyun ana ekranda kalır. İkinci ekranda canlı mini haritayı, sohbeti, görev günlüğünü, karakterinizin ve seçili hedefin bilgilerini görebilirsiniz.
+- İkinci ekran dokunmatikse grup üyelerini seçebilir, dokunmatik yüzeyde imleci hareket ettirip iki parmakla kaydırabilir ve ekran klavyesiyle yazabilirsiniz.

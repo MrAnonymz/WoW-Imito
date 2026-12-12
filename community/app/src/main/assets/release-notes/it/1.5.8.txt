@@ -1,0 +1,7 @@
+# WoW Imito 1.5.8
+
+- Una breve guida al launcher mostra come aggiungere o cambiare client, leggere le novità e segnalare problemi. Puoi riaprirla dalle opzioni.
+- La guida indica anche la cartella in cui copiare il client, il download da un link ZIP diretto e il limite Eco consigliato di 40 FPS.
+- Rinnovate in tutti i client le tre icone touch per la corsa automatica, la camminata e il comando per rinfoderare l’arma.
+- In Forever tornano a caricarsi il joystick, il menu di gioco e la chat.
+- In Vanilla e OctoWoW le aree di tocco seguono i pulsanti di alchimia quando la finestra si sposta. Tocchi ripetuti su quantità o creazione valgono come clic sinistri.

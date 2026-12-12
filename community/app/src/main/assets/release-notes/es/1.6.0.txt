@@ -1,0 +1,10 @@
+# WoW Imito 1.6.0
+
+## Acceso al código y contribuciones
+
+- Puedes revisar el código comunitario, compilar un APK de desarrollo y proponer cambios mediante un pull request. La licencia explica qué partes puedes usar y compartir. La versión comunitaria solo muestra los diagnósticos en tu dispositivo.
+- WoW Forever abre la pantalla de inicio de sesión de Battle.net en el perfil gráfico afectado del Pixel 11 Pro XL. Verificamos el formulario y la respuesta táctil. Aún falta probar el juego en ese dispositivo.
+- Exporta y restaura la distribución de Touch UI para personajes de la misma cuenta. En WotLK también puedes usar la interfaz original de WoW con movimiento y cámara táctiles.
+- La cámara vuelve a responder después de tocar la barra de acción 4 en WotLK. El joystick se recupera tras interrupciones breves de los datos del juego.
+- Al iniciarse, WotLK sustituye las resoluciones verticales incompatibles. Descension puede usar CoA64 si está instalado. Si falta el archivo, se abre el cliente habitual.
+- Ajustamos la selección gráfica para ciertos perfiles Adreno y Mali. Los informes distinguen mejor entre retrasos del lanzador, errores gráficos y cierres tempranos del juego.

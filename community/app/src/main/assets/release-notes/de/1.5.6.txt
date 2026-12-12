@@ -1,0 +1,48 @@
+# WoW Imito 1.5.6
+
+## Grafik und Spielstart
+
+- WotLK startet jetzt auch auf Mali-G52 r1, wenn der mitgelieferte Vulkan-Treiber den ersten Test besteht, aber keine Direct3D-Ausgabe erzeugen kann. Der Launcher wählt automatisch das funktionierende Grafikprofil.
+- Schwarze Kacheln auf dem WotLK-Anmeldebildschirm mit dem betroffenen Mali-G925-Treiber wurden behoben. Der Launcher wählt automatisch das passende Grafikprofil.
+- Schwarzen Bildschirm vor dem ersten Bild auf Mali-G57 behoben. Vanilla erreicht auf dem Galaxy A15 mit dem mitgelieferten PanVK-Treiber die Spielwelt.
+- Vertauschte Rot- und Blaukanäle auf Mali-G615 korrigiert.
+- Verliert PanVK nach dem ersten Bild das Gerät, prüft der Launcher ein anderes Pufferlayout. Schlägt auch diese Prüfung fehl, wird beim nächsten Start das nächste Kompatibilitätsprofil verwendet.
+- Die Synchronisierung gemeinsam genutzter Texturen in VirGL wurde korrigiert. Vortek wartet vor der erneuten Puffernutzung, bis die Textur des vorherigen Bildes ausgelesen ist.
+- VirGL behandelt Fehler beim Erstellen oder Wiederherstellen eines Grafikkontexts jetzt beim Start und im Spiel korrekt. Nach einem fehlgeschlagenen Befehl wird kein Synchronisationsauftrag mehr gesendet.
+- Vortek verwendet abgeschlossene Kopierbefehle erneut und gibt bei einem fehlgeschlagenen Neuaufbau der Anzeige reservierte Ressourcen frei.
+- Kompatible Turnip-Pakete für Adreno wurden beim Import abgelehnt. Fünf betroffene Treiberpakete bestehen nun den Import und den Vulkan-Starttest.
+- Nach einem Grafikfehler kann die App beim nächsten Start ein anderes Profil versuchen. Der importierte Treiber bleibt gespeichert.
+- Ein Startabsturz wurde behoben, wenn der Vulkan-Treiber bei der zweiten Abfrage eine andere Anzahl von Erweiterungen meldete.
+- Namen und Beschreibungen von Vulkan-Treibern werden jetzt korrekt von Android an den Windows-Client übertragen.
+- Die Grafik-Hilfsbibliotheken laden jetzt auch auf betroffenen Geräten mit 4-KB-Speicherseiten und unterstützen weiterhin 16-KB-Seiten.
+
+## Anzeige und Leistung
+
+- TBC und WotLK starten auf schwächeren Geräten mit 800 × 450. Im Spiel stehen höhere Auflösungen einschließlich des Seitenverhältnisses des Telefons zur Wahl.
+- Vanilla behält die gewählte Auflösung nach einem Neustart bei.
+- Auf betroffenen Galaxy S26 mit einem alten Ausweichprofil ist nach dem Update wieder das schnellere DXVK-Profil aktiv.
+- Auf dem Galaxy S26 mit Xclipse 960 skaliert der optionale Eco-Modus für 60 FPS in Forever die 3D-Szene unabhängig von der Oberfläche. Eco 40 bleibt Standard.
+- Auf leistungsschwächeren Geräten startet Vanilla mit 800 × 480 und ohne Bodenbewuchs. Gespeicherte Einstellungen für Auflösung und Bewuchsdichte haben Vorrang.
+- Das Auflösungsmenü von Vanilla zeigte auf breiten Displays nur eine Option. Es bietet jetzt unterstützte 4:3-, 16:9- und bildschirmfüllende Modi.
+
+## Touch-Steuerung und Controller
+
+- Der Touch-Joystick verschwindet in Geistergestalt nicht mehr. In WotLK lässt sich der Chat über dem Leichenfenster schließen. Der Entwurf bleibt erhalten und die Bewegung ist wieder möglich.
+- Springen per Controller funktioniert in Vanilla und OctoWoW wieder. Zauber, Gegenstände und Makros am Cursor lassen sich per Aktionstaste der ausgewählten Belegungsebene zuweisen.
+- In TBC landet ein per Touch zugewiesener Zauber bei gedrückter Controller-Modifikatortaste im richtigen Feld. Die Zuweisungstaste verdeckt den Dämonenreiter des Hexenmeisters nicht mehr.
+- Menü und Taschen öffnen in TBC nicht mehr den Chat. Controller-Hinweise wurden in Vanilla und TBC verschoben, damit sie keine Bedienelemente verdecken.
+- Die Aktivierung von ConsolePort in WotLK wurde repariert. Linker Stick, Kamera und Aktionstasten funktionieren im Spiel.
+- Mit der Tastaturschaltfläche lässt sich Text im WotLK-Dialog zum Löschen eines Charakters eingeben.
+- Karte, Menü, Rucksack und Chat verwenden gedecktere Farben. Waffe ziehen oder wegstecken, Zielwahl und Sprung haben neue Symbole.
+- Ein Stiefel steht für Gehen/Laufen, zwei Fußspuren mit einem A für automatisches Laufen. Die Schreiben-Schaltfläche bleibt bei niedriger Auflösung lesbar.
+
+## Forever und Ton
+
+- Die Touch-Steuerung in Forever bleibt sichtbar, wenn der Kampf den Zugriff auf Aktionszähler, Abklingzeiten oder Reichweitenprüfungen einschränkt.
+- Mit der geprüften Adreno-829-Treiberversion kann Forever Textur-Uploads direkt an Vulkan weiterreichen, wenn Treiber und Grafikschichten die komprimierten Formate unterstützen.
+- Ein Überlauf der Wiedergabeposition nach etwa drei Stunden Stereoton wurde behoben.
+
+## Geräte mit zwei Bildschirmen
+
+- Auf Geräten mit zwei Bildschirmen läuft das Spiel auf dem Hauptbildschirm. Auf dem zweiten siehst du die Live-Minimap, den Chat, das Questlog und Informationen zu deinem Charakter und deinem aktuellen Ziel.
+- Ist der zweite Bildschirm berührungsempfindlich, kannst du dort Gruppenmitglieder auswählen, auf dem Trackpad den Zeiger bewegen oder mit zwei Fingern scrollen und über die Bildschirmtastatur schreiben.

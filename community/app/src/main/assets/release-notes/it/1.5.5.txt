@@ -1,0 +1,14 @@
+# WoW Imito 1.5.5
+
+## Correzioni rapide
+
+- Corretti i blocchi e i trasferimenti incompleti nella comunicazione con il gioco, che potevano causare blocchi del gioco o comandi che non rispondevano.
+- Corrette le richieste di funzionalità Vulkan non supportate durante l'avvio della grafica.
+- Corretti i formati dei buffer della finestra e i layout delle immagini Vulkan durante la presentazione dei fotogrammi.
+- Migliorato il rilascio delle risorse in caso di errori di allocazione della memoria o di connessione all'ambiente di esecuzione.
+- Aggiunte informazioni più precise sugli errori di avvio di Vulkan alle segnalazioni dei problemi.
+
+## Interfaccia touch e lingua
+
+- Al primo avvio viene ora mostrata la scelta della lingua. Le scelte precedenti vengono mantenute.
+- Aggiunto «Riavvia tutorial» alle impostazioni dell'interfaccia touch. I comandi salvati e gli slot degli incantesimi vengono mantenuti.

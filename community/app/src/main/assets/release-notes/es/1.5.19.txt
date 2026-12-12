@@ -1,0 +1,7 @@
+# WoW Imito 1.5.19
+
+- WoW Forever – se corrigió un error de la barra de acciones táctil que podía dejar los botones sin respuesta al cambiar entre A, B y C o al entrar en combate.
+- Clientes clásicos – para dos combinaciones de controladores de Adreno 710 y 730, el modo automático prueba el controlador Turnip incluido si supera la comprobación gráfica. Ese intento sigue usando DXVK 1.10.3.
+- WoW Vanilla y TBC – se corrigió un problema de compatibilidad de Lua en el diagnóstico de Imito Touch UI que impedía cargar el script en Vanilla.
+- Los informes distinguen mejor los errores de acciones protegidas en WoW Forever y muestran el resultado de la comprobación de Turnip y el nivel de recuperación en los perfiles Adreno afectados.
+- La página de GitHub incluye ahora preguntas frecuentes sobre la instalación, el inicio de sesión y la seguridad, además de vídeos de configuración y de Touch UI con subtítulos en los 11 idiomas.

@@ -1,0 +1,8 @@
+# WoW Imito 1.5.18
+
+- Naprawiono zawieszanie obrazu w VirGL, które mogło wystąpić przy wejściu do świata na urządzeniach z układami Mali objętych błędem.
+- Automatyczne wyszukiwanie klientów rozpoznaje teraz hiszpańskiego klienta WoW Vanilla 1.12.2, kompilacja 6005.
+- Ulepszono diagnostykę czarnego lub zawieszonego obrazu w WoW Forever na układach Mali objętych problemem.
+- Usunięto dwa nieużywane 32-bitowe programy Wine ze środowiska uruchomieniowego WoW Forever.
+- Ponowne zgłoszenie bez opisu dotyczące tego samego potwierdzonego awaryjnego zamknięcia wykorzystuje istniejące zgłoszenie.
+- Zgłoszenia zachowują teraz błędy uruchamiania, gdy środowisko wykonawcze zamyka się przed pierwszą klatką gry.

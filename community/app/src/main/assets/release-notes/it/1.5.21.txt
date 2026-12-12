@@ -1,0 +1,8 @@
+# WoW Imito 1.5.21
+
+- WoW Forever offre PanVK r10 nelle impostazioni grafiche dei dispositivi supportati con Mali-G1 Ultra. Nei test ripetuti su un Galaxy Tab S12+ con la stessa GPU, il gioco ha smesso di bloccarsi all'ingresso nel mondo. Su OPPO Find X9 Pro l'opzione è sperimentale.
+- Sui Moto G 5G (2024) interessati è possibile riavviare WotLK con la grafica in modalità compatibilità se Vulkan prepara la superficie di gioco ma non mostra il primo fotogramma.
+- WoW Forever applica il profilo Vulkan rilevato durante tutto l'avvio e include nelle segnalazioni più dettagli sui fotogrammi non visualizzati.
+- La barra delle azioni 4 di WoW Forever rimane al suo posto quando compare o scade un potenziamento o un maleficio temporaneo.
+
+Un ringraziamento speciale al nostro nuovo sostenitore Michael Dennis. Un buon caffellatte ha reso particolarmente piacevole lavorare a questa versione e alle sue correzioni.

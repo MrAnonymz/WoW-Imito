@@ -1,0 +1,25 @@
+# WoW Imito 1.5.4
+
+## Grafik ve performans
+
+- Ses devam ederken giriş ekranının veya oyunun donmasına neden olabilen Vulkan kare eşitleme ve grafik kaynaklarının yönetimi sorunları düzeltildi.
+- Görüntü oluşturma yüzeyi yeniden oluşturulduktan sonra eski dokuların kalması düzeltildi.
+- Gerekli grafik özelliklerinin kontrolleri korunarak uygun Mali cihazlarında Vulkan seçimi ve kurtarma işlemleri iyileştirildi.
+- Klasik istemciler artık RAM'i daha az olan cihazlarda daha düşük bir başlangıç çözünürlüğü seçiyor. Mevcut grafik ayarları korunuyor.
+- Dokunmatik arayüzdeki gereksiz konum ve boyut kontrolleri ile arka plandaki sohbet işlemleri azaltıldı.
+
+## Dokunmatik arayüz
+
+- Çantalar, Oyun Menüsü ve Sohbet düğmeleriyle aynı boyutta, taşınabilir bir Harita düğmesi eklendi.
+- Forever'da Yakınlaştır, Uzaklaştır, Sıfırla ve Kapat denetimlerini içeren Harita araç çubuğu geri getirildi.
+- Yetenekler penceresinin ve diğer oyun pencerelerinin ekrana uyumu ve okunabilirliği iyileştirildi.
+- Harita, Oyun Menüsü, Sohbet, Silahları Kınına Koy ve Çantalar simgeleri tutarlı bir tasarımla yenilendi.
+- Yürü/Koş ve Silahları Kınına Koy düğmeleri alt kenara yerleştirilerek varsayılan kontrol düzeni iyileştirildi. Çözünürlük değiştiğinde kontroller hizalı kalır.
+- Desteklenen tüm dillerde dokunmatik kontrollerin, düzen ayarlarının, büyü yuvalarının ve envanter işlemlerinin eksik çevirileri tamamlandı.
+- Karakter öldüğünde, cesedinin yakınındayken veya zindan girişlerindeyken kontrollerin kaybolması düzeltildi.
+
+## Hata raporları
+
+- Dışa aktarılan raporlara grafik testi ve oyun başlangıcı hakkında daha anlaşılır tanılama bilgileri eklendi.
+- Rapor hizmeti eski bir tanılama biçimi kullandığında da otomatik rapor gönderimi korundu.
+- Sorun raporlarındaki güncelliğini yitirmiş başlatma tanılama verileri ve eşleşmeyen ayarlar düzeltildi.

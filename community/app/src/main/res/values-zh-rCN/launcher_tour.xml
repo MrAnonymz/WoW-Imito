@@ -1,0 +1,32 @@
+<resources>
+    <string name="tour_welcome">欢迎使用 WoW Imito</string>
+    <string name="tour_welcome_body">感谢你使用 WoW Imito！如果想告诉我们哪些地方好用，或有哪些地方需要改进，请打开“%1$s”，再点按“%2$s”。</string>
+    <string name="tour_replay">启动器指南</string>
+    <string name="tour_client">你的 WoW 客户端</string>
+    <string name="tour_client_body">标题和背景会随所选的 WoW 客户端变化。</string>
+    <string name="tour_files_body">在“游戏文件”中添加设备上的客户端文件夹。</string>
+    <string name="tour_switch_body">点按“开始游戏”旁的箭头，选择要启动的 WoW 客户端。</string>
+    <string name="tour_switch_empty">添加客户端后，可以通过“开始游戏”旁的箭头切换客户端。</string>
+    <string name="tour_play_body">所选客户端准备就绪后，点按“开始游戏”。</string>
+    <string name="tour_eco_body">开启节能模式可限制帧率，减少设备发热。</string>
+    <string name="tour_notes_body">点按应用版本号，即可用你选择的语言查看更新说明。</string>
+    <string name="tour_options_body">在选项中可以更改语言、画面和操控设置，也可以重新打开本指南。</string>
+    <string name="tour_report_body">遇到问题时，打开选项并点按“报告问题”。请描述问题出现前你做了什么。</string>
+    <string name="tour_choose_folder">选择文件夹</string>
+    <string name="tour_zip_title">ZIP 链接</string>
+    <string name="tour_download_zip">下载 ZIP</string>
+    <string name="tour_files_public_body">打开游戏文件，添加 WoW 客户端。</string>
+    <string name="tour_copy_body">如果没有找到客户端，可以在这里手动选择游戏文件夹。</string>
+    <string name="tour_link_body">在这里粘贴 ZIP 文件的直接下载链接。</string>
+    <string name="tour_download_body">应用会下载 ZIP 并解压到 WoW-Imito/Client。</string>
+    <string name="tour_limit_body">建议选择 40 FPS，让帧率更稳定并减少发热。以后可以在选项中更改上限。</string>
+    <string name="files_find_installed">查找已安装的客户端</string>
+    <string name="files_remove_download">移除已下载的文件</string>
+    <string name="files_on_device">使用设备上的客户端</string>
+    <string name="files_from_link">通过链接下载 ZIP</string>
+    <string name="tour_device_body">如果游戏已在手机或 SD 卡上，请从这里开始。</string>
+    <string name="tour_find_body">在手机和 SD 卡上查找 WoW 客户端。</string>
+    <string name="tour_zip_source_body">如果你有客户端 ZIP 文件的下载链接，请选这里。</string>
+    <string name="files_local_help">请使用已解压的游戏文件夹，里面应有游戏启动程序和 Data 文件夹。可以直接放在手机或 SD 卡上。</string>
+    <string name="files_access_help">请允许文件访问，以便 WoW Imito 读取和更新游戏文件。</string>
+</resources>

@@ -1,0 +1,29 @@
+<Bindings>
+<Binding name="IMITOSPELL1" header="IMITOCONTROLS">ImitoLegacy:PressSpell(1);</Binding>
+<Binding name="IMITOSPELL2">ImitoLegacy:PressSpell(2);</Binding>
+<Binding name="IMITOSPELL3">ImitoLegacy:PressSpell(3);</Binding>
+<Binding name="IMITOSPELL4">ImitoLegacy:PressSpell(4);</Binding>
+<Binding name="IMITOSPELL5">ImitoLegacy:PressSpell(5);</Binding>
+<Binding name="IMITOSPELL6">ImitoLegacy:PressSpell(6);</Binding>
+<Binding name="IMITOSPELL7">ImitoLegacy:PressSpell(7);</Binding>
+<Binding name="IMITOSPELL8">ImitoLegacy:PressSpell(8);</Binding>
+<Binding name="IMITOSPELL9">ImitoLegacy:PressSpell(9);</Binding>
+<Binding name="IMITOSPELL10">ImitoLegacy:PressSpell(10);</Binding>
+<Binding name="IMITOSPELL11">ImitoLegacy:PressSpell(11);</Binding>
+<Binding name="IMITOITEM1">ImitoLegacy:PressItem(1);</Binding>
+<Binding name="IMITOITEM2">ImitoLegacy:PressItem(2);</Binding>
+<Binding name="IMITOITEM3">ImitoLegacy:PressItem(3);</Binding>
+<Binding name="IMITOBANK">ImitoLegacy:SetBank(math.mod(ImitoLegacy:GetBank(),3)+1);</Binding>
+<Binding name="IMITOBANKA">ImitoLegacy:SetBank(1);</Binding>
+<Binding name="IMITOBANKB">ImitoLegacy:SetBank(2);</Binding>
+<Binding name="IMITOBAGS">OpenAllBags();</Binding>
+<Binding name="IMITOMENU">ImitoLegacy:ToggleMenu();</Binding>
+<Binding name="IMITOCHAT">ImitoLegacy:ToggleChat();</Binding>
+<Binding name="IMITODUALCLEARTARGET">ImitoDualClearTarget();</Binding>
+<Binding name="IMITODUALHUD">ImitoDualDockInput(true);</Binding>
+<Binding name="IMITODUALMAIN">ImitoDualDockInput(false);</Binding>
+<Binding name="IMITOTUTORIALJUMP">ImitoTutorialNativeInput("jump");</Binding>
+<Binding name="IMITOTUTORIALAUTORUN">ImitoTutorialNativeInput("autorun");</Binding>
+<Binding name="IMITOTUTORIALWALK">ImitoTutorialNativeInput("walk");</Binding>
+<Binding name="IMITOTUTORIALSTOP">ImitoTutorialNativeInput("autorunStop");</Binding>
+</Bindings>

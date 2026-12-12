@@ -1,0 +1,32 @@
+# WoW Imito 1.5.17
+
+- İsteğe bağlı eklenti paketlerini kapatıp yeniden açtığınızda içe aktarılan ve özelleştirilen dosyalar korunur.
+- Geçici bağlantı sorunlarından sonra uygulama güncelleme denetimi yeniden denenir.
+- Forever, oyunu başlatmadan önce bellek sayfası boyutunu kontrol eder ve geçici hatalarda yeniden dener.
+- Oyun açık Battle.net oturumunda indirildiğinde Forever ECO ön planda tek bir kare hızı sınırı uygular.
+- Android art arda okunamayan kareler döndürdüğünde sanal joystick daha kolay toparlanır.
+- Forever’da etkin duruş veya biçim gösterilirken oluşan bir Lua hatası düzeltildi.
+- MoveAnything konumu sıfırlandıktan sonra bineğe binince 4. eylem çubuğunun sağa kayması düzeltildi.
+- Android’in ayrı bir düğme olayı olmadan gönderdiği fare tıklamaları düzeltildi.
+- Forever'da oyun penceresi yeniden boyutlandırılırken çözünürlük onayı Ayarlar panelinin ortasında kalır.
+- Başka bir dokunmatik kontrolün konumu değiştiğinde kamerayı sürüklemenin kesilmesine neden olan hata düzeltildi.
+- Wine, ilk kare çizildikten sonra oyun penceresini taşıdığında başlatmanın yükleme ekranında takılması düzeltildi.
+- WoW Forever’ın bazen görünür oyun görüntüsü yerine gizli bir pencereyi seçmesi düzeltildi.
+- İndirme sırasında başlatıcı yeniden yüklendikten sonra yeni Battle.net işleminin izlenmesi düzeltildi.
+- Forever’da Lua hataları, oyun işlemlerinin sonlanması ve Google oturum açma sayfasının yüklenmesiyle ilgili raporlar iyileştirildi.
+- WoW Forever’da Google sayfası yüklenmediğinde Battle.net oturum açma yardımı eklendi.
+- Pencere yeniden boyutlandırıldığında önceden çizilen oyun karesi görünse de klasik istemcinin yükleme ekranında kalması düzeltildi.
+- Android’de çok az boş bellek kaldığında klasik istemciler başlatılmadan önce uyarı gösterilir.
+- Performans ve Diğer raporlarında artık göndermeden önce kısa bir açıklama isteniyor.
+- Klasik istemci raporları sistem, paketlenmiş ve içe aktarılmış grafik sürücülerini ayırt eder.
+- Dokunmatik eğitim, otomatik yakın dövüş saldırısının bir dokunmatik yuvaya nasıl atanacağını gösteriyor.
+- Klasik istemci raporları oyun işleminin son ölçülen yerleşik bellek kullanımını içerir.
+- Bir kare küçük bir yardımcı pencereye yönlendirildiğinde klasik oyun görünümünün küçülmesi düzeltildi.
+- Klasik istemci çökme raporları, oyundan dönerken Android işleminin normal yeniden başlatılmasını atlar.
+- Önbellekteki kare arabelleği eksik hâle gelirse VirGL kare kaynağını yeniden bağlar.
+- Klasik istemci, Vulkan başlatılırken sürücü eksik bir uzantı listesi döndürürse sorguyu yineler.
+- Klasik istemcinin çökme raporları Wine bellek erişimi hatalarını ayrıcalıklı komut hatalarından ayırabilir.
+- OctoWoW, boyutu ve değiştirilme zamanı önceki denetimle aynı olan oyun dosyalarını da doğrulayabilir ve onarabilir.
+- ConsolePort, kumanda devre dışıyken yapılan klavye değişikliklerini korur ve çıkışta gereksiz tuş ataması yazımlarını atlar.
+- Klasik istemcinin işlemi zorla sonlandırıldığında çökme raporu son bellek baskısı örneğini ve oyunun etkinlik durumunu korur.
+- 1.5.16 sürümü daha küçük bir güncelleme indirir. Önceki sürümler tam APK dosyasını indirir.

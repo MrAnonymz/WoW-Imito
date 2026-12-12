@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="classic_startup_try_compatibility">使用兼容图形模式重新启动</string>
+    <string name="classic_startup_compatibility_profile">兼容图形模式</string>
+    <string name="imito_classic_low_memory_after_exit">游戏停止时设备可用内存较少。请关闭其他应用后重试。</string>
+</resources>

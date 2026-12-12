@@ -1,0 +1,32 @@
+<resources>
+    <string name="tour_welcome">Willkommen bei WoW Imito</string>
+    <string name="tour_welcome_body">Danke, dass du WoW Imito nutzt! Möchtest du uns sagen, was gut läuft oder was wir verbessern können? Öffne %1$s und tippe auf %2$s.</string>
+    <string name="tour_replay">Launcher-Einführung</string>
+    <string name="tour_client">Dein WoW-Client</string>
+    <string name="tour_client_body">Titel und Hintergrund ändern sich mit dem ausgewählten WoW-Client.</string>
+    <string name="tour_files_body">Über Spieldateien kannst du einen Client-Ordner von deinem Gerät hinzufügen.</string>
+    <string name="tour_switch_body">Tippe auf den Pfeil neben Spielen, um den gewünschten WoW-Client auszuwählen.</string>
+    <string name="tour_switch_empty">Sobald du einen Client hinzugefügt hast, kannst du über den Pfeil neben Spielen den Client wechseln.</string>
+    <string name="tour_play_body">Tippe auf Spielen, sobald dein ausgewählter Client bereit ist.</string>
+    <string name="tour_eco_body">Aktiviere den Eco-Modus, um die Bildrate zu begrenzen und die Wärmeentwicklung zu verringern.</string>
+    <string name="tour_notes_body">Tippe auf die App-Version, um die Änderungen in deiner gewählten Sprache zu lesen.</string>
+    <string name="tour_options_body">In den Optionen kannst du Sprache, Grafik und Steuerung ändern oder diese Einführung erneut starten.</string>
+    <string name="tour_report_body">Öffne bei einem Fehler die Optionen und tippe auf Problem melden. Beschreibe, was unmittelbar davor passiert ist.</string>
+    <string name="tour_choose_folder">Ordner wählen</string>
+    <string name="tour_zip_title">ZIP-Link</string>
+    <string name="tour_download_zip">ZIP herunterladen</string>
+    <string name="tour_files_public_body">Öffne die Spieldateien, um einen WoW-Client hinzuzufügen.</string>
+    <string name="tour_copy_body">Falls die Suche den Client übersieht, wähle hier seinen Ordner.</string>
+    <string name="tour_link_body">Füge hier den direkten Link zur ZIP-Datei ein.</string>
+    <string name="tour_download_body">Die App lädt das ZIP-Archiv herunter und entpackt es nach WoW-Imito/Client.</string>
+    <string name="tour_limit_body">Für gleichmäßigere Bildraten und weniger Wärme empfehlen wir 40 FPS. Das Limit kannst du später in den Optionen ändern.</string>
+    <string name="files_find_installed">Installierte Clients suchen</string>
+    <string name="files_remove_download">Heruntergeladene Dateien entfernen</string>
+    <string name="files_on_device">Auf diesem Gerät</string>
+    <string name="files_from_link">ZIP über einen Link laden</string>
+    <string name="tour_device_body">Wähle diese Option, wenn das Spiel schon auf dem Gerät oder der SD-Karte liegt.</string>
+    <string name="tour_find_body">Sucht auf dem Gerät und der SD-Karte nach WoW-Clients.</string>
+    <string name="tour_zip_source_body">Wähle diese Option, wenn du einen Link zum ZIP-Archiv des Clients hast.</string>
+    <string name="files_local_help">Verwende den entpackten Spielordner mit der Startdatei und dem Ordner Data. Er kann auf dem Gerät oder der SD-Karte bleiben.</string>
+    <string name="files_access_help">Erlaube den Dateizugriff, damit WoW Imito die Spieldateien lesen und aktualisieren kann.</string>
+</resources>

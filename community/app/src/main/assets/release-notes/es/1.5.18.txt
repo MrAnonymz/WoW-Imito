@@ -1,0 +1,8 @@
+# WoW Imito 1.5.18
+
+- Se corrigió un bloqueo de la imagen con VirGL que podía ocurrir al entrar en el mundo en los dispositivos Mali afectados.
+- La búsqueda automática ya reconoce el cliente español de WoW Vanilla 1.12.2, compilación 6005.
+- Se mejoró el diagnóstico de pantallas negras o imágenes congeladas en WoW Forever para las GPU Mali afectadas.
+- Se quitaron dos programas Wine de 32 bits que no se usaban en el entorno de ejecución de WoW Forever.
+- Si se vuelve a informar del mismo fallo confirmado sin añadir una descripción, se reutiliza el informe existente.
+- Los informes ahora conservan los errores de inicio cuando el entorno de ejecución se cierra antes del primer fotograma del juego.

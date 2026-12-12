@@ -1,0 +1,14 @@
+# WoW Imito 1.5.5
+
+## Rychlé opravy
+
+- Opraveno blokování a neúplný přenos dat při komunikaci s hrou, které mohly způsobit zamrznutí hry nebo nereagující ovládání.
+- Opraveny požadavky na nepodporované funkce Vulkan při spouštění grafiky.
+- Opraveny formáty obrazových bufferů a rozvržení obrazů Vulkan při zobrazování snímků.
+- Vylepšeno uvolňování prostředků po selhání přidělení paměti nebo připojení k běhovému prostředí.
+- Do hlášení problémů přidány přesnější informace o chybách při spouštění Vulkanu.
+
+## Dotykové rozhraní a jazyk
+
+- Při prvním spuštění se nyní zobrazí výběr jazyka. Dříve zvolený jazyk zůstává zachován.
+- Do nastavení dotykového rozhraní přidáno tlačítko „Restartovat tutoriál“. Uložené ovládání a sloty kouzel zůstávají zachovány.

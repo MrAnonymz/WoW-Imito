@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Reuse the launcher's helmet silhouette for system-themed icons. The bounds
+     retain the source's 2:3 aspect ratio and stay within the adaptive safe zone. -->
+<inset xmlns:android="http://schemas.android.com/apk/res/android"
+    android:insetLeft="34%" android:insetRight="34%"
+    android:insetTop="26%" android:insetBottom="26%">
+    <bitmap android:src="@drawable/imito_wordmark_helmet" android:gravity="fill"
+        android:filter="true" android:tint="@android:color/white"/>
+</inset>

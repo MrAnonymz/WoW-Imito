@@ -1,0 +1,1 @@
+WoWImitoForever.EcoEnabled = false

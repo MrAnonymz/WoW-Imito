@@ -1,0 +1,12 @@
+# WoW Imito 1.5.15
+
+- Yeni Forever kurulumları, yükleyiciyi çalıştırmadan hazırlanmış Battle.net başlatıcısını açar. Battle.net kendi güncellemelerini yönetmeye devam eder.
+- Yeniden yükle seçeneği yarım kalmış Battle.net kurulumunu kurtarabilir. Mevcut başlatıcılar, kayıtlı hesaplar ve yüklü oyunlar korunur.
+- Mali + VirGL kullanan klasik istemciler için 1.5.13 bellek eşleme ayarları geri getirildi.
+- Sorun raporları artık grafik denetiminin başlatılamaması ile denetime bağlanılamamasını ayırarak başarısız sürücü testlerinin nedenini bulmayı kolaylaştırıyor.
+- Forever, Android bellek yetersizliğinden kapanma kaydetmese bile önceki oturumdaki uzun süreli bellek yetersizliğini algılar ve sonraki açılışta çalışma ortamının bellek kullanımını azaltır.
+- Forever ECO artık seçilen FPS sınırını korurken bekleme sırasında gereksiz işlemci yükünü azaltmak için oyunun kare sınırlayıcısını kullanır. ECO kapatıldığında önceki oyun ayarları geri yüklenir.
+- Forever raporları artık işlem çıktısını hemen kapatsa bile tanınan son başlatma hatasını korur.
+- Android tekrar tekrar bozuk arayüz verileri döndürdüğünde dokunmatik kontroller doğrulanmış alternatif okuma yoluyla geri gelir. Bu, joystick, otomatik koşu ve yürü/koş düğmelerinin buna bağlı kaybolmasını giderir.
+- VirGL grafik ayırma ve aktarım hatalarının işlenmesi ve etkilenen Mali-G52 sürücüleri için otomatik grafik seçimi iyileştirildi.
+- Sorun sürerse meydana geldikten hemen sonra 1.5.15 üzerinden yeni bir rapor gönderin. Bazı Mali-G52 cihazlarındaki düşük FPS ve donmalar araştırılmaya devam ediyor.

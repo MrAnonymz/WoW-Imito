@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="classic_startup_try_compatibility">互換グラフィックスで再起動</string>
+    <string name="classic_startup_compatibility_profile">互換グラフィックス</string>
+    <string name="imito_classic_low_memory_after_exit">ゲームが停止したとき、端末の空きメモリが不足気味でした。他のアプリを閉じてから再試行してください。</string>
+</resources>

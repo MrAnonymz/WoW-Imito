@@ -1,0 +1,13 @@
+# WoW Imito 1.5.9
+
+- Dopo una breve interruzione, il joystick e i pulsanti di corsa automatica e camminata/corsa ricompaiono insieme appena l’app rileva che sei nel mondo di gioco. Un singolo pixel danneggiato nel segnale dei comandi non li nasconde più.
+- In Wrath gli indicatori delle missioni ricompaiono quando riapri la mappa nella stessa zona.
+- In Forever i pulsanti delle abilità mantengono la pagina degli incantesimi in combattimento quando il gioco limita l’accesso a un pannello nascosto.
+- Durante l’installazione di Battle.net le finestre piccole e il primo accesso rimangono visibili. Le preferenze esistenti vengono conservate.
+- Modificata la decodifica delle texture in Forever sui tablet con Immortalis-G720 e la presentazione dei fotogrammi in Wrath per i driver Mali-G720 interessati.
+- Nei client classici con Vortek e DXVK 1.10.3 la compilazione degli shader lascia più tempo CPU al gioco nelle zone affollate.
+- La chat è chiusa quando entri nel mondo di gioco. Quando la apri, viene ripristinata la tua preferenza per la chat fissata.
+- La ricerca trova i client estratti anche nelle sottocartelle più profonde e sulle schede SD. La guida spiega come usare il client nella sua posizione attuale.
+- Wrath e gli altri client classici creano la connessione Wine nel profilo Android attivo, anche in Area Personale Samsung.
+
+Se il problema si ripresenta nella versione 1.5.9, invia subito una nuova segnalazione dall’app indicando il numero della precedente.

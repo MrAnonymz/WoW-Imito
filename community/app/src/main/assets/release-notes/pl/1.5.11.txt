@@ -1,0 +1,10 @@
+# WoW Imito 1.5.11
+
+- Wrath: na mapie dotykowej można przełączać znaczniki zadań, a w księdze zaklęć wybrać odblokowanego wierzchowca i przypisać go do pola akcji.
+- Poprawiono dobór profilu grafiki dla sterowników Mali-G720, na których we Wrath pojawiały się czarne kwadraty, a w Forever błędy tekstur.
+- Klasyczne klienty przetwarzają tylko tekstury z przesłanych poleceń i używają tego samego mapowania pamięci dla kolejnych poziomów szczegółowości.
+- Forever: jeśli pierwsza instalacja Battle.net utknie, przycisk ponownego wczytania pobierze nowy instalator i ponowi próbę bez usuwania danych gry.
+- Strony dotykowe A, B i C pokazują pola 1–11 paska głównego, dolnego lewego i dolnego prawego. Pasek 4 pojawia się na środku u dołu, a pasek 5 na środku u góry. Dodatkowe paski włączysz w ustawieniach gry. Przeciągnij numer, aby przesunąć pasek, lub dotknij go, aby przypisać zaklęcie, makro albo przedmiot. Pasek 6 jest dostępny w klientach, które go obsługują.
+- Usunięto migotanie joysticka i przycisków dotykowych po zmianie ich położenia lub rozmiaru. Gdy gra przesyła niepełny układ, interfejs zachowuje ostatnie potwierdzone pozycje bez ponownego odczytu z GPU.
+- Jedzenie i przedmioty na paski 4 i 5 można wybrać bezpośrednio z toreb. W Forever okno wyboru pola pozwala też otworzyć księgę profesji i kolekcję wierzchowców.
+- Poradnik wita nowych graczy i pokazuje, gdzie przesłać opinię. Przycisk na górze listy zmian otwiera stronę WoW Imito w serwisie GitHub.

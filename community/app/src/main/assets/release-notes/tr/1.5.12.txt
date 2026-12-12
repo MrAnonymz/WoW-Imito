@@ -1,0 +1,32 @@
+# WoW Imito 1.5.12
+
+- Rebuffed güncellemeleri: büyük dosya listelerini doğrularken bellek kullanımı azaltıldı; testlerde tekrarlanan bellek tükenmesi giderildi.
+- Rebuffed: kare kaydedici sorununa yönelik çözüm, güncel resmi istemci bileşenini de kapsıyor.
+- Dokunmatik kontroller: büyü veya eşya düğmesine basıldığı anda işaretçi hazırlanarak ilk dokunuşun daha güvenilir algılanması sağlanıyor.
+- Forever: dokunmatik arayüz ilk yüklendikten sonra kullanılabilir olan eylem düğmeleri yeniden bağlanıyor.
+- Ek eylem çubukları, boyutları veya görünürlükleri değiştiğinde de güçlendirme ve zayıflatma simgeleriyle çakışmıyor.
+- A, B ve C dokunmatik sayfalarının kullandığı üç çubuk açılırken kapalı ek çubuklar doğru algılanıyor.
+- Android bir arka plan hizmetinin başlatılmasını engellerse grafik algılama bağlı bir hizmet üzerinden devam edebiliyor.
+- Forever: Battle.net yükleyicisinin normal kapanışı takılırsa Reload, uygulamanın izlediği yükleyiciyi durdurup yeniden başlatabiliyor.
+- Forever: doğru doku çözümleme, etkilenen Mali-G615 ve PanVK sürücü sürümlerine genişletildi.
+- Çizim dokusu değiştirildiğinde, yeniden boyutlandırıldığında veya serbest bırakıldığında yönlendirilmiş oyun pencerelerinde eski görüntünün kalması düzeltildi.
+- Windows Defender tespitinden sonra Forever ortamından kullanılmayan bir 32 bit betik aracı kaldırıldı; güncelleme eski yönetilen bağlantılarını da kaldırıyor.
+- Aynı oturumdaki başka bir oyun işlemi çalışmaya devam ederken geçici bir işlemin kapanmasının başlatıcıya dönüşe neden olması düzeltildi.
+- Forever: oyun penceresi kapandıktan sonra siyah ekranda kalmaya yol açabilen, oyun kapanışının algılanmaması sorunu düzeltildi.
+- Forever: etkilenen Mali-G1-Ultra ve PanVK sürücüsü birleşiminde siyah alanlar ve önceki karelerden kalan görüntüler düzeltildi.
+- Forever: etkilenen Xclipse sürücüsünde zaman zaman eski karelerin gösterilmesi düzeltildi; görüntü kopyalanmadan önce Vulkan çiziminin tamamlanması bekleniyor.
+- Klasik istemciler: Vortek üzerinden GPU bellek bilgileri sorgulanırken açılışta oluşan çökme düzeltildi.
+- Herkese açık uygulama paketinden gereksiz geliştirme dosyaları kaldırıldı.
+- Raporlar artık oyun dünyasına girmeden önce oluşan sorunları belirlemeye yardımcı olan belirli Wine başlatma hatalarını ve mevcut çizim/Touch UI sayaçlarını içerir.
+- 4 ve 5 numaralı eylem çubukları, biraz daha büyük düğmelerle ortalanmış tek bir satır kullanır. Büyü kitabı veya çantalar açıldığında çubukların dokunmatik kontrollerin üzerine kayması düzeltildi.
+- Güncellemeden sonra WoW Imito'ya dönüş eklendi. Android dokunma gerektirirse uygulama bildirimden açılabilir.
+- Touch UI: üst üste binen sohbet yazıları ve eksik meslek etiketi düzeltildi. Sabitlenen sohbet varsayılan olarak joystick'in üstünde yer alır; ek eylem çubuklarının simgeleri çerçeveleriyle birlikte ölçeklenir.
+- Forever: WoW hesabınızı bir kez onaylayın; sonraki açılışlarda Battle.net bu hesabı geri yüklediğinde oyun otomatik başlar. Ayarlar'daki hesap seçeneğinden yeniden seçim yapabilirsiniz.
+- Klasik istemciler: otomatik seçim, bildirilen Mali-G52 ve sürücü birleşiminde dokuları bozan dahili PanVK yolunu atlar.
+- Oyun dosyaları: OctoWoW, Triumvirate ve Grimfall istemcilerinin tamamını resmî kaynaklardan arka plan ilerlemesi, duraklatma ve devam etme desteğiyle indirme.
+- Yeni indirmeden önce telefon veya SD karttaki mevcut istemciler sunulur. Normal güncellemeler seçili istemciyi kullanır ve ayarlarını korur.
+- Uygulama pencereleri: dengeli düğme yerleşimi, daha belirgin ana işlemler ve Oyun dosyaları, istemci seçimi ile depolama pencerelerinde eksik çeviriler tamamlandı.
+- Forever: bildirilen Mali-G720/PanVK birleşimindeki siyah veya titreyen giriş ekranı için hedefli kare eşitleme çözümü eklendi.
+- Uygulama rehberi artık tam istemci indirmeyi gösterir ve Oyun dosyaları bölümündeki yeni düğmelerle uyumludur.
+
+1.5.12 güncellemesinden sonra sorun devam ederse bu sürümden yeni bir rapor gönderip ne olduğunu açıklayın.

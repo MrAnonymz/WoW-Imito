@@ -1,0 +1,1274 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="imito_l_d2bf59972de6" formatted="false">Akční lišta %s</string>
+    <string name="imito_l_0df9565aac93" formatted="false">Jízdní zvířata</string>
+    <string name="imito_l_60d40d9b2a83" formatted="false">Úkoly</string>
+    <string name="imito_l_89cf784f1348" formatted="false">Přiřadit kouzla</string>
+    <string name="imito_l_769239f13d47" formatted="false">Vybrat akci</string>
+    <string name="imito_l_d25d24870fbd" formatted="false">Dokončit přiřazování</string>
+    <string name="imito_l_36f92e7f0555" formatted="false">Prázdná pozice předmětu</string>
+    <string name="imito_l_cde36a79cedf" formatted="false">Prázdná pozice kouzla</string>
+    <string name="imito_l_9a7227031b0a" formatted="false">Přetáhněte sem kouzlo, předmět nebo makro.</string>
+    <string name="imito_l_3b0cc2e6b064" formatted="false">Vyberte naučené aktivní kouzlo.</string>
+    <string name="imito_l_693dd5cd90b1" formatted="false">Vyberte naučenou aktivní schopnost profese.</string>
+    <string name="imito_l_ba790cd0f6c0" formatted="false">Vyberte kouzlo, makro nebo předmět a pak klepněte na pozici</string>
+    <string name="imito_l_04e2e5916562" formatted="false">Vyberte kouzlo, profesi, makro nebo předmět a klepněte na pozici</string>
+    <string name="imito_l_e978c7a0d0f5" formatted="false">Vyberte použitelný předmět z batohu.</string>
+    <string name="imito_l_2e07b2222f4e" formatted="false">Klepněte na pozici, kterou chcete vyprázdnit</string>
+    <string name="imito_l_66360be80845" formatted="false">Pozice vyprázdněna. Klepněte na jinou pozici nebo na Hotovo.</string>
+    <string name="imito_l_f90749316b04" formatted="false">Klepněte na pozici kouzla v sadě A, B nebo C.</string>
+    <string name="imito_l_4963ed18e730" formatted="false">Klepněte na pozici kouzla. Sadu změníte pomocí A/B/C.</string>
+    <string name="imito_l_1099a74cbded" formatted="false">Jídlo a předměty vložte do jedné ze tří pozic pro předměty.</string>
+    <string name="imito_l_4f78cc250802" formatted="false">Akce přiřazujte mimo boj.</string>
+    <string name="imito_l_13f6ea79d0aa" formatted="false">Předměty přiřazujte mimo boj.</string>
+    <string name="imito_l_4ddf46390c1d" formatted="false">Kouzla přiřazujte mimo boj.</string>
+    <string name="imito_l_9f47b23f57a3" formatted="false">Rozhraní změňte po boji.</string>
+    <string name="imito_l_f0a130069dc9" formatted="false">Velikost rozhraní změňte po boji.</string>
+    <string name="imito_l_fbb8a4179a00" formatted="false">Akce upravte po boji.</string>
+    <string name="imito_l_1cf08d18b521" formatted="false">Ovládání nelze během boje měnit.</string>
+    <string name="imito_l_94ca2408ebcd" formatted="false">Před přesunem ovládacích prvků ukončete boj.</string>
+    <string name="imito_l_9a6c00e588f0" formatted="false">Rozložení upravte v Dotykovém rozhraní.</string>
+    <string name="imito_l_50ef49819ad4" formatted="false">Nejprve vyberte makro.</string>
+    <string name="imito_l_0e92765ab4d4" formatted="false">Nejprve vyberte kouzlo nebo makro.</string>
+    <string name="imito_l_2a5e909db7c5" formatted="false">Nejprve vyberte nebo vytvořte makro.</string>
+    <string name="imito_l_84a2a1d1e4be" formatted="false">Akce vozidel poskytuje hra.</string>
+    <string name="imito_l_363b296b8dce" formatted="false">Profese jsou dostupné po boji.</string>
+    <string name="imito_l_b36863b0e9aa" formatted="false">Profese jsou dostupné mimo boj.</string>
+    <string name="imito_l_ad9da7f9dc9e" formatted="false">Doplňky lze měnit po boji.</string>
+    <string name="imito_l_769e1beb02f0" formatted="false">Doplňky lze měnit mimo boj.</string>
+    <string name="imito_l_726184b60fc0" formatted="false">V Doplňcích zapněte MoveAnything, použijte změny a znovu načtěte rozhraní.</string>
+    <string name="imito_l_f812d89774a1" formatted="false">Výuku spusťte mimo boj se zapnutým dotykovým rozhraním.</string>
+    <string name="imito_l_4dc8cb7d5c39" formatted="false">Podrobnosti předmětu zobrazte po boji.</string>
+    <string name="imito_l_4c4e50eb637f" formatted="false">Během boje používejte rychlé pozice. Předměty lze přiřadit po boji.</string>
+    <string name="imito_l_c9686edd2d33" formatted="false">Vyberte použitelný předmět z batohu, například jídlo nebo lektvar.</string>
+    <string name="imito_l_2e516d87e8d8" formatted="false">Tento předmět není v batohu.</string>
+    <string name="imito_l_9497d1c18095" formatted="false">Předmět se změnil nebo je zaneprázdněný. Klepněte na něj znovu.</string>
+    <string name="imito_l_af300adc86af" formatted="false">Vybraný batoh se změnil nebo je zaneprázdněný. Klepněte na něj znovu.</string>
+    <string name="imito_l_2bcc10273e5d" formatted="false">Pozice batohu se změnila nebo je zaneprázdněná. Vyberte ji znovu.</string>
+    <string name="imito_l_aabfa0c39afa" formatted="false">Zavřete ostatní okna předmětů a vyberte předmět znovu.</string>
+    <string name="imito_l_3775594916f2" formatted="false">Nejprve zavřete okno obchodníka, banky nebo obchodu.</string>
+    <string name="imito_l_c3f7fbbd513b" formatted="false">Před vybavením batohu dokončete aktuální akci.</string>
+    <string name="imito_l_10e1557642f7" formatted="false">Nejprve umístěte držený předmět nebo akci zrušte.</string>
+    <string name="imito_l_df791d16905b" formatted="false">Nejprve umístěte držený objekt nebo akci zrušte.</string>
+    <string name="imito_l_588d264d7d71" formatted="false">Klepnutím na prázdnou pozici v batohu nebo výbavě umístěte předmět.</string>
+    <string name="imito_l_806a741e7c8a" formatted="false">Na kurzoru je předmět. Vložte jej do batohu nebo akci obvyklým způsobem zrušte.</string>
+    <string name="imito_l_c64cd2031ed4" formatted="false">Otevřete chat a zkuste odkaz vložit znovu.</string>
+    <string name="imito_l_3de57ff244fb" formatted="false">Otevřete chat a vyberte jeho jazyk.</string>
+    <string name="imito_l_f07215fa20f8" formatted="false">Pro tuto postavu nejsou dostupné žádné jazyky.</string>
+    <string name="imito_l_6126bc9ac531" formatted="false">Tento jazyk už pro postavu není dostupný.</string>
+    <string name="imito_l_6a507d31eb3c" formatted="false">Deník úkolů je prázdný.</string>
+    <string name="imito_l_a38fe7162143" formatted="false">Tento úkol už není v deníku úkolů.</string>
+    <string name="imito_l_a558ca503cec" formatted="false">Výběr doplňků byl uložen. Vybrané balíčky se připraví při příštím stisknutí tlačítka Hrát.</string>
+    <string name="imito_l_0c34de3120a1" formatted="false">Aktualizaci výběru doplňků se nepodařilo dokončit. Zkontrolujte přístup k úložišti a zkuste to znovu.</string>
+    <string name="imito_l_e6a252e81e2c" formatted="false">Nastavení doplňků tohoto klienta se nepodařilo načíst.</string>
+    <string name="imito_l_fcbd551179fa" formatted="false">Před správou doplňků nainstalujte WoW Forever.</string>
+    <string name="imito_l_1a6eaad5f98f" formatted="false">Otevřít složku doplňků</string>
+    <string name="imito_l_5f28a4ce7d0a" formatted="false">Otevřete správce souborů Androidu s podporou poskytovatelů úložiště a v seznamu umístění vyberte WoW Imito.</string>
+    <string name="imito_l_5b4ecd0a2e29" formatted="false">Nejprve vyberte herního klienta.</string>
+    <string name="imito_l_9aceb1b4f3c5" formatted="false">Tohoto klienta nelze uložit. Zkuste to znovu.</string>
+    <string name="imito_l_2bc7eee1f0e1" formatted="false">Některé soubory se nepodařilo odstranit. Zkuste to znovu.</string>
+    <string name="imito_l_0ad6b4b3c089" formatted="false">Nebyl nalezen úplný klient WoW. Přidejte klienta pomocí Herních souborů.</string>
+    <string name="imito_l_c6f6714af7a8" formatted="false">Rychlé hledání bylo dokončeno. V prohledaných složkách nebyl nalezen úplný klient. V Herních souborech vyberte složku ručně.</string>
+    <string name="imito_l_adfc64e01839" formatted="false">Znovu připojte úložiště klienta a zkuste to znovu.</string>
+    <string name="imito_l_add8ce4e51b2" formatted="false">Původní WoW</string>
+    <string name="imito_l_e5a8a2334e3c" formatted="false">Rebuffed: bezpečný</string>
+    <string name="imito_l_a0174bbdf6e4" formatted="false">Rebuffed: úplný</string>
+    <string name="imito_l_2c1a26112237" formatted="false">Android / obecný</string>
+    <string name="imito_l_8f369f5b28e2" formatted="false">Odin 2 / režim Odin</string>
+    <string name="imito_l_c17b560ee5b5" formatted="false">Odin 2 / režim Xbox</string>
+    <string name="imito_l_907f5a1fa3c1" formatted="false">Otevřít Battle.net</string>
+    <string name="imito_l_524cd777b3c1" formatted="false">Zapomenout přihlášení</string>
+    <string name="imito_l_fedce010cffc" formatted="false">Přepnout účet</string>
+    <string name="imito_l_6ad8b1690df4" formatted="false">Uložené přihlášení bylo odstraněno.</string>
+    <string name="imito_l_a0c61a21e471" formatted="false">Přihlaste se ke svému hernímu účtu.</string>
+    <string name="imito_l_b48905ac98aa" formatted="false">Aktualizace tohoto klienta se nepodařilo zkontrolovat. Zkontrolujte připojení a zkuste to znovu.</string>
+    <string name="imito_l_7425ebc5f6c6" formatted="false">Před hraním dokončete přerušenou aktualizaci tohoto klienta.</string>
+    <string name="imito_l_ec4596354ef9" formatted="false">Kontrola aktualizací %s…</string>
+    <string name="imito_l_eb2572cfe14b" formatted="false">Pro instalaci této aktualizace uvolněte %.2f GiB místa.</string>
+    <string name="imito_l_ab20521acd48" formatted="false">Vybraný klient se změnil. Před pokračováním ho znovu vyberte.</string>
+    <string name="imito_l_854cd6e1c0cd" formatted="false">Před aktualizací zavřete hru.</string>
+    <string name="imito_l_7ddc00558c08" formatted="false">Tato aktualizace nepatří vybranému klientovi.</string>
+    <string name="imito_l_e244da30b7af" formatted="false">Součást herního klienta</string>
+    <string name="imito_l_db31f3e8a0e9" formatted="false">Soubor aktualizace neprošel ověřením. Klepněte na Pokračovat a zkuste to znovu.</string>
+    <string name="imito_l_518950c1c2f0" formatted="false">Herní soubor neprošel ověřením. Klepněte na Pokračovat a zkuste to znovu.</string>
+    <string name="imito_l_b0ea39754a1f" formatted="false">Připojení není dostupné. Klepněte na Pokračovat a zkuste to znovu.</string>
+    <string name="imito_l_1b96c1438922" formatted="false">Nepodařilo se navázat zabezpečené připojení pro stahování. Zkontrolujte síť a datum zařízení.</string>
+    <string name="imito_l_4793a9408071" formatted="false">Stahování selhalo. Zkontrolujte připojení a volné místo, potom klepněte na Pokračovat.</string>
+    <string name="imito_l_e4ea53a05238" formatted="false">Nedostatek místa. Uvolněte dalších %.1f GiB.</string>
+    <string name="imito_l_5a9b0328919f" formatted="false">Pro tuto aktualizaci není dost místa. Je potřeba %.2f GiB volného místa.</string>
+    <string name="imito_l_c83b168a5595" formatted="false">Stahování selhalo. Zkontrolujte úložiště a klepněte na Pokračovat.</string>
+    <string name="imito_l_89c69e769dea" formatted="false">Stahování bylo přerušeno. Zkontrolujte odkaz na ZIP, síť a úložiště, potom klepněte na Pokračovat.</string>
+    <string name="imito_l_8ab10c71facc" formatted="false">V Herních souborech povolte přístup ke všem souborům, aby bylo možné stahovat do sdílené složky Client.</string>
+    <string name="imito_l_efdcc36cca67" formatted="false">Připojování k serveru ZIP…</string>
+    <string name="imito_l_6ff80f367878" formatted="false">Velikost není známá - rozbalování %s</string>
+    <string name="imito_l_b0b47d01a067" formatted="false">Hrát dál</string>
+    <string name="imito_l_43133e307ebe" formatted="false">Adresu serveru nelze uložit.</string>
+    <string name="imito_l_de3189fa62c4" formatted="false">Adresu serveru se nepodařilo uložit. Zkuste to znovu.</string>
+    <string name="imito_l_a194c063d988" formatted="false">Zadejte název serveru nebo adresu IPv4, případně s portem. Nezadávejte URL webové stránky.</string>
+    <string name="imito_l_ed46d154fb25" formatted="false">Stahování seznamu aktualizací…</string>
+    <string name="imito_l_3b1cc1c3837f" formatted="false">WoW Imito – stahování</string>
+    <string name="imito_l_0a507c7fd967" formatted="false">Složka aplikace</string>
+    <string name="imito_l_115c6093c04d" formatted="false">Vyberte složku aplikace nebo povolte přístup k jiné složce.</string>
+    <string name="imito_l_646652b66b2d" formatted="false">Současnou aplikaci ponechte nainstalovanou, abyste zachovali nastavení.</string>
+    <string name="imito_l_e5fd348318a5" formatted="false">Přihlášení je uložené. Můžete znovu zkusit Hrát bez dalšího zadávání údajů.</string>
+    <string name="imito_l_dbe879967daf" formatted="false">Potvrďte adresu serveru tohoto klienta nebo zadejte jinou.</string>
+    <string name="imito_l_89b1110f8b42" formatted="false">V nastavení Androidu povolte WoW Imito instalovat aktualizace.</string>
+    <string name="imito_l_d013efd5fd44" formatted="false">Pro výběr složky klienta WoW povolte přístup k úložišti.</string>
+    <string name="imito_l_fe074390c63e" formatted="false">Povolte přístup k úložišti pro hledání klientů WoW ve vnitřní paměti a na SD kartách.</string>
+    <string name="imito_l_558b95148833" formatted="false">Android připravuje aktualizaci. Při instalaci se WoW Imito zavře.</string>
+    <string name="imito_l_bacb3ae1bc2c" formatted="false">Aktualizace aplikace</string>
+    <string name="imito_l_cada4215d344" formatted="false">Nainstalovat aktualizaci</string>
+    <string name="imito_l_572b4e4107ee" formatted="false">Instalace aktualizace</string>
+    <string name="imito_l_4cafe226d70d" formatted="false">Aktualizace nenainstalována</string>
+    <string name="imito_l_71fddde4e39e" formatted="false">Instalátor Androidu nelze otevřít.</string>
+    <string name="imito_l_d1e69949dec4" formatted="false">Aplikaci nelze aktualizovat.</string>
+    <string name="imito_l_66a002e95245" formatted="false">Stažená aktualizace je připravená.</string>
+    <string name="imito_l_183bc8f6b89a" formatted="false">Výběr nelze uložit. Zkuste to znovu.</string>
+    <string name="imito_l_e56aa8c010e6" formatted="false">Najít klienty WoW</string>
+    <string name="imito_l_16ebfffa6fd1" formatted="false">Dokončit aktualizaci hry</string>
+    <string name="imito_l_80f810aa591c" formatted="false">Aktualizace hry</string>
+    <string name="imito_l_fd10f03bc8b0" formatted="false">Výchozí grafika</string>
+    <string name="imito_l_c9172607e1fd" formatted="false">Slabší zařízení</string>
+    <string name="imito_l_5d7ec41c7ae7" formatted="false">Hra je aktuální.</string>
+    <string name="imito_l_02f088a5524a" formatted="false">Přihlášení je bezpečně uložené v tomto zařízení.</string>
+    <string name="imito_l_5dce076bbd1c" formatted="false">Klepněte na Hrát a ve hře se přihlaste účtem tohoto serveru.</string>
+    <string name="imito_l_fea57eeab62c" formatted="false">Zadejte realmlist adresu poskytnutou serverem. Přihlaste se přímo ve hře.</string>
+    <string name="imito_l_40d85e69a024" formatted="false">Nejsou dostupní úplní klienti. Znovu připojte jejich úložiště nebo doplňte všechny herní soubory.</string>
+    <string name="imito_l_630b0c531b73" formatted="false">Složka není přístupná. Vyberte jinou nebo zkontrolujte oprávnění k úložišti.</string>
+    <string name="imito_l_82ce4350b78e" formatted="false">Pomozte udržet vývoj WoW Imito. Děkujeme za podporu!</string>
+    <string name="imito_l_a4070906d04b" formatted="false">Pro otevření stránky s příspěvky není dostupný prohlížeč.</string>
+    <string name="imito_l_804c5b0a8ac4" formatted="false">Příprava hlášení…</string>
+    <string name="imito_l_43149eb23c90" formatted="false">Server uložen.</string>
+    <string name="imito_l_786d73968b8a" formatted="false">Vykreslování textu uloženo pro příští spuštění hry.</string>
+    <string name="imito_l_d5022462391f" formatted="false">Aktualizace WoW Imito</string>
+    <string name="imito_l_d6d85ae7b104" formatted="false">Příprava klienta</string>
+    <string name="imito_l_80bc4fd9c9e2" formatted="false">Stahování a rozbalování</string>
+    <string name="imito_l_dcea72088dff" formatted="false">Stahování pozastaveno.</string>
+    <string name="imito_l_e8ea57004e45" formatted="false">Stahování přerušeno. Klepněte na Pokračovat.</string>
+    <string name="imito_l_0c2e76b8ad2d" formatted="false">Během stahování můžete aplikaci opustit.</string>
+    <string name="imito_l_05800780acd3" formatted="false">Stažení: až %.2f GiB.\nBěhem stahování můžete aplikaci opustit.</string>
+    <string name="imito_l_2b345aa422ba" formatted="false">Zrušit aktualizaci</string>
+    <string name="imito_l_c0fe938fbe15" formatted="false">Znovu zkusit zrušení</string>
+    <string name="imito_l_30f4798efd65" formatted="false">Hlášení hry</string>
+    <string name="imito_l_c4dc542b511f" formatted="false">Co se stalo?</string>
+    <string name="imito_l_8976ef8e973c" formatted="false">Hra spadla</string>
+    <string name="imito_l_fe431aa6fd46" formatted="false">Hra zamrzla</string>
+    <string name="imito_l_ffc85be02d55" formatted="false">Nízké FPS / trhání</string>
+    <string name="imito_l_fbc5706642d1" formatted="false">Chyba doplňku</string>
+    <string name="imito_l_f97e9da0e3b8" formatted="false">Jiné</string>
+    <string name="imito_l_5342e09f2729" formatted="false">Zapnout</string>
+    <string name="imito_l_06a77353be8d" formatted="false">Vyberte nejbližší možnost. Před odesláním můžete přidat podrobnosti.</string>
+    <string name="imito_l_0f497858236d" formatted="false">Nejprve vyberte herního klienta.</string>
+    <string name="imito_l_4c1a34239a0b" formatted="false">Automatická hlášení vypnuta. Odeslaná hlášení zůstávají veřejná.</string>
+    <string name="imito_l_af6195ceb1b2" formatted="false">Automatická hlášení zapnuta pro příští herní relace.</string>
+    <string name="imito_l_776f33873e38" formatted="false">Hlášení nelze exportovat.</string>
+    <string name="imito_l_33c7ec8e9cdc" formatted="false">Sdílení nelze otevřít.</string>
+    <string name="imito_l_5e91ac121db2" formatted="false">Okno sdílení nelze otevřít.</string>
+    <string name="imito_l_2b9798cc9b97" formatted="false">Výběr souborů nelze otevřít. Použijte Sdílet.</string>
+    <string name="imito_l_df09236649d2" formatted="false">Hlášení pádu nelze přečíst. Zkontrolujte přístup ke složce klienta.</string>
+    <string name="imito_l_452cfd57086f" formatted="false">Druhá obrazovka</string>
+    <string name="imito_l_7a32d7fe4e18" formatted="false">Android nemohl otevřít ovládání na tomto displeji. Hra zůstává na současné obrazovce.</string>
+    <string name="imito_l_eda5e1c0e3ed" formatted="false">ConsolePort není dostupný</string>
+    <string name="imito_l_fbab18e6e913" formatted="false">Volitelné doplňky</string>
+    <string name="imito_l_7973dd56f16a" formatted="false">Nezaškrtnuté balíčky se odstraní a nebudou se znovu instalovat. Nastavení postav a ovládání Imito zůstane zachované.</string>
+    <string name="imito_l_cb58d553f633" formatted="false">Doplňky Forever</string>
+    <string name="imito_l_1d57a0df1bfa" formatted="false">Otevírání Battle.net…</string>
+    <string name="imito_l_76b9346fb32a" formatted="false">Příprava Battle.net…</string>
+    <string name="imito_l_8b3b15a590d4" formatted="false">Načítání Battle.net…</string>
+    <string name="imito_l_77ab51bbb15c" formatted="false">Spouštění WoW Forever…</string>
+    <string name="imito_l_87fb55133db8" formatted="false">Odstranit instalaci Forever?</string>
+    <string name="imito_l_96800518d7ac" formatted="false">Odstranit WoW Forever?</string>
+    <string name="imito_l_487f9c333a2f" formatted="false">Odstranit instalaci</string>
+    <string name="imito_l_8481f9fcafab" formatted="false">Odstraňování WoW Forever…</string>
+    <string name="imito_l_71969b7618a1" formatted="false">WoW Forever odstraněn</string>
+    <string name="imito_l_ffa530f8c7ea" formatted="false">WoW Forever nelze odstranit</string>
+    <string name="imito_l_e1cf4657c990" formatted="false">Odstraňování místních herních souborů.</string>
+    <string name="imito_l_05fbd71d17f3" formatted="false">Místní soubory byly odstraněny.</string>
+    <string name="imito_l_8c583636636e" formatted="false">Smazat z tohoto zařízení WoW Forever, Battle.net, jejich místní nastavení a uložené přihlášení?</string>
+    <string name="imito_l_499025694892" formatted="false">Ostatní klienti WoW ani postavy uložené na serveru se nesmažou. Pro další hraní Forever bude nutné hru znovu stáhnout a přihlásit se.</string>
+    <string name="imito_l_93ee778e4def" formatted="false">Kontroluji aktualizaci…</string>
+    <string name="imito_l_116738fcc3c6" formatted="false">Připravuji aktualizaci…</string>
+    <string name="imito_l_5527a769c865" formatted="false">Stahuji úplnou aktualizaci…</string>
+    <string name="imito_l_69495f20b80a" formatted="false">Stahuji %s</string>
+    <string name="imito_l_54dde5eafd65" formatted="false">Stáhnout znovu</string>
+    <string name="imito_l_003977f0b57d" formatted="false">Stáhnout nyní</string>
+    <string name="imito_l_22499848a016" formatted="false">Kód %s</string>
+    <string name="imito_l_50ecf3165cc0" formatted="false">Android nedokázal aktualizaci automaticky nainstalovat.</string>
+    <string name="imito_l_6dcbd9aaf6f1" formatted="false">Android nedokázal aktualizaci nainstalovat.</string>
+    <string name="imito_l_a52e5ab727ce" formatted="false">Android ruší aktualizaci. WoW Imito můžeš zavřít.</string>
+    <string name="imito_l_def574b4b7f9" formatted="false">Android potřebuje k instalaci této aktualizace více volného místa v interním úložišti.</string>
+    <string name="imito_l_48a4f41e3f3a" formatted="false">Android odmítl podpis této aktualizace.</string>
+    <string name="imito_l_6a7824231530" formatted="false">Ponech současnou aplikaci nainstalovanou, aby se zachovala tvá nastavení. Můžeš to zkusit znovu nebo znovu stáhnout úplnou aktualizaci.</string>
+    <string name="imito_l_3838402e97d1" formatted="false">Aktualizaci se nepodařilo stáhnout. Zkontroluj připojení a úložiště a zkus to znovu.</string>
+    <string name="imito_l_c153de542d6d" formatted="false">Stahování aplikace se nepodařilo spustit.</string>
+    <string name="imito_l_1c684cb352a1" formatted="false">Aktualizaci se nepodařilo ověřit. Stáhni ji prosím znovu.</string>
+    <string name="imito_l_2bbce23e4ea4" formatted="false">Před stažením této aktualizace uvolni více místa v interním úložišti.</string>
+    <string name="imito_l_1102b7fde1a5" formatted="false">Úložiště pro aktualizaci se nepodařilo připravit.</string>
+    <string name="imito_l_eff303568ea1" formatted="false">Průběh aktualizace se nepodařilo uložit.</string>
+    <string name="imito_l_780a64bc0c89" formatted="false">Stažená aktualizace je neúplná nebo poškozená.</string>
+    <string name="imito_l_eb70999affdb" formatted="false">Tento soubor APK není kompatibilní podepsanou aktualizací této aplikace.</string>
+    <string name="imito_l_a49879cbdb0b" formatted="false">Nastavení pro slabší zařízení použito. Rozlišení %s.</string>
+    <string name="imito_l_39e0daa35498" formatted="false">Grafika nastavena na nízké detaily, rozlišení %s.</string>
+    <string name="imito_l_70d983389e51" formatted="false">Pro instalaci není dost místa v interním úložišti. Je potřeba 2.00 GiB; k dispozici je %.2f GiB. Herní soubory mohou zůstat na SD kartě.</string>
+    <string name="imito_l_569ca49f4aaf" formatted="false">Nainstalovat</string>
+    <string name="imito_l_ac20a57bfde0" formatted="false">Skrýt</string>
+    <string name="imito_l_e213c161d5ce" formatted="false">Povolit</string>
+    <string name="imito_l_2e99a1bc1965" formatted="false">Zavřít aplikaci</string>
+    <string name="imito_l_d8ffa5d97730" formatted="false">Poznámky k vydání</string>
+    <string name="imito_l_9012e045c2e6" formatted="false">Je dostupná nová verze %s</string>
+    <string name="imito_l_22236ec18d7b" formatted="false">Úložiště není dostupné.</string>
+    <string name="imito_l_c096fe5ed9cc" formatted="false">Aktualizace je nainstalovaná. Klepnutím otevřeš WoW Imito.</string>
+    <string name="imito_l_fc465aa60374" formatted="false">Grafický ovladač</string>
+    <string name="imito_l_39702ddc78da" formatted="false">Grafický ovladač: %1$s</string>
+    <string name="imito_l_a73528317046" formatted="false">Pouze pro tohoto klienta. Automatický výběr používá doporučený ovladač pro vaše zařízení.</string>
+    <string name="imito_l_0b392f2f25ab" formatted="false">Vyberte důvěryhodný balíček ovladače Vulkan pro Android (.zip nebo kompatibilní .wcp). Před použitím se ověří kompatibilita.</string>
+    <string name="imito_l_93df8676075d" formatted="false">Importovat ovladač…</string>
+    <string name="imito_l_0c4763b99d8c" formatted="false">Pro Turnip vyberte soubor ZIP pro Android určený pro X11 nebo AdrenoTools.</string>
+    <string name="imito_l_1f50a5766bc3" formatted="false">Obnovit automatický výběr</string>
+    <string name="imito_l_b3e303601bb5" formatted="false">Není k dispozici výběr souborů.</string>
+    <string name="imito_l_521a68b48110" formatted="false">Ověřuje se kompatibilita ovladače…</string>
+    <string name="imito_l_300b72c850a6" formatted="false">Používá se vybraný ovladač…</string>
+    <string name="imito_l_6ce2dd83fc16" formatted="false">Grafický ovladač se nepodařilo obnovit. Zkuste to znovu.</string>
+    <string name="imito_l_5601ffabc5ba" formatted="false">Vlastní ovladač</string>
+    <string name="imito_l_36fecdeaeeac" formatted="false">Vlastní ovladače Vulkan jsou dostupné pouze pro klasické klienty.</string>
+    <string name="imito_l_e1e8fa9564fc" formatted="false">Před změnou grafického ovladače zavřete hru nebo počkejte na dokončení aktuální úlohy.</string>
+    <string name="imito_l_0bbee1bf5cbc" formatted="false">Toto není platný balíček ovladače Vulkan pro Android.</string>
+    <string name="imito_l_a58400a487b8" formatted="false">Tento balíček obsahuje součást běhového prostředí, nikoli kompatibilní ovladač Vulkan pro Android.</string>
+    <string name="imito_l_3291bdca82d7" formatted="false">Tento ovladač není kompatibilní s touto verzí Androidu, procesorem nebo velikostí paměťové stránky.</string>
+    <string name="imito_l_a04ba17c7e44" formatted="false">Tento ovladač neprošel kontrolami Vulkan a zobrazení. Předchozí ovladač zůstává beze změny.</string>
+    <string name="imito_l_55884881f49d" formatted="false">Grafický ovladač se nepodařilo importovat. Zkontrolujte přístup k úložišti a zkuste to znovu.</string>
+    <string name="imito_l_e665887c2ff4" formatted="false">Vybraný ovladač je třeba znovu importovat a ověřit nebo obnovit automatický výběr.</string>
+    <string name="imito_l_1d1be9a82c23" formatted="false">Hrát bez aktualizace</string>
+    <string name="imito_l_d0db8b5e364b" formatted="false">Možnosti</string>
+    <string name="imito_l_7d9eb7acb13e" formatted="false">Zavřít</string>
+    <string name="imito_l_19766ed6ccb2" formatted="false">Zrušit</string>
+    <string name="imito_l_565339bc4d33" formatted="false">OK</string>
+    <string name="imito_l_11a6767d5674" formatted="false">Hotovo</string>
+    <string name="imito_l_76900f1bfd16" formatted="false">Zpět</string>
+    <string name="imito_l_1ff57a29d7c9" formatted="false">Další</string>
+    <string name="imito_l_28d03596d24e" formatted="false">Přeskočit</string>
+    <string name="imito_l_1509f561f241" formatted="false">Uložit</string>
+    <string name="imito_l_daee7606b339" formatted="false">Obnovit</string>
+    <string name="imito_l_c3812fc4acb8" formatted="false">Odstranit</string>
+    <string name="imito_l_e2d0a54968ea" formatted="false">Smazat</string>
+    <string name="imito_l_942087cc2d41" formatted="false">Zkusit znovu</string>
+    <string name="imito_l_436e61016e26" formatted="false">Hrát</string>
+    <string name="imito_l_f53a7ab988e2" formatted="false">HRÁT</string>
+    <string name="imito_l_5c412a262086" formatted="false">Hra</string>
+    <string name="imito_l_a874fca87cdd" formatted="false">Grafika</string>
+    <string name="imito_l_2316810a5de3" formatted="false">Klávesnice</string>
+    <string name="imito_l_31df66dc9f06" formatted="false">Ovladač</string>
+    <string name="imito_l_be91940b79f4" formatted="false">Podpora</string>
+    <string name="imito_l_53de38dec81e" formatted="false">Nahlásit problém</string>
+    <string name="imito_l_1cf163dcff91" formatted="false">Soubory hry</string>
+    <string name="imito_l_1360d633b8e6" formatted="false">Najít klienty</string>
+    <string name="imito_l_8bf716b1267e" formatted="false">Vybrat klienta</string>
+    <string name="imito_l_6fc4a3535451" formatted="false">Tvoje hra</string>
+    <string name="imito_l_4e1c5c5010c0" formatted="false">Nastavit server</string>
+    <string name="imito_l_90dab7caecf4" formatted="false">Potvrdit server</string>
+    <string name="imito_l_16199408c1b3" formatted="false">Použít klienta</string>
+    <string name="imito_l_416af2eda28e" formatted="false">Spravovat doplňky</string>
+    <string name="imito_l_fb1c9bb29360" formatted="false">Účty Battle.net</string>
+    <string name="imito_l_9793dc5d2828" formatted="false">Přepnout účet WoW</string>
+    <string name="imito_l_169ddbe5f0a8" formatted="false">Odhlásit se z Battle.net</string>
+    <string name="imito_l_e8ec0d9d0dcf" formatted="false">Automaticky hledat klienty</string>
+    <string name="imito_l_a4fe65264ef7" formatted="false">Jazyk</string>
+    <string name="imito_l_7ac4ee0cbaec" formatted="false">Jazyk: %1$s</string>
+    <string name="imito_l_3400d717d1e5" formatted="false">Vyber jazyk aplikace a Imito Touch UI. Jazyk herního klienta se nezmění.</string>
+    <string name="imito_l_e660f8034378" formatted="false">Výkon a grafika</string>
+    <string name="imito_l_a467a96e2435" formatted="false">Úsporný režim</string>
+    <string name="imito_l_d1a54a07b127" formatted="false">Úsporný režim (%1$d FPS)</string>
+    <string name="imito_l_fd19c5ecb67b" formatted="false">Úsporný limit: %1$d FPS</string>
+    <string name="imito_l_9bd3a08da26d" formatted="false">Obnovit výchozí grafiku</string>
+    <string name="imito_l_774e9eb96d92" formatted="false">Grafika pro slabší zařízení</string>
+    <string name="imito_l_c098b25dd92d" formatted="false">Vykreslování textu</string>
+    <string name="imito_l_d6eafe823591" formatted="false">Stáhnout</string>
+    <string name="imito_l_c1c1009d3f37" formatted="false">Aktualizovat</string>
+    <string name="imito_l_3dd175d52e10" formatted="false">Aktualizovat %1$s</string>
+    <string name="imito_l_c91ee0f2799d" formatted="false">Přispět</string>
+    <string name="imito_l_b79cac926e0b" formatted="false">Nápověda</string>
+    <string name="imito_l_49c266baaaa7" formatted="false">Hledat</string>
+    <string name="imito_l_31e392d1c037" formatted="false">Použít</string>
+    <string name="imito_l_73b6e48a1b55" formatted="false">Později</string>
+    <string name="imito_l_6b808f0a7fde" formatted="false">Spustit tutoriál</string>
+    <string name="imito_l_bdc090ec61e3" formatted="false">Obnovit</string>
+    <string name="imito_l_aea6cb62ff19" formatted="false">Pohybujte se joystickem. Tažením po prázdném místě ve světě otáčejte kamerou. Klepnutí vybere cíl, dvojité klepnutí provede interakci. Tlačítko Cíl přepíná nepřátele a Skok skáče.</string>
+    <string name="imito_l_8fa33b629466" formatted="false">A / B / C přepíná stránky akcí. Do slotů kouzel přiřaďte naučená kouzla, schopnosti profesí a makra. Jídlo, lektvary a jiné použitelné předměty patří do tří rychlých slotů. Přiřazení měňte mimo boj.</string>
+    <string name="imito_l_70602b19059d" formatted="false">Menu otevírá herní okna a nastavení dotykového rozhraní. Pro klávesnici otevřete Chat a Psát. Seznamy a texty úkolů posouvejte prstem. Tutoriál spustíte přes Menu &gt; Dotykové rozhraní &gt; Spustit tutoriál.</string>
+    <string name="imito_l_82f3d136d4c9" formatted="false">Jednorázové nastavení</string>
+    <string name="imito_l_144a6b15703d" formatted="false">**1. Připojte** ovladač k Androidu přes Bluetooth nebo USB.</string>
+    <string name="imito_l_8bb5a1312005" formatted="false">**2. Zapněte vstup z ovladače** v nabídce Možnosti &gt; Ovladač.</string>
+    <string name="imito_l_2d132e6c5e86" formatted="false">**3. Otevřete Doplňky (AddOns)** ve hře příkazem /imito nebo na výběru postavy. Zapněte **ConsolePort** a znovu načtěte rozhraní.</string>
+    <string name="imito_l_65ed8aa1d6bc" formatted="false">**4. Nechte WoW Imito Input zapnutý**, aby společně fungoval ovladač i klávesnice. V původní Vanille a TBC nechte zapnutý také **WoW Imito Touch UI / ImitoLegacy**; ConsolePort Legacy využívá jeho propojení vstupu.</string>
+    <string name="imito_l_592f46b4173c" formatted="false">Výběr rozhraní</string>
+    <string name="imito_l_ce4a1e8be857" formatted="false">ConsolePort a WoW Imito Touch UI jsou alternativní rozhraní. Ve Vanille a TBC zapnutí ConsolePortu skryje dotykové akční lišty. Obnovíte je vypnutím ConsolePortu a opětovným načtením rozhraní.</string>
+    <string name="imito_l_7448b3bd6e0b" formatted="false">ConsolePort je volitelný a ve výchozím stavu vypnutý. Připojení ani odpojení ovladače nemění výběr doplňků. Při opětovném načtení se zachová přiřazení kouzel i nastavení.</string>
+    <string name="imito_l_67e469539371" formatted="false">Správné označení tlačítek</string>
+    <string name="imito_l_028be5bdc829" formatted="false">Začněte volbou **Automaticky** v Možnosti &gt; Ovladač &gt; Označení ovladače. Pokud označení neodpovídá tlačítkům, vyberte zařízení ručně. Přiřazení akcí upravíte v ConsolePortu v části **Bindings**.</string>
+    <string name="imito_l_390e9c49c9db" formatted="false">V původních klientech **Vanilla 1.12.1 / TBC 2.4.3** přetáhněte mimo boj kouzla, předměty nebo makra do pozic ovladače. Pro přiřazení do jiné vrstvy podržte příslušný modifikátor. Tyto pozice používají akční lišty hry. Návod pro starší klienty otevřete tlačítkem **ConsolePort** na akční liště nebo příkazem **/cp**.</string>
+    <string name="imito_l_a3295a42058f" formatted="false">Pohyb a akce</string>
+    <string name="imito_l_6414f67f4dc8" formatted="false">**Levá páčka:** pohyb. **Pravá páčka:** otáčení kamery.</string>
+    <string name="imito_l_36b796d81bfa" formatted="false">**A / Cross:** skok v základní vrstvě.</string>
+    <string name="imito_l_17de9f6eba67" formatted="false">**LT / L2 a RT / R2:** podržením jedné nebo obou spouští vyberete jinou vrstvu akcí.</string>
+    <string name="imito_l_dd2c28308c75" formatted="false">**Čelní tlačítka, horní ramenní tlačítka a směrový kříž:** používají akce zobrazené v ConsolePortu.</string>
+    <string name="imito_l_46e978d0c193" formatted="false">Zkratky</string>
+    <string name="imito_l_0e43fc307a90" formatted="false">Následující kombinace používají názvy tlačítek Xbox.</string>
+    <string name="imito_l_c65c8fa0af71" formatted="false">**View / Share / Create:** batohy. **Menu / Options:** nabídka hry.</string>
+    <string name="imito_l_d0f081d809da" formatted="false">**LT + LB:** další nepřítel.</string>
+    <string name="imito_l_0c901eb9c1f7" formatted="false">**LT + Menu:** automatický běh. **RT + Menu:** výběr skupiny nebo raidu.</string>
+    <string name="imito_l_7eb5aef8df76" formatted="false">**Obě spouště + Menu:** chat.</string>
+    <string name="imito_l_4191aa3ab6ee" formatted="false">**Obě spouště + A:** kruhová nabídka funkcí. Pohněte levou páčkou a poté uvolněte A pro výběr.</string>
+    <string name="imito_l_477b4e91d783" formatted="false">Výše uvedené zkratky pro výběr skupiny a kruhovou nabídku patří doplňkům pro Wrath/Forever. **ConsolePort Legacy** používá tyto pozice jako běžné akční sloty.</string>
+    <string name="imito_l_839565de1cce" formatted="false">Okna a volný kurzor</string>
+    <string name="imito_l_99fb087f52e2" formatted="false">V oknech levá páčka slouží k navigaci a pravá pohybuje kurzorem. Tlačítkem **R3** zapnete nebo vypnete volný kurzor.</string>
+    <string name="imito_l_d94ab1b49a8d" formatted="false">V původní **Vanille a TBC** se okna ovládají přímo kurzorem: levá páčka posouvá obsah, pravá ukazuje, A kliká a B zavírá.</string>
+    <string name="imito_l_bfb360966d50" formatted="false">**A:** kliknutí nebo tažení. **X:** pravé kliknutí.</string>
+    <string name="imito_l_41a3cdd78c6b" formatted="false">**B:** zpět. **Y:** klávesnice Androidu.</string>
+    <string name="imito_l_407ab2fbfe72" formatted="false">**Levá páčka:** posun obsahu v režimu volného kurzoru.</string>
+    <string name="imito_l_7e302eeda64d" formatted="false">**Touchpad DualSense:** pohyb kurzoru nebo otáčení kamery při hraní. Klepnutí či stisk provede kliknutí pouze v režimu kurzoru.</string>
+    <string name="imito_l_e2d463f5b49b" formatted="false">Drahokamy a klikání s modifikátory</string>
+    <string name="imito_l_966e615284ea" formatted="false">S ConsolePortem stiskněte **R3** pro volný kurzor. Ukažte na předmět se sockety, podržte **LT / L2 (Shift)** a stiskněte **X / Square (pravé kliknutí)**. Uvolněte X před LT. Pokud jste modifikátory ConsolePortu změnili na LB/LT nebo LB/RB, podržte místo toho **LB / L1**.</string>
+    <string name="imito_l_928cd2deef10" formatted="false">Bez ConsolePortu otevřete batohy nebo stiskněte **View / Share / Create** pro kurzor. Poté podržte **LT / L2** a stiskněte **X / Square**. Při hraní zůstává LT přiřazený skoku.</string>
+    <string name="imito_l_7c1dd70ac0c2" formatted="false">V dotykovém rozhraní klepněte na předmět a zvolte **Vložit drahokamy**. U nasazené výbavy klepněte na její pozici a pak na **Vložit drahokamy**. V okně socketů vezměte drahokam z batohu, vložte ho do socketu a potvrďte tlačítkem hry.</string>
+    <string name="imito_l_456f1a6556f0" formatted="false">Odin 2</string>
+    <string name="imito_l_5815a9a5a159" formatted="false">Jsou podporovány režimy firmwaru Odin a Xbox. Lze použít režimy spouští Analog, Digital i Both.</string>
+    <string name="imito_l_1819b22eaa23" formatted="false">V režimu Xbox se liší písmena čelních tlačítek. Pokud volba Automaticky nerozpozná režim firmwaru, zvolte odpovídající označení **Odin 2**. M1/M2 se řídí mapováním ve firmwaru.</string>
+    <string name="imito_l_f1eb07da85fe" formatted="false">Razer Kishi V2 pro Android</string>
+    <string name="imito_l_49f36aa3fa1b" formatted="false">Připojte přímo přes USB-C. ABXY, L1/R1, L2/R2 a L3/R3 používají nativní vstup Androidu.</string>
+    <string name="imito_l_23d3abe94208" formatted="false">Nexus je volitelný pro přemapování M1/M2. Pro WoW Imito v něm nechte **Virtual Controller mode vypnutý**. Nexus/Share může být vyhrazen systémem Android. V případě potřeby vyberte označení Kishi ručně.</string>
+    <string name="imito_l_0679a6387e38" formatted="false">Další ovladače pro Android</string>
+    <string name="imito_l_53fb9ebf62d4" formatted="false">Xbox, DualShock, DualSense, Backbone, GameSir, 8BitDo a další HID gamepady pro Android používají standardní tlačítka a osy.</string>
+    <string name="imito_l_8d2e3090a05b" formatted="false">Použijte režim **Android/HID** nebo kompatibilní **X-input**. Vypněte mapování dotyků obrazovky a překryvné vrstvy virtuální myši. U přemapovaných tlačítek nebo ovladačů pro PlayStation od jiných výrobců vyberte označení ručně.</string>
+    <string name="imito_l_6876ab2ee6bd" formatted="false">Guide/Home, přídavná zadní tlačítka a vibrace závisejí na tom, co zpřístupňuje Android.</string>
+    <string name="imito_l_831d0f72d242" formatted="false">Začínáme</string>
+    <string name="imito_l_d452583a74d0" formatted="false">Tlačítka</string>
+    <string name="imito_l_3171372fdc35" formatted="false">Tipy pro zařízení</string>
+    <string name="imito_l_55490a4bf3a8" formatted="false">Nahoru</string>
+    <string name="imito_l_b86d11af7918" formatted="false">Dolů</string>
+    <string name="imito_l_58eb9032e3bb" formatted="false">Vlevo</string>
+    <string name="imito_l_dcc839a4015c" formatted="false">Zobrazení</string>
+    <string name="imito_l_29887a5ff984" formatted="false">Sdílet</string>
+    <string name="imito_l_a0252691b5dc" formatted="false">Trojúhelník</string>
+    <string name="imito_l_b93d3bcecff5" formatted="false">Kruh</string>
+    <string name="imito_l_1fc0e7076bb4" formatted="false">Křížek</string>
+    <string name="imito_l_c11092bc0861" formatted="false">Čtverec</string>
+    <string name="imito_l_546d3268c8ee" formatted="false">Chat ovladače</string>
+    <string name="imito_l_8fe421efa183" formatted="false">Vrstva ovladače %s, akce %s</string>
+    <string name="imito_l_9ed054976959" formatted="false">Kouzlo %s - %s</string>
+    <string name="imito_l_0b6182b74aad" formatted="false">Předmět %s - %s</string>
+    <string name="imito_l_4f3a9bd00397" formatted="false">Povolání</string>
+    <string name="imito_l_8f0d1b30eba5" formatted="false">Zvíře</string>
+    <string name="imito_l_4cd548f3cc29" formatted="false">Útok</string>
+    <string name="imito_l_641d1ef657bd" formatted="false">Následovat</string>
+    <string name="imito_l_08fd1de4b04d" formatted="false">Zůstat</string>
+    <string name="imito_l_4ad0cc8ec008" formatted="false">Agresivní</string>
+    <string name="imito_l_892ad8f258bc" formatted="false">Obranný</string>
+    <string name="imito_l_78c04330e989" formatted="false">Pasivní</string>
+    <string name="imito_l_18e556f7feed" formatted="false">Ovládnutí</string>
+    <string name="imito_l_c218e58cb1ce" formatted="false">Totemy</string>
+    <string name="imito_l_a62394ba4acc" formatted="false">Vozidlo</string>
+    <string name="imito_l_d274b1bb8a2c" formatted="false">Zadejte adresu serveru WoW 3.3.5a. Na ostatních serverech se přihlaste přímo ve hře pomocí účtu daného serveru. Některé servery vyžadují vlastní soubory klienta.</string>
+    <string name="imito_l_0b6d7bd99a2a" formatted="false">Poznámky k této nainstalované verzi nejsou dostupné.</string>
+    <string name="imito_l_9150c834ed48" formatted="false">Odstranit Battle.net, uložené přihlášení a propojení s vybranou složkou Forever?</string>
+    <string name="imito_l_fc153324ae23" formatted="false">Soubory na externím úložišti budou zachovány. Ostatní klienti WoW ani postavy uložené na serveru nebudou odstraněny.</string>
+    <string name="imito_l_879e1cfd8125" formatted="false">Battle.net · Úložiště aplikace</string>
+    <string name="imito_l_572246d71fae" formatted="false">Vyžaduje alespoň 8 GB fyzické RAM</string>
+    <string name="imito_l_bf451c748837" formatted="false">Úložiště aplikace / Klient</string>
+    <string name="imito_l_8701c297a21e" formatted="false">Interní úložiště</string>
+    <string name="imito_l_c95521535ba8" formatted="false">Odstranit WoW Forever a Battle.net</string>
+    <string name="imito_l_2eee42306797" formatted="false">Adresa herního serveru</string>
+    <string name="imito_l_98025033a226" formatted="false">Dotykové ovládání WoW Imito</string>
+    <string name="imito_l_c40c747ee79e" formatted="false">HUD</string>
+    <string name="imito_l_5a3452eb50bc" formatted="false">Obrazovky</string>
+    <string name="imito_l_27445f6ab61d" formatted="false">Cíle</string>
+    <string name="imito_l_2fb10776286d" formatted="false">Touchpad</string>
+    <string name="imito_l_acfc5be785a9" formatted="false">Odpojit</string>
+    <string name="imito_l_707407ae3291" formatted="false">Obrazovka %d (%d x %d)</string>
+    <string name="imito_l_fe52b4369bb1" formatted="false">Spusť hru s připojenou druhou obrazovkou, aby se zde zobrazovalo živé herní rozhraní.</string>
+    <string name="imito_l_da3389d0d60e" formatted="false">Levé / tažení</string>
+    <string name="imito_l_883361d5d682" formatted="false">Vpravo</string>
+    <string name="imito_l_c2721de778cf" formatted="false">Posun +</string>
+    <string name="imito_l_707065cc7879" formatted="false">Posun -</string>
+    <string name="imito_l_85bc0f95858d" formatted="false">Sebe</string>
+    <string name="imito_l_46cf87dab082" formatted="false">Člen skupiny 1</string>
+    <string name="imito_l_6db2585f102c" formatted="false">Člen skupiny 2</string>
+    <string name="imito_l_1c092aadb8cf" formatted="false">Člen skupiny 3</string>
+    <string name="imito_l_ad126a0cad17" formatted="false">Člen skupiny 4</string>
+    <string name="imito_l_fe0548e48566" formatted="false">Další nepřítel</string>
+    <string name="imito_l_149d7223044a" formatted="false">Předchozí nepřítel</string>
+    <string name="imito_l_e33073da0611" formatted="false">Zrušit cíl</string>
+    <string name="imito_l_2e544a292f69" formatted="false">Shift</string>
+    <string name="imito_l_e2ee2909fe27" formatted="false">Ctrl</string>
+    <string name="imito_l_c91da2e0203b" formatted="false">Alt</string>
+    <string name="imito_l_b5d4045c3f46" formatted="false">ABC</string>
+    <string name="imito_l_9491fc41c391" formatted="false">Symboly</string>
+    <string name="imito_l_52f878edb34f" formatted="false">Esc</string>
+    <string name="imito_l_90ddf1963abb" formatted="false">Tab</string>
+    <string name="imito_l_20eac5aae274" formatted="false">Mezerník</string>
+    <string name="imito_l_292fffe328d0" formatted="false">Backspace</string>
+    <string name="imito_l_dc8659db6d41" formatted="false">Enter</string>
+    <string name="imito_l_b3e322d06a9b" formatted="false">Touchpad na druhé obrazovce: klepnutím klikneš, dvěma prsty posouváš</string>
+    <string name="imito_l_1376aac6cb6b" formatted="false">Pohyb kurzoru · posouvání dvěma prsty</string>
+    <string name="imito_l_ebf7f0651073" formatted="false">Živé herní rozhraní. Ovládej ho klepnutím, posouvej tažením nahoru nebo dolů.</string>
+    <string name="imito_l_f421edbd1a55" formatted="false">Vyber druhou obrazovku. Tlačítko přesuneš přetažením.</string>
+    <string name="imito_l_068351b9877c" formatted="false">Zobrazuj živou minimapu, chat a sledované úkoly na samostatné druhé obrazovce. K dispozici je i výběr členů skupiny, touchpad a klávesnice. Ve výchozím stavu vypnuto; druhou obrazovku připoj před spuštěním hry.</string>
+    <string name="imito_l_5b0624aadf07" formatted="false">Použít %1$s?</string>
+    <string name="imito_l_bee2ce95d8a6" formatted="false">Vaši volbu si zapamatujeme. Změníte ji v Nastavení.</string>
+    <string name="imito_l_ed5a760c30e5" formatted="false">Vybrat jiný účet</string>
+    <string name="imito_l_ed317470e83f" formatted="false">Herní soubory nalezeny</string>
+    <string name="imito_l_0dd1a307d174" formatted="false">Vybraná složka Foreveru není dostupná. Znovu připoj úložiště a zkus to znovu.</string>
+    <string name="imito_l_457983ef75e7" formatted="false">Před výběrem jiné instalace odstraň místní instalaci a nastavení Foreveru. Soubory na externím úložišti zůstanou zachované.</string>
+    <string name="imito_l_c926def94290" formatted="false">Vyber složku hry v interním úložišti nebo na SD kartě, nikoli kořenovou složku úložiště.</string>
+    <string name="imito_l_72b5c36aefa6" formatted="false">Vybranou složku Foreveru se nepodařilo připojit. Její herní soubory se nezměnily.</string>
+    <string name="imito_l_dc12fbf3c797" formatted="false">Vybrané úložiště Foreveru není platné.</string>
+    <string name="imito_l_08f214b4b556" formatted="false">Vyber složku hry mimo Android/data a Android/obb.</string>
+    <string name="imito_l_07a7189d9456" formatted="false">Složka Foreveru byla přesunuta nebo odkazuje na jiné umístění. Vyber ji znovu.</string>
+    <string name="imito_l_4742a63f02ed" formatted="false">Vybraná složka Foreveru je jen pro čtení. Povol přístup k úložišti, aby ji Battle.net mohl aktualizovat.</string>
+    <string name="imito_l_54ff02ee50c9" formatted="false">Odkaz na instalaci Foreveru nepatří k tomuto výběru.</string>
+    <string name="imito_l_42269551ba9a" formatted="false">Stávající instalace Foreveru nebude nahrazena.</string>
+    <string name="imito_l_1edda1e06d88" formatted="false">Stávající instalace Foreveru nebude nahrazena. Chceš-li použít jinou složku, nejprve odstraň její místní instalaci a nastavení.</string>
+    <string name="imito_l_8ec36d1db722" formatted="false">Uložený výběr úložiště Foreveru není platný.</string>
+    <string name="imito_l_b06c61c7e5e9" formatted="false">Vybraná cesta k Foreveru je příliš dlouhá nebo neplatná.</string>
+    <string name="imito_l_ffb679d01c12" formatted="false">Cesta k soukromému úložišti Foreveru v aplikaci není platná.</string>
+    <string name="imito_l_fa6546b41875" formatted="false">Vyber původní složku Foreveru, nikoli odkaz na ni.</string>
+    <string name="imito_l_66d5f10f615f" formatted="false">Vyber složku World of Warcraft obsahující .build.info a Data.</string>
+    <string name="imito_l_fb711a860faf" formatted="false">V této složce nebyla rozpoznána data WoW Forever. Vyber složku World of Warcraft obsahující .build.info a Data.</string>
+    <string name="imito_l_1a03a2e8f1fb" formatted="false">Chybí složka Data pro Forever. Vyber složku s kompletní instalací.</string>
+    <string name="imito_l_aebcf05a182f" formatted="false">Odstranit Battle.net, uložené přihlášení a propojení s vybranou složkou Foreveru?\n\nSoubory na externím úložišti zůstanou zachované. Ostatní klienti WoW ani postavy uložené na serveru nebudou odstraněni.</string>
+    <string name="imito_l_8edc21470aee" formatted="false">Odstraňuje se místní instalace a nastavení aplikace. Soubory na externím úložišti zůstanou zachované.</string>
+    <string name="imito_l_4bd060897b8a" formatted="false">Místní instalace a nastavení aplikace byly odstraněny. Soubory na externím úložišti zůstaly zachované.</string>
+    <string name="imito_l_5bfe440e4997" formatted="false">Battle.net · Vybraná složka hry</string>
+    <string name="imito_l_7a5f03b5e3a3" formatted="false">Použít tuto existující složku Foreveru bez kopírování? Přihlášení, ověření souborů a aktualizace zajistí Battle.net. Při odstranění místní instalace a nastavení aplikace zůstanou soubory na externím úložišti zachované.</string>
+    <string name="imito_l_b8f224bcd6e6" formatted="false">Než budeš moci hrát, musí Battle.net dokončit stahování nebo opravit klienta pro Windows ARM64.</string>
+    <string name="imito_l_ef70eb205c81" formatted="false">Pokud se Battle.net zeptá na umístění hry, zvol vyhledání nainstalované hry a vyber:</string>
+    <string name="imito_l_eabfcc6e5bf3" formatted="false">Použít existující složku Foreveru?</string>
+    <string name="imito_l_901c4981e278" formatted="false">Použít složku</string>
+    <string name="imito_l_1432897a6136" formatted="false">Odkaz</string>
+    <string name="imito_l_9f9feade761d" formatted="false">Sbírky</string>
+    <string name="imito_l_76f5ad6722c4" formatted="false">Bydlení</string>
+    <string name="imito_l_e74475faca85" formatted="false">Průvodce dobrodružstvím</string>
+    <string name="imito_l_d00aae6b7fbf" formatted="false">Obchod</string>
+    <string name="imito_l_fac71e1cd51d" formatted="false">Otevřít přehled postupu systému Odkaz.</string>
+    <string name="imito_l_588696e50a4d" formatted="false">Otevřít přehled vašich sbírek.</string>
+    <string name="imito_l_6097ea6ff412" formatted="false">Otevřít panel bydlení.</string>
+    <string name="imito_l_c169692a8b9a" formatted="false">Otevřít herního průvodce dobrodružstvím.</string>
+    <string name="imito_l_a06c7e3bda8c" formatted="false">Otevřít herní obchod.</string>
+    <string name="imito_l_848671b553e6" formatted="false">Výchozí grafický ovladač</string>
+    <string name="imito_l_2dffcd68b4b7" formatted="false">PanVK r10 (experimentální)</string>
+    <string name="imito_l_38ab4bfec727" formatted="false">PanVK r10 nebyl k dispozici. Spouští se s výchozím grafickým ovladačem.</string>
+    <string name="imito_l_311d026477f7" formatted="false">Chybí přibalené písmo launcheru.</string>
+    <string name="imito_l_70b5a0be864f" formatted="false">Chybí požadovaná knihovna Windows.</string>
+    <string name="imito_l_734efe184ab8" formatted="false">Chybí požadovaná knihovna Windows: %s</string>
+    <string name="imito_l_b87502a9650b" formatted="false">Kořenový adresář úložiště nelze použít jako instalaci hry.</string>
+    <string name="imito_l_2db501afceaa" formatted="false">Battle.net / WoW Forever běží. Klepnutím se vrátíš zpět.</string>
+    <string name="imito_l_5eaad4ad58bd" formatted="false">Battle.net se nepodařilo včas ukončit. Stahování pokračuje.</string>
+    <string name="imito_l_8210b9f26f7b" formatted="false">Stahování Battle.netu vrátilo stav HTTP %s.</string>
+    <string name="imito_l_8c3b42209b6b" formatted="false">Inicializace prostředí Battle.net překročila časový limit. Zkus to znovu.</string>
+    <string name="imito_l_8f45ed3f4cfe" formatted="false">Battle.net se stále instaluje. Nejprve počkej na dokončení instalace.</string>
+    <string name="imito_l_b5f6766cdab8" formatted="false">Opětovné načítání Battle.netu bylo přerušeno.</string>
+    <string name="imito_l_7570574d705e" formatted="false">Metadata sestavení překročila povolenou velikost.</string>
+    <string name="imito_l_66b5c6aec9b6" formatted="false">Nelze nastavit grafiku Foreveru.</string>
+    <string name="imito_l_fdf0b8db7ad6" formatted="false">Nelze vytvořit složku addonů Foreveru.</string>
+    <string name="imito_l_dbdfad81300a" formatted="false">Nelze vytvořit složku Foreveru.</string>
+    <string name="imito_l_f20e292053b4" formatted="false">Nelze připravit nastavení režimu Eco.</string>
+    <string name="imito_l_8c816061cc51" formatted="false">Nelze připravit addon Foreveru.</string>
+    <string name="imito_l_9bcffd2af2e0" formatted="false">Nelze připravit jednotku Foreveru.</string>
+    <string name="imito_l_986276168ea4" formatted="false">Nelze připravit nastavení addonů.</string>
+    <string name="imito_l_46ee6c472e7e" formatted="false">Nelze připravit prostředí Windows pro Forever.</string>
+    <string name="imito_l_2cc3f784d437" formatted="false">Nelze připravit běhové prostředí Foreveru.</string>
+    <string name="imito_l_eb8255603fda" formatted="false">Nelze přečíst herní složku Foreveru.</string>
+    <string name="imito_l_7814e1d314f3" formatted="false">Nelze obnovit nastavení zobrazení hry.</string>
+    <string name="imito_l_77f4b72c046a" formatted="false">Nelze aktualizovat emulátor Foreveru.</string>
+    <string name="imito_l_06bd33e994b7" formatted="false">Před opětovným načtením Battle.netu ukonči WoW Forever.</string>
+    <string name="imito_l_79310fd77f50" formatted="false">Stahování zrušeno.</string>
+    <string name="imito_l_a2712bdba6a1" formatted="false">Stávající data Battle.netu vyžadují obnovu. Nebudou přepsána.</string>
+    <string name="imito_l_c641b5f7f578" formatted="false">Stávající mapování jednotky Foreveru je nutné zkontrolovat.</string>
+    <string name="imito_l_52831638d522" formatted="false">Soubor addonu Foreveru je příliš velký.</string>
+    <string name="imito_l_af890e20ed46" formatted="false">Složka addonů Foreveru odkazuje mimo herní složku.</string>
+    <string name="imito_l_eacdcb956568" formatted="false">Balíček addonů Foreveru je příliš velký.</string>
+    <string name="imito_l_c6dbdf39f866" formatted="false">Nastavení zobrazení Foreveru odkazuje mimo herní složku.</string>
+    <string name="imito_l_71fbe07b55c8" formatted="false">Forever potřebuje samostatnou složku mimo složky stávajících herních klientů.</string>
+    <string name="imito_l_34f7c4f796d7" formatted="false">V tomto běhovém prostředí vyžaduje Forever úplný spustitelný soubor pro Windows ARM64.</string>
+    <string name="imito_l_11c666916238" formatted="false">Nastavení Foreveru odkazuje mimo herní složku.</string>
+    <string name="imito_l_f790a095f871" formatted="false">Chybí konfigurace aktivního sestavení Foreveru. Oprav instalaci v Battle.netu.</string>
+    <string name="imito_l_b316b1c14a69" formatted="false">Chybí herní složka Foreveru nebo složka s daty CASC. Pokračuj v instalaci přes Battle.net.</string>
+    <string name="imito_l_792b7a53bc9d" formatted="false">V Battle.netu vyber nad tlačítkem Play svůj účet WoW a region, například WoW1 (EU) nebo WoW2 (EU). Potom stiskni Play. Battle.net si tvou volbu zapamatuje.</string>
+    <string name="imito_l_5b6bbb7d1a91" formatted="false">Stažení Battle.netu není úplné.</string>
+    <string name="imito_l_f9a9b1e61222" formatted="false">Balíček addonů Foreveru není úplný.</string>
+    <string name="imito_l_293bf4f37f92" formatted="false">Instalační program Battle.netu je neplatný.</string>
+    <string name="imito_l_00edc42d8ec2" formatted="false">Záznam pro obnovu režimu Eco je neplatný.</string>
+    <string name="imito_l_537ba306189a" formatted="false">Hodnota pro obnovu režimu Eco je neplatná.</string>
+    <string name="imito_l_209c2254213e" formatted="false">Soubor nastavení režimu Eco je neplatný.</string>
+    <string name="imito_l_09fdad313443" formatted="false">Položka v balíčku addonů Foreveru je neplatná.</string>
+    <string name="imito_l_e679b1b1a1ac" formatted="false">Manifest běhového prostředí Foreveru je neplatný.</string>
+    <string name="imito_l_85d8c4907d60" formatted="false">Balíček dotykového ovládání Foreveru je neplatný.</string>
+    <string name="imito_l_246d5992ceb8" formatted="false">Přesměrování na oficiální instalační program je neplatné.</string>
+    <string name="imito_l_de4158a2d28d" formatted="false">Chybí údaj o verzi emulátoru Foreveru.</string>
+    <string name="imito_l_72aeee4f62c6" formatted="false">Chybí knihovna pro kompatibilitu textur Foreveru.</string>
+    <string name="imito_l_181c4fb69e5c" formatted="false">Chybí propojení cest mezi Imito a Wine.</string>
+    <string name="imito_l_3e92a76085df" formatted="false">Chybí komponenta potřebná pro nativní zobrazení.</string>
+    <string name="imito_l_fe459f388a7d" formatted="false">Soubor .build.info chybí nebo je příliš velký.</string>
+    <string name="imito_l_1c5d47890a12" formatted="false">Bylo nalezeno více názvů spustitelných souborů ARM64.</string>
+    <string name="imito_l_f00629e38f99" formatted="false">Není vybrána žádná složka Foreveru.</string>
+    <string name="imito_l_898280fda13e" formatted="false">Není vybráno umístění instalace Foreveru.</string>
+    <string name="imito_l_fc3efe0408f9" formatted="false">V Battle.netu otevři nabídku profilu a zvol Log Out. Potom se můžeš přihlásit jiným účtem Battle.net.</string>
+    <string name="imito_l_cdf67b157120" formatted="false">Metadata běhového prostředí jsou příliš velká.</string>
+    <string name="imito_l_b072cca84b2a" formatted="false">Relace ukončena.</string>
+    <string name="imito_l_12201e202cc9" formatted="false">Klepni na textové pole a potom na tlačítko Klávesnice.</string>
+    <string name="imito_l_9ebe5cc99877" formatted="false">Spustitelný soubor Foreveru chybí nebo není úplný.</string>
+    <string name="imito_l_48ce675eaacb" formatted="false">Instalační složka Foreveru není dostupná.</string>
+    <string name="imito_l_70a7a7d9be3c" formatted="false">Běhové prostředí integrace Foreveru nebylo ověřeno pro velikost paměťových stránek tohoto zařízení.</string>
+    <string name="imito_l_f3b9502d853b" formatted="false">Běhové prostředí Foreveru se zastavilo (kód %s).</string>
+    <string name="imito_l_4c56ee4d6c5a" formatted="false">Klient Foreveru pro Windows ARM64 není nainstalován.</string>
+    <string name="imito_l_6fcbf250beb1" formatted="false">Běhové prostředí se nepodařilo spustit.</string>
+    <string name="imito_l_b40a965e6250" formatted="false">Tato složka již obsahuje jiného klienta WoW.</string>
+    <string name="imito_l_60d340640215" formatted="false">Oficiální instalační program má neočekávanou velikost.</string>
+    <string name="imito_l_389afa37c694" formatted="false">Cesta k addonu Eco pro Forever není bezpečná.</string>
+    <string name="imito_l_185377c8479d" formatted="false">Cesta k nastavení režimu Eco pro Forever není bezpečná.</string>
+    <string name="imito_l_58e1b240edb7" formatted="false">Před pokračováním zavři WoW Forever a Battle.net.</string>
+    <string name="imito_l_cedcd2100047" formatted="false">Umístění úložiště Foreveru není platné.</string>
+    <string name="imito_l_9c2b5646ecab" formatted="false">Vyzkoušejte obě polohy volby Druhý řádek kouzel: další pozice skryjte a znovu zobrazte. Přiřazená kouzla zůstanou uložená.\n\nPotom ponechte jeden nebo dva řádky a klepněte na Uložit.</string>
+    <string name="imito_l_8dc01606d345" formatted="false">Vyzkoušeli jste obě nastavení. Nechte viditelný jeden nebo dva řádky kouzel a klepněte na Uložit. Skryté sloty si kouzla ponechají.</string>
+    <string name="imito_l_2ebcead72386" formatted="false">Klepněte na Uložit pro zachování nové velikosti. Průvodce bude pokračovat po uložení.</string>
+    <string name="imito_l_a3b3bc2cbc24" formatted="false">Klepněte na Uložit pro zachování nové polohy. Průvodce bude pokračovat po uložení.</string>
+    <string name="imito_l_019918c12e2f" formatted="false">Nejnižší detaily při %1$s. Zachová nastavení úsporného režimu.</string>
+    <string name="imito_l_99df812186bf" formatted="false">Provedu vás dotykovým ovládáním krok za krokem.\n\nVyzkoušejte pohyb, přiřazování kouzel a předmětů, chat a rozmístění rozhraní.\n\nZačněte nyní nebo se vraťte přes Menu &gt; Dotykové rozhraní.</string>
+    <string name="imito_l_ebbcdb405812" formatted="false">Přidržením jedné nebo obou spouští přepínáte čtyři vrstvy akcí. Mimo boj přetáhněte kouzla, předměty nebo makra do slotů. Sloty sdílejí původní akční lišty hry.</string>
+    <string name="imito_l_20c58981f89a" formatted="false">A / Cross: skok. View / Share: brašny. Menu / Options: herní menu. LT + LB: cíl. LT + Menu: automatický běh. Obě spouště + Menu: chat. Vlastní modifikátory používají ramenní tlačítka vybraná v aplikaci.</string>
+    <string name="imito_l_094974a2c4e1" formatted="false">V oknech: pravá páčka pohybuje kurzorem, levá posouvá obsah, A kliká, X kliká pravým tlačítkem, B zavírá a Y otevře klávesnici. R3 přepíná kurzor.</string>
+    <string name="imito_l_3389facac97e" formatted="false">V Doplňcích vypněte ConsolePort a znovu načtěte rozhraní pro návrat k dotykovému ovládání.</string>
+    <string name="imito_l_7b47361aad19" formatted="false">Základní</string>
+    <string name="imito_l_8ba8e47c7b5c" formatted="false">WoW Forever vyžaduje alespoň 8 GB fyzické RAM. Rozšíření RAM se nepočítá. Ostatní klienti WoW zůstávají dostupní.</string>
+    <string name="imito_l_3ade4f6125a0" formatted="false">Nelze ověřit RAM tohoto zařízení. WoW Forever vyžaduje alespoň 8 GB fyzické RAM. Ostatní klienti WoW zůstávají dostupní.</string>
+    <string name="imito_l_f239d1b5d52a" formatted="false">V aplikaci Soubory Androidu otevřete WoW Imito a kopírujte, upravujte či odstraňujte vlastní složky doplňků. Nejdřív zavřete hru i Battle.net. Používejte doplňky pro tohoto klienta.</string>
+    <string name="imito_l_b4112cb1da24" formatted="false">Ovládací doplňky WoW Imito spravuje aplikace. Soubory účtu a přihlášení se nesdílejí.</string>
+    <string name="imito_l_8bc19e816e08" formatted="false">Původní WoW používá klasické vykreslování textu. Rebuffed nabízí vylepšené vykreslování v bezpečném nebo plném režimu.</string>
+    <string name="imito_l_5ab9af533934" formatted="false">Použije se při příštím spuštění hry. Výchozí grafika ani Slabší zařízení tuto volbu nemění.</string>
+    <string name="imito_l_d4f83c3dcd40" formatted="false">Sníží měřítko 3D vykreslování a aktivitu na pozadí. HD rozhraní zůstane ostré. Po hraní se grafická nastavení obnoví.</string>
+    <string name="imito_l_b95d5422795a" formatted="false">Vyberte člena skupiny nebo cíl. Dostupné ve světě, pokud není aktivní textové pole.</string>
+    <string name="imito_l_652bcc3a4784" formatted="false">Předmět</string>
+    <string name="imito_l_f957656cfd9e" formatted="false">Vyměnit brašnu</string>
+    <string name="imito_l_c69334032dc1" formatted="false">Obsazeno</string>
+    <string name="imito_l_c6c094bc0054" formatted="false">Prázdné</string>
+    <string name="imito_l_134cc91467a9" formatted="false">Nasadit brašnu...</string>
+    <string name="imito_l_56c5f41dafd0" formatted="false">Nasadit brašnu</string>
+    <string name="imito_l_885fd3041d12" formatted="false">Vybavit</string>
+    <string name="imito_l_c36d819e7bc6" formatted="false">Použít</string>
+    <string name="imito_l_a2d2f83783ab" formatted="false">Použít / přečíst</string>
+    <string name="imito_l_9fa53e792497" formatted="false">Přiřadit do rychlého slotu...</string>
+    <string name="imito_l_07733a243d18" formatted="false">Slot brašny %s – %s</string>
+    <string name="imito_l_d07d9cce9fd8" formatted="false">%s – rychlý slot %s</string>
+    <string name="imito_l_569611d44eb2" formatted="false">Vyberte slot brašny. Výměnu bude nutné potvrdit.</string>
+    <string name="imito_l_1b1e27cbb1b0" formatted="false">Vyberte slot pro předmět v sadě A, B nebo C.</string>
+    <string name="imito_l_412d27af9f32" formatted="false">Nahradit %s předmětem %s?</string>
+    <string name="imito_l_550212dba407" formatted="false">Tento předmět se právě používá. Zkuste to znovu.</string>
+    <string name="imito_l_a6c0c294816f" formatted="false">Před přesunutím dalšího předmětu dokončete aktuální akci.</string>
+    <string name="imito_l_8afd6733ccd5" formatted="false">Nejprve dokončete obchodování nebo zavřete banku.</string>
+    <string name="imito_l_cccd0ab05492" formatted="false">Chcete-li prodávat, otevřete u obchodníka kartu nákupu.</string>
+    <string name="imito_l_b1fa10f7693c" formatted="false">Chcete-li předmět použít, zavřete obchodníka, nebo zvolte Prodat.</string>
+    <string name="imito_l_6e51ce7ce97f" formatted="false">Toto okno vyžaduje %s. %s</string>
+    <string name="imito_l_89d6d533bbe1" formatted="false">Zkontrolujte soubory doplňků klienta.</string>
+    <string name="imito_l_9af909291a3f" formatted="false">Talenty se zpřístupní na úrovni 10.</string>
+    <string name="imito_l_d4633398b372" formatted="false">Toto okno není v tomto klientovi dostupné.</string>
+    <string name="imito_l_b9d69a0ef576" formatted="false">Ověřit soubory</string>
+    <string name="imito_l_41c96e64b3f4" formatted="false">Herní soubory byly ověřeny.</string>
+    <string name="imito_l_402618139e2f" formatted="false">Nápověda k přihlášení</string>
+    <string name="imito_l_932fe96eaf6f" formatted="false">Pokud se přihlašovací stránka Google nenačte, klepněte na Obnovit. Pak se přihlaste e-mailem a heslem ke svému stávajícímu účtu Battle.net. Pokud potřebujete heslo, použijte obnovení účtu Battle.net v prohlížeči.</string>
+    <string name="imito_l_71c61fac3dfd" formatted="false">Kde se hra zpomalila a co jste právě dělali?</string>
+    <string name="imito_l_83775ed8713f" formatted="false">Co se pokazilo a co jste udělali těsně předtím?</string>
+    <string name="imito_l_619d55589e2e" formatted="false">Před odesláním přidejte krátký popis.</string>
+    <string name="imito_l_12fceb49a96c" formatted="false">Málo paměti</string>
+    <string name="imito_l_a330c2786496" formatted="false">Přesto spustit</string>
+    <string name="imito_l_3b1a4a0a8e5a" formatted="false">Android má velmi málo volné paměti. Zavřete ostatní aplikace a klepněte znovu na Hrát, nebo zkuste hru přesto spustit.</string>
+    <string name="imito_l_bd5b50c9b55e" formatted="false">Vyžaduje stránky paměti o velikosti 4 KB</string>
+    <string name="imito_l_f1519806a901" formatted="false">WoW Forever vyžaduje Android se stránkami paměti o velikosti 4 KB. Ostatní klienti WoW jsou stále dostupní.</string>
+    <string name="imito_l_ca9adbf1c6a4" formatted="false">Klepněte na |cffffd67bpole příkazů|r a zadejte makro.\n\nZkuste |cffffd67b/startattack [harm,nodead]|r. Klepnutím na pozici spustíte automatický útok zblízka na aktuálního nepřítele.</string>
+    <string name="imito_l_7a32bb5ffdcb" formatted="false">**3. Vyberte ConsolePort** v nabídce **Volitelné doplňky**, klepněte na **Použít** a pak na **Hrát**. Tím se doplněk nainstaluje. Na obrazovce výběru postavy otevřete **Doplňky** a zapněte ConsolePort.</string>
+    <string name="imito_l_508e44e58573" formatted="false">Hra se zavřela. Klepněte znovu na Hrát nebo zvolte Nahlásit problém.</string>
+    <string name="imito_l_bf9b6c433668" formatted="false">Načtěte Battle.net znovu a počkejte, až se otevře jeho okno. Pokud tato obrazovka zůstane otevřená, zavřete ji a na hlavní obrazovce zvolte Nahlásit problém.</string>
+    <string name="imito_l_c29b6f60677d" formatted="false">Rozhraní WoW s dotykovým pohybem</string>
+    <string name="imito_l_8e701e2e6557" formatted="false">Záloha rozložení Touch UI</string>
+    <string name="imito_l_bb8406b7cbba" formatted="false">Exportovat rozložení</string>
+    <string name="imito_l_bb0d4c9b8125" formatted="false">Importovat rozložení</string>
+    <string name="imito_l_eb6dd3164d5f" formatted="false">Nebyla nalezena žádná rozložení postav. Nejdříve vstup do hry se zapnutým Touch UI.</string>
+    <string name="imito_l_adbdf6966a3d" formatted="false">Záloha rozložení Touch UI byla uložena.</string>
+    <string name="imito_l_97bade378973" formatted="false">Rozložení jsou již nastavena nebo nebyly nalezeny odpovídající postavy.</string>
+    <string name="imito_l_482632b553be" formatted="false">Odpovídající postavy: %1$d. Přeskočeno: %2$d. Import nahradí jejich rozložení a kopie rozložení účtu.</string>
+    <string name="imito_l_355c013becc7" formatted="false">Rozložení Touch UI byla obnovena.</string>
+    <string name="imito_l_c45185e1f3c3" formatted="false">Zálohu rozložení nelze otevřít. Ukonči hru a zkontroluj vybraný soubor.</string>
+    <string name="imito_l_27a2c106c338" formatted="false">Přerušený import rozložení Touch UI se nepodařilo obnovit. Místní změněné soubory zůstaly zachovány.</string>
+    <string name="imito_l_9480cc58cc83" formatted="false">Plocha kamery (otáčení tažením)</string>
+    <string name="imito_l_d550abb6bdba" formatted="false">Použít CoA64 (Box64)</string>
+    <string name="imito_l_233504921d33" formatted="false">Soubory klienta CoA64 nelze přečíst. Vypni tuto volbu, pokud chceš použít Ascension.exe.</string>
+    <string name="imito_l_30ab8ec9f106" formatted="false">CoA64 vyžaduje platnou 64bitovou kopii souboru %1$s. Vypni tuto volbu, pokud chceš použít Ascension.exe.</string>
+    <string name="imito_l_3a9694f38fde" formatted="false">Stáhnout Turnip pro Adreno 850</string>
+    <string name="imito_l_72bbd63dad52" formatted="false">Po přerušení importu se změnil soubor rozložení. Otevři v nastavení zálohu rozložení Touch UI a ponech aktuální rozložení.</string>
+    <string name="imito_l_4dacd1520d11" formatted="false">Po přerušení importu byly některé soubory rozložení upraveny. Ostatní soubory byly obnoveny. Chceš ponechat změny a dokončit obnovu?</string>
+    <string name="imito_l_932f4beb5cde" formatted="false">Ponechat aktuální rozložení</string>
+    <string name="imito_l_bf3833bcea08" formatted="false">Aktuální rozložení zůstala zachována. Nyní můžeš spustit hru.</string>
+    <string name="imito_l_d1271223201b" formatted="false">U tohoto klienta byl přerušen import rozložení. Otevři v nastavení zálohu rozložení Touch UI a dokonči obnovu.</string>
+    <string name="imito_l_4c68c488f059" formatted="false">Ponechat soubory a odemknout</string>
+    <string name="imito_l_deabc032d0b3" formatted="false">Chceš-li obnovit rozložení, otevři edici aplikace, která import zahájila. Pokud její data nejsou dostupná, můžeš soubory ponechat a klienta odemknout. Některá rozložení již mohla být změněna. Odemknutím se zruší automatická obnova.</string>
+    <string name="imito_l_81c0df1bbada" formatted="false">Automatická obnova byla zrušena. Aktuální soubory zůstaly zachovány.</string>
+    <string name="imito_l_513b692c691e" formatted="false">Složku klienta nelze přečíst.</string>
+    <string name="imito_l_194fbbb42fda" formatted="false">Neznámá součást v seznamu aktualizace Rebuffed.</string>
+    <string name="imito_l_a909e4a91b83" formatted="false">Smazat předmět...</string>
+    <string name="imito_l_a163ad6edb08" formatted="false">Klepnutím na slot v brašně předmět přesuneš nebo vyměníš. Klepnutím na slot vybavení si ho nasadíš.</string>
+    <string name="imito_l_74e59b12c243" formatted="false">Odstranit glyf...</string>
+    <string name="imito_l_6c925412a650" formatted="false">Vyber obsazený slot s glyfem v aktivní sadě talentů.</string>
+    <string name="imito_l_70d7fac94c14" formatted="false">Před odstraněním glyfu dokonči aktuální akci.</string>
+    <string name="imito_l_03c628c9e56f" formatted="false">Klepni na glyf, který chceš odstranit.</string>
+    <string name="imito_l_94c6a899b2b2" formatted="false">Příprava hry</string>
+    <string name="imito_l_b97afc0fe07c" formatted="false">Stahování herních souborů</string>
+    <string name="imito_l_42738ac2bf50" formatted="false">Kontrola herních souborů</string>
+    <string name="imito_l_af7a40748182" formatted="false">Dokončování instalace</string>
+    <string name="imito_l_10c1282fcb73" formatted="false">Stahování pozastaveno</string>
+    <string name="imito_l_7e3ecb6ac9bf" formatted="false">Stahování přerušeno</string>
+    <string name="imito_l_f510fae70e6f" formatted="false">Hru nelze stáhnout</string>
+    <string name="imito_l_edc8c1345d15" formatted="false">Odhad zbývajícího času…</string>
+    <string name="imito_l_ac41be3cb896" formatted="false">Zbývá méně než minuta</string>
+    <string name="imito_l_498331f88a85" formatted="false">Zbývá asi %1$d min</string>
+    <string name="imito_l_412146d452e9" formatted="false">Zbývá asi %1$d h %2$d min</string>
+    <string name="imito_l_69c770fea1a0" formatted="false">Otevírání WoW Imito</string>
+    <string name="imito_l_a248a7ddc93c" formatted="false">Hru nelze spustit. Zkuste to znovu.</string>
+    <string name="imito_l_308f3237ca9e" formatted="false">Grafický ovladač nelze připravit. Zkuste to znovu.</string>
+    <string name="imito_l_147cb2830419" formatted="false">O aplikaci</string>
+    <string name="imito_l_7e8340cc171e" formatted="false">Veřejná verze</string>
+    <string name="imito_l_9be2a7db268d" formatted="false">Přihlaste se na přihlašovací obrazovce hry. Klepněte na pole účtu nebo hesla a pište. Tlačítko Zpět v Androidu zavře klávesnici.</string>
+    <string name="imito_l_fa1865b0218b" formatted="false">Použijte vlastní klient WoW. Herní soubory ani výchozí odkaz ke stažení nejsou součástí. Přes Soubory hry vyberte klienta nebo stáhněte vlastní ZIP. Server nastavte v Nastavení &gt; Nastavit server. Přihlaste se ve hře nebo v přihlašovacím okně, pokud ho vybraný klient vyžaduje.</string>
+    <string name="imito_l_2bbb1d28d1e8" formatted="false">Součásti třetích stran si zachovávají vlastní licence a údaje o autorech.</string>
+    <string name="imito_l_982e779d5dcb" formatted="false">Obnovit nízkou grafiku a rozlišení %s?</string>
+    <string name="imito_l_f93ac17bc505" formatted="false">Použít rozlišení %s, nejnižší grafiku, bez trávy, krve a plovoucích bojových čísel? Jmenovky se mohou překrývat.</string>
+    <string name="imito_l_729dd71e2189" formatted="false">Nastavení úsporného režimu zůstane zachované. Výchozí grafika obnoví běžné nízké detaily a %s.</string>
+    <string name="imito_l_f6d17cbe5d41" formatted="false">Ve staženém klientovi chybí Wow.exe. Upravené servery vyžadují standardní spustitelný soubor WoW 3.3.5a.</string>
+    <string name="imito_l_8c36da84a48c" formatted="false">Hledání klientů WoW…</string>
+    <string name="imito_l_ea8bc193a8e5" formatted="false">Kontrola klienta…</string>
+    <string name="imito_l_7ffb66c2766a" formatted="false">Příprava dotykového ovládání…</string>
+    <string name="imito_l_94dff302d974" formatted="false">Používání nastavení hry a zobrazení…</string>
+    <string name="imito_l_88bf641d83e4" formatted="false">Příprava ovládání pro The Burning Crusade…</string>
+    <string name="imito_l_37568ba63b81" formatted="false">Příprava dotykového ovládání WoW…</string>
+    <string name="imito_l_0213409fdfe8" formatted="false">Příprava doplňků %1$s/%2$s - %3$s</string>
+    <string name="imito_l_7600f7445bea" formatted="false">Kontrola grafiky…</string>
+    <string name="imito_l_c003672e7f3b" formatted="false">Spouštění Battle.net…</string>
+    <string name="imito_l_c643721ca83c" formatted="false">Instalace Battle.net…</string>
+    <string name="imito_l_01b1f49aaa21" formatted="false">Opětovné načítání Battle.net · stahování pokračuje…</string>
+    <string name="imito_l_8b00b3201a3c" formatted="false">Zavírání…</string>
+    <string name="imito_l_57e88608dc68" formatted="false">WoW Forever · Dokončování instalace…</string>
+    <string name="imito_l_11c09ed5b7ff" formatted="false">Aktualizace WoW Forever vyžaduje pozornost%1$s</string>
+    <string name="imito_l_99749bccb72f" formatted="false">WoW Forever · Stahování pozastaveno%1$s</string>
+    <string name="imito_l_32f0ebd45001" formatted="false">Stahování WoW Forever%1$s · %2$s MB/s</string>
+    <string name="imito_l_faaaab27960e" formatted="false">Přihlaste se · Hra se stahuje%1$s · %2$s MB/s</string>
+    <string name="imito_l_c9c67e9698f2" formatted="false">Načítání Battle.net · Stahování pokračuje%1$s · %2$s MB/s</string>
+    <string name="imito_l_83be0a10175b" formatted="false">WoW Forever · Nainstalováno</string>
+    <string name="imito_l_21fbdfd1607a" formatted="false">Přihlaste se do Battle.net</string>
+    <string name="imito_l_f4f8e9189e43" formatted="false">Battle.net · Kontrola WoW Forever</string>
+    <string name="imito_l_7b3ffd811a38" formatted="false">Načítání Battle.net trvá déle, než se očekávalo</string>
+    <string name="imito_l_8a5e7b77422b" formatted="false">WoW Forever · Oprava herních souborů%1$s</string>
+    <string name="imito_l_107df413b8f5" formatted="false">WoW Forever · Prohledávání herních souborů%1$s</string>
+    <string name="imito_l_1df618e6bd38" formatted="false">WoW Forever · Příprava stahování%1$s</string>
+    <string name="imito_l_d99ba2b9c664" formatted="false">WoW Forever · Inicializace%1$s</string>
+    <string name="imito_l_31b12e032eb7" formatted="false">WoW Forever · Příprava%1$s</string>
+    <string name="imito_l_8a577424a298" formatted="false">WoW Forever · Stahování%1$s</string>
+    <string name="imito_l_fcb38bf98605" formatted="false">WoW Forever · Instalace%1$s</string>
+    <string name="imito_l_8022afff014d" formatted="false">WoW Forever · Dokončeno%1$s</string>
+    <string name="imito_l_bb802808fc59" formatted="false">WoW Forever · Čekání%1$s</string>
+    <string name="imito_l_b8905b3b83a1" formatted="false">WoW Forever · Pozastaveno%1$s</string>
+    <string name="imito_l_3700ad782610" formatted="false">WoW Forever · Prohledávání%1$s</string>
+    <string name="imito_l_f1d74822c589" formatted="false">WoW Forever · Ověřování%1$s</string>
+    <string name="imito_l_075f90bb8c80" formatted="false">Nabídka profilu &gt; Log Out</string>
+    <string name="imito_l_975e19546afb" formatted="false">Vyberte svůj účet WoW nad tlačítkem Play</string>
+    <string name="imito_l_2c2be10244aa" formatted="false">WoW Forever · Vyžaduje 8 GB RAM</string>
+    <string name="imito_l_ae379f3bbbcc" formatted="false">Spouštění hry trvá déle než obvykle.</string>
+    <string name="imito_l_90e5b0ba5ca8" formatted="false">Můžete dál čekat, nebo zrušit spouštění a v Nastavení použít Nahlásit problém.</string>
+    <string name="imito_l_b9ad2e4e8954" formatted="false">Dál čekat</string>
+    <string name="imito_l_bac12ce8d833" formatted="false">Zrušit spouštění</string>
+    <string name="imito_l_7514e4fa65ff" formatted="false">Stále se čeká na hru. Spouštění můžete kdykoli zrušit.</string>
+    <string name="imito_l_f8b932fc23a0" formatted="false">Rušení spouštění…</string>
+    <string name="imito_l_bbb7b7a9d1cb" formatted="false">Spouštění hry</string>
+    <string name="imito_l_3f75e7e6587a" formatted="false">Čekání na první snímek hry</string>
+    <string name="imito_l_b3aed5a829c4" formatted="false">Snímek hry přijat</string>
+    <string name="imito_l_f673b7302083" formatted="false">Příprava prostředí hry</string>
+    <string name="imito_l_fd30e8ef4268" formatted="false">Uplynulo %1$s s - kontrola obsahu archivu a volného místa.</string>
+    <string name="imito_l_ab80b355aa3b" formatted="false">Velikost po rozbalení není známá; bylo ověřeno 20 GiB volného místa. Rozbaleno %.2f GiB.</string>
+    <string name="imito_l_8c844e9abc31" formatted="false">Aktivní: |cffffffff%s|r\nPo opětovném načtení: |cffffd100%s|r</string>
+    <string name="imito_l_ccfc53fcbd49" formatted="false">Doplňky</string>
+    <string name="imito_l_162fa2b2f650" formatted="false">Jazyk chatu: %s</string>
+    <string name="imito_l_df106af3711c" formatted="false">Velikost rozhraní: %s</string>
+    <string name="imito_l_15a2c420aec7" formatted="false">Rozhraní ovladače se nepodařilo načíst: %s</string>
+    <string name="imito_l_7a7ad3cc857d" formatted="false">Dotykové rozhraní se nepodařilo načíst: %s</string>
+    <string name="imito_l_f5e874c584b4" formatted="false">Funkce %s zatím není dostupná.</string>
+    <string name="imito_l_ed7b37714a43" formatted="false">Server uložen: %s</string>
+    <string name="imito_l_0b545a58df53" formatted="false">Nastavení, odhlášení nebo ukončení hry.</string>
+    <string name="imito_l_e68e60c40e50" formatted="false">Zapněte doplňky, použijte změny a načtěte rozhraní znovu.</string>
+    <string name="imito_l_11ce2cb082ac" formatted="false">Změňte velikost, přesuňte nebo zrcadlete ovládání. Spusťte průvodce.</string>
+    <string name="imito_l_c749db997adb" formatted="false">Přesuňte ostatní herní okna.</string>
+    <string name="imito_l_6c9a46006b2d" formatted="false">Nahraďte nebo odeberte přiřazená kouzla a makra.</string>
+    <string name="imito_l_f11730f9ab10" formatted="false">Vyberte talenty pro rozvoj postavy.</string>
+    <string name="imito_l_2e3c9c794619" formatted="false">Najděte svou polohu. Přibližujte dvěma prsty.</string>
+    <string name="imito_l_66c6e5e4de6b" formatted="false">Zobrazte členy cechu a informace o něm.</string>
+    <string name="imito_l_63fde864d592" formatted="false">Najděte skupinu do dungeonu.</string>
+    <string name="imito_l_67446e8e3799" formatted="false">Najděte hráče pro společná dobrodružství.</string>
+    <string name="imito_l_f11c6ce85120" formatted="false">Zobrazte vybavení, vlastnosti a statistiky.</string>
+    <string name="imito_l_20c7e8bb5c48" formatted="false">Prohlédněte naučená kouzla a přiřaďte je do slotů.</string>
+    <string name="imito_l_cbd8a6b6b1b1" formatted="false">Čtěte přijaté úkoly, sledujte je nebo je zrušte.</string>
+    <string name="imito_l_78226fdb7c1d" formatted="false">Vložte úkol do rozepsané zprávy v chatu.</string>
+    <string name="imito_l_c39190362b10" formatted="false">Vytaste nebo schovejte vybavené zbraně.</string>
+    <string name="imito_l_438108ebc114" formatted="false">Vyberte jazyk, který vaše postava zná.</string>
+    <string name="imito_l_88109a5d1067" formatted="false">Vytvořte makra a přiřaďte je do slotů kouzel.</string>
+    <string name="imito_l_e6accdfb9087" formatted="false">Otevřete výrobu, sběr a dovednosti profesí.</string>
+    <string name="imito_l_1c05cd99b1a4" formatted="false">Zobrazte možnosti PvP, týmy a fronty.</string>
+    <string name="imito_l_83b9f8d81aa7" formatted="false">Zobrazte možnosti PvP a fronty na bojiště.</string>
+    <string name="imito_l_f36ed9b20823" formatted="false">Použijte, vybavte, porovnejte nebo sdílejte předměty.</string>
+    <string name="imito_l_403d3fd18777" formatted="false">Zobrazte přátele, pište soukromě a zvěte hráče.</string>
+    <string name="imito_l_e66fc62abac5" formatted="false">Spravujte raidovou skupinu a její členy.</string>
+    <string name="imito_l_940956b7671c" formatted="false">Procházejte raidové skupiny a připojte se k nim.</string>
+    <string name="imito_l_72cf8a223765" formatted="false">Zkontrolujte reputaci u jednotlivých frakcí.</string>
+    <string name="imito_l_c44657f458e0" formatted="false">Zobrazte vlastněné žetony a měny.</string>
+    <string name="imito_l_e2fc002b9c08" formatted="false">Prohlédněte splněné úspěchy a cíle.</string>
+    <string name="imito_l_80f6a428040e" formatted="false">Prohlížejte a spravujte naplánované události.</string>
+    <string name="imito_l_84f5cb314abd" formatted="false">Otevřete nápovědu a podporu hry.</string>
+    <string name="imito_l_15981304f884" formatted="false">Stáhnout klienta</string>
+    <string name="imito_l_58d0c9958ff9" formatted="false">Před stažením prohledáváme telefon a SD kartu.</string>
+    <string name="imito_l_e56e9359c64e" formatted="false">Nalezený klient</string>
+    <string name="imito_l_0449b57682a5" formatted="false">Použít stávajícího klienta</string>
+    <string name="imito_l_024bf14c217a" formatted="false">Použijte stávajícího klienta. Stáhnou se pouze potřebné aktualizace.</string>
+    <string name="imito_l_3d1c138df7a5" formatted="false">Pokračovat ve stahování klienta? Hotové soubory zůstanou zachované.</string>
+    <string name="imito_l_64df08a90959" formatted="false">Odpovídající klient nebyl nalezen. Pokud už jste ho zkopírovali, vyberte jeho složku. Stahujte pouze tehdy, když potřebujete novou kopii.</string>
+    <string name="imito_l_15bb395509aa" formatted="false">Stáhnout nového klienta</string>
+    <string name="imito_l_b90c5ba4ca4a" formatted="false">Stahování pokračuje na pozadí. Aplikaci můžete minimalizovat.</string>
+    <string name="imito_l_c10a5961a856" formatted="false">Kontrola oficiálního seznamu souborů...</string>
+    <string name="imito_l_0971e75f4a7b" formatted="false">Tato složka už existuje. Vyberte stávajícího klienta v Souborech hry.</string>
+    <string name="imito_l_07919ae1187b" formatted="false">Byl nalezen stávající klient. Vyberte ho v Souborech hry. Nová kopie se nestáhla.</string>
+    <string name="imito_l_7eb409f77298" formatted="false">Toto stahování vyžaduje %.2f GiB volného místa včetně prostoru pro instalaci.</string>
+    <string name="imito_l_c47510a5f451" formatted="false">Stahování bylo přerušeno. Zkontrolujte připojení a úložiště a klepněte na Pokračovat.</string>
+    <string name="imito_l_8c8bee8d134d" formatted="false">Nejprve povolte přístup k úložišti v Souborech hry.</string>
+    <string name="imito_l_14b983a06fad" formatted="false">Před stahováním zavřete hru.</string>
+    <string name="imito_l_984efa46504a" formatted="false">Stahování souborů klienta</string>
+    <string name="imito_l_b7d842f44e91" formatted="false">Kontrola souborů a volného místa...</string>
+    <string name="imito_l_9597f24dcea2" formatted="false">Vybrat složku hry</string>
+    <string name="imito_l_a69c4dece144" formatted="false">Úložiště</string>
+    <string name="imito_l_15ab574345cf" formatted="false">Probíhá stahování</string>
+    <string name="imito_l_fcae5c55df71" formatted="false">Odstranit staženého klienta?</string>
+    <string name="imito_l_c34b658fa93a" formatted="false">Přístup ke složce hry</string>
+    <string name="imito_l_3664e8f0165e" formatted="false">Otevřít nastavení Androidu</string>
+    <string name="imito_l_cb46643d1aaf" formatted="false">Kontrola klienta</string>
+    <string name="imito_l_0a28a3a23c57" formatted="false">Rozpoznávání klienta WoW...</string>
+    <string name="imito_l_2dcca4b2e59e" formatted="false">Odstranit zaznamenaná stažení této aplikace z %1$s? Vámi zkopírované či změněné soubory a uložená nastavení zůstanou zachovány. Ostatní složky se nezmění.</string>
+    <string name="imito_l_46a44e9c53e7" formatted="false">Zadejte přímý HTTP nebo HTTPS odkaz na soubor ZIP.</string>
+    <string name="imito_l_4aecd73e6535" formatted="false">Zadejte přímý HTTP nebo HTTPS odkaz na ZIP bez uživatelského jména a hesla.</string>
+    <string name="imito_l_d09332037631" formatted="false">Před odstraněním souborů pozastavte stahování.</string>
+    <string name="imito_l_f6be2f7de252" formatted="false">Tato složka není přístupná. Vyberte složku mimo Android/data a Android/obb.</string>
+    <string name="imito_l_aa5f3da24b36" formatted="false">Vyberte podporovaného klienta v Souborech hry.</string>
+    <string name="imito_l_16f118f06cdf" formatted="false">Stahování klienta není dokončeno.</string>
+    <string name="imito_l_7be3a2cdc610" formatted="false">SD / externí úložiště (%1$s)</string>
+    <string name="imito_l_0da695fedde1" formatted="false">Neplatná složka pro stahování.</string>
+    <string name="imito_l_133f51112bb9" formatted="false">Složku pro stahování nelze přečíst.</string>
+    <string name="imito_l_8fd5a2039e9e" formatted="false">V Souborech hry vyber klienta z telefonu nebo SD karty, stáhni podporovaného klienta nebo zadej přímý odkaz na ZIP.</string>
+    <string name="imito_l_fb821ba8ef5f" formatted="false">Stahování pokračuje na pozadí. Stávající klient se použije bez vytváření další kopie. Až bude připravený, klepni na HRÁT. Server nastav v Nastavení &gt; Nastavit realm a přihlas se přímo ve hře.</string>
+    <string name="imito_l_5f2d704d6e96" formatted="false">Aplikace neobsahuje herní soubory. V Souborech hry můžeš vybrat stávajícího klienta, použít přímý odkaz na ZIP nebo stáhnout podporované klienty z jejich oficiálních zdrojů.</string>
+    <string name="imito_l_6b6d379dd1e8" formatted="false">Vyber podporovaného klienta a stáhni ho z oficiálního zdroje. Aplikace nejdřív ověří, jestli ho už máš. Stahování pokračuje na pozadí.</string>
+    <string name="imito_l_f8d132d3846d" formatted="false">Tabulka sekcí je neúplná</string>
+    <string name="imito_l_038e8d29b954" formatted="false">Data sekce jsou neúplná</string>
+    <string name="imito_l_cb824fd9b04e" formatted="false">Zrušení zaškrtnutí přibalený doplněk vypne a ponechá jeho soubory.</string>
+    <string name="imito_l_9b0e3602cbfc" formatted="false">Nelze vytvořit složku nastavení.</string>
+    <string name="imito_l_00b4162d32dc" formatted="false">Nelze vypnout testovací instrumentaci.</string>
+    <string name="imito_l_e5e5eb669861" formatted="false">Nelze nainstalovat dotykové ovládání: %s</string>
+    <string name="imito_l_32b4a551a029" formatted="false">Nelze přečíst nastavení hry.</string>
+    <string name="imito_l_7add09dd2e36" formatted="false">Nelze přečíst nebo připravit nastavení hry. Zkontrolujte přístup k úložišti a zkuste to znovu.</string>
+    <string name="imito_l_330ffbadfc99" formatted="false">Nelze číst nebo zapisovat nastavení hry.</string>
+    <string name="imito_l_90e60c101e76" formatted="false">Nelze číst nebo zapisovat nastavení herního serveru.</string>
+    <string name="imito_l_47db6434bb7f" formatted="false">Nelze přečíst nastavení herního serveru.</string>
+    <string name="imito_l_018933e538df" formatted="false">Nelze bezpečně vypnout testovací instrumentaci.</string>
+    <string name="imito_l_3a2004b241dc" formatted="false">Nelze bezpečně uložit stav přípravy.</string>
+    <string name="imito_l_0bf169cb852d" formatted="false">Nelze bezpečně uložit adresu serveru.</string>
+    <string name="imito_l_7dc5eedfa4b6" formatted="false">Nelze uložit nastavení pravidelného vykreslování snímků.</string>
+    <string name="imito_l_8794a6bd2150" formatted="false">Nelze uložit nastavení hry. Zkontrolujte přístup k úložišti a volné místo.</string>
+    <string name="imito_l_a0083ebe273c" formatted="false">Nelze uložit stav obnovení grafických nastavení.</string>
+    <string name="imito_l_f0bf532cacee" formatted="false">Nelze uložit stav přípravy. Zkontrolujte přístup k úložišti a volné místo.</string>
+    <string name="imito_l_50e52386ac11" formatted="false">Nelze uložit požadovaný souhlas s licenční smlouvou EULA a podmínkami použití.</string>
+    <string name="imito_l_4324c3281342" formatted="false">Nelze uložit adresu serveru.</string>
+    <string name="imito_l_fc564bd22801" formatted="false">Soubor klienta nelze přečíst.</string>
+    <string name="imito_l_e24a5a3da72b" formatted="false">Nepodařilo se uložit instalační relaci.</string>
+    <string name="imito_l_22298438bb4a" formatted="false">Neúplný archiv Rebuffed: %s. Dokončete kopírování celého klienta.</string>
+    <string name="imito_l_90caf0045fc0" formatted="false">Neplatný manifest obsahu Rebuffed.</string>
+    <string name="imito_l_dd73a1d98d54" formatted="false">Neplatný manifest obsahu Rebuffed. Nejprve aktualizujte celého klienta na PC.</string>
+    <string name="imito_l_572074f67ff3" formatted="false">Neplatný název archivu v manifestu obsahu Rebuffed.</string>
+    <string name="imito_l_c2fedea0afb7" formatted="false">Neplatný herní archiv: %s</string>
+    <string name="imito_l_7e91f000ef54" formatted="false">Neplatné nastavení hry.</string>
+    <string name="imito_l_fd7b0fcf0b49" formatted="false">Chybějící nebo neúplná součást klienta: %s</string>
+    <string name="imito_l_467337d26506" formatted="false">Chybějící nebo neúplná herní data: %s</string>
+    <string name="imito_l_2116450033f6" formatted="false">Chybějící nebo neplatná povinná knihovna klienta: %s. Před hraním ji obnovte ze stejného kompletního herního klienta.</string>
+    <string name="imito_l_7515729b9efc" formatted="false">Nebyl nalezen kompletní klient WoW. Vyberte složku obsahující spustitelný soubor hry a složku Data.</string>
+    <string name="imito_l_73ef2f551d86" formatted="false">Vyberte složku obsahující Wow.exe nebo Ascension.exe a složku Data.</string>
+    <string name="imito_l_c0ca11fbb83a" formatted="false">Ve složce Data chybí jazykové soubory.</string>
+    <string name="imito_l_5aa93faf4984" formatted="false">Klientovi TBC chybí jazykové archivy.</string>
+    <string name="imito_l_eaea0c4fcf9c" formatted="false">Složka Data klienta chybí. Zkopírujte všechny herní soubory nebo znovu připojte úložiště, kde jsou uloženy.</string>
+    <string name="imito_l_9b30472d575f" formatted="false">Ve složce Data klienta chybí jazyková podsložka.</string>
+    <string name="imito_l_4cd33d05b72d" formatted="false">Stažená hra není připravena.</string>
+    <string name="imito_l_d32f791c69d1" formatted="false">Spustitelný soubor hry má neplatnou tabulku importů. Obnovte kompletního klienta.</string>
+    <string name="imito_l_57820d435891" formatted="false">Složka hry musí umožňovat čtení i zápis.</string>
+    <string name="imito_l_e9d3159aa51f" formatted="false">Složka hry musí umožňovat čtení i zápis. Zkontrolujte přístup k úložišti.</string>
+    <string name="imito_l_fa4e5a5bedd2" formatted="false">Tato možnost vykreslování textu není pro tohoto klienta dostupná.</string>
+    <string name="imito_l_feca541b73af" formatted="false">Neznámý spustitelný soubor hry</string>
+    <string name="imito_l_f38cbde6065e" formatted="false">Nerozpoznaný soubor rebuffed.dll. Použijte kompletního klienta Frostmourne Rebuffed.</string>
+    <string name="imito_l_5a83d6394546" formatted="false">Nebezpečná cesta k nastavení.</string>
+    <string name="imito_l_a3e9a3fd985b" formatted="false">Nebezpečná cesta k dočasným souborům.</string>
+    <string name="imito_l_59ea515ddf7c" formatted="false">Nepodporovaná hlavička archivu Rebuffed: %s</string>
+    <string name="imito_l_8b8177f77c64" formatted="false">Aktualizace byla přerušena.</string>
+    <string name="imito_l_ebc884bf370e" formatted="false">Velikost aktualizace se změnila.</string>
+    <string name="imito_l_5876b1b0f581" formatted="false">Použijte původního klienta WoW: 1.12.1 / 1.12.2, 2.4.3 nebo 3.3.5a.</string>
+    <string name="imito_l_92c86d29390c" formatted="false">Je vyžadován soubor Wow.exe (nebo Ascension.exe pro CoA) a kompletní složka Data.</string>
+    <string name="imito_l_052daa868046" formatted="false">Instalační relace se změnila.</string>
+    <string name="imito_l_3e54dc6b1f8b" formatted="false">Kontrolní součet aktualizace se změnil.</string>
+    <string name="imito_l_3d4805519f6c" formatted="false">Neplatná %sbitová součást klienta: %s</string>
+    <string name="imito_l_37f35da92ebc" formatted="false">Diagnostika a vaše poznámka budou veřejné na GitHubu. Neuvádějte hesla ani osobní údaje.</string>
+    <string name="imito_l_a223cdf9b960" formatted="false">Zapnout automatická hlášení?</string>
+    <string name="imito_l_d3531ffede85" formatted="false">Nové pády se odešlou při návratu do launcheru.</string>
+    <string name="imito_l_ff487b469c71" formatted="false">Hlášení se uloží a odešle, až bude služba připravená.</string>
+    <string name="imito_l_ff7be98a112b" formatted="false">Před odesláním vyberte problém a přidejte poznámku.</string>
+    <string name="imito_l_034c0bf4c77d" formatted="false">Zvolte, zda se nové pády mají hlásit při návratu do launcheru.</string>
+    <string name="imito_l_7aa98c0a1681" formatted="false">Uložte nebo sdílejte diagnostický soubor přes Android.</string>
+    <string name="imito_l_c35b7c980353" formatted="false">Nahlaste problém nebo spravujte diagnostická hlášení.</string>
+    <string name="imito_l_57cb2dba0fd7" formatted="false">Automatická hlášení: ZAPNUTO</string>
+    <string name="imito_l_5e7bf14c0fcf" formatted="false">Automatická hlášení: VYPNUTO</string>
+    <string name="imito_l_06a8400d6479" formatted="false">Exportovat soubor hlášení</string>
+    <string name="imito_l_556d19d720a5" formatted="false">Exportovat hlášení</string>
+    <string name="imito_l_7b059e7887ca" formatted="false">Hlášení hry</string>
+    <string name="imito_l_ef23cb3f9029" formatted="false">Co se stalo? (nepovinné)</string>
+    <string name="imito_l_15415b4e785e" formatted="false">Uložit k odeslání</string>
+    <string name="imito_l_3664895579f0" formatted="false">Exportovat</string>
+    <string name="imito_l_ea7e47778b32" formatted="false">Otevřít hlášení</string>
+    <string name="imito_l_2ef6d23987a5" formatted="false">Hlášení odesláno vývojáři.</string>
+    <string name="imito_l_f8f8d286e29f" formatted="false">Přijato. Čeká se na potvrzení GitHubu.</string>
+    <string name="imito_l_c66c0afeda38" formatted="false">Odeslání selhalo. Hlášení můžete místo toho exportovat.</string>
+    <string name="imito_l_22f6099fce36" formatted="false">Platnost hlášení vypršela. Vytvořte nové hlášení.</string>
+    <string name="imito_l_17f5b2380e22" formatted="false">Automatické odesílání zrušeno.</string>
+    <string name="imito_l_1569d39b1e1c" formatted="false">Uloženo. Čeká se na aktualizaci služby hlášení.</string>
+    <string name="imito_l_7a147dd2f369" formatted="false">Uloženo. Odesílání bude pokračovat v launcheru.</string>
+    <string name="imito_l_175546b1ab11" formatted="false">Hlášení uloženo. Při návratu do launcheru se odeslání zopakuje.</string>
+    <string name="imito_l_e7ee7d336c89" formatted="false">Hlášení nelze připravit. Zkuste to znovu.</string>
+    <string name="imito_l_bad785f83037" formatted="false">Hlášení nelze uložit. Zkuste to znovu.</string>
+    <string name="imito_l_f0ef4a99c182" formatted="false">Není dostupný prohlížeč.</string>
+    <string name="imito_l_13c648a52f83" formatted="false">Uložte diagnostický soubor do zařízení nebo vyberte aplikaci pro sdílení.</string>
+    <string name="imito_l_74a883a037bc" formatted="false">Nastavení</string>
+    <string name="imito_l_bfd402b2f6f3" formatted="false">Přihlásit se</string>
+    <string name="imito_l_bbd173ef813f" formatted="false">Herní server</string>
+    <string name="imito_l_045d9ab45d0b" formatted="false">Herní účet</string>
+    <string name="imito_l_8dc4d9048323" formatted="false">Rozlišení hry</string>
+    <string name="imito_l_02b14109907d" formatted="false">Platí pro tohoto klienta od příštího spuštění. Vyšší rozlišení vyžaduje vyšší výkon.</string>
+    <string name="imito_l_2c0b6a3fc4f8" formatted="false">Rozlišení %1$s uloženo pro příští spuštění.</string>
+    <string name="imito_l_0e32a5bbc8e6" formatted="false">Klienti a realmy</string>
+    <string name="imito_l_bcbabf142675" formatted="false">Aktualizovat vybraného klienta</string>
+    <string name="imito_l_256c5c044b73" formatted="false">V oficiálním launcheru vyberte účet nebo se odhlaste. Hra počká na vaši volbu.</string>
+    <string name="imito_l_e93d39dd0728" formatted="false">Hledat při otevření launcheru. Při vypnutí použijte tlačítko hledání klientů.</string>
+    <string name="imito_l_a2ce5fe8cf61" formatted="false">Vyberte 30, 40, 50 nebo 60 FPS. Limit platí při zapnutém úsporném režimu v launcheru.</string>
+    <string name="imito_l_ab241b19785a" formatted="false">Nízké detaily a výchozí rozlišení. Před použitím je nutné potvrzení.</string>
+    <string name="imito_l_cb77934aae52" formatted="false">Nejnižší detaily při 640 x 360. Zachová nastavení úsporného režimu.</string>
+    <string name="imito_l_76d476223029" formatted="false">Psaní ve hře</string>
+    <string name="imito_l_67218fc5aaa3" formatted="false">Automatická klávesnice na obrazovce</string>
+    <string name="imito_l_6b7f5267b287" formatted="false">Otevře klávesnici po klepnutí na textové pole ve hře. Vypněte, pokud používáte fyzickou klávesnici.</string>
+    <string name="imito_l_87cf4f2f7df6" formatted="false">Automatické přiblížení textu</string>
+    <string name="imito_l_f3429ca028e4" formatted="false">Zvětší aktivní textové pole, když je otevřená klávesnice na obrazovce.</string>
+    <string name="imito_l_214708c4e8ac" formatted="false">Hraní s ovladačem</string>
+    <string name="imito_l_f32dcaaa2919" formatted="false">Bluetooth / USB ovladač</string>
+    <string name="imito_l_a3542cd337c6" formatted="false">Použijte ovladač připojený k Androidu. V herním menu doplňků vyberte ConsolePort, aby se zobrazilo rozhraní pro ovladač.</string>
+    <string name="imito_l_8d36a6a8bab4" formatted="false">Označení ovladače: %1$s</string>
+    <string name="imito_l_94a7cbc8de13" formatted="false">Označení ovladače</string>
+    <string name="imito_l_d461a493a375" formatted="false">Automaticky</string>
+    <string name="imito_l_15009806447d" formatted="false">Přepínače ConsolePort: %1$s</string>
+    <string name="imito_l_2ded4105603d" formatted="false">Akční vrstvy ConsolePort</string>
+    <string name="imito_l_cf74e573d267" formatted="false">Vyberte dvě ramenní tlačítka pro přepínání vrstev ConsolePort. Zbývajícím dvěma zůstanou jejich akční sloty. Platí od příštího spuštění hry.</string>
+    <string name="imito_l_72a0fd0fc5fb" formatted="false">Průvodce ovladačem</string>
+    <string name="imito_l_87372789f37c" formatted="false">Ovládání na druhém displeji</string>
+    <string name="imito_l_31c4d4ed7321" formatted="false">Při spuštění hry vyberte druhý displej. Výběr členů skupiny, touchpad a klávesnice ovládají stejnou herní relaci. Ve výchozím stavu vypnuto; platí od příštího spuštění.</string>
+    <string name="imito_l_d67c05cd35c4" formatted="false">Podpořit projekt</string>
+    <string name="imito_l_4ff547c5a3da" formatted="false">Podpořte vývoj přes Stripe nebo Buy Me a Coffee.</string>
+    <string name="imito_l_5808deaecd58" formatted="false">Aktualizace aplikace</string>
+    <string name="imito_l_1a41a90e05a6" formatted="false">Automaticky aktualizovat WoW Imito</string>
+    <string name="imito_l_95d45cfef343" formatted="false">Stahuje nové verze aplikace a instaluje je z launcheru. Může použít Wi-Fi i mobilní data. Android může vyžadovat oprávnění nebo potvrzení instalace.</string>
+    <string name="imito_l_149678faf218" formatted="false">Nápověda a informace o aplikaci</string>
+    <string name="imito_l_713d1b8a259a" formatted="false">Pomocí tlačítka Nahlásit problém nahoře v tomto okně můžete zkontrolovat hlášení pro vybraného klienta.</string>
+    <string name="imito_l_4993686ed817" formatted="false">O WoW Imito</string>
+    <string name="imito_l_aa98147ac67a" formatted="false">Spouštění…</string>
+    <string name="imito_l_3288a5a29ff9" formatted="false">Kontrola zařízení…</string>
+    <string name="imito_l_8bcaee3c780f" formatted="false">Hledání aktualizací…</string>
+    <string name="imito_l_6146e390d0ee" formatted="false">Kontrola herních souborů…</string>
+    <string name="imito_l_2a0c5055806a" formatted="false">Aktualizace herních souborů…</string>
+    <string name="imito_l_1b01b7043c34" formatted="false">Čekání na připojení…</string>
+    <string name="imito_l_5f04ae9ed6a8" formatted="false">Připojování…</string>
+    <string name="imito_l_c0c677726434" formatted="false">Příprava herních souborů…</string>
+    <string name="imito_l_d93fcfd4f361" formatted="false">Příprava doplňků…</string>
+    <string name="imito_l_c67ac0bce9e1" formatted="false">Obnovení nastavení grafiky…</string>
+    <string name="imito_l_610fbac4586e" formatted="false">Aktualizace pozastavena.</string>
+    <string name="imito_l_e3a051c43f3e" formatted="false">Před hraním dokončete aktualizaci.</string>
+    <string name="imito_l_858e4ba7a29f" formatted="false">Pozastavit</string>
+    <string name="imito_l_d640c7421da0" formatted="false">Pokračovat</string>
+    <string name="imito_l_0747c96a23db" formatted="false">POKRAČOVAT</string>
+    <string name="imito_l_a59981d65720" formatted="false">Limit FPS úsporného režimu</string>
+    <string name="imito_l_c65d9ff6580d" formatted="false">Vyberte klienta WoW přes Herní soubory.</string>
+    <string name="imito_l_6b04c114eb0c" formatted="false">Vybrat herního klienta</string>
+    <string name="imito_l_caece0c6a771" formatted="false">Vybrat úložiště</string>
+    <string name="imito_l_281d05fc8b8d" formatted="false">Klient není dostupný</string>
+    <string name="imito_l_898cb8edbee4" formatted="false">Pro tohoto klienta nejsou automatické aktualizace dostupné.</string>
+    <string name="imito_l_864cca2e47bb" formatted="false">Nejprve zavřete WoW Forever a Battle.net a pak tuto možnost otevřete znovu.</string>
+    <string name="imito_l_675ab5ba732f" formatted="false">Nebezpečná složka aktualizace.</string>
+    <string name="imito_l_bf7362c95f4f" formatted="false">Nejprve dokončete aktualizaci předchozího klienta.</string>
+    <string name="imito_l_63cff62d941b" formatted="false">Kontrolní součet aktualizace nesouhlasí. Pokračujte pro opětovné stažení souboru.</string>
+    <string name="imito_l_3f055f952ccc" formatted="false">Pro tohoto poskytovatele není dostupná historie bloků souborů.</string>
+    <string name="imito_l_ac70f5d8294e" formatted="false">Kontrolní součet části aktualizace nesouhlasí. Pokračujte pro opakování pokusu.</string>
+    <string name="imito_l_5b7154f62576" formatted="false">Nesprávný rozsah bajtů aktualizace.</string>
+    <string name="imito_l_d3e738b5ec91" formatted="false">Aktualizační server je dočasně nedostupný.</string>
+    <string name="imito_l_a7e3d5031416" formatted="false">Aktualizační server vrátil HTTP %s.</string>
+    <string name="imito_l_be8b98fbd9b8" formatted="false">Neočekávané kódování dat aktualizace.</string>
+    <string name="imito_l_3b752d5be503" formatted="false">Nesprávná velikost odpovědi na aktualizaci.</string>
+    <string name="imito_l_760aabd58f4c" formatted="false">Příliš mnoho dat aktualizace.</string>
+    <string name="imito_l_798b23f80b89" formatted="false">Přenos aktualizace byl přerušen.</string>
+    <string name="imito_l_57e5a4cc1ff5" formatted="false">Seznam aktualizací je příliš velký.</string>
+    <string name="imito_l_aef60f6ef7b9" formatted="false">Přenos seznamu aktualizací byl přerušen.</string>
+    <string name="imito_l_b175639dd548" formatted="false">Kontrola aktualizace selhala (HTTP %s).</string>
+    <string name="imito_l_b80f4156d9fe" formatted="false">Kontrolní součet aktualizace nesouhlasí. Pokračujte pro opakování pokusu.</string>
+    <string name="imito_l_f105f1f7a7d8" formatted="false">Neplatné přesměrování aktualizace.</string>
+    <string name="imito_l_6ad2fe4088e2" formatted="false">Příliš mnoho přesměrování aktualizace.</string>
+    <string name="imito_l_0cdd7b48207e" formatted="false">Soubor klienta se během ověřování změnil.</string>
+    <string name="imito_l_6852b5176778" formatted="false">Neplatný rozsah pro ověření aktualizace.</string>
+    <string name="imito_l_d75b4e01cdb5" formatted="false">Aktualizační server neposkytl požadovaný rozsah pro ověření.</string>
+    <string name="imito_l_ba0013b71b27" formatted="false">Ověřování aktualizace bylo přerušeno.</string>
+    <string name="imito_l_74a1c573825c" formatted="false">Rozsah pro ověření aktualizace je příliš velký.</string>
+    <string name="imito_l_08284805de7b" formatted="false">Složku aktualizace nelze vytvořit.</string>
+    <string name="imito_l_4feb98e343c7" formatted="false">Neplatný stav aktualizace.</string>
+    <string name="imito_l_31db69aefe06" formatted="false">Nebezpečný stav aktualizace.</string>
+    <string name="imito_l_356688fbc394" formatted="false">Nepodporovaný seznam aktualizací Rebuffed.</string>
+    <string name="imito_l_5623bc67b088" formatted="false">Neplatná součást Rebuffed.</string>
+    <string name="imito_l_33c0b3d7374d" formatted="false">Neplatný seznam archivů Rebuffed.</string>
+    <string name="imito_l_34a522752911" formatted="false">Neplatný název archivu Rebuffed.</string>
+    <string name="imito_l_d8b2bcd4afad" formatted="false">Duplicitní kanál Rebuffed.</string>
+    <string name="imito_l_0fe2667178af" formatted="false">Aktualizační kanál klienta není dostupný.</string>
+    <string name="imito_l_f30291cbc1fc" formatted="false">Neplatná položka aktualizace Rebuffed.</string>
+    <string name="imito_l_c8596e71b8d2" formatted="false">Neplatný kontrolní součet aktualizace Rebuffed.</string>
+    <string name="imito_l_6ced0fd61dfb" formatted="false">Neplatná velikost aktualizace Rebuffed.</string>
+    <string name="imito_l_80ac5917b7d8" formatted="false">Nepodporovaná součást aktualizace Rebuffed.</string>
+    <string name="imito_l_508a277c6f6f" formatted="false">Vyhrazená položka archivu v aktualizaci.</string>
+    <string name="imito_l_6986005fd79f" formatted="false">Neplatná velikost seznamu aktualizací.</string>
+    <string name="imito_l_11e99e19e53e" formatted="false">Duplicitní položka archivu.</string>
+    <string name="imito_l_107b35238439" formatted="false">Seznam aktualizací překračuje limit velikosti klienta.</string>
+    <string name="imito_l_4f30d8fe2b75" formatted="false">Neúplný seznam aktualizací Rebuffed.</string>
+    <string name="imito_l_1c37713ad441" formatted="false">Server zveřejnil další aktualizaci. Zkuste to znovu.</string>
+    <string name="imito_l_dc26786c5eaf" formatted="false">Chybí požadovaný herní archiv. Nejprve přidejte úplného klienta.</string>
+    <string name="imito_l_4ccdeb7d6818" formatted="false">Nejprve dokončete předchozí aktualizaci.</string>
+    <string name="imito_l_2faf44a2edfa" formatted="false">Neočekávaný připravený archiv již existuje.</string>
+    <string name="imito_l_f9b0e20c0fab" formatted="false">Archiv klienta neprošel ověřením. Pokračujte pro opakování pokusu.</string>
+    <string name="imito_l_aa7c2312eb9c" formatted="false">Je dostupná další aktualizace. Pokračujte pro dokončení aktualizace.</string>
+    <string name="imito_l_1b8be9b801d1" formatted="false">Archiv klienta se během aktualizace změnil.</string>
+    <string name="imito_l_7781effff5df" formatted="false">Nebezpečná část aktualizace.</string>
+    <string name="imito_l_863e06e25956" formatted="false">Před aktualizací tohoto klienta zavřete hru v obou edicích aplikace.</string>
+    <string name="imito_l_447784e51a1e" formatted="false">Tento klient se již používá. Zavřete hru nebo počkejte na dokončení jeho aktualizace.</string>
+    <string name="imito_l_1aafebb3422d" formatted="false">Před stisknutím HRÁT dokončete přerušenou aktualizaci klienta.</string>
+    <string name="imito_l_65413b42b64a" formatted="false">Herní klient se během spouštění změnil.</string>
+    <string name="imito_l_eb4e965ee409" formatted="false">Příprava klienta ještě není dokončena.</string>
+    <string name="imito_l_6623d0cb87d2" formatted="false">Neznámý poskytovatel aktualizace.</string>
+    <string name="imito_l_57c79f30245c" formatted="false">Tento formát aktualizace vyžaduje novější aplikaci.</string>
+    <string name="imito_l_08e13ca0a285" formatted="false">Neplatná verze aktualizace.</string>
+    <string name="imito_l_c203b6228c34" formatted="false">Neočekávaný zdroj aktualizace Epoch.</string>
+    <string name="imito_l_facb23c02f13" formatted="false">Neočekávaný zdroj aktualizace CoA.</string>
+    <string name="imito_l_1aa4a060a615" formatted="false">Neočekávaný zdroj souborů Epoch.</string>
+    <string name="imito_l_d3e344860f2d" formatted="false">Neplatný počet souborů aktualizace.</string>
+    <string name="imito_l_4e4f271d042b" formatted="false">Duplicitní cesta aktualizace.</string>
+    <string name="imito_l_4b5988e767b4" formatted="false">Neplatná velikost aktualizace.</string>
+    <string name="imito_l_a7f1fbe72f12" formatted="false">Neplatná URL aktualizace.</string>
+    <string name="imito_l_adaec2f1fcdb" formatted="false">Příliš mnoho částí aktualizace.</string>
+    <string name="imito_l_75e13bc1d52c" formatted="false">Neplatné rozložení částí aktualizace.</string>
+    <string name="imito_l_4a8bc4b9d4e1" formatted="false">Neúplné části aktualizace.</string>
+    <string name="imito_l_3c653b8ae99d" formatted="false">Nesprávná nebo prázdná aktualizace klienta.</string>
+    <string name="imito_l_8bd5b5047c42" formatted="false">Neplatný seznam aktualizací klienta.</string>
+    <string name="imito_l_6607bd3e7af4" formatted="false">Nedůvěryhodná adresa aktualizace.</string>
+    <string name="imito_l_546bb69428d9" formatted="false">Nebezpečná cesta aktualizace.</string>
+    <string name="imito_l_4d8ff1caecea" formatted="false">Nejednoznačné názvy souborů klienta.</string>
+    <string name="imito_l_975cefb46473" formatted="false">Nebezpečná odkazovaná cesta klienta.</string>
+    <string name="imito_l_a3a86568f895" formatted="false">Neplatný kontrolní součet aktualizace.</string>
+    <string name="imito_l_22250ae7e5d4" formatted="false">Herní menu</string>
+    <string name="imito_l_42baa5f7a5b4" formatted="false">Doplňky</string>
+    <string name="imito_l_fec89304c833" formatted="false">Dotykové rozhraní</string>
+    <string name="imito_l_ff6e890f5f50" formatted="false">Přesunout okna</string>
+    <string name="imito_l_7c10fb0010f2" formatted="false">Upravit akční sloty</string>
+    <string name="imito_l_e8871b70ebfa" formatted="false">Talenty</string>
+    <string name="imito_l_be176b0015c4" formatted="false">Mapa</string>
+    <string name="imito_l_298ffc494f63" formatted="false">Cech</string>
+    <string name="imito_l_e34fbdd935dd" formatted="false">Vyhledávač dungeonů</string>
+    <string name="imito_l_7483b7a27a41" formatted="false">Hledání skupiny</string>
+    <string name="imito_l_1405a63e8a78" formatted="false">Postava</string>
+    <string name="imito_l_5960a44a15a4" formatted="false">Kniha kouzel</string>
+    <string name="imito_l_9acbec706e2d" formatted="false">Deník úkolů</string>
+    <string name="imito_l_8088c0050d02" formatted="false">Odkaz na úkol</string>
+    <string name="imito_l_65fed07c6998" formatted="false">Vytasit / schovat zbraně</string>
+    <string name="imito_l_77580c446273" formatted="false">Jazyk chatu</string>
+    <string name="imito_l_866dcd98eca7" formatted="false">Makra</string>
+    <string name="imito_l_56dfcde1fcc6" formatted="false">Profese</string>
+    <string name="imito_l_9e6daa4df4e6" formatted="false">Bojiště / arény</string>
+    <string name="imito_l_2485b7550f91" formatted="false">Bojiště</string>
+    <string name="imito_l_71eeea390fa8" formatted="false">Brašny</string>
+    <string name="imito_l_bd104d1b98d0" formatted="false">Přátelé</string>
+    <string name="imito_l_7dabeb6342b3" formatted="false">Raid</string>
+    <string name="imito_l_588d1688c4bf" formatted="false">Vyhledávač raidů</string>
+    <string name="imito_l_d11e6e7899fe" formatted="false">Reputace</string>
+    <string name="imito_l_3ac1a9ec4fa7" formatted="false">Měny</string>
+    <string name="imito_l_74cf2bc63fe1" formatted="false">Úspěchy</string>
+    <string name="imito_l_d5d0a30b517e" formatted="false">Kalendář</string>
+    <string name="imito_l_99af6606ff9d" formatted="false">Menu</string>
+    <string name="imito_l_460b3a7da007" formatted="false">Chat</string>
+    <string name="imito_l_3f00927a7193" formatted="false">Psát</string>
+    <string name="imito_l_f6f4688ff23d" formatted="false">Odeslat</string>
+    <string name="imito_l_04451160559e" formatted="false">Klepnutím začnete psát</string>
+    <string name="imito_l_3b6aba0409c6" formatted="false">Připnutí: zapnuto</string>
+    <string name="imito_l_826ebc1007c3" formatted="false">Připnutí: vypnuto</string>
+    <string name="imito_l_02206a295efb" formatted="false">Jazyk postavy</string>
+    <string name="imito_l_cde31665674a" formatted="false">Vložit úkol do chatu</string>
+    <string name="imito_l_b94639b25e14" formatted="false">Sesednout</string>
+    <string name="imito_l_b56af9edf975" formatted="false">Přeskočit scénu</string>
+    <string name="imito_l_0487472135c5" formatted="false">Podrobnosti / porovnání</string>
+    <string name="imito_l_05dacf14ef51" formatted="false">Použít / vybavit</string>
+    <string name="imito_l_6ecc3df6bffd" formatted="false">Přesunout</string>
+    <string name="imito_l_2ec1e2815946" formatted="false">Prodat</string>
+    <string name="imito_l_a0499725f37b" formatted="false">Přiřadit do rychlého slotu</string>
+    <string name="imito_l_ef4221ef570d" formatted="false">Přiřadit do slotu kouzel</string>
+    <string name="imito_l_9ac0f63014cf" formatted="false">Přiřadit k ovládání</string>
+    <string name="imito_l_d3396c176974" formatted="false">Vložit odkaz do chatu</string>
+    <string name="imito_l_1bded57a4b12" formatted="false">Přesunout vybavený předmět</string>
+    <string name="imito_l_36a06330afab" formatted="false">Vložit drahokamy</string>
+    <string name="imito_l_c0611842c7e3" formatted="false">Vybavený předmět</string>
+    <string name="imito_l_abb8fd53815a" formatted="false">Vybraný předmět</string>
+    <string name="imito_l_613efb765fea" formatted="false">Aktuálně vybaveno</string>
+    <string name="imito_l_451b37c93f38" formatted="false">Vymazat vybrané</string>
+    <string name="imito_l_2c338eb5798a" formatted="false">Druhý řádek kouzel</string>
+    <string name="imito_l_ae368bdbbfb8" formatted="false">Uložit a znovu načíst</string>
+    <string name="imito_l_eef8b44e9bc7" formatted="false">Použít a načíst rozhraní</string>
+    <string name="imito_l_49ba63e89af6" formatted="false">Pohyb</string>
+    <string name="imito_l_9ee0ca3e24d6" formatted="false">Skok</string>
+    <string name="imito_l_978354db0c00" formatted="false">Cíl</string>
+    <string name="imito_l_33beb414f967" formatted="false">Automatický běh</string>
+    <string name="imito_l_00417195b1e2" formatted="false">Menší</string>
+    <string name="imito_l_b05e2520a37f" formatted="false">Větší</string>
+    <string name="imito_l_90fade6fb78e" formatted="false">Zrcadlit</string>
+    <string name="imito_l_2e2a17849c24" formatted="false">Obnovit rozložení</string>
+    <string name="imito_l_35b9edf8ce49" formatted="false">Vytvořit kopii rozložení</string>
+    <string name="imito_l_3c9cf03b4f6d" formatted="false">Obnovit kopii rozložení</string>
+    <string name="imito_l_a1830ef94534" formatted="false">Pozice rozložení 1</string>
+    <string name="imito_l_ba5eff4282fe" formatted="false">Pozice rozložení 2</string>
+    <string name="imito_l_0fdad8225d9a" formatted="false">Pozice rozložení 3</string>
+    <string name="imito_l_3385542543ec" formatted="false">Uložením zachováte kopie rozložení.</string>
+    <string name="imito_l_86a79b84f0b3" formatted="false">Přetažením přesunete. Klepnutím na ovládací prvek změníte jeho velikost.</string>
+    <string name="imito_l_a6c7a84baa67" formatted="false">Dokončit</string>
+    <string name="imito_l_cae7d57bc067" formatted="false">Zastavit</string>
+    <string name="imito_l_3420ac0cbf90" formatted="false">Vítejte ve WoW Imito</string>
+    <string name="imito_l_8eab0f09df01" formatted="false">Zkušenosti</string>
+    <string name="imito_l_560d13bb951c" formatted="false">Připojit a hrát</string>
+    <string name="imito_l_cdb0d49d4452" formatted="false">Zkusit spustit znovu</string>
+    <string name="imito_l_623b3f16d237" formatted="false">Stačí se jednou přihlásit. Přihlášení se bezpečně uloží v tomto zařízení a tlačítko Hrát otevře výběr postavy.</string>
+    <string name="imito_l_d09d52de75d4" formatted="false">WoW Imito – dotykové rozhraní</string>
+    <string name="imito_l_92d9f0b7b3ba" formatted="false">Joystick se 4 směry otáčení</string>
+    <string name="imito_l_a754adf9bab3" formatted="false">Připnout chat</string>
+    <string name="imito_l_ab675d0abfe7" formatted="false">Připnutý chat</string>
+    <string name="imito_l_5cbce0f88013" formatted="false">Výchozí velikost</string>
+    <string name="imito_l_8bb1aac84839" formatted="false">Klepnutím na ovládací prvek změníte jeho velikost.</string>
+    <string name="imito_l_24bfe67c862d" formatted="false">Chůze / běh</string>
+    <string name="imito_l_7ac9a5987d0d" formatted="false">%s: |cffffd56a%s|r</string>
+    <string name="imito_l_a57b08a480b8" formatted="false">Předchozí</string>
+    <string name="imito_l_64aee8c6cbd0" formatted="false">Hráč</string>
+    <string name="imito_l_e84b48b5ab15" formatted="false">Podrobnosti o předmětu</string>
+    <string name="imito_l_e87c3e4e4316" formatted="false">Povolit přístup</string>
+    <string name="imito_l_30cbaeca91c8" formatted="false">Použít tuto složku</string>
+    <string name="imito_l_330cc4388c52" formatted="false">Použít výchozí server</string>
+    <string name="imito_l_d8b8392e2c54" formatted="false">Zkusit znovu</string>
+    <string name="imito_l_2a6f7e3ba15d" formatted="false">Uložit soubor</string>
+    <string name="imito_l_ade4b0ac61fa" formatted="false">Seznam členů a informace zobrazíte po vstupu do cechu.</string>
+    <string name="imito_l_ed662ee3509a" formatted="false">Přehled úspěchů se zpřístupní po získání prvního úspěchu.</string>
+    <string name="imito_l_bb47773a6a64" formatted="false">Funkce %s se zpřístupní na úrovni %s.</string>
+    <string name="imito_l_3fcc798fd988" formatted="false">Neplatná volba překladu instrukcí procesoru.</string>
+    <string name="imito_l_d862c7a8a3a7" formatted="false">Neplatná volba kompatibility textur.</string>
+    <string name="imito_l_5408534ad6af" formatted="false">Neplatný volitelný doplněk.</string>
+    <string name="imito_l_8d0531f61425" formatted="false">Kouzlo 1</string>
+    <string name="imito_l_c0f10c231aaa" formatted="false">Kouzlo 2</string>
+    <string name="imito_l_c23328e40095" formatted="false">Kouzlo 3</string>
+    <string name="imito_l_20938e45298f" formatted="false">Kouzlo 4</string>
+    <string name="imito_l_5ced119e8fd0" formatted="false">Kouzlo 5</string>
+    <string name="imito_l_0dc1cbd0cf0c" formatted="false">Kouzlo 6</string>
+    <string name="imito_l_2b47ff5f9de2" formatted="false">Kouzlo 7</string>
+    <string name="imito_l_c87402dd5d2b" formatted="false">Kouzlo 8</string>
+    <string name="imito_l_7381f44c9b65" formatted="false">Kouzlo 9</string>
+    <string name="imito_l_f10938058d8a" formatted="false">Kouzlo 10</string>
+    <string name="imito_l_c51665bc6d32" formatted="false">Kouzlo 11</string>
+    <string name="imito_l_c5ddfeffb275" formatted="false">Předmět 1</string>
+    <string name="imito_l_0a937478f9bd" formatted="false">Předmět 2</string>
+    <string name="imito_l_aabe5e23ad25" formatted="false">Předmět 3</string>
+    <string name="imito_l_6e09cb3f01d2" formatted="false">V knize kouzel klepněte na naučené aktivní kouzlo.\n\nPotom klepněte na zářící pozici kouzla a přiřaďte ho. Můžete nahradit i obsazenou pozici.</string>
+    <string name="imito_l_c66b4139d6d8" formatted="false">Zavřete knihu kouzel a pokud je otevřený editor akcí, klepněte na Hotovo. Obsazenou pozici použijete klepnutím.\n\nPro odstranění otevřete Menu &gt; Upravit akční sloty, vyberte pozici a klepněte na Vymazat vybrané.\n\nKouzlo vám zůstane.</string>
+    <string name="imito_l_325240f00a48" formatted="false">Klepnutím na A / B / C přepnete stránku.\n\nKouzla a všechny tři pozice předmětů se přepínají společně.</string>
+    <string name="imito_l_30d849097a66" formatted="false">Vyzkoušejte obě polohy volby Druhý řádek kouzel: další pozice skryjte a znovu zobrazte. Přiřazená kouzla zůstanou uložená.\n\nPotom ponechte jeden nebo dva řádky a klepněte na Uložit a znovu načíst.</string>
+    <string name="imito_l_8e9d82206ef8" formatted="false">Nyní klepněte na Brašny.\n\nPři práci s inventářem zůstává ovládání kouzel dostupné.</string>
+    <string name="imito_l_4da0895bef55" formatted="false">Klepnutím na předmět v batohu otevřete jeho akce.\n\nPodrobnosti / Porovnat zobrazí jeho vlastnosti vedle vaší výbavy.\nPoužít / Vybavit předmět použije nebo nasadí.\nPřesunout jej zvedne. U obchodníka je dostupný také Prodat.</string>
+    <string name="imito_l_18f20c89aadf" formatted="false">1. Otevřete Brašny a klepněte na jídlo nebo použitelný předmět.\n2. Vyberte Přiřadit do rychlého slotu.\n3. Vyberte jednu ze tří pozic pro předměty.\n\nZkuste předmět přiřadit. Jídlo patří sem, nikoli do pozic kouzel.</string>
+    <string name="imito_l_5222507ba9b4" formatted="false">Klepnutím na obsazenou pozici předmět použijete.\n\nChcete-li si jej nechat na později, klepněte na Přeskočit.</string>
+    <string name="imito_l_6a5acd35c7f0" formatted="false">1. Vytvořte a uložte makro.\n2. Vyberte ho a klepněte na Přiřadit k ovládání (nebo Přiřadit do slotu kouzel).\n3. Klepněte na pozici kouzla.\n\nZkuste to, nebo krok přeskočte, pokud makra nepoužíváte.</string>
+    <string name="imito_l_a677594ccdcb" formatted="false">Klepněte na Chat a potom na Psát pro otevření klávesnice.\n\nZářící tlačítko chatu znamená nepřečtenou soukromou, skupinovou nebo cechovní zprávu.</string>
+    <string name="imito_l_5a968df4b2a0" formatted="false">Otevřete akce předmětu a vyberte Vložit odkaz do chatu.\n\nOdkaz se pouze vloží do rozepsané zprávy, neodešle se.</string>
+    <string name="imito_l_a2f59e7ab0ef" formatted="false">V Nabídce vyberte Přátelé a zobrazte seznam kontaktů.\n\nMožnosti skupiny a raidu jsou dostupné také v Nabídce.</string>
+    <string name="imito_l_38d9ec916219" formatted="false">Klepněte na pole názvu a dejte makru krátký název, například Cvičení.</string>
+    <string name="imito_l_56ac7ceb07df" formatted="false">Klepnutím vyberte ikonu makra.</string>
+    <string name="imito_l_1c2f687a8ce1" formatted="false">Klepnutím na OK vytvořte makro.</string>
+    <string name="imito_l_1dbdc229033a" formatted="false">Klepnutím na Nové vytvořte makro nebo vyberte existující.</string>
+    <string name="imito_l_816197566493" formatted="false">Toto cvičení můžete přeskočit.</string>
+    <string name="imito_l_a04e377eecde" formatted="false">Klepněte na pole příkazů a zadejte makro.</string>
+    <string name="imito_l_6d9f5a7fc100" formatted="false">Pro vyzkoušení vytvoří /stopcasting tlačítko, které přeruší právě sesílané kouzlo.</string>
+    <string name="imito_l_22ccd2905224" formatted="false">Klepněte na „%s“.\n\nMakro se uloží ještě před výběrem slotu kouzel.</string>
+    <string name="imito_l_6b3997514142" formatted="false">Klepněte na zářící tlačítko Chat.</string>
+    <string name="imito_l_ed40dc1102a2" formatted="false">Klepnutím na Psát otevřete klávesnici.</string>
+    <string name="imito_l_16bef83c2d87" formatted="false">Tutoriál žádnou zprávu neodešle.</string>
+    <string name="imito_l_2b3c45d98bc5" formatted="false">Vyzkoušeli jste obě nastavení. Nechte viditelný jeden nebo dva řádky kouzel a klepněte na Uložit a znovu načíst. Skryté sloty si kouzla ponechají.</string>
+    <string name="imito_l_2390a2d3968f" formatted="false">Vypněte Druhý řádek kouzel a skryjte další sloty.</string>
+    <string name="imito_l_45c9b4719b40" formatted="false">Zapněte Druhý řádek kouzel a zobrazte další sloty.</string>
+    <string name="imito_l_63fb8c634055" formatted="false">Skryté sloty si ponechají přiřazená kouzla. Před uložením vyzkoušejte obě nastavení.</string>
+    <string name="imito_l_c69eff79fa49" formatted="false">Klepněte na Uložit a znovu načíst pro zachování nové velikosti. Tutoriál pak bude pokračovat.</string>
+    <string name="imito_l_9356efbb93ad" formatted="false">Jednou klepněte na „%s“ a změňte velikost tlačítek.\n\nVelikost pohybového joysticku se nemění.</string>
+    <string name="imito_l_a9d579182e34" formatted="false">Klepněte na Uložit a znovu načíst pro zachování nové polohy. Tutoriál pak bude pokračovat.</string>
+    <string name="imito_l_e31cd67e5fc8" formatted="false">Přetáhněte zářící ovládání Pohyb na pohodlné místo.</string>
+    <string name="imito_l_b3e342ebe766" formatted="false">Zde vidíte svůj postup a bonus za odpočinek.</string>
+    <string name="imito_l_7684c0d6a0c2" formatted="false">Znovu klepněte na ukazatel XP a zavřete podrobnosti.</string>
+    <string name="imito_l_a6049a3be46b" formatted="false">Toto jsou speciální ovládací prvky vaší postavy.</string>
+    <string name="imito_l_3755f17ea0e0" formatted="false">Znovu klepněte na tlačítko povolání / mazlíčka a zavřete panel.</string>
+    <string name="imito_l_32ed3d742d78" formatted="false">Nejprve klepněte na Hotovo a ukončete úpravy akcí.</string>
+    <string name="imito_l_1d1b9557700f" formatted="false">Klepnutím na X okna odkryjte ovládání.</string>
+    <string name="imito_l_275c47fd9fa7" formatted="false">Nejprve klepněte na Zavřít a opusťte mapu.</string>
+    <string name="imito_l_16584052fd33" formatted="false">OK</string>
+    <string name="imito_l_83b12c2216ef" formatted="false">Vymazat</string>
+    <string name="imito_l_31e06f7d89fe" formatted="false">chat</string>
+    <string name="imito_l_32b9ad6bde35" formatted="false">kniha kouzel</string>
+    <string name="imito_l_9fcb84022cc3" formatted="false">okno maker</string>
+    <string name="imito_l_9efc55642d5e" formatted="false">deník úkolů</string>
+    <string name="imito_l_1b381334cb8c" formatted="false">Nejprve zavřete „%s“ klepnutím na Zavřít / X.</string>
+    <string name="imito_l_7db9f52590a6" formatted="false">Klepněte na zvýrazněnou položku „%s“.</string>
+    <string name="imito_l_85ca9170c71f" formatted="false">Přejeďte v menu nahoru a najděte „%s“.</string>
+    <string name="imito_l_93d7c08384fc" formatted="false">Přejeďte v menu dolů a najděte „%s“.</string>
+    <string name="imito_l_cc369add5146" formatted="false">Klepněte na zářící tlačítko Menu.</string>
+    <string name="imito_l_c95a55c31288" formatted="false">Klepněte na zářící slot kouzel a přiřaďte kouzlo.</string>
+    <string name="imito_l_ea6e273d6b7e" formatted="false">Klepněte na zářící slot kouzel a přiřaďte makro.</string>
+    <string name="imito_l_0b4bf6a9ada7" formatted="false">Kouzlo je vybrané. Klepnutím na X odkryjte zářící slot.</string>
+    <string name="imito_l_62684009faa1" formatted="false">Makro je vybrané. Klepnutím na X odkryjte zářící slot.</string>
+    <string name="imito_l_026d0f237748" formatted="false">Nejprve zavřete chat klepnutím na Zavřít.</string>
+    <string name="imito_l_986f21cda46f" formatted="false">Znovu klepněte na Menu, zavřete ho a vraťte se k ovládání.</string>
+    <string name="imito_l_984eebfc2d3d" formatted="false">Klepněte na Přiřadit kouzla, abyste kouzlo vybrali bez seslání.</string>
+    <string name="imito_l_7d50b109e9ed" formatted="false">Klepnutím vyberte naučené aktivní kouzlo.</string>
+    <string name="imito_l_b24214e76c2b" formatted="false">Před vymazáním slotu klepněte na Hotovo a zrušte držené kouzlo.</string>
+    <string name="imito_l_b926a303ba13" formatted="false">Klepněte na X v knize kouzel. Editor akcí nechte otevřený.</string>
+    <string name="imito_l_ce3651752ea2" formatted="false">Klepnutím na Vymazat odstraníte přiřazení vybraného slotu.</string>
+    <string name="imito_l_eef14a5c5834" formatted="false">Naučené kouzlo vám zůstane.</string>
+    <string name="imito_l_55a3528e7ec8" formatted="false">Klepnutím vyberte obsazený slot kouzel.</string>
+    <string name="imito_l_41f3713a3583" formatted="false">Editor akcí je otevřený, takže slot pouze vyberete, aniž byste kouzlo seslali.</string>
+    <string name="imito_l_efe278dc05f3" formatted="false">Klepněte na Zavřít a potom otevřete brašny.</string>
+    <string name="imito_l_04c28bb656aa" formatted="false">Zde jsou vlastnosti předmětu. Výbavu lze porovnat s tím, co máte nasazené.</string>
+    <string name="imito_l_0651696b980a" formatted="false">Po dokončení klepněte na Zavřít.</string>
+    <string name="imito_l_649277a64275" formatted="false">Vyberte slot předmětu. A, B a C jsou vaše tři stránky.</string>
+    <string name="imito_l_642e4e1c9a34" formatted="false">Klepnutím na Vložit odkaz do chatu přidáte předmět do rozepsané zprávy.</string>
+    <string name="imito_l_3953c8712997" formatted="false">Vyberte rychlý slot. Stránka a číslo slotu jsou uvedené na tlačítku.</string>
+    <string name="imito_l_b6ce246015da" formatted="false">Klepněte na Podrobnosti / porovnání.</string>
+    <string name="imito_l_7c7d658026b9" formatted="false">Klepněte na Přiřadit do rychlého slotu.</string>
+    <string name="imito_l_a11e1e1547fd" formatted="false">Tento předmět nelze přiřadit. Klepněte na Zrušit a vyberte jídlo nebo jiný použitelný předmět.</string>
+    <string name="imito_l_ae1aa0813210" formatted="false">Klepněte na tlačítko Brašny.</string>
+    <string name="imito_l_8a6c3af679ea" formatted="false">Klepněte na Hotovo pro ukončení úprav akcí a pak znovu otevřete Brašny.</string>
+    <string name="imito_l_1c304f0cca84" formatted="false">Klepněte na předmět v brašnách.</string>
+    <string name="imito_l_e8cd7a7867f0" formatted="false">Klepněte na jídlo, lektvar nebo jiný použitelný předmět v brašnách.</string>
+    <string name="imito_l_d4aa5d2811e7" formatted="false">Pokud jsou brašny prázdné, klepněte na Přeskočit.</string>
+    <string name="imito_l_276c37294b36" formatted="false">|cffffd67bPřetáhněte joystick|r a udělejte pár kroků.\n\n|cffb7cbd9Pusťte ho|r a zastavíte.</string>
+    <string name="imito_l_29637856ea9d" formatted="false">|cffffd67bTáhněte po prázdném místě ve světě|r a otočte kameru. Zkuste to teď.\n\nRoztažením nebo sevřením |cffffd67bdvou prstů|r kameru přiblížíte nebo oddálíte.</string>
+    <string name="imito_l_64eae0179170" formatted="false">Klepněte na |cff9edbffmodrou šipku|r a skočíte.</string>
+    <string name="imito_l_9123d4dc1356" formatted="false">Klepnutím na |cffff9f8fčervený zaměřovač|r vyberete blízkého nepřítele, nebo klepněte na NPC ve světě.\n\n|cffffd67bDvojitým klepnutím na NPC|r s ním promluvíte nebo otevřete jeho úkol či obchod.</string>
+    <string name="imito_l_0024009deb11" formatted="false">Klepněte na |cffffd67bAutomatický běh|r a pokračujte v pohybu bez držení joysticku.</string>
+    <string name="imito_l_303a556f8b64" formatted="false">Klepnutím na |cffffd67bW / R|r přepnete mezi chůzí a během.</string>
+    <string name="imito_l_85237b5c9fe4" formatted="false">Znovu klepněte na |cffffd67bAutomatický běh|r a zastavíte.</string>
+    <string name="imito_l_69f2bbead057" formatted="false">Znovu klepněte na |cffffd67bW / R|r a vraťte se k původnímu způsobu pohybu.</string>
+    <string name="imito_l_a3298758e916" formatted="false">|cff7ce6a0Výborně! Pokračujeme dalším krokem…|r</string>
+    <string name="imito_l_b69a0d5234da" formatted="false">|cffffd67bZkuste tento krok, nebo pokračujte klepnutím na Přeskočit.|r</string>
+    <string name="imito_l_3b8059b41830" formatted="false">Restartovat tutoriál</string>
+    <string name="imito_l_2af31f69caed" formatted="false">Pohyb postavy</string>
+    <string name="imito_l_19f9c9778a7d" formatted="false">Rozhlédněte se</string>
+    <string name="imito_l_a141a1cccae2" formatted="false">Vyberte cíl</string>
+    <string name="imito_l_1f76822bc231" formatted="false">Pokračujte v pohybu</string>
+    <string name="imito_l_aa6cc1255ae1" formatted="false">Chůze nebo běh</string>
+    <string name="imito_l_ed9526404ea9" formatted="false">Přiřaďte první kouzlo</string>
+    <string name="imito_l_8b4626b78cbb" formatted="false">Odeberte kouzlo ze slotu</string>
+    <string name="imito_l_9770bc978215" formatted="false">Tři sady akcí</string>
+    <string name="imito_l_39d5ca2c0803" formatted="false">Zapněte a vypněte druhý řádek kouzel</string>
+    <string name="imito_l_36bf0ec39528" formatted="false">Otevřete brašny</string>
+    <string name="imito_l_c1292308795f" formatted="false">Prohlédněte a porovnejte vybavení</string>
+    <string name="imito_l_2fb58b9e2f1a" formatted="false">Jídlo, lektvary a další předměty</string>
+    <string name="imito_l_95af14b1c98c" formatted="false">Použijte rychlé předměty</string>
+    <string name="imito_l_7bd0c547f601" formatted="false">Přiřaďte makro</string>
+    <string name="imito_l_2e72bb4052a6" formatted="false">Otevřete chat a napište zprávu</string>
+    <string name="imito_l_fec15abd0fc2" formatted="false">Vložte předmět do chatu</string>
+    <string name="imito_l_419887bddcce" formatted="false">Přátelé a skupina</string>
+    <string name="imito_l_bf4643db6317" formatted="false">Vaše herní menu</string>
+    <string name="imito_l_6f5b8a5b0c28" formatted="false">Přesuňte joystick</string>
+    <string name="imito_l_dfef4b84b55e" formatted="false">Změňte velikost ovládání</string>
+    <string name="imito_l_0eea96c0b828" formatted="false">Najděte deník úkolů</string>
+    <string name="imito_l_f5987201727b" formatted="false">Zavřete deník úkolů</string>
+    <string name="imito_l_8e15f62c684e" formatted="false">Otevřete mapu světa</string>
+    <string name="imito_l_2a25dd7fb517" formatted="false">Prozkoumejte mapu</string>
+    <string name="imito_l_184596c6f272" formatted="false">Ovládání třídy a mazlíčka</string>
+    <string name="imito_l_cfba76de8442" formatted="false">Jste připraveni</string>
+    <string name="imito_l_20b232c5b955" formatted="false">Překlady vytvořené s pomocí AI mohou obsahovat chyby. Chybné formulace nahlaste přes Nahlásit problém nebo v issue na GitHubu.</string>
+    <string name="imito_l_d24df298dd44" formatted="false">Klepněte na Menu. Další položky zobrazíte přejetím po seznamu.\n\nZde otevřete doplňky, dotykové rozhraní, kouzla, talenty, úkoly, mapu, profese a další funkce vaší verze hry.</string>
+    <string name="imito_l_8ed48b75fe0c" formatted="false">Přetáhněte ovládání Pohyb na pohodlné místo a klepněte na Uložit.\n\nZkuste ho nyní přesunout. Uložená poloha zůstane i po restartu.</string>
+    <string name="imito_l_40c6e61ae680" formatted="false">Další úpravy najdete v Menu &gt; Dotykové rozhraní.\n\nMenší / Větší mění velikost tlačítek. Jednotlivé prvky můžete přetáhnout nebo použít Zrcadlit a Obnovit rozložení.\n\nZměny zachováte klepnutím na Uložit.</string>
+    <string name="imito_l_7291c6a26cf8" formatted="false">Deník úkolů obsahuje přijaté úkoly. Vyberte úkol, abyste si ho přečetli, sledovali jeho cíle nebo ho opustili.</string>
+    <string name="imito_l_0af7e426b97c" formatted="false">Klepnutím na X v deníku úkolů se vrátíte do světa.</string>
+    <string name="imito_l_7eb35f8d1d63" formatted="false">Otevřete mapu světa z herní nabídky.</string>
+    <string name="imito_l_5aefc217bea9" formatted="false">Sevřením nebo roztažením prstů měňte přiblížení, tažením posouvejte mapu.\n\nAž skončíte, klepněte na Zavřít v mapě.</string>
+    <string name="imito_l_98c775d23f35" formatted="false">Klepnutím na ukazatel XP zobrazíte postup na další úroveň.</string>
+    <string name="imito_l_3df69c369a70" formatted="false">Klepnutím na tlačítko povolání / mazlíčka otevřete jeho ovládání.</string>
+    <string name="imito_l_0d5540d00791" formatted="false">Jedno klepnutí = levé tlačítko myši.\nDvojité klepnutí = pravé tlačítko myši.\nRoztažením dvou prstů přiblížíte pohled.\nSevřením prstů jej oddálíte.\n\nVýuku znovu spustíte přes Menu &gt; Dotykové rozhraní &gt; Spustit tutoriál.\n\nUžijte si Azeroth!</string>
+    <string name="imito_l_1810407f5ab7" formatted="false">Rychlé akce</string>
+    <string name="imito_l_44f1a0c64c53" formatted="false">Nastavit zaměření</string>
+    <string name="imito_l_3a41ec8fd827" formatted="false">Žádní naučení jízdní tvorové</string>
+    <string name="imito_l_272fe7c36d40" formatted="false">Pro makra postavy není volné místo.</string>
+    <string name="imito_l_766e174b6856" formatted="false">Makro pro zaměření se nepodařilo vytvořit.</string>
+    <string name="wrathrt_phase_preparing" formatted="false">Příprava hry</string>
+    <string name="wrathrt_phase_downloading" formatted="false">Stahování herních souborů</string>
+    <string name="wrathrt_phase_verifying" formatted="false">Kontrola herních souborů</string>
+    <string name="wrathrt_phase_installing" formatted="false">Dokončování instalace</string>
+    <string name="wrathrt_phase_paused" formatted="false">Stahování pozastaveno</string>
+    <string name="wrathrt_phase_interrupted" formatted="false">Stahování přerušeno</string>
+    <string name="wrathrt_phase_error" formatted="false">Hru nelze stáhnout</string>
+    <string name="wrathrt_eta_pending" formatted="false">Odhad zbývajícího času…</string>
+    <string name="wrathrt_eta_short" formatted="false">Zbývá méně než minuta</string>
+    <string name="wrathrt_eta_minutes" formatted="false">Zbývá asi %1$d min</string>
+    <string name="wrathrt_eta_hours" formatted="false">Zbývá asi %1$d h %2$d min</string>
+    <string name="wrathrt_play" formatted="false">HRÁT</string>
+    <string name="wrathrt_account" formatted="false">Soubory hry</string>
+    <string name="wrathrt_continue" formatted="false">POKRAČOVAT</string>
+    <string name="wrathrt_launching" formatted="false">Otevírání WoW Imito</string>
+    <string name="wrathrt_start_failed" formatted="false">Hru nelze spustit. Zkuste to znovu.</string>
+    <string name="wrathrt_graphics_prepare_failed" formatted="false">Grafický ovladač nelze připravit. Zkuste to znovu.</string>
+    <string name="wrathrt_touch_help" formatted="false">Přihlaste se na přihlašovací obrazovce hry. Klepněte na pole účtu nebo hesla a pište. Tlačítko Zpět v Androidu zavře klávesnici.\n\nPohybujte se joystickem. Tažením po prázdném místě ve světě otáčejte kamerou. Klepnutí vybere cíl, dvojité klepnutí provede interakci. Tlačítko Cíl přepíná nepřátele a Skok skáče.\n\nA / B / C přepíná stránky akcí. Do slotů kouzel přiřaďte naučená kouzla, schopnosti profesí a makra. Jídlo, lektvary a jiné použitelné předměty patří do tří rychlých slotů. Přiřazení měňte mimo boj.\n\nMenu otevírá herní okna a nastavení dotykového rozhraní. Pro klávesnici otevřete Chat a Psát. Seznamy a texty úkolů posouvejte prstem. Tutoriál spustíte přes Menu &gt; Dotykové rozhraní &gt; Spustit tutoriál.</string>
+    <string name="tour_official_download_body" formatted="false">Vyber podporovaného klienta a stáhni ho z oficiálního zdroje. Aplikace nejdřív ověří, jestli ho už máš. Stahování pokračuje na pozadí.</string>
+    <string name="imito_distribution_title" formatted="false">O aplikaci</string>
+    <string name="imito_distribution_notice" formatted="false">Aplikace neobsahuje herní soubory. V Souborech hry můžeš vybrat stávajícího klienta, použít přímý odkaz na ZIP nebo stáhnout podporované klienty z jejich oficiálních zdrojů.\n\nSoučásti třetích stran si zachovávají vlastní licence a údaje o autorech.</string>
+    <string name="wow_play" formatted="false">Hrát</string>
+    <string name="wow_use_this_folder" formatted="false">Použít tuto složku</string>
+    <string name="wow_status_select_folder" formatted="false">Vyberte klienta WoW přes Herní soubory.</string>
+    <string name="wow_resolution" formatted="false">Rozlišení hry</string>
+    <string name="wow_save" formatted="false">Uložit</string>
+    <string name="wow_download_note" formatted="false">V Souborech hry vyber klienta z telefonu nebo SD karty, stáhni podporovaného klienta nebo zadej přímý odkaz na ZIP.</string>
+    <string name="wow_help_title" formatted="false">Dotykové ovládání WoW Imito</string>
+    <string name="wow_close" formatted="false">Zavřít</string>
+    <string name="remove" formatted="false">Odstranit</string>
+    <string name="shortcuts" formatted="false">Zkratky</string>
+    <string name="starting_up" formatted="false">Spouštění…</string>
+    <string name="keyboard" formatted="false">Klávesnice</string>
+    <string name="ok" formatted="false">OK</string>
+    <string name="cancel" formatted="false">Zrušit</string>
+    <string name="settings" formatted="false">Nastavení</string>
+    <string name="enable" formatted="false">Zapnout</string>
+    <string name="options" formatted="false">Možnosti</string>
+    <string name="export" formatted="false">Exportovat</string>
+    <string name="reset" formatted="false">Obnovit</string>
+    <string name="language" formatted="false">Jazyk</string>
+    <string name="player" formatted="false">Hráč</string>
+</resources>

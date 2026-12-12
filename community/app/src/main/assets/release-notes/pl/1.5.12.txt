@@ -1,0 +1,32 @@
+# WoW Imito 1.5.12
+
+- Aktualizacje Rebuffed: mniejsze zużycie pamięci przy sprawdzaniu dużych list plików usuwa odtworzony błąd wyczerpania pamięci.
+- Rebuffed: obejście problemu rejestratora klatek obejmuje teraz aktualny oficjalny składnik klienta.
+- Sterowanie dotykowe: wskaźnik jest przygotowywany już przy naciśnięciu przycisku zaklęcia lub przedmiotu, co poprawia reakcję na pierwsze dotknięcie.
+- Forever: przyciski akcji są ponownie podłączane, jeśli stają się dostępne dopiero po wczytaniu interfejsu dotykowego.
+- Dodatkowe paski akcji omijają ikony wzmocnień i osłabień również po zmianie ich rozmiaru lub widoczności.
+- Wyłączone dodatkowe paski są poprawnie rozpoznawane podczas włączania trzech pasków dla stron dotykowych A, B i C.
+- Wykrywanie grafiki może korzystać z usługi powiązanej, gdy Android blokuje uruchomienie usługi w tle.
+- Forever: Reload może zatrzymać i ponownie uruchomić śledzony instalator Battle.net, gdy jego zwykłe zamknięcie się zawiesi.
+- Forever: dokładne dekodowanie tekstur rozszerzono na dotknięte problemem wersje Mali-G615 i sterownika PanVK.
+- Naprawiono wyświetlanie starego obrazu w przekierowanych oknach gry po wymianie, zmianie rozmiaru lub zwolnieniu tekstury renderowania.
+- Usunięto nieużywane 32-bitowe narzędzie skryptowe ze środowiska Forever po wykryciu przez Windows Defender; aktualizacja usuwa też jego stare zarządzane dowiązania.
+- Gra nie wraca już do ekranu startowego po zakończeniu procesu tymczasowego, jeśli inny proces gry z tej samej sesji nadal działa.
+- Forever: naprawiono pomijane powiadomienie o zakończeniu gry, przez które po zamknięciu jej okna mógł pozostawać czarny ekran.
+- Forever: naprawiono czarne obszary i pozostałości poprzednich klatek przy problematycznej kombinacji Mali-G1-Ultra i sterownika PanVK.
+- Forever: naprawiono sporadyczne wyświetlanie starych klatek na problematycznym sterowniku Xclipse; kopiowanie obrazu czeka teraz na zakończenie renderowania przez Vulkan.
+- Klasyczne klienty: naprawiono awarię podczas uruchamiania przy odczycie informacji o pamięci GPU przez Vortek.
+- Usunięto zbędne pliki programistyczne z publicznego pakietu aplikacji.
+- Raporty zawierają teraz konkretne błędy uruchamiania Wine oraz istniejące liczniki renderowania i Touch UI, pomocne w rozpoznawaniu problemów przed wejściem do świata.
+- Paski akcji 4 i 5 mają jeden wyśrodkowany rząd z nieco większymi przyciskami. Naprawiono przesuwanie pasków na sterowanie dotykowe po otwarciu księgi zaklęć lub toreb.
+- Dodano powrót do WoW Imito po aktualizacji oraz powiadomienie do otwarcia aplikacji, gdy Android wymaga dotknięcia.
+- Touch UI: poprawiono nakładające się napisy czatu i brakującą etykietę profesji. Przypięty czat domyślnie znajduje się nad joystickiem, a ikony dodatkowych pasków skalują się razem z ramkami.
+- Forever: potwierdź konto WoW raz; kolejne uruchomienia użyją go automatycznie, gdy Battle.net je przywróci. Konto można ponownie wybrać w Ustawieniach.
+- Klasyczne klienty: automatyczny wybór omija dołączony PanVK powodujący uszkodzenia tekstur w zgłoszonej kombinacji Mali-G52 i sterownika.
+- Pliki gry: pobieranie pełnych klientów OctoWoW, Triumvirate i Grimfall z oficjalnych źródeł, z postępem w tle, pauzą i wznawianiem.
+- Przed nowym pobraniem proponowani są istniejący klienci z telefonu lub karty SD. Zwykłe aktualizacje używają wybranego klienta i zachowują jego ustawienia.
+- Okna aplikacji: czytelniejszy układ przycisków, wyróżnione główne działania i uzupełnione tłumaczenia Plików gry, wyboru klienta oraz pamięci.
+- Forever: dodano obejście synchronizacji klatek dla czarnego lub migającego ekranu logowania w zgłoszonej kombinacji Mali-G720 i PanVK.
+- Przewodnik po aplikacji pokazuje teraz pobieranie całego klienta i odpowiada nowym przyciskom w Plikach gry.
+
+Jeśli problem nadal występuje po aktualizacji do 1.5.12, wyślij nowy raport z tej wersji i opisz, co się stało.

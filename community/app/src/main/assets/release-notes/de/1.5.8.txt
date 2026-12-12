@@ -1,0 +1,7 @@
+# WoW Imito 1.5.8
+
+- Eine kurze Launcher-Einführung zeigt, wie du Clients hinzufügst oder wechselst, Änderungen nachliest und Probleme meldest. Du kannst sie in den Optionen erneut starten.
+- Die Einführung zeigt auch den Client-Ordner, den Download über einen direkten ZIP-Link und das empfohlene Eco-Limit von 40 FPS.
+- Die drei Touch-Symbole für automatisches Laufen, Gehen und das Wegstecken der Waffe wurden für alle Clients überarbeitet.
+- In Forever werden Joystick, Spielmenü und Chat wieder geladen.
+- In Vanilla und OctoWoW folgen die Berührungsbereiche den Alchemie-Schaltflächen, wenn sich das Fenster verschiebt. Wiederholtes Tippen auf Menge oder Herstellen löst jeweils einen Linksklick aus.

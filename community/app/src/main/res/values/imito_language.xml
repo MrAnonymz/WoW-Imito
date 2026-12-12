@@ -1,0 +1,1232 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="imito_l_d2bf59972de6" formatted="false">Action bar %s</string>
+    <string name="imito_l_0df9565aac93" formatted="false">Mounts</string>
+    <string name="imito_l_60d40d9b2a83" formatted="false">Quests</string>
+    <string name="imito_l_89cf784f1348" formatted="false">Assign spells</string>
+    <string name="imito_l_769239f13d47" formatted="false">Choose an action</string>
+    <string name="imito_l_d25d24870fbd" formatted="false">Done assigning</string>
+    <string name="imito_l_36f92e7f0555" formatted="false">Empty item slot</string>
+    <string name="imito_l_cde36a79cedf" formatted="false">Empty spell slot</string>
+    <string name="imito_l_9a7227031b0a" formatted="false">Drag a spell, item or macro here.</string>
+    <string name="imito_l_3b0cc2e6b064" formatted="false">Choose a learned, active spell.</string>
+    <string name="imito_l_693dd5cd90b1" formatted="false">Choose a learned, active profession ability.</string>
+    <string name="imito_l_ba790cd0f6c0" formatted="false">Choose a spell, macro or item, then tap a slot</string>
+    <string name="imito_l_04e2e5916562" formatted="false">Choose a spell, profession, macro or item, then tap a slot</string>
+    <string name="imito_l_e978c7a0d0f5" formatted="false">Choose a usable item that is in your bags.</string>
+    <string name="imito_l_2e07b2222f4e" formatted="false">Tap the slot you want to clear</string>
+    <string name="imito_l_66360be80845" formatted="false">Slot cleared. Tap another slot or Done.</string>
+    <string name="imito_l_f90749316b04" formatted="false">Tap a spell slot in set A, B or C.</string>
+    <string name="imito_l_4963ed18e730" formatted="false">Tap a spell slot. Use A/B/C to change sets.</string>
+    <string name="imito_l_1099a74cbded" formatted="false">Put food and items in one of the three item slots.</string>
+    <string name="imito_l_4f78cc250802" formatted="false">Assign actions outside combat.</string>
+    <string name="imito_l_13f6ea79d0aa" formatted="false">Assign items outside combat.</string>
+    <string name="imito_l_4ddf46390c1d" formatted="false">Assign spells outside combat.</string>
+    <string name="imito_l_9f47b23f57a3" formatted="false">Change UI after combat.</string>
+    <string name="imito_l_f0a130069dc9" formatted="false">Change UI size after combat.</string>
+    <string name="imito_l_fbb8a4179a00" formatted="false">Edit actions after combat.</string>
+    <string name="imito_l_1cf08d18b521" formatted="false">Controls cannot be changed during combat.</string>
+    <string name="imito_l_94ca2408ebcd" formatted="false">Leave combat before moving controls.</string>
+    <string name="imito_l_9a6c00e588f0" formatted="false">Use Touch UI to edit its layout.</string>
+    <string name="imito_l_50ef49819ad4" formatted="false">Select a macro first.</string>
+    <string name="imito_l_0e92765ab4d4" formatted="false">Select a spell or macro first.</string>
+    <string name="imito_l_2a5e909db7c5" formatted="false">Select or create a macro first.</string>
+    <string name="imito_l_84a2a1d1e4be" formatted="false">Vehicle actions are supplied by the game.</string>
+    <string name="imito_l_363b296b8dce" formatted="false">Professions are available after combat.</string>
+    <string name="imito_l_b36863b0e9aa" formatted="false">Professions are available out of combat.</string>
+    <string name="imito_l_ad9da7f9dc9e" formatted="false">AddOn changes are available after combat.</string>
+    <string name="imito_l_769e1beb02f0" formatted="false">AddOn changes are available out of combat.</string>
+    <string name="imito_l_726184b60fc0" formatted="false">Enable MoveAnything in AddOns, then apply and reload the UI.</string>
+    <string name="imito_l_f812d89774a1" formatted="false">Start the tutorial outside combat with Touch UI enabled.</string>
+    <string name="imito_l_4dc8cb7d5c39" formatted="false">View item details after combat.</string>
+    <string name="imito_l_4c4e50eb637f" formatted="false">Use your quick slots during combat. Item setup is available after combat.</string>
+    <string name="imito_l_c9686edd2d33" formatted="false">Select a usable item from your bags (for example food or a potion).</string>
+    <string name="imito_l_2e516d87e8d8" formatted="false">This item is not in your bags.</string>
+    <string name="imito_l_9497d1c18095" formatted="false">The item changed or is busy. Tap it again.</string>
+    <string name="imito_l_af300adc86af" formatted="false">The selected bag changed or is busy. Tap it again.</string>
+    <string name="imito_l_2bcc10273e5d" formatted="false">That bag slot changed or is busy. Select it again.</string>
+    <string name="imito_l_aabfa0c39afa" formatted="false">Close other item windows and select the item again.</string>
+    <string name="imito_l_3775594916f2" formatted="false">Close the merchant, bank or trade window first.</string>
+    <string name="imito_l_c3f7fbbd513b" formatted="false">Finish the current action before equipping a bag.</string>
+    <string name="imito_l_10e1557642f7" formatted="false">Place or cancel the held item first.</string>
+    <string name="imito_l_df791d16905b" formatted="false">Place or cancel the held object first.</string>
+    <string name="imito_l_588d264d7d71" formatted="false">Tap an empty inventory or equipment slot to place the item.</string>
+    <string name="imito_l_806a741e7c8a" formatted="false">An item is on the cursor. Place it in a bag slot or cancel normally.</string>
+    <string name="imito_l_c64cd2031ed4" formatted="false">Open chat and try inserting the link again.</string>
+    <string name="imito_l_3de57ff244fb" formatted="false">Open chat to choose its language.</string>
+    <string name="imito_l_f07215fa20f8" formatted="false">No character languages are available.</string>
+    <string name="imito_l_6126bc9ac531" formatted="false">That language is no longer available to this character.</string>
+    <string name="imito_l_6a507d31eb3c" formatted="false">Your quest log is empty.</string>
+    <string name="imito_l_a38fe7162143" formatted="false">This quest is no longer in your quest log.</string>
+    <string name="imito_l_a558ca503cec" formatted="false">Addon choices saved. Selected bundles will be prepared when you next press Play.</string>
+    <string name="imito_l_0c34de3120a1" formatted="false">Could not finish updating addon choices. Check storage access and try again.</string>
+    <string name="imito_l_e6a252e81e2c" formatted="false">Could not read this client\'s addon settings.</string>
+    <string name="imito_l_fcbd551179fa" formatted="false">Install WoW Forever before managing its add-ons.</string>
+    <string name="imito_l_1a6eaad5f98f" formatted="false">Open add-on folder</string>
+    <string name="imito_l_5f28a4ce7d0a" formatted="false">Open an Android Files app that supports storage providers, then select WoW Imito from its locations.</string>
+    <string name="imito_l_5b4ecd0a2e29" formatted="false">Select a game client first.</string>
+    <string name="imito_l_9aceb1b4f3c5" formatted="false">Cannot save this client. Please try again.</string>
+    <string name="imito_l_2bc7eee1f0e1" formatted="false">Could not remove all files. Try again.</string>
+    <string name="imito_l_0ad6b4b3c089" formatted="false">No complete WoW client found. Add your client using Game files.</string>
+    <string name="imito_l_c6f6714af7a8" formatted="false">Quick search finished. No complete client found in the folders checked. Use Game files to select a folder manually.</string>
+    <string name="imito_l_adfc64e01839" formatted="false">Reconnect the client\'s storage and try again.</string>
+    <string name="imito_l_add8ce4e51b2" formatted="false">Original WoW</string>
+    <string name="imito_l_e5a8a2334e3c" formatted="false">Rebuffed: safe</string>
+    <string name="imito_l_a0174bbdf6e4" formatted="false">Rebuffed: full</string>
+    <string name="imito_l_2c1a26112237" formatted="false">Android / generic</string>
+    <string name="imito_l_8f369f5b28e2" formatted="false">Odin 2 / Odin mode</string>
+    <string name="imito_l_c17b560ee5b5" formatted="false">Odin 2 / Xbox mode</string>
+    <string name="imito_l_907f5a1fa3c1" formatted="false">Open Battle.net</string>
+    <string name="imito_l_524cd777b3c1" formatted="false">Forget login</string>
+    <string name="imito_l_fedce010cffc" formatted="false">Switch account</string>
+    <string name="imito_l_6ad8b1690df4" formatted="false">Saved login removed.</string>
+    <string name="imito_l_a0c61a21e471" formatted="false">Sign in to your Game account.</string>
+    <string name="imito_l_b48905ac98aa" formatted="false">Could not check this client\'s updates. Check your connection and try again.</string>
+    <string name="imito_l_7425ebc5f6c6" formatted="false">Finish the interrupted update for this client before playing.</string>
+    <string name="imito_l_ec4596354ef9" formatted="false">Checking %s updates...</string>
+    <string name="imito_l_eb2572cfe14b" formatted="false">Free %.2f GiB of storage to install this update.</string>
+    <string name="imito_l_ab20521acd48" formatted="false">The selected client changed. Choose it again before resuming.</string>
+    <string name="imito_l_854cd6e1c0cd" formatted="false">Close the game before updating.</string>
+    <string name="imito_l_7ddc00558c08" formatted="false">This update does not belong to the selected client.</string>
+    <string name="imito_l_e244da30b7af" formatted="false">Game client component</string>
+    <string name="imito_l_db31f3e8a0e9" formatted="false">An update file failed verification. Tap Resume to retry.</string>
+    <string name="imito_l_518950c1c2f0" formatted="false">A game file failed verification. Tap Resume to retry.</string>
+    <string name="imito_l_b0ea39754a1f" formatted="false">Connection unavailable. Tap Resume to try again.</string>
+    <string name="imito_l_1b96c1438922" formatted="false">Unable to establish a secure download connection. Check your network and device date.</string>
+    <string name="imito_l_4793a9408071" formatted="false">Download failed. Check your connection and available storage, then tap Resume.</string>
+    <string name="imito_l_e4ea53a05238" formatted="false">Not enough storage. Free another %.1f GiB.</string>
+    <string name="imito_l_5a9b0328919f" formatted="false">Not enough storage for this update. Need %.2f GiB free.</string>
+    <string name="imito_l_c83b168a5595" formatted="false">Download failed. Check storage and tap Resume.</string>
+    <string name="imito_l_89c69e769dea" formatted="false">Download interrupted. Check the ZIP link, network and storage, then tap Resume.</string>
+    <string name="imito_l_8ab10c71facc" formatted="false">Allow All files access under Game files to download into the shared Client folder.</string>
+    <string name="imito_l_efdcc36cca67" formatted="false">Connecting to the ZIP server...</string>
+    <string name="imito_l_6ff80f367878" formatted="false">Size unavailable - unpacking %s</string>
+    <string name="imito_l_b0b47d01a067" formatted="false">Keep playing</string>
+    <string name="imito_l_43133e307ebe" formatted="false">Cannot save the server address.</string>
+    <string name="imito_l_de3189fa62c4" formatted="false">Could not save the server address. Try again.</string>
+    <string name="imito_l_a194c063d988" formatted="false">Enter a server hostname or IPv4 address, optionally with a port. Do not enter a website URL.</string>
+    <string name="imito_l_ed46d154fb25" formatted="false">Downloading update list...</string>
+    <string name="imito_l_3b1cc1c3837f" formatted="false">WoW Imito download</string>
+    <string name="imito_l_0a507c7fd967" formatted="false">App folder</string>
+    <string name="imito_l_115c6093c04d" formatted="false">Choose the app’s folder, or allow access to use a folder elsewhere.</string>
+    <string name="imito_l_646652b66b2d" formatted="false">Keep the current app installed to preserve your settings.</string>
+    <string name="imito_l_e5fd348318a5" formatted="false">Your sign-in is saved. You can retry Play without entering it again.</string>
+    <string name="imito_l_dbe879967daf" formatted="false">Confirm this client\'s server address, or enter a different one.</string>
+    <string name="imito_l_89b1110f8b42" formatted="false">Allow WoW Imito to install updates in Android settings.</string>
+    <string name="imito_l_d013efd5fd44" formatted="false">Allow storage access to choose your WoW client folder.</string>
+    <string name="imito_l_fe074390c63e" formatted="false">Allow storage access to find WoW clients in internal storage and on SD cards.</string>
+    <string name="imito_l_558b95148833" formatted="false">Android is preparing the update. WoW Imito will close when it is installed.</string>
+    <string name="imito_l_bacb3ae1bc2c" formatted="false">App update</string>
+    <string name="imito_l_cada4215d344" formatted="false">Install update</string>
+    <string name="imito_l_572b4e4107ee" formatted="false">Installing update</string>
+    <string name="imito_l_4cafe226d70d" formatted="false">Update not installed</string>
+    <string name="imito_l_71fddde4e39e" formatted="false">Could not open the Android installer.</string>
+    <string name="imito_l_d1e69949dec4" formatted="false">Could not update the app.</string>
+    <string name="imito_l_66a002e95245" formatted="false">The downloaded update is ready.</string>
+    <string name="imito_l_183bc8f6b89a" formatted="false">Cannot save this selection. Please try again.</string>
+    <string name="imito_l_e56aa8c010e6" formatted="false">Find your WoW clients</string>
+    <string name="imito_l_16ebfffa6fd1" formatted="false">Finish game update</string>
+    <string name="imito_l_80f810aa591c" formatted="false">Game update</string>
+    <string name="imito_l_fd10f03bc8b0" formatted="false">Graphics defaults</string>
+    <string name="imito_l_c9172607e1fd" formatted="false">Low specs</string>
+    <string name="imito_l_5d7ec41c7ae7" formatted="false">Your game is up to date.</string>
+    <string name="imito_l_02f088a5524a" formatted="false">Your login is saved securely on this device.</string>
+    <string name="imito_l_5dce076bbd1c" formatted="false">Tap Play and sign in inside the game with this server\'s account.</string>
+    <string name="imito_l_fea57eeab62c" formatted="false">Enter the realmlist address provided by your server. Sign in inside the game.</string>
+    <string name="imito_l_40d85e69a024" formatted="false">No complete clients available. Reconnect their storage or add the complete game files.</string>
+    <string name="imito_l_630b0c531b73" formatted="false">This folder is not accessible. Choose another folder or check storage access.</string>
+    <string name="imito_l_82ce4350b78e" formatted="false">Help keep WoW Imito in active development. Thank you for your support!</string>
+    <string name="imito_l_a4070906d04b" formatted="false">No browser is available to open the donation page.</string>
+    <string name="imito_l_804c5b0a8ac4" formatted="false">Preparing report...</string>
+    <string name="imito_l_43149eb23c90" formatted="false">Realm saved.</string>
+    <string name="imito_l_786d73968b8a" formatted="false">Text rendering saved for the next game start.</string>
+    <string name="imito_l_d5022462391f" formatted="false">WoW Imito update</string>
+    <string name="imito_l_d6d85ae7b104" formatted="false">Preparing your client</string>
+    <string name="imito_l_80bc4fd9c9e2" formatted="false">Downloading and unpacking</string>
+    <string name="imito_l_dcea72088dff" formatted="false">Download paused.</string>
+    <string name="imito_l_e8ea57004e45" formatted="false">Download interrupted. Tap Resume.</string>
+    <string name="imito_l_0c2e76b8ad2d" formatted="false">You can leave the app while it downloads.</string>
+    <string name="imito_l_05800780acd3" formatted="false">Download: up to %.2f GiB.\nYou can leave the app while it downloads.</string>
+    <string name="imito_l_2b345aa422ba" formatted="false">Cancel update</string>
+    <string name="imito_l_c0fe938fbe15" formatted="false">Retry cancellation</string>
+    <string name="imito_l_30f4798efd65" formatted="false">Game reports</string>
+    <string name="imito_l_c4dc542b511f" formatted="false">What happened?</string>
+    <string name="imito_l_8976ef8e973c" formatted="false">Game crashed</string>
+    <string name="imito_l_fe431aa6fd46" formatted="false">Game froze</string>
+    <string name="imito_l_ffc85be02d55" formatted="false">Low FPS / stuttering</string>
+    <string name="imito_l_fbc5706642d1" formatted="false">Addon error</string>
+    <string name="imito_l_f97e9da0e3b8" formatted="false">Other</string>
+    <string name="imito_l_5342e09f2729" formatted="false">Enable</string>
+    <string name="imito_l_06a77353be8d" formatted="false">Choose the closest match. You can add details before sending.</string>
+    <string name="imito_l_0f497858236d" formatted="false">Select your game client first.</string>
+    <string name="imito_l_4c1a34239a0b" formatted="false">Automatic reports OFF. Already submitted reports remain public.</string>
+    <string name="imito_l_af6195ceb1b2" formatted="false">Automatic reports ON for future game sessions.</string>
+    <string name="imito_l_776f33873e38" formatted="false">Could not export report.</string>
+    <string name="imito_l_33c7ec8e9cdc" formatted="false">Could not open sharing.</string>
+    <string name="imito_l_5e91ac121db2" formatted="false">Could not open the sharing window.</string>
+    <string name="imito_l_2b9798cc9b97" formatted="false">Could not open the file picker. Use Share instead.</string>
+    <string name="imito_l_df09236649d2" formatted="false">Could not read the game crash report. Check access to the client folder.</string>
+    <string name="imito_l_452cfd57086f" formatted="false">Second screen</string>
+    <string name="imito_l_7a32d7fe4e18" formatted="false">Android could not open controls on this display. The game remains on its current screen.</string>
+    <string name="imito_l_eda5e1c0e3ed" formatted="false">ConsolePort unavailable</string>
+    <string name="imito_l_fbab18e6e913" formatted="false">Optional add-ons</string>
+    <string name="imito_l_7973dd56f16a" formatted="false">Unchecked bundles will be removed and will stay uninstalled. Your character settings and Imito controls are kept.</string>
+    <string name="imito_l_cb58d553f633" formatted="false">Forever add-ons</string>
+    <string name="imito_l_1d57a0df1bfa" formatted="false">Opening Battle.net...</string>
+    <string name="imito_l_76b9346fb32a" formatted="false">Preparing Battle.net...</string>
+    <string name="imito_l_8b3b15a590d4" formatted="false">Loading Battle.net...</string>
+    <string name="imito_l_77ab51bbb15c" formatted="false">Starting WoW Forever...</string>
+    <string name="imito_l_87fb55133db8" formatted="false">Remove Forever setup?</string>
+    <string name="imito_l_96800518d7ac" formatted="false">Remove WoW Forever?</string>
+    <string name="imito_l_487f9c333a2f" formatted="false">Remove setup</string>
+    <string name="imito_l_8481f9fcafab" formatted="false">Removing WoW Forever...</string>
+    <string name="imito_l_71969b7618a1" formatted="false">WoW Forever removed</string>
+    <string name="imito_l_ffa530f8c7ea" formatted="false">Could not remove WoW Forever</string>
+    <string name="imito_l_e1cf4657c990" formatted="false">Deleting local game files.</string>
+    <string name="imito_l_05fbd71d17f3" formatted="false">Local files were removed.</string>
+    <string name="imito_l_8c583636636e" formatted="false">Delete WoW Forever, Battle.net, their local settings and saved login from this device?</string>
+    <string name="imito_l_499025694892" formatted="false">Other WoW clients and characters saved on the server will not be removed. To play Forever again, you will need to download it and sign in again.</string>
+    <string name="imito_l_93ee778e4def" formatted="false">Checking update...</string>
+    <string name="imito_l_116738fcc3c6" formatted="false">Preparing update...</string>
+    <string name="imito_l_5527a769c865" formatted="false">Downloading full update...</string>
+    <string name="imito_l_69495f20b80a" formatted="false">Downloading %s</string>
+    <string name="imito_l_54dde5eafd65" formatted="false">Download again</string>
+    <string name="imito_l_003977f0b57d" formatted="false">Download now</string>
+    <string name="imito_l_22499848a016" formatted="false">Code %s</string>
+    <string name="imito_l_50ecf3165cc0" formatted="false">Android could not install the update automatically.</string>
+    <string name="imito_l_6dcbd9aaf6f1" formatted="false">Android could not install the update.</string>
+    <string name="imito_l_a52e5ab727ce" formatted="false">Android is cancelling the update. You can close WoW Imito.</string>
+    <string name="imito_l_def574b4b7f9" formatted="false">Android needs more free internal storage to install this update.</string>
+    <string name="imito_l_48a4f41e3f3a" formatted="false">Android rejected the signing identity of this update.</string>
+    <string name="imito_l_6a7824231530" formatted="false">Keep the current app installed to preserve your settings. You can retry or download the full update again.</string>
+    <string name="imito_l_3838402e97d1" formatted="false">Could not download the update. Check your connection and storage, then try again.</string>
+    <string name="imito_l_c153de542d6d" formatted="false">Could not start the app download.</string>
+    <string name="imito_l_1c684cb352a1" formatted="false">The update could not be verified. Please download it again.</string>
+    <string name="imito_l_2bbce23e4ea4" formatted="false">Free more internal storage before downloading this update.</string>
+    <string name="imito_l_1102b7fde1a5" formatted="false">Could not prepare update storage.</string>
+    <string name="imito_l_eff303568ea1" formatted="false">Could not save update progress.</string>
+    <string name="imito_l_780a64bc0c89" formatted="false">The update download is incomplete or damaged.</string>
+    <string name="imito_l_eb70999affdb" formatted="false">This APK is not a compatible signed update for this app.</string>
+    <string name="imito_l_a49879cbdb0b" formatted="false">Low specs applied. Resolution %s.</string>
+    <string name="imito_l_39e0daa35498" formatted="false">Graphics set to Low, resolution %s.</string>
+    <string name="imito_l_70d983389e51" formatted="false">Not enough internal storage for installation. Need 2.00 GiB; available %.2f GiB. Game files can stay on your SD card.</string>
+    <string name="imito_l_569ca49f4aaf" formatted="false">Install</string>
+    <string name="imito_l_ac20a57bfde0" formatted="false">Hide</string>
+    <string name="imito_l_e213c161d5ce" formatted="false">Allow</string>
+    <string name="imito_l_2e99a1bc1965" formatted="false">Close app</string>
+    <string name="imito_l_d8ffa5d97730" formatted="false">Patch notes</string>
+    <string name="imito_l_9012e045c2e6" formatted="false">New version %s is available</string>
+    <string name="imito_l_22236ec18d7b" formatted="false">Storage is unavailable.</string>
+    <string name="imito_l_c096fe5ed9cc" formatted="false">Update installed. Tap to open WoW Imito.</string>
+    <string name="imito_l_fc465aa60374" formatted="false">Graphics driver</string>
+    <string name="imito_l_39702ddc78da" formatted="false">Graphics driver: %1$s</string>
+    <string name="imito_l_a73528317046" formatted="false">For this client only. Automatic uses the recommended device driver.</string>
+    <string name="imito_l_0b392f2f25ab" formatted="false">Choose a trusted Android Vulkan driver package (.zip or compatible .wcp). Compatibility is checked before use.</string>
+    <string name="imito_l_93df8676075d" formatted="false">Import driver…</string>
+    <string name="imito_l_0c4763b99d8c" formatted="false">For Turnip, choose the Android ZIP for X11 or AdrenoTools.</string>
+    <string name="imito_l_1f50a5766bc3" formatted="false">Reset to Automatic</string>
+    <string name="imito_l_b3e303601bb5" formatted="false">No file picker is available.</string>
+    <string name="imito_l_521a68b48110" formatted="false">Checking driver compatibility…</string>
+    <string name="imito_l_300b72c850a6" formatted="false">Applying driver choice…</string>
+    <string name="imito_l_6ce2dd83fc16" formatted="false">Could not reset the graphics driver. Please try again.</string>
+    <string name="imito_l_5601ffabc5ba" formatted="false">Custom driver</string>
+    <string name="imito_l_36fecdeaeeac" formatted="false">Custom Vulkan drivers are available only for classic clients.</string>
+    <string name="imito_l_e1e8fa9564fc" formatted="false">Close the game or wait for the current task before changing its graphics driver.</string>
+    <string name="imito_l_0bbee1bf5cbc" formatted="false">This is not a valid Android Vulkan driver package.</string>
+    <string name="imito_l_a58400a487b8" formatted="false">This package contains a runtime component, not a compatible Android Vulkan driver.</string>
+    <string name="imito_l_3291bdca82d7" formatted="false">This driver is not compatible with this Android version, processor or memory page size.</string>
+    <string name="imito_l_a04ba17c7e44" formatted="false">This driver did not pass the Vulkan and display checks. Your previous driver is unchanged.</string>
+    <string name="imito_l_55884881f49d" formatted="false">Could not import the graphics driver. Check storage access and try again.</string>
+    <string name="imito_l_e665887c2ff4" formatted="false">The selected driver needs to be imported and checked again, or reset to Automatic.</string>
+    <string name="imito_l_1d1be9a82c23" formatted="false">Play without updating</string>
+    <string name="imito_l_d0db8b5e364b" formatted="false">Options</string>
+    <string name="imito_l_7d9eb7acb13e" formatted="false">Close</string>
+    <string name="imito_l_19766ed6ccb2" formatted="false">Cancel</string>
+    <string name="imito_l_565339bc4d33" formatted="false">OK</string>
+    <string name="imito_l_11a6767d5674" formatted="false">Done</string>
+    <string name="imito_l_76900f1bfd16" formatted="false">Back</string>
+    <string name="imito_l_1ff57a29d7c9" formatted="false">Next</string>
+    <string name="imito_l_28d03596d24e" formatted="false">Skip</string>
+    <string name="imito_l_1509f561f241" formatted="false">Save</string>
+    <string name="imito_l_daee7606b339" formatted="false">Reset</string>
+    <string name="imito_l_c3812fc4acb8" formatted="false">Remove</string>
+    <string name="imito_l_e2d0a54968ea" formatted="false">Delete</string>
+    <string name="imito_l_942087cc2d41" formatted="false">Retry</string>
+    <string name="imito_l_436e61016e26" formatted="false">Play</string>
+    <string name="imito_l_f53a7ab988e2" formatted="false">PLAY</string>
+    <string name="imito_l_5c412a262086" formatted="false">Game</string>
+    <string name="imito_l_a874fca87cdd" formatted="false">Graphics</string>
+    <string name="imito_l_2316810a5de3" formatted="false">Keyboard</string>
+    <string name="imito_l_31df66dc9f06" formatted="false">Controller</string>
+    <string name="imito_l_be91940b79f4" formatted="false">Support</string>
+    <string name="imito_l_53de38dec81e" formatted="false">Report a problem</string>
+    <string name="imito_l_1cf163dcff91" formatted="false">Game files</string>
+    <string name="imito_l_1360d633b8e6" formatted="false">Find clients</string>
+    <string name="imito_l_8bf716b1267e" formatted="false">Choose client</string>
+    <string name="imito_l_6fc4a3535451" formatted="false">Your game</string>
+    <string name="imito_l_4e1c5c5010c0" formatted="false">Set realm</string>
+    <string name="imito_l_90dab7caecf4" formatted="false">Confirm realm</string>
+    <string name="imito_l_16199408c1b3" formatted="false">Use client</string>
+    <string name="imito_l_416af2eda28e" formatted="false">Manage add-ons</string>
+    <string name="imito_l_fb1c9bb29360" formatted="false">Battle.net accounts</string>
+    <string name="imito_l_9793dc5d2828" formatted="false">Switch WoW account</string>
+    <string name="imito_l_169ddbe5f0a8" formatted="false">Sign out of Battle.net</string>
+    <string name="imito_l_e8ec0d9d0dcf" formatted="false">Automatically find clients</string>
+    <string name="imito_l_a4fe65264ef7" formatted="false">Language</string>
+    <string name="imito_l_7ac4ee0cbaec" formatted="false">Language: %1$s</string>
+    <string name="imito_l_3400d717d1e5" formatted="false">Choose the language for the app and Imito Touch UI. The game client keeps its own language.</string>
+    <string name="imito_l_e660f8034378" formatted="false">Performance &amp; graphics</string>
+    <string name="imito_l_a467a96e2435" formatted="false">Eco mode</string>
+    <string name="imito_l_d1a54a07b127" formatted="false">Eco mode (%1$d FPS)</string>
+    <string name="imito_l_fd19c5ecb67b" formatted="false">Eco limit: %1$d FPS</string>
+    <string name="imito_l_9bd3a08da26d" formatted="false">Restore graphics defaults</string>
+    <string name="imito_l_774e9eb96d92" formatted="false">Low-spec graphics</string>
+    <string name="imito_l_c098b25dd92d" formatted="false">Text rendering</string>
+    <string name="imito_l_d6eafe823591" formatted="false">Download</string>
+    <string name="imito_l_c1c1009d3f37" formatted="false">Update</string>
+    <string name="imito_l_3dd175d52e10" formatted="false">Update %1$s</string>
+    <string name="imito_l_c91ee0f2799d" formatted="false">Donate</string>
+    <string name="imito_l_b79cac926e0b" formatted="false">Help</string>
+    <string name="imito_l_49c266baaaa7" formatted="false">Search</string>
+    <string name="imito_l_31e392d1c037" formatted="false">Apply</string>
+    <string name="imito_l_73b6e48a1b55" formatted="false">Later</string>
+    <string name="imito_l_6b808f0a7fde" formatted="false">Show tutorial</string>
+    <string name="imito_l_bdc090ec61e3" formatted="false">Reload</string>
+    <string name="imito_l_aea6cb62ff19" formatted="false">Move with the joystick. Drag an empty part of the world to turn the camera. Tap to target; double-tap to interact. Use Target to cycle enemies and Jump to jump.</string>
+    <string name="imito_l_8fa33b629466" formatted="false">A / B / C switches action pages. Assign learned spells, profession abilities and macros to spell slots. Put food, potions and other usable items in the three quick item slots. Edit assignments outside combat.</string>
+    <string name="imito_l_70602b19059d" formatted="false">Open Menu for game windows and Touch UI settings. Open Chat, then Write for the keyboard. Swipe scrollable lists and quest text. Restart the walkthrough from Menu &gt; Touch UI &gt; Show tutorial.</string>
+    <string name="imito_l_82f3d136d4c9" formatted="false">Set up once</string>
+    <string name="imito_l_144a6b15703d" formatted="false">**1. Connect** your controller to Android by Bluetooth or USB.</string>
+    <string name="imito_l_8bb5a1312005" formatted="false">**2. Enable controller input** in Options &gt; Controller.</string>
+    <string name="imito_l_2d132e6c5e86" formatted="false">**3. Open AddOns** in game with /imito, or at character selection. Enable **ConsolePort** and reload.</string>
+    <string name="imito_l_65ed8aa1d6bc" formatted="false">**4. Keep WoW Imito Input enabled** for shared controller and keyboard support. On original Vanilla and TBC, keep **WoW Imito Touch UI / ImitoLegacy** enabled; ConsolePort Legacy uses its input bridge.</string>
+    <string name="imito_l_592f46b4173c" formatted="false">Choose your interface</string>
+    <string name="imito_l_ce4a1e8be857" formatted="false">ConsolePort and WoW Imito Touch UI are alternative interfaces. On Vanilla and TBC, enabling ConsolePort hides the touch action bars; disable ConsolePort and reload to restore them.</string>
+    <string name="imito_l_7448b3bd6e0b" formatted="false">ConsolePort is optional and off by default. Connecting or disconnecting a controller never changes your addon selection. Your spell assignments and settings are retained when reloading.</string>
+    <string name="imito_l_67e469539371" formatted="false">Match the button labels</string>
+    <string name="imito_l_028be5bdc829" formatted="false">Start with **Automatic** in Options &gt; Controller &gt; Controller labels. Choose your device manually if the labels differ from its buttons. Change action assignments in ConsolePort **Bindings**.</string>
+    <string name="imito_l_390e9c49c9db" formatted="false">On original **Vanilla 1.12.1 / TBC 2.4.3**, drag spells, items or macros onto the controller slots outside combat. Hold a modifier to assign that layer. These slots use the game\'s native action bars. Open **ConsolePort** on the action bar, or type **/cp**, for the legacy guide.</string>
+    <string name="imito_l_a3295a42058f" formatted="false">Movement &amp; actions</string>
+    <string name="imito_l_6414f67f4dc8" formatted="false">**Left stick:** move. **Right stick:** turn the camera.</string>
+    <string name="imito_l_36b796d81bfa" formatted="false">**A / Cross:** jump on the base layer.</string>
+    <string name="imito_l_17de9f6eba67" formatted="false">**LT / L2 and RT / R2:** hold either trigger, or both, to select another action layer.</string>
+    <string name="imito_l_dd2c28308c75" formatted="false">**Face buttons, bumpers and D-pad:** use the actions shown on ConsolePort.</string>
+    <string name="imito_l_46e978d0c193" formatted="false">Shortcuts</string>
+    <string name="imito_l_0e43fc307a90" formatted="false">The combinations below use Xbox button names.</string>
+    <string name="imito_l_c65c8fa0af71" formatted="false">**View / Share / Create:** bags. **Menu / Options:** game menu.</string>
+    <string name="imito_l_d0f081d809da" formatted="false">**LT + LB:** next enemy.</string>
+    <string name="imito_l_0c901eb9c1f7" formatted="false">**LT + Menu:** autorun. **RT + Menu:** party or raid selection.</string>
+    <string name="imito_l_7eb5aef8df76" formatted="false">**Both triggers + Menu:** chat.</string>
+    <string name="imito_l_4191aa3ab6ee" formatted="false">**Both triggers + A:** utility ring. Move the left stick, then release A to select.</string>
+    <string name="imito_l_477b4e91d783" formatted="false">The party-selection and utility-ring shortcuts above belong to the Wrath/Forever addons. **ConsolePort Legacy** uses those positions as ordinary action slots.</string>
+    <string name="imito_l_839565de1cce" formatted="false">Windows &amp; free cursor</string>
+    <string name="imito_l_99fb087f52e2" formatted="false">In windows, the left stick navigates and the right stick moves the cursor. Press **R3** to toggle the free cursor.</string>
+    <string name="imito_l_d94ab1b49a8d" formatted="false">On original **Vanilla and TBC**, windows use the cursor directly: left stick scrolls, right stick points, A clicks and B closes.</string>
+    <string name="imito_l_bfb360966d50" formatted="false">**A:** click or drag. **X:** right-click.</string>
+    <string name="imito_l_41a3cdd78c6b" formatted="false">**B:** go back. **Y:** Android keyboard.</string>
+    <string name="imito_l_407ab2fbfe72" formatted="false">**Left stick:** scroll in free-cursor mode.</string>
+    <string name="imito_l_7e302eeda64d" formatted="false">**DualSense touchpad:** move the cursor, or turn the camera during gameplay. Tap or press clicks only in cursor mode.</string>
+    <string name="imito_l_e2d463f5b49b" formatted="false">Gems &amp; modified clicks</string>
+    <string name="imito_l_966e615284ea" formatted="false">With ConsolePort, press **R3** for the free cursor. Point at the socketed item, hold **LT / L2 (Shift)** and press **X / Square (right-click)**. Release X before LT. If you changed ConsolePort modifiers to LB/LT or LB/RB, hold **LB / L1** instead.</string>
+    <string name="imito_l_928cd2deef10" formatted="false">Without ConsolePort, open your bags or press **View / Share / Create** for the cursor, then hold **LT / L2** and press **X / Square**. LT remains Jump during gameplay.</string>
+    <string name="imito_l_7c1dd70ac0c2" formatted="false">With Touch UI, tap the item and choose **Socket gems**. For equipped gear, tap its equipment slot, then **Socket gems**. In the socket window, pick up a gem from your bag, place it into a socket and confirm with the game\'s button.</string>
+    <string name="imito_l_456f1a6556f0" formatted="false">Odin 2</string>
+    <string name="imito_l_5815a9a5a159" formatted="false">Native Odin and Xbox firmware modes are supported. Analog, Digital and Both trigger modes are accepted.</string>
+    <string name="imito_l_1819b22eaa23" formatted="false">The face-button letters differ in Xbox mode. Choose the matching **Odin 2** label option if Automatic cannot identify the firmware mode. M1/M2 follow your firmware mapping.</string>
+    <string name="imito_l_f1eb07da85fe" formatted="false">Razer Kishi V2 for Android</string>
+    <string name="imito_l_49f36aa3fa1b" formatted="false">Connect directly by USB-C. ABXY, L1/R1, L2/R2 and L3/R3 use native Android input.</string>
+    <string name="imito_l_23d3abe94208" formatted="false">Nexus is optional for M1/M2 remapping. Keep its **Virtual Controller mode off** for WoW Imito. Nexus/Share may be reserved by Android. Choose Kishi labels manually if needed.</string>
+    <string name="imito_l_0679a6387e38" formatted="false">Other Android controllers</string>
+    <string name="imito_l_53fb9ebf62d4" formatted="false">Xbox, DualShock, DualSense, Backbone, GameSir, 8BitDo and other Android HID gamepads use standard buttons and axes.</string>
+    <string name="imito_l_8d2e3090a05b" formatted="false">Use **Android/HID** or a compatible **X-input** mode. Disable screen-touch mapping and virtual mouse overlays. For remapped buttons or third-party PlayStation editions, choose the labels manually.</string>
+    <string name="imito_l_6876ab2ee6bd" formatted="false">Guide/Home, extra paddles and vibration depend on what Android exposes.</string>
+    <string name="imito_l_831d0f72d242" formatted="false">Getting started</string>
+    <string name="imito_l_d452583a74d0" formatted="false">Buttons</string>
+    <string name="imito_l_3171372fdc35" formatted="false">Device tips</string>
+    <string name="imito_l_55490a4bf3a8" formatted="false">Up</string>
+    <string name="imito_l_b86d11af7918" formatted="false">Down</string>
+    <string name="imito_l_58eb9032e3bb" formatted="false">Left</string>
+    <string name="imito_l_dcc839a4015c" formatted="false">View</string>
+    <string name="imito_l_29887a5ff984" formatted="false">Share</string>
+    <string name="imito_l_a0252691b5dc" formatted="false">Triangle</string>
+    <string name="imito_l_b93d3bcecff5" formatted="false">Circle</string>
+    <string name="imito_l_1fc0e7076bb4" formatted="false">Cross</string>
+    <string name="imito_l_c11092bc0861" formatted="false">Square</string>
+    <string name="imito_l_546d3268c8ee" formatted="false">Controller chat</string>
+    <string name="imito_l_8fe421efa183" formatted="false">Controller layer %s, action %s</string>
+    <string name="imito_l_9ed054976959" formatted="false">Spell %s - %s</string>
+    <string name="imito_l_0b6182b74aad" formatted="false">Item %s - %s</string>
+    <string name="imito_l_4f3a9bd00397" formatted="false">Class</string>
+    <string name="imito_l_8f0d1b30eba5" formatted="false">Pet</string>
+    <string name="imito_l_4cd548f3cc29" formatted="false">Attack</string>
+    <string name="imito_l_641d1ef657bd" formatted="false">Follow</string>
+    <string name="imito_l_08fd1de4b04d" formatted="false">Stay</string>
+    <string name="imito_l_4ad0cc8ec008" formatted="false">Aggressive</string>
+    <string name="imito_l_892ad8f258bc" formatted="false">Defensive</string>
+    <string name="imito_l_78c04330e989" formatted="false">Passive</string>
+    <string name="imito_l_18e556f7feed" formatted="false">Possession</string>
+    <string name="imito_l_c218e58cb1ce" formatted="false">Totems</string>
+    <string name="imito_l_a62394ba4acc" formatted="false">Vehicle</string>
+    <string name="imito_l_d274b1bb8a2c" formatted="false">Enter a WoW 3.3.5a server address. For other servers, sign in inside the game with that server\'s account. Some servers require their own client files.</string>
+    <string name="imito_l_0b6d7bd99a2a" formatted="false">Release notes for this installed version are unavailable.</string>
+    <string name="imito_l_9150c834ed48" formatted="false">Remove Battle.net, its saved login and the link to your selected Forever folder?</string>
+    <string name="imito_l_fc153324ae23" formatted="false">Files on external storage will be kept. Other WoW clients and characters saved on the server will not be removed.</string>
+    <string name="imito_l_879e1cfd8125" formatted="false">Battle.net · App storage</string>
+    <string name="imito_l_572246d71fae" formatted="false">Requires at least 8 GB of physical RAM</string>
+    <string name="imito_l_bf451c748837" formatted="false">App storage / Client</string>
+    <string name="imito_l_8701c297a21e" formatted="false">Internal storage</string>
+    <string name="imito_l_c95521535ba8" formatted="false">Remove WoW Forever and Battle.net</string>
+    <string name="imito_l_2eee42306797" formatted="false">Game server address</string>
+    <string name="imito_l_98025033a226" formatted="false">WoW Imito touch controls</string>
+    <string name="imito_l_c40c747ee79e" formatted="false">HUD</string>
+    <string name="imito_l_5a3452eb50bc" formatted="false">Displays</string>
+    <string name="imito_l_27445f6ab61d" formatted="false">Targets</string>
+    <string name="imito_l_2fb10776286d" formatted="false">Trackpad</string>
+    <string name="imito_l_acfc5be785a9" formatted="false">Disconnect</string>
+    <string name="imito_l_707407ae3291" formatted="false">Display %d (%d x %d)</string>
+    <string name="imito_l_fe52b4369bb1" formatted="false">Start the game with this second screen connected to show its live HUD here.</string>
+    <string name="imito_l_da3389d0d60e" formatted="false">Left / drag</string>
+    <string name="imito_l_883361d5d682" formatted="false">Right</string>
+    <string name="imito_l_c2721de778cf" formatted="false">Scroll +</string>
+    <string name="imito_l_707065cc7879" formatted="false">Scroll -</string>
+    <string name="imito_l_85bc0f95858d" formatted="false">Self</string>
+    <string name="imito_l_46cf87dab082" formatted="false">Party 1</string>
+    <string name="imito_l_6db2585f102c" formatted="false">Party 2</string>
+    <string name="imito_l_1c092aadb8cf" formatted="false">Party 3</string>
+    <string name="imito_l_ad126a0cad17" formatted="false">Party 4</string>
+    <string name="imito_l_fe0548e48566" formatted="false">Next enemy</string>
+    <string name="imito_l_149d7223044a" formatted="false">Previous enemy</string>
+    <string name="imito_l_e33073da0611" formatted="false">Clear target</string>
+    <string name="imito_l_2e544a292f69" formatted="false">Shift</string>
+    <string name="imito_l_e2ee2909fe27" formatted="false">Ctrl</string>
+    <string name="imito_l_c91da2e0203b" formatted="false">Alt</string>
+    <string name="imito_l_b5d4045c3f46" formatted="false">ABC</string>
+    <string name="imito_l_9491fc41c391" formatted="false">Symbols</string>
+    <string name="imito_l_52f878edb34f" formatted="false">Esc</string>
+    <string name="imito_l_90ddf1963abb" formatted="false">Tab</string>
+    <string name="imito_l_20eac5aae274" formatted="false">Space</string>
+    <string name="imito_l_292fffe328d0" formatted="false">Backspace</string>
+    <string name="imito_l_dc8659db6d41" formatted="false">Enter</string>
+    <string name="imito_l_b3e322d06a9b" formatted="false">Second-screen trackpad: tap to click; two fingers scroll</string>
+    <string name="imito_l_1376aac6cb6b" formatted="false">Move pointer · two fingers scroll</string>
+    <string name="imito_l_ebf7f0651073" formatted="false">Live game HUD. Tap to interact; drag vertically to scroll.</string>
+    <string name="imito_l_f421edbd1a55" formatted="false">Choose a second screen. Drag to move.</string>
+    <string name="imito_l_068351b9877c" formatted="false">Show the live minimap, chat and quest tracker on a separate second screen, alongside party targets, trackpad and keyboard. Off by default; connect the second screen before starting the game.</string>
+    <string name="imito_l_5b0624aadf07" formatted="false">Use %1$s?</string>
+    <string name="imito_l_bee2ce95d8a6" formatted="false">Your choice will be remembered. You can change it in Settings.</string>
+    <string name="imito_l_ed5a760c30e5" formatted="false">Choose another account</string>
+    <string name="imito_l_ed317470e83f" formatted="false">Game files detected</string>
+    <string name="imito_l_0dd1a307d174" formatted="false">The selected Forever folder is unavailable. Reconnect its storage and try again.</string>
+    <string name="imito_l_457983ef75e7" formatted="false">Remove Forever setup before choosing another installation. Files on external storage will be kept.</string>
+    <string name="imito_l_c926def94290" formatted="false">Choose a game folder inside internal storage or an SD card, not the storage root.</string>
+    <string name="imito_l_72b5c36aefa6" formatted="false">Could not connect the selected Forever folder. Its game files were not changed.</string>
+    <string name="imito_l_dc12fbf3c797" formatted="false">The Forever storage selection is invalid.</string>
+    <string name="imito_l_08f214b4b556" formatted="false">Choose a game folder outside Android/data and Android/obb.</string>
+    <string name="imito_l_07a7189d9456" formatted="false">The Forever folder has moved or points to another location. Select it again.</string>
+    <string name="imito_l_4742a63f02ed" formatted="false">The selected Forever folder is read-only. Allow storage access so Battle.net can update it.</string>
+    <string name="imito_l_54ff02ee50c9" formatted="false">The Forever installation link is not owned by this selection.</string>
+    <string name="imito_l_42269551ba9a" formatted="false">An existing Forever installation will not be replaced.</string>
+    <string name="imito_l_1edda1e06d88" formatted="false">An existing Forever installation will not be replaced. Remove its setup first if you want to use another folder.</string>
+    <string name="imito_l_8ec36d1db722" formatted="false">The saved Forever storage selection is invalid.</string>
+    <string name="imito_l_b06c61c7e5e9" formatted="false">The selected Forever path is too long or invalid.</string>
+    <string name="imito_l_ffb679d01c12" formatted="false">The private Forever storage path is invalid.</string>
+    <string name="imito_l_fa6546b41875" formatted="false">Choose the original Forever folder, not a linked folder.</string>
+    <string name="imito_l_66d5f10f615f" formatted="false">Choose the World of Warcraft folder containing .build.info and Data.</string>
+    <string name="imito_l_fb711a860faf" formatted="false">This folder does not contain recognized WoW Forever data. Choose the World of Warcraft folder containing .build.info and Data.</string>
+    <string name="imito_l_1a03a2e8f1fb" formatted="false">Forever\'s Data folder is missing. Choose the complete installation folder.</string>
+    <string name="imito_l_aebcf05a182f" formatted="false">Remove Battle.net, its saved login and the link to your selected Forever folder?\n\nFiles on external storage will be kept. Other WoW clients and characters saved on the server will not be removed.</string>
+    <string name="imito_l_8edc21470aee" formatted="false">Removing app setup. Files on external storage will be kept.</string>
+    <string name="imito_l_4bd060897b8a" formatted="false">App setup was removed. Files on external storage were kept.</string>
+    <string name="imito_l_5bfe440e4997" formatted="false">Battle.net · Selected game folder</string>
+    <string name="imito_l_7a5f03b5e3a3" formatted="false">Use this existing Forever folder without copying it? Battle.net will handle sign-in, verification and updates. Files on external storage will be kept when you remove app setup.</string>
+    <string name="imito_l_b8f224bcd6e6" formatted="false">Battle.net must finish downloading or repair the Windows ARM64 client before you can play.</string>
+    <string name="imito_l_ef70eb205c81" formatted="false">If Battle.net asks where the game is installed, choose Locate game and select:</string>
+    <string name="imito_l_eabfcc6e5bf3" formatted="false">Use existing Forever folder?</string>
+    <string name="imito_l_901c4981e278" formatted="false">Use folder</string>
+    <string name="imito_l_1432897a6136" formatted="false">Legacy</string>
+    <string name="imito_l_9f9feade761d" formatted="false">Collections</string>
+    <string name="imito_l_76f5ad6722c4" formatted="false">Housing</string>
+    <string name="imito_l_e74475faca85" formatted="false">Adventure Guide</string>
+    <string name="imito_l_d00aae6b7fbf" formatted="false">Shop</string>
+    <string name="imito_l_fac71e1cd51d" formatted="false">Open the Legacy progression panel.</string>
+    <string name="imito_l_588696e50a4d" formatted="false">Open your collection journal.</string>
+    <string name="imito_l_6097ea6ff412" formatted="false">Open the housing panel.</string>
+    <string name="imito_l_c169692a8b9a" formatted="false">Open the game\'s adventure guide.</string>
+    <string name="imito_l_a06c7e3bda8c" formatted="false">Open the game\'s shop.</string>
+    <string name="imito_l_848671b553e6" formatted="false">Default graphics driver</string>
+    <string name="imito_l_2dffcd68b4b7" formatted="false">PanVK r10 (experimental)</string>
+    <string name="imito_l_38ab4bfec727" formatted="false">PanVK r10 was unavailable. Starting with the default graphics driver.</string>
+    <string name="imito_l_311d026477f7" formatted="false">A bundled launcher font is missing.</string>
+    <string name="imito_l_70b5a0be864f" formatted="false">A required Windows library is missing.</string>
+    <string name="imito_l_734efe184ab8" formatted="false">A required Windows library is missing: %s</string>
+    <string name="imito_l_b87502a9650b" formatted="false">A storage root cannot be a game installation.</string>
+    <string name="imito_l_2db501afceaa" formatted="false">Battle.net / WoW Forever is running. Tap to return.</string>
+    <string name="imito_l_5eaad4ad58bd" formatted="false">Battle.net did not close in time. The download has been left running.</string>
+    <string name="imito_l_8210b9f26f7b" formatted="false">Battle.net download returned HTTP %s.</string>
+    <string name="imito_l_8c3b42209b6b" formatted="false">Battle.net environment initialization timed out. Please try again.</string>
+    <string name="imito_l_8f45ed3f4cfe" formatted="false">Battle.net is still being installed. Let setup finish first.</string>
+    <string name="imito_l_b5f6766cdab8" formatted="false">Battle.net reload interrupted.</string>
+    <string name="imito_l_7570574d705e" formatted="false">Build metadata grew beyond its permitted size.</string>
+    <string name="imito_l_66b5c6aec9b6" formatted="false">Cannot configure Forever graphics.</string>
+    <string name="imito_l_fdf0b8db7ad6" formatted="false">Cannot create Forever addon folder.</string>
+    <string name="imito_l_dbdfad81300a" formatted="false">Cannot create Forever directory.</string>
+    <string name="imito_l_f20e292053b4" formatted="false">Cannot prepare Eco settings.</string>
+    <string name="imito_l_8c816061cc51" formatted="false">Cannot prepare Forever addon.</string>
+    <string name="imito_l_9bcffd2af2e0" formatted="false">Cannot prepare Forever drive.</string>
+    <string name="imito_l_986276168ea4" formatted="false">Cannot prepare addon settings.</string>
+    <string name="imito_l_46ee6c472e7e" formatted="false">Cannot prepare the Forever Windows environment.</string>
+    <string name="imito_l_2cc3f784d437" formatted="false">Cannot prepare the Forever runtime.</string>
+    <string name="imito_l_eb8255603fda" formatted="false">Cannot read the Forever game directory.</string>
+    <string name="imito_l_7814e1d314f3" formatted="false">Cannot restore the game display settings.</string>
+    <string name="imito_l_77f4b72c046a" formatted="false">Cannot update the Forever emulator.</string>
+    <string name="imito_l_06bd33e994b7" formatted="false">Close WoW Forever before reloading Battle.net.</string>
+    <string name="imito_l_79310fd77f50" formatted="false">Download cancelled.</string>
+    <string name="imito_l_a2712bdba6a1" formatted="false">Existing Battle.net data requires recovery; it will not be overwritten.</string>
+    <string name="imito_l_c641b5f7f578" formatted="false">Existing Forever drive mapping requires review.</string>
+    <string name="imito_l_52831638d522" formatted="false">Forever addon file is too large.</string>
+    <string name="imito_l_af890e20ed46" formatted="false">Forever addon folder points outside the game.</string>
+    <string name="imito_l_eacdcb956568" formatted="false">Forever addon package is too large.</string>
+    <string name="imito_l_c6dbdf39f866" formatted="false">Forever display settings point outside the game folder.</string>
+    <string name="imito_l_71fbe07b55c8" formatted="false">Forever needs a separate folder outside your existing clients.</string>
+    <string name="imito_l_34f7c4f796d7" formatted="false">Forever requires a complete Windows ARM64 executable for this runtime.</string>
+    <string name="imito_l_11c666916238" formatted="false">Forever settings point outside the game folder.</string>
+    <string name="imito_l_f790a095f871" formatted="false">Forever\'s active build configuration is missing. Repair it in Battle.net.</string>
+    <string name="imito_l_b316b1c14a69" formatted="false">Forever\'s game or CASC data folder is missing. Continue setup in Battle.net.</string>
+    <string name="imito_l_792b7a53bc9d" formatted="false">In Battle.net, choose your WoW account and region above Play, for example WoW1 (EU) or WoW2 (EU). Then press Play. Battle.net remembers your selection.</string>
+    <string name="imito_l_5b6bbb7d1a91" formatted="false">Incomplete Battle.net download.</string>
+    <string name="imito_l_f9a9b1e61222" formatted="false">Incomplete Forever addon package.</string>
+    <string name="imito_l_293bf4f37f92" formatted="false">Invalid Battle.net installer.</string>
+    <string name="imito_l_00edc42d8ec2" formatted="false">Invalid Eco recovery record.</string>
+    <string name="imito_l_537ba306189a" formatted="false">Invalid Eco recovery value.</string>
+    <string name="imito_l_209c2254213e" formatted="false">Invalid Eco settings file.</string>
+    <string name="imito_l_09fdad313443" formatted="false">Invalid Forever addon entry.</string>
+    <string name="imito_l_e679b1b1a1ac" formatted="false">Invalid Forever runtime manifest.</string>
+    <string name="imito_l_85d8c4907d60" formatted="false">Invalid Forever touch package.</string>
+    <string name="imito_l_246d5992ceb8" formatted="false">Invalid official installer redirect.</string>
+    <string name="imito_l_de4158a2d28d" formatted="false">Missing Forever emulator version.</string>
+    <string name="imito_l_72aeee4f62c6" formatted="false">Missing Forever texture compatibility library.</string>
+    <string name="imito_l_181c4fb69e5c" formatted="false">Missing Imito Wine path bridge.</string>
+    <string name="imito_l_3e92a76085df" formatted="false">Missing native display dependency.</string>
+    <string name="imito_l_fe459f388a7d" formatted="false">Missing or oversized .build.info.</string>
+    <string name="imito_l_1c5d47890a12" formatted="false">Multiple ARM64 executable names found.</string>
+    <string name="imito_l_f00629e38f99" formatted="false">No Forever folder selected.</string>
+    <string name="imito_l_898280fda13e" formatted="false">No Forever installation location selected.</string>
+    <string name="imito_l_fc3efe0408f9" formatted="false">Open the profile menu in Battle.net and choose Log Out. You can then sign in with another Battle.net account.</string>
+    <string name="imito_l_cdf67b157120" formatted="false">Runtime metadata too large.</string>
+    <string name="imito_l_b072cca84b2a" formatted="false">Session stopped.</string>
+    <string name="imito_l_12201e202cc9" formatted="false">Tap a text field, then Keyboard</string>
+    <string name="imito_l_9ebe5cc99877" formatted="false">The Forever executable is missing or incomplete.</string>
+    <string name="imito_l_48ce675eaacb" formatted="false">The Forever installation folder is unavailable.</string>
+    <string name="imito_l_70a7a7d9be3c" formatted="false">The Forever integration runtime has not been validated for this device\'s memory page size.</string>
+    <string name="imito_l_f3b9502d853b" formatted="false">The Forever runtime stopped (code %s).</string>
+    <string name="imito_l_4c56ee4d6c5a" formatted="false">The Windows ARM64 Forever client is not installed.</string>
+    <string name="imito_l_6fcbf250beb1" formatted="false">The runtime could not start.</string>
+    <string name="imito_l_b40a965e6250" formatted="false">This folder already contains another WoW client.</string>
+    <string name="imito_l_60d340640215" formatted="false">Unexpected official installer size.</string>
+    <string name="imito_l_389afa37c694" formatted="false">Unsafe Forever Eco addon path.</string>
+    <string name="imito_l_185377c8479d" formatted="false">Unsafe Forever Eco settings path.</string>
+    <string name="imito_l_58e1b240edb7" formatted="false">Close WoW Forever and Battle.net before continuing.</string>
+    <string name="imito_l_cedcd2100047" formatted="false">The Forever storage location is invalid.</string>
+    <string name="imito_l_9c2b5646ecab" formatted="false">Try Second spell row in both directions: hide the extra spell slots and show them again. Your assigned spells stay saved.\n\nThen leave one or two rows visible and tap Save.</string>
+    <string name="imito_l_8dc01606d345" formatted="false">You tried both settings. Leave one or two spell rows visible, then tap Save. Hidden slots keep their spells.</string>
+    <string name="imito_l_2ebcead72386" formatted="false">Tap Save to keep the new size. The guide will continue after saving.</string>
+    <string name="imito_l_a3b3bc2cbc24" formatted="false">Tap Save to keep the new position. The guide will continue after saving.</string>
+    <string name="imito_l_019918c12e2f" formatted="false">Minimum detail at %1$s. Keeps your Eco setting.</string>
+    <string name="imito_l_99df812186bf" formatted="false">I\'ll guide you through the touch controls, one step at a time.\n\nTry moving, assigning spells and items, using chat and arranging your UI.\n\nStart now, or return through Menu &gt; Touch UI.</string>
+    <string name="imito_l_ebbcdb405812" formatted="false">Hold either trigger, or both, for four action layers. Drag spells, items or macros onto slots outside combat. The slots share the game\'s native action bars.</string>
+    <string name="imito_l_20c58981f89a" formatted="false">A / Cross: jump. View / Share: bags. Menu / Options: game menu. LT + LB: target. LT + Menu: autorun. Both triggers + Menu: chat. Custom modifier layouts use the shoulders selected in the app.</string>
+    <string name="imito_l_094974a2c4e1" formatted="false">In windows: right stick moves the cursor, left stick scrolls, A clicks, X right-clicks, B closes, Y opens the keyboard. R3 toggles the cursor.</string>
+    <string name="imito_l_3389facac97e" formatted="false">Disable ConsolePort in AddOns and reload to return to Touch UI.</string>
+    <string name="imito_l_7b47361aad19" formatted="false">Base</string>
+    <string name="imito_l_8ba8e47c7b5c" formatted="false">WoW Forever requires at least 8 GB of physical RAM. RAM expansion does not count. Other WoW clients remain available.</string>
+    <string name="imito_l_3ade4f6125a0" formatted="false">Could not verify this device\'s RAM. WoW Forever requires at least 8 GB of physical RAM. Other WoW clients remain available.</string>
+    <string name="imito_l_f239d1b5d52a" formatted="false">Open WoW Imito in Android Files to copy, edit or remove your own add-on folders. Close the game and Battle.net before editing. Use add-ons made for this client.</string>
+    <string name="imito_l_b4112cb1da24" formatted="false">WoW Imito\'s control addons are maintained by the app. Account and login files are not shared.</string>
+    <string name="imito_l_8bc19e816e08" formatted="false">Original WoW uses the classic text renderer. Rebuffed offers its enhanced renderer in safe or full mode.</string>
+    <string name="imito_l_5ab9af533934" formatted="false">Applies the next time you start the game. Defaults and Low specs leave this choice unchanged.</string>
+    <string name="imito_l_d4f83c3dcd40" formatted="false">Reduces 3D render scale and background activity. HD interface stays sharp. Graphics settings return after playing.</string>
+    <string name="imito_l_b95d5422795a" formatted="false">Select a party member or target. Available in the world while no text field is active.</string>
+    <string name="imito_l_652bcc3a4784" formatted="false">Item</string>
+    <string name="imito_l_f957656cfd9e" formatted="false">Replace bag</string>
+    <string name="imito_l_c69334032dc1" formatted="false">Occupied</string>
+    <string name="imito_l_c6c094bc0054" formatted="false">Empty</string>
+    <string name="imito_l_134cc91467a9" formatted="false">Equip bag...</string>
+    <string name="imito_l_56c5f41dafd0" formatted="false">Equip bag</string>
+    <string name="imito_l_885fd3041d12" formatted="false">Equip</string>
+    <string name="imito_l_c36d819e7bc6" formatted="false">Use</string>
+    <string name="imito_l_a2d2f83783ab" formatted="false">Use / Read</string>
+    <string name="imito_l_9fa53e792497" formatted="false">Assign to quick slot...</string>
+    <string name="imito_l_07733a243d18" formatted="false">Bag slot %s - %s</string>
+    <string name="imito_l_d07d9cce9fd8" formatted="false">%s - Quick slot %s</string>
+    <string name="imito_l_569611d44eb2" formatted="false">Choose a bag slot; replacement asks for confirmation</string>
+    <string name="imito_l_1b1e27cbb1b0" formatted="false">Choose an item slot in set A, B or C</string>
+    <string name="imito_l_412d27af9f32" formatted="false">Replace %s with %s?</string>
+    <string name="imito_l_550212dba407" formatted="false">This item is busy. Try again.</string>
+    <string name="imito_l_a6c0c294816f" formatted="false">Finish the current action before moving another item.</string>
+    <string name="imito_l_8afd6733ccd5" formatted="false">Finish trading or banking first.</string>
+    <string name="imito_l_cccd0ab05492" formatted="false">Open the merchant\'s Buy tab to sell.</string>
+    <string name="imito_l_b1fa10f7693c" formatted="false">Close the merchant to use this item, or choose Sell.</string>
+    <string name="imito_l_6e51ce7ce97f" formatted="false">This window needs %s. %s</string>
+    <string name="imito_l_89d6d533bbe1" formatted="false">Check the client\'s AddOns files.</string>
+    <string name="imito_l_9af909291a3f" formatted="false">Talents unlock at level 10.</string>
+    <string name="imito_l_d4633398b372" formatted="false">This window is not available in this client.</string>
+    <string name="imito_l_b9d69a0ef576" formatted="false">Verify files</string>
+    <string name="imito_l_41c96e64b3f4" formatted="false">Game files verified.</string>
+    <string name="imito_l_402618139e2f" formatted="false">Sign-in help</string>
+    <string name="imito_l_932fe96eaf6f" formatted="false">If the Google sign-in page does not load, tap Reload. Then sign in with the email and password of your existing Battle.net account. If you need a password, use Battle.net account recovery in your browser.</string>
+    <string name="imito_l_71c61fac3dfd" formatted="false">Where did the game slow down, and what were you doing?</string>
+    <string name="imito_l_83775ed8713f" formatted="false">What went wrong, and what did you do just before it happened?</string>
+    <string name="imito_l_619d55589e2e" formatted="false">Add a short description before sending.</string>
+    <string name="imito_l_12fceb49a96c" formatted="false">Low memory</string>
+    <string name="imito_l_a330c2786496" formatted="false">Start anyway</string>
+    <string name="imito_l_3b1a4a0a8e5a" formatted="false">Android has very little memory available. Close other apps and tap Play again, or try starting the game anyway.</string>
+    <string name="imito_l_bd5b50c9b55e" formatted="false">Requires 4 KB memory pages</string>
+    <string name="imito_l_f1519806a901" formatted="false">WoW Forever requires Android with 4 KB memory pages. Other WoW clients remain available.</string>
+    <string name="imito_l_ca9adbf1c6a4" formatted="false">Tap the |cffffd67bcommands field|r and enter your macro.\n\nTry |cffffd67b/startattack [harm,nodead]|r to start melee auto-attack on your current enemy when you tap the slot.</string>
+    <string name="imito_l_7a32bb5ffdcb" formatted="false">**3. Select ConsolePort** in **Optional add-ons**, tap **Apply**, then press **Play** to install it. At character selection, open **AddOns** and enable ConsolePort.</string>
+    <string name="imito_l_508e44e58573" formatted="false">The game closed. Press Play again or use Report a problem.</string>
+    <string name="imito_l_bf9b6c433668" formatted="false">Reload Battle.net and wait for its window to open. If this screen stays open, close it and use Report a problem from the main screen.</string>
+    <string name="imito_l_c29b6f60677d" formatted="false">WoW UI + touch movement</string>
+    <string name="imito_l_8e701e2e6557" formatted="false">Touch UI layout backup</string>
+    <string name="imito_l_bb8406b7cbba" formatted="false">Export layouts</string>
+    <string name="imito_l_bb0d4c9b8125" formatted="false">Import layouts</string>
+    <string name="imito_l_eb6dd3164d5f" formatted="false">No character layouts were found. Enter the game with the Touch UI enabled first.</string>
+    <string name="imito_l_adbdf6966a3d" formatted="false">Touch UI layout backup saved.</string>
+    <string name="imito_l_97bade378973" formatted="false">These layouts are already in place or no matching characters were found.</string>
+    <string name="imito_l_482632b553be" formatted="false">Matching characters: %1$d. Skipped: %2$d. Import replaces their layouts and the account layout copies.</string>
+    <string name="imito_l_355c013becc7" formatted="false">Touch UI layouts restored.</string>
+    <string name="imito_l_c45185e1f3c3" formatted="false">Could not open the layout backup. Close the game and check the selected file.</string>
+    <string name="imito_l_27a2c106c338" formatted="false">Could not recover the interrupted Touch UI layout import. Your local files were preserved where they had changed.</string>
+    <string name="imito_l_9480cc58cc83" formatted="false">Camera pad (drag to turn)</string>
+    <string name="imito_l_d550abb6bdba" formatted="false">Use CoA64 (Box64)</string>
+    <string name="imito_l_233504921d33" formatted="false">Could not read the CoA64 client files. Turn the option off to use Ascension.exe.</string>
+    <string name="imito_l_30ab8ec9f106" formatted="false">CoA64 requires a valid 64-bit copy of %1$s. Turn the option off to use Ascension.exe.</string>
+    <string name="imito_l_3a9694f38fde" formatted="false">Download Turnip for Adreno 850</string>
+    <string name="imito_l_72bbd63dad52" formatted="false">A layout file changed after an interrupted import. Open Touch UI layout backup in Options to keep your current layouts.</string>
+    <string name="imito_l_4dacd1520d11" formatted="false">Some layout files were edited after the import stopped. Other files were restored. Keep the edits and finish recovery?</string>
+    <string name="imito_l_932f4beb5cde" formatted="false">Keep current layouts</string>
+    <string name="imito_l_bf3833bcea08" formatted="false">Your current layouts were kept. You can start the game now.</string>
+    <string name="imito_l_d1271223201b" formatted="false">This client has an interrupted layout import. Open Touch UI layout backup in Options to finish recovery.</string>
+    <string name="imito_l_4c68c488f059" formatted="false">Keep files and unlock</string>
+    <string name="imito_l_deabc032d0b3" formatted="false">Open the app edition that started this import to restore its layouts. If its data is unavailable, you can keep the files as they are and unlock the client. Some layouts may already have changed. Unlocking cancels automatic recovery.</string>
+    <string name="imito_l_81c0df1bbada" formatted="false">Automatic recovery was cancelled. The current files were kept.</string>
+    <string name="imito_l_513b692c691e" formatted="false">Cannot read client folder.</string>
+    <string name="imito_l_194fbbb42fda" formatted="false">Unknown component in Rebuffed update list.</string>
+    <string name="imito_l_a909e4a91b83" formatted="false">Delete item...</string>
+    <string name="imito_l_a163ad6edb08" formatted="false">Tap a bag slot to move or swap the item, or an equipment slot to equip it.</string>
+    <string name="imito_l_74e59b12c243" formatted="false">Remove glyph...</string>
+    <string name="imito_l_6c925412a650" formatted="false">Choose an occupied glyph in your active talent group.</string>
+    <string name="imito_l_70d7fac94c14" formatted="false">Finish the current action before removing a glyph.</string>
+    <string name="imito_l_03c628c9e56f" formatted="false">Tap the glyph you want to remove.</string>
+    <string name="imito_l_94c6a899b2b2" formatted="false">Preparing your game</string>
+    <string name="imito_l_b97afc0fe07c" formatted="false">Downloading game files</string>
+    <string name="imito_l_42738ac2bf50" formatted="false">Checking game files</string>
+    <string name="imito_l_af7a40748182" formatted="false">Finishing setup</string>
+    <string name="imito_l_10c1282fcb73" formatted="false">Download paused</string>
+    <string name="imito_l_7e3ecb6ac9bf" formatted="false">Download interrupted</string>
+    <string name="imito_l_f510fae70e6f" formatted="false">Unable to download the game</string>
+    <string name="imito_l_edc8c1345d15" formatted="false">Estimating time remaining…</string>
+    <string name="imito_l_ac41be3cb896" formatted="false">Less than a minute remaining</string>
+    <string name="imito_l_498331f88a85" formatted="false">About %1$d min remaining</string>
+    <string name="imito_l_412146d452e9" formatted="false">About %1$d h %2$d min remaining</string>
+    <string name="imito_l_69c770fea1a0" formatted="false">Opening WoW Imito</string>
+    <string name="imito_l_a248a7ddc93c" formatted="false">Unable to start the game. Please try again.</string>
+    <string name="imito_l_308f3237ca9e" formatted="false">Unable to prepare the graphics driver. Please try again.</string>
+    <string name="imito_l_147cb2830419" formatted="false">About this app</string>
+    <string name="imito_l_7e8340cc171e" formatted="false">Public edition</string>
+    <string name="imito_l_9be2a7db268d" formatted="false">Sign in on the game login screen. Tap the account or password field to type. Android Back closes the keyboard.</string>
+    <string name="imito_l_fa1865b0218b" formatted="false">Bring your own WoW client. No game files or default download link are included. Choose Game files to select a client or download your own ZIP. Set your server under Settings &gt; Set realm. Sign in inside the game, or use the sign-in window when required by your selected client.</string>
+    <string name="imito_l_2bbb1d28d1e8" formatted="false">Third-party components retain their own licences and credits.</string>
+    <string name="imito_l_982e779d5dcb" formatted="false">Reset graphics to Low and resolution to %s?</string>
+    <string name="imito_l_f93ac17bc505" formatted="false">Use %s resolution, minimum graphics, no ground grass or blood effects, and no floating combat numbers? Nameplates may overlap.</string>
+    <string name="imito_l_729dd71e2189" formatted="false">Eco mode keeps its current setting. Defaults restores normal Low graphics and %s.</string>
+    <string name="imito_l_f6d17cbe5d41" formatted="false">The downloaded client is missing Wow.exe. Custom servers require the standard WoW 3.3.5a executable.</string>
+    <string name="imito_l_8c36da84a48c" formatted="false">Finding WoW clients...</string>
+    <string name="imito_l_ea8bc193a8e5" formatted="false">Checking client...</string>
+    <string name="imito_l_7ffb66c2766a" formatted="false">Preparing touch controls...</string>
+    <string name="imito_l_94dff302d974" formatted="false">Applying game and display settings...</string>
+    <string name="imito_l_88bf641d83e4" formatted="false">Preparing The Burning Crusade controls...</string>
+    <string name="imito_l_37568ba63b81" formatted="false">Preparing WoW touch controls...</string>
+    <string name="imito_l_0213409fdfe8" formatted="false">Preparing addons %1$s/%2$s - %3$s</string>
+    <string name="imito_l_7600f7445bea" formatted="false">Checking graphics...</string>
+    <string name="imito_l_c003672e7f3b" formatted="false">Starting Battle.net...</string>
+    <string name="imito_l_c643721ca83c" formatted="false">Installing Battle.net...</string>
+    <string name="imito_l_01b1f49aaa21" formatted="false">Reloading Battle.net · keeping the download running...</string>
+    <string name="imito_l_8b00b3201a3c" formatted="false">Closing...</string>
+    <string name="imito_l_57e88608dc68" formatted="false">WoW Forever · Finishing installation...</string>
+    <string name="imito_l_11c09ed5b7ff" formatted="false">WoW Forever update needs attention%1$s</string>
+    <string name="imito_l_99749bccb72f" formatted="false">WoW Forever · Download paused%1$s</string>
+    <string name="imito_l_32f0ebd45001" formatted="false">Downloading WoW Forever%1$s · %2$s MB/s</string>
+    <string name="imito_l_faaaab27960e" formatted="false">Sign in · Game download active%1$s · %2$s MB/s</string>
+    <string name="imito_l_c9c67e9698f2" formatted="false">Battle.net loading · Download active%1$s · %2$s MB/s</string>
+    <string name="imito_l_83be0a10175b" formatted="false">WoW Forever · Installed</string>
+    <string name="imito_l_21fbdfd1607a" formatted="false">Sign in to Battle.net</string>
+    <string name="imito_l_f4f8e9189e43" formatted="false">Battle.net · Checking WoW Forever</string>
+    <string name="imito_l_7b3ffd811a38" formatted="false">Battle.net is taking longer than expected</string>
+    <string name="imito_l_8a5e7b77422b" formatted="false">WoW Forever · Repairing game files%1$s</string>
+    <string name="imito_l_107df413b8f5" formatted="false">WoW Forever · Scanning game files%1$s</string>
+    <string name="imito_l_1df618e6bd38" formatted="false">WoW Forever · Preparing download%1$s</string>
+    <string name="imito_l_d99ba2b9c664" formatted="false">WoW Forever · Initializing%1$s</string>
+    <string name="imito_l_31b12e032eb7" formatted="false">WoW Forever · Preparing%1$s</string>
+    <string name="imito_l_8a577424a298" formatted="false">WoW Forever · Downloading%1$s</string>
+    <string name="imito_l_fcb38bf98605" formatted="false">WoW Forever · Installing%1$s</string>
+    <string name="imito_l_8022afff014d" formatted="false">WoW Forever · Complete%1$s</string>
+    <string name="imito_l_bb802808fc59" formatted="false">WoW Forever · Waiting%1$s</string>
+    <string name="imito_l_b8905b3b83a1" formatted="false">WoW Forever · Paused%1$s</string>
+    <string name="imito_l_3700ad782610" formatted="false">WoW Forever · Scanning%1$s</string>
+    <string name="imito_l_f1d74822c589" formatted="false">WoW Forever · Verifying%1$s</string>
+    <string name="imito_l_075f90bb8c80" formatted="false">Profile menu &gt; Log Out</string>
+    <string name="imito_l_975e19546afb" formatted="false">Choose your WoW account above Play</string>
+    <string name="imito_l_2c2be10244aa" formatted="false">WoW Forever · Requires 8 GB RAM</string>
+    <string name="imito_l_ae379f3bbbcc" formatted="false">The game is taking longer than usual.</string>
+    <string name="imito_l_90e5b0ba5ca8" formatted="false">You can keep waiting or cancel startup and use Report problem in Settings.</string>
+    <string name="imito_l_b9ad2e4e8954" formatted="false">Keep waiting</string>
+    <string name="imito_l_bac12ce8d833" formatted="false">Cancel startup</string>
+    <string name="imito_l_7514e4fa65ff" formatted="false">Still waiting for the game. You can cancel startup at any time.</string>
+    <string name="imito_l_f8b932fc23a0" formatted="false">Cancelling startup...</string>
+    <string name="imito_l_bbb7b7a9d1cb" formatted="false">Starting the game</string>
+    <string name="imito_l_3f75e7e6587a" formatted="false">Waiting for the first game frame</string>
+    <string name="imito_l_b3aed5a829c4" formatted="false">Game frame received</string>
+    <string name="imito_l_f673b7302083" formatted="false">Preparing the game runtime</string>
+    <string name="imito_l_fd30e8ef4268" formatted="false">Elapsed %1$s s - checking archive contents and available storage.</string>
+    <string name="imito_l_ab80b355aa3b" formatted="false">Unpacked size unavailable; 20 GiB storage budget checked. %.2f GiB unpacked.</string>
+    <string name="imito_l_8c844e9abc31" formatted="false">Active: |cffffffff%s|r\nAfter reload: |cffffd100%s|r</string>
+    <string name="imito_l_ccfc53fcbd49" formatted="false">Add-ons</string>
+    <string name="imito_l_162fa2b2f650" formatted="false">Chat language: %s</string>
+    <string name="imito_l_df106af3711c" formatted="false">UI size: %s</string>
+    <string name="imito_l_15a2c420aec7" formatted="false">Controller UI could not load: %s</string>
+    <string name="imito_l_7a7ad3cc857d" formatted="false">Touch UI could not load: %s</string>
+    <string name="imito_l_f5e874c584b4" formatted="false">%s is not available yet.</string>
+    <string name="imito_l_ed7b37714a43" formatted="false">Server saved: %s</string>
+    <string name="imito_l_0b545a58df53" formatted="false">Settings, log out or exit the game.</string>
+    <string name="imito_l_e68e60c40e50" formatted="false">Enable add-ons, then apply and reload.</string>
+    <string name="imito_l_11ce2cb082ac" formatted="false">Size, move or mirror controls. Start the guide.</string>
+    <string name="imito_l_c749db997adb" formatted="false">Reposition the game\'s other windows.</string>
+    <string name="imito_l_6c9a46006b2d" formatted="false">Replace or remove assigned spells and macros.</string>
+    <string name="imito_l_f11730f9ab10" formatted="false">Choose talents to develop your character.</string>
+    <string name="imito_l_2e3c9c794619" formatted="false">Find your location. Pinch to zoom.</string>
+    <string name="imito_l_66c6e5e4de6b" formatted="false">View guild members and information.</string>
+    <string name="imito_l_63fde864d592" formatted="false">Find a group for a dungeon.</string>
+    <string name="imito_l_67446e8e3799" formatted="false">Find players for group adventures.</string>
+    <string name="imito_l_f11c6ce85120" formatted="false">View equipped gear, attributes and stats.</string>
+    <string name="imito_l_20c7e8bb5c48" formatted="false">Browse learned spells and assign them to slots.</string>
+    <string name="imito_l_cbd8a6b6b1b1" formatted="false">Read accepted quests, track or abandon them.</string>
+    <string name="imito_l_78226fdb7c1d" formatted="false">Insert a quest into your chat draft.</string>
+    <string name="imito_l_c39190362b10" formatted="false">Draw or put away your equipped weapons.</string>
+    <string name="imito_l_438108ebc114" formatted="false">Choose a language your character knows.</string>
+    <string name="imito_l_88109a5d1067" formatted="false">Create shortcuts and assign them to spell slots.</string>
+    <string name="imito_l_e6accdfb9087" formatted="false">Open crafting, gathering and profession skills.</string>
+    <string name="imito_l_1c05cd99b1a4" formatted="false">View PvP options, teams and queues.</string>
+    <string name="imito_l_83b9f8d81aa7" formatted="false">View PvP options and battleground queues.</string>
+    <string name="imito_l_f36ed9b20823" formatted="false">Use, equip, compare or link your items.</string>
+    <string name="imito_l_403d3fd18777" formatted="false">See friends, send whispers and invite players.</string>
+    <string name="imito_l_e66fc62abac5" formatted="false">Manage your raid group and members.</string>
+    <string name="imito_l_940956b7671c" formatted="false">Browse and join raid groups.</string>
+    <string name="imito_l_72cf8a223765" formatted="false">Check your standing with each faction.</string>
+    <string name="imito_l_c44657f458e0" formatted="false">View the tokens and currencies you own.</string>
+    <string name="imito_l_e2fc002b9c08" formatted="false">Browse completed achievements and goals.</string>
+    <string name="imito_l_80f6a428040e" formatted="false">View and manage scheduled events.</string>
+    <string name="imito_l_84f5cb314abd" formatted="false">Open the game\'s help and support options.</string>
+    <string name="imito_l_15981304f884" formatted="false">Download a client</string>
+    <string name="imito_l_58d0c9958ff9" formatted="false">Checking the phone and SD card before downloading.</string>
+    <string name="imito_l_e56e9359c64e" formatted="false">Existing client</string>
+    <string name="imito_l_0449b57682a5" formatted="false">Use existing client</string>
+    <string name="imito_l_024bf14c217a" formatted="false">Use the existing client. Only required updates will be downloaded.</string>
+    <string name="imito_l_3d1c138df7a5" formatted="false">Resume this client download? Completed files will be kept.</string>
+    <string name="imito_l_64df08a90959" formatted="false">No matching client was found. If you already copied it, choose its folder. Download only if you need a new copy.</string>
+    <string name="imito_l_15bb395509aa" formatted="false">Download new client</string>
+    <string name="imito_l_b90c5ba4ca4a" formatted="false">Your download continues in the background. You can minimise the app.</string>
+    <string name="imito_l_c10a5961a856" formatted="false">Checking the official download list...</string>
+    <string name="imito_l_0971e75f4a7b" formatted="false">This folder already exists. Use Game files to select your existing client.</string>
+    <string name="imito_l_07919ae1187b" formatted="false">An existing client was found. Select it under Game files; no new copy was downloaded.</string>
+    <string name="imito_l_7eb409f77298" formatted="false">This download needs %.2f GiB of free space, including installation space.</string>
+    <string name="imito_l_c47510a5f451" formatted="false">Download interrupted. Check the connection and storage, then tap Resume.</string>
+    <string name="imito_l_8c8bee8d134d" formatted="false">Allow storage access under Game files first.</string>
+    <string name="imito_l_14b983a06fad" formatted="false">Close the game before downloading.</string>
+    <string name="imito_l_984efa46504a" formatted="false">Downloading client files</string>
+    <string name="imito_l_b7d842f44e91" formatted="false">Checking files and available storage...</string>
+    <string name="imito_l_9597f24dcea2" formatted="false">Choose game folder</string>
+    <string name="imito_l_a69c4dece144" formatted="false">Storage</string>
+    <string name="imito_l_15ab574345cf" formatted="false">Download in progress</string>
+    <string name="imito_l_fcae5c55df71" formatted="false">Remove downloaded client?</string>
+    <string name="imito_l_c34b658fa93a" formatted="false">Access your game folder</string>
+    <string name="imito_l_3664e8f0165e" formatted="false">Open Android settings</string>
+    <string name="imito_l_cb46643d1aaf" formatted="false">Checking client</string>
+    <string name="imito_l_0a28a3a23c57" formatted="false">Recognising your WoW client...</string>
+    <string name="imito_l_2dcca4b2e59e" formatted="false">Remove this app\'s recorded downloads from %1$s? Files copied by you, modified files and saved settings are kept. Other folders are not touched.</string>
+    <string name="imito_l_46a44e9c53e7" formatted="false">Enter a direct HTTP or HTTPS link to a ZIP file.</string>
+    <string name="imito_l_4aecd73e6535" formatted="false">Enter a direct HTTP or HTTPS ZIP link without a username or password.</string>
+    <string name="imito_l_d09332037631" formatted="false">Pause the download before removing its files.</string>
+    <string name="imito_l_f6be2f7de252" formatted="false">This folder is not accessible. Choose a folder outside Android/data and Android/obb.</string>
+    <string name="imito_l_aa5f3da24b36" formatted="false">Choose a supported client under Game files.</string>
+    <string name="imito_l_16f118f06cdf" formatted="false">The client download is not complete.</string>
+    <string name="imito_l_7be3a2cdc610" formatted="false">SD / external storage (%1$s)</string>
+    <string name="imito_l_0da695fedde1" formatted="false">Invalid download folder.</string>
+    <string name="imito_l_133f51112bb9" formatted="false">Cannot read download folder.</string>
+    <string name="imito_l_8fd5a2039e9e" formatted="false">Use Game files to select a client already on your phone or SD card, download a supported client, or enter a direct ZIP link.</string>
+    <string name="imito_l_fb821ba8ef5f" formatted="false">Downloads continue in the background. Existing clients are used without making another copy. Once the client is ready, select PLAY. Set its server under Settings &gt; Set realm and sign in inside the game.</string>
+    <string name="imito_l_5f2d704d6e96" formatted="false">Game files are not bundled with this app. Game files lets you select an existing client, use a direct ZIP link, or download supported clients from their official sources.</string>
+    <string name="imito_l_6b6d379dd1e8" formatted="false">Choose a supported client to download it from its official source. The app checks for an existing copy first. Downloads continue in the background.</string>
+    <string name="imito_l_f8d132d3846d" formatted="false">Incomplete section table</string>
+    <string name="imito_l_038e8d29b954" formatted="false">Incomplete section data</string>
+    <string name="imito_l_cb824fd9b04e" formatted="false">Unchecking a bundled add-on disables it and keeps your add-on files.</string>
+    <string name="imito_l_9b0e3602cbfc" formatted="false">Cannot create settings folder.</string>
+    <string name="imito_l_00b4162d32dc" formatted="false">Cannot disable test instrumentation.</string>
+    <string name="imito_l_e5e5eb669861" formatted="false">Cannot install the touch controls: %s</string>
+    <string name="imito_l_32b4a551a029" formatted="false">Cannot read game settings.</string>
+    <string name="imito_l_7add09dd2e36" formatted="false">Cannot read or prepare game settings. Check storage access and try again.</string>
+    <string name="imito_l_330ffbadfc99" formatted="false">Cannot read or write game settings.</string>
+    <string name="imito_l_90e60c101e76" formatted="false">Cannot read or write the game server setting.</string>
+    <string name="imito_l_47db6434bb7f" formatted="false">Cannot read the game server setting.</string>
+    <string name="imito_l_018933e538df" formatted="false">Cannot safely disable test instrumentation.</string>
+    <string name="imito_l_3a2004b241dc" formatted="false">Cannot safely save preparation status.</string>
+    <string name="imito_l_0bf169cb852d" formatted="false">Cannot safely save the server address.</string>
+    <string name="imito_l_7dc5eedfa4b6" formatted="false">Cannot save frame pacing settings.</string>
+    <string name="imito_l_8794a6bd2150" formatted="false">Cannot save game settings. Check storage access and free space.</string>
+    <string name="imito_l_a0083ebe273c" formatted="false">Cannot save graphics reset status.</string>
+    <string name="imito_l_f0bf532cacee" formatted="false">Cannot save preparation status. Check storage access and free space.</string>
+    <string name="imito_l_50e52386ac11" formatted="false">Cannot save the requested EULA and Terms of Use acceptance.</string>
+    <string name="imito_l_4324c3281342" formatted="false">Cannot store the server address.</string>
+    <string name="imito_l_fc564bd22801" formatted="false">Client file is not readable.</string>
+    <string name="imito_l_e24a5a3da72b" formatted="false">Could not save install session.</string>
+    <string name="imito_l_22298438bb4a" formatted="false">Incomplete Rebuffed archive: %s. Finish copying the entire client.</string>
+    <string name="imito_l_90caf0045fc0" formatted="false">Invalid Rebuffed content manifest.</string>
+    <string name="imito_l_dd73a1d98d54" formatted="false">Invalid Rebuffed content manifest. Update the complete client on PC first.</string>
+    <string name="imito_l_572074f67ff3" formatted="false">Invalid archive name in Rebuffed content manifest.</string>
+    <string name="imito_l_c2fedea0afb7" formatted="false">Invalid game archive: %s</string>
+    <string name="imito_l_7e91f000ef54" formatted="false">Invalid game setting.</string>
+    <string name="imito_l_fd7b0fcf0b49" formatted="false">Missing or incomplete client component: %s</string>
+    <string name="imito_l_467337d26506" formatted="false">Missing or incomplete game data: %s</string>
+    <string name="imito_l_2116450033f6" formatted="false">Missing or invalid required client library: %s. Restore it from the same complete game client before playing.</string>
+    <string name="imito_l_7515729b9efc" formatted="false">No complete WoW client found. Select the folder containing the game executable and Data.</string>
+    <string name="imito_l_73ef2f551d86" formatted="false">Select the folder containing Wow.exe or Ascension.exe and Data.</string>
+    <string name="imito_l_c0ca11fbb83a" formatted="false">The Data folder is missing its language files.</string>
+    <string name="imito_l_5aa93faf4984" formatted="false">The TBC client is missing its language archives.</string>
+    <string name="imito_l_eaea0c4fcf9c" formatted="false">The client\'s Data folder is missing. Copy the complete game files or reconnect their storage.</string>
+    <string name="imito_l_9b30472d575f" formatted="false">The client\'s Data locale folder is missing.</string>
+    <string name="imito_l_4cd33d05b72d" formatted="false">The downloaded game is not ready.</string>
+    <string name="imito_l_d32f791c69d1" formatted="false">The game executable has an invalid import table. Restore the complete client.</string>
+    <string name="imito_l_57820d435891" formatted="false">The game folder must be readable and writable.</string>
+    <string name="imito_l_e9d3159aa51f" formatted="false">The game folder must be readable and writable. Check storage access.</string>
+    <string name="imito_l_fa4e5a5bedd2" formatted="false">This text rendering option is not available for this client.</string>
+    <string name="imito_l_feca541b73af" formatted="false">Unknown game executable</string>
+    <string name="imito_l_f38cbde6065e" formatted="false">Unrecognised rebuffed.dll. Use the complete Frostmourne Rebuffed client.</string>
+    <string name="imito_l_5a83d6394546" formatted="false">Unsafe settings path.</string>
+    <string name="imito_l_a3e9a3fd985b" formatted="false">Unsafe temporary path.</string>
+    <string name="imito_l_59ea515ddf7c" formatted="false">Unsupported Rebuffed archive header: %s</string>
+    <string name="imito_l_8b8177f77c64" formatted="false">Update interrupted.</string>
+    <string name="imito_l_ebc884bf370e" formatted="false">Update size changed.</string>
+    <string name="imito_l_5876b1b0f581" formatted="false">Use an original WoW client: 1.12.1 / 1.12.2, 2.4.3 or 3.3.5a.</string>
+    <string name="imito_l_92c86d29390c" formatted="false">Wow.exe (or Ascension.exe for CoA) and the complete Data folder are required.</string>
+    <string name="imito_l_052daa868046" formatted="false">Install session changed.</string>
+    <string name="imito_l_3e54dc6b1f8b" formatted="false">Update checksum changed.</string>
+    <string name="imito_l_3d4805519f6c" formatted="false">Invalid %s-bit client component: %s</string>
+    <string name="imito_l_37f35da92ebc" formatted="false">Diagnostics and your note will be public on GitHub. Do not include passwords or personal details.</string>
+    <string name="imito_l_a223cdf9b960" formatted="false">Enable automatic reports?</string>
+    <string name="imito_l_d3531ffede85" formatted="false">New crashes will be sent when you return to the launcher.</string>
+    <string name="imito_l_ff487b469c71" formatted="false">Your report will be saved and sent when the report service is ready.</string>
+    <string name="imito_l_ff7be98a112b" formatted="false">Choose the issue and add a note before sending.</string>
+    <string name="imito_l_034c0bf4c77d" formatted="false">Choose whether new crashes are reported when you return to the launcher.</string>
+    <string name="imito_l_7aa98c0a1681" formatted="false">Save or share a diagnostic file through Android.</string>
+    <string name="imito_l_c35b7c980353" formatted="false">Report an issue or manage diagnostic reports.</string>
+    <string name="imito_l_57cb2dba0fd7" formatted="false">Automatic reports: ON</string>
+    <string name="imito_l_5e7bf14c0fcf" formatted="false">Automatic reports: OFF</string>
+    <string name="imito_l_06a8400d6479" formatted="false">Export report file</string>
+    <string name="imito_l_556d19d720a5" formatted="false">Export report</string>
+    <string name="imito_l_7b059e7887ca" formatted="false">Game report</string>
+    <string name="imito_l_ef23cb3f9029" formatted="false">What happened? (optional)</string>
+    <string name="imito_l_15415b4e785e" formatted="false">Save to send</string>
+    <string name="imito_l_3664895579f0" formatted="false">Export</string>
+    <string name="imito_l_ea7e47778b32" formatted="false">Open report</string>
+    <string name="imito_l_2ef6d23987a5" formatted="false">Report sent to developer.</string>
+    <string name="imito_l_f8f8d286e29f" formatted="false">Received. Waiting for GitHub confirmation.</string>
+    <string name="imito_l_c66c0afeda38" formatted="false">Delivery failed. You can export the report instead.</string>
+    <string name="imito_l_22f6099fce36" formatted="false">Report expired. Please create a new report.</string>
+    <string name="imito_l_17f5b2380e22" formatted="false">Automatic delivery cancelled.</string>
+    <string name="imito_l_1569d39b1e1c" formatted="false">Saved. Waiting for the report service update.</string>
+    <string name="imito_l_7a147dd2f369" formatted="false">Saved. Sending resumes in the launcher.</string>
+    <string name="imito_l_175546b1ab11" formatted="false">Report saved. Delivery will retry when you return to the launcher.</string>
+    <string name="imito_l_e7ee7d336c89" formatted="false">Could not prepare report. Please try again.</string>
+    <string name="imito_l_bad785f83037" formatted="false">Could not save report. Please try again.</string>
+    <string name="imito_l_f0ef4a99c182" formatted="false">No browser is available.</string>
+    <string name="imito_l_13c648a52f83" formatted="false">Save the diagnostic file on your device, or choose an app to share it.</string>
+    <string name="imito_l_74a883a037bc" formatted="false">Settings</string>
+    <string name="imito_l_bfd402b2f6f3" formatted="false">Sign in</string>
+    <string name="imito_l_bbd173ef813f" formatted="false">Game server</string>
+    <string name="imito_l_045d9ab45d0b" formatted="false">Game account</string>
+    <string name="imito_l_8dc4d9048323" formatted="false">Game resolution</string>
+    <string name="imito_l_02b14109907d" formatted="false">Applies to this client at the next launch. Higher resolutions need more performance.</string>
+    <string name="imito_l_2c0b6a3fc4f8" formatted="false">Resolution %1$s saved for the next launch.</string>
+    <string name="imito_l_0e32a5bbc8e6" formatted="false">Clients &amp; realms</string>
+    <string name="imito_l_bcbabf142675" formatted="false">Update selected client</string>
+    <string name="imito_l_256c5c044b73" formatted="false">Choose an account or sign out in the official launcher. The game waits while you make your choice.</string>
+    <string name="imito_l_e93d39dd0728" formatted="false">Search when the launcher opens. When off, use the search button to find clients.</string>
+    <string name="imito_l_a2ce5fe8cf61" formatted="false">Choose 30, 40, 50 or 60 FPS. The limit applies when Eco mode is on in the launcher.</string>
+    <string name="imito_l_ab241b19785a" formatted="false">Low graphics and the default resolution. Confirm before applying.</string>
+    <string name="imito_l_cb77934aae52" formatted="false">Minimum detail at 640 x 360. Keeps your Eco setting.</string>
+    <string name="imito_l_76d476223029" formatted="false">Typing in game</string>
+    <string name="imito_l_67218fc5aaa3" formatted="false">Automatic on-screen keyboard</string>
+    <string name="imito_l_6b7f5267b287" formatted="false">Open the keyboard when you tap a game text field. Turn off if you prefer a physical keyboard.</string>
+    <string name="imito_l_87cf4f2f7df6" formatted="false">Automatic text zoom</string>
+    <string name="imito_l_f3429ca028e4" formatted="false">Enlarge the active text field while the on-screen keyboard is open.</string>
+    <string name="imito_l_214708c4e8ac" formatted="false">Play with a controller</string>
+    <string name="imito_l_f32dcaaa2919" formatted="false">Bluetooth / USB controller</string>
+    <string name="imito_l_a3542cd337c6" formatted="false">Use a controller paired with Android. Choose ConsolePort in the game AddOns menu to show its controller interface.</string>
+    <string name="imito_l_8d36a6a8bab4" formatted="false">Controller labels: %1$s</string>
+    <string name="imito_l_94a7cbc8de13" formatted="false">Controller labels</string>
+    <string name="imito_l_d461a493a375" formatted="false">Automatic</string>
+    <string name="imito_l_15009806447d" formatted="false">ConsolePort modifiers: %1$s</string>
+    <string name="imito_l_2ded4105603d" formatted="false">ConsolePort action layers</string>
+    <string name="imito_l_cf74e573d267" formatted="false">Choose the two shoulder buttons for ConsolePort action layers. The other two keep their action slots. Applies on the next game launch.</string>
+    <string name="imito_l_72a0fd0fc5fb" formatted="false">Controller guide</string>
+    <string name="imito_l_87372789f37c" formatted="false">Second-screen controls</string>
+    <string name="imito_l_31c4d4ed7321" formatted="false">Choose a second display when the game starts. Party targets, trackpad and keyboard use the existing game session. Off by default; applies on the next launch.</string>
+    <string name="imito_l_d67c05cd35c4" formatted="false">Support the project</string>
+    <string name="imito_l_4ff547c5a3da" formatted="false">Support development through Stripe or Buy Me a Coffee.</string>
+    <string name="imito_l_5808deaecd58" formatted="false">App updates</string>
+    <string name="imito_l_1a41a90e05a6" formatted="false">Automatically update WoW Imito</string>
+    <string name="imito_l_95d45cfef343" formatted="false">Download new app versions and install from the launcher. Wi-Fi or mobile data may be used. Android may ask for installation permission or confirmation.</string>
+    <string name="imito_l_149678faf218" formatted="false">Help &amp; app information</string>
+    <string name="imito_l_713d1b8a259a" formatted="false">Use Report a problem at the top of this window to review a report for the selected client.</string>
+    <string name="imito_l_4993686ed817" formatted="false">About WoW Imito</string>
+    <string name="imito_l_aa98147ac67a" formatted="false">Starting up...</string>
+    <string name="imito_l_3288a5a29ff9" formatted="false">Checking device...</string>
+    <string name="imito_l_8bcaee3c780f" formatted="false">Checking for updates...</string>
+    <string name="imito_l_6146e390d0ee" formatted="false">Checking game files...</string>
+    <string name="imito_l_2a0c5055806a" formatted="false">Updating game files...</string>
+    <string name="imito_l_1b01b7043c34" formatted="false">Waiting for connection...</string>
+    <string name="imito_l_5f04ae9ed6a8" formatted="false">Connecting...</string>
+    <string name="imito_l_c0c677726434" formatted="false">Preparing game files...</string>
+    <string name="imito_l_d93fcfd4f361" formatted="false">Preparing addons...</string>
+    <string name="imito_l_c67ac0bce9e1" formatted="false">Resetting graphics...</string>
+    <string name="imito_l_610fbac4586e" formatted="false">Update paused.</string>
+    <string name="imito_l_e3a051c43f3e" formatted="false">Finish the update before playing.</string>
+    <string name="imito_l_858e4ba7a29f" formatted="false">Pause</string>
+    <string name="imito_l_d640c7421da0" formatted="false">Resume</string>
+    <string name="imito_l_0747c96a23db" formatted="false">RESUME</string>
+    <string name="imito_l_a59981d65720" formatted="false">Eco FPS limit</string>
+    <string name="imito_l_c65d9ff6580d" formatted="false">Choose your WoW client using Game files.</string>
+    <string name="imito_l_6b04c114eb0c" formatted="false">Choose game client</string>
+    <string name="imito_l_caece0c6a771" formatted="false">Choose storage</string>
+    <string name="imito_l_281d05fc8b8d" formatted="false">Client unavailable</string>
+    <string name="imito_l_898cb8edbee4" formatted="false">Automatic updates are not available for this client.</string>
+    <string name="imito_l_864cca2e47bb" formatted="false">Close WoW Forever and Battle.net first, then open this option again.</string>
+    <string name="imito_l_675ab5ba732f" formatted="false">Unsafe update folder.</string>
+    <string name="imito_l_bf7362c95f4f" formatted="false">Finish the previous client\'s update first.</string>
+    <string name="imito_l_63cff62d941b" formatted="false">Update checksum mismatch. Resume to download the file again.</string>
+    <string name="imito_l_3f055f952ccc" formatted="false">No chunk history for this provider.</string>
+    <string name="imito_l_ac70f5d8294e" formatted="false">Update part checksum mismatch. Resume to retry.</string>
+    <string name="imito_l_5b7154f62576" formatted="false">Incorrect update byte range.</string>
+    <string name="imito_l_d3e738b5ec91" formatted="false">Update server is temporarily unavailable.</string>
+    <string name="imito_l_a7e3d5031416" formatted="false">Update server returned HTTP %s.</string>
+    <string name="imito_l_be8b98fbd9b8" formatted="false">Unexpected update encoding.</string>
+    <string name="imito_l_3b752d5be503" formatted="false">Incorrect update response size.</string>
+    <string name="imito_l_760aabd58f4c" formatted="false">Excess update data.</string>
+    <string name="imito_l_798b23f80b89" formatted="false">Update transfer interrupted.</string>
+    <string name="imito_l_57e5a4cc1ff5" formatted="false">Update list is too large.</string>
+    <string name="imito_l_aef60f6ef7b9" formatted="false">Update list transfer interrupted.</string>
+    <string name="imito_l_b175639dd548" formatted="false">Update check failed (HTTP %s).</string>
+    <string name="imito_l_b80f4156d9fe" formatted="false">Update checksum mismatch. Resume to retry.</string>
+    <string name="imito_l_f105f1f7a7d8" formatted="false">Invalid update redirect.</string>
+    <string name="imito_l_6ad2fe4088e2" formatted="false">Too many update redirects.</string>
+    <string name="imito_l_0cdd7b48207e" formatted="false">Client file changed during verification.</string>
+    <string name="imito_l_6852b5176778" formatted="false">Invalid update verification range.</string>
+    <string name="imito_l_d75b4e01cdb5" formatted="false">Update server did not provide the required verification range.</string>
+    <string name="imito_l_ba0013b71b27" formatted="false">Update verification interrupted.</string>
+    <string name="imito_l_74a1c573825c" formatted="false">Update verification range is too large.</string>
+    <string name="imito_l_08284805de7b" formatted="false">Cannot create update folder.</string>
+    <string name="imito_l_4feb98e343c7" formatted="false">Invalid update state.</string>
+    <string name="imito_l_31db69aefe06" formatted="false">Unsafe update state.</string>
+    <string name="imito_l_356688fbc394" formatted="false">Unsupported Rebuffed update list.</string>
+    <string name="imito_l_5623bc67b088" formatted="false">Invalid Rebuffed component.</string>
+    <string name="imito_l_33c0b3d7374d" formatted="false">Invalid Rebuffed archive list.</string>
+    <string name="imito_l_34a522752911" formatted="false">Invalid Rebuffed archive name.</string>
+    <string name="imito_l_d8b2bcd4afad" formatted="false">Duplicate Rebuffed channel.</string>
+    <string name="imito_l_0fe2667178af" formatted="false">The client\'s update channel is unavailable.</string>
+    <string name="imito_l_f30291cbc1fc" formatted="false">Invalid Rebuffed update entry.</string>
+    <string name="imito_l_c8596e71b8d2" formatted="false">Invalid Rebuffed update checksum.</string>
+    <string name="imito_l_6ced0fd61dfb" formatted="false">Invalid Rebuffed update size.</string>
+    <string name="imito_l_80ac5917b7d8" formatted="false">Unsupported Rebuffed update component.</string>
+    <string name="imito_l_508a277c6f6f" formatted="false">Reserved archive entry in update.</string>
+    <string name="imito_l_6986005fd79f" formatted="false">Invalid update list size.</string>
+    <string name="imito_l_11e99e19e53e" formatted="false">Duplicate archive entry.</string>
+    <string name="imito_l_107b35238439" formatted="false">Update list exceeds client size limit.</string>
+    <string name="imito_l_4f30d8fe2b75" formatted="false">Incomplete Rebuffed update list.</string>
+    <string name="imito_l_1c37713ad441" formatted="false">The server published another update. Please try again.</string>
+    <string name="imito_l_dc26786c5eaf" formatted="false">A required game archive is missing. Add a complete client first.</string>
+    <string name="imito_l_4ccdeb7d6818" formatted="false">Finish the previous update first.</string>
+    <string name="imito_l_2faf44a2edfa" formatted="false">An unexpected staged archive already exists.</string>
+    <string name="imito_l_f9b0e20c0fab" formatted="false">Client archive failed verification. Resume to retry.</string>
+    <string name="imito_l_aa7c2312eb9c" formatted="false">Another update is available. Resume to finish updating.</string>
+    <string name="imito_l_1b8be9b801d1" formatted="false">The client archive changed during the update.</string>
+    <string name="imito_l_7781effff5df" formatted="false">Unsafe update part.</string>
+    <string name="imito_l_863e06e25956" formatted="false">Close the game in both app editions before updating this client.</string>
+    <string name="imito_l_447784e51a1e" formatted="false">This client is already in use. Close the game or wait for its update.</string>
+    <string name="imito_l_1aafebb3422d" formatted="false">Finish the interrupted client update before pressing PLAY.</string>
+    <string name="imito_l_65413b42b64a" formatted="false">The game client changed during launch.</string>
+    <string name="imito_l_eb4e965ee409" formatted="false">Client preparation is not ready.</string>
+    <string name="imito_l_6623d0cb87d2" formatted="false">Unknown update provider.</string>
+    <string name="imito_l_57c79f30245c" formatted="false">This update format needs a newer app.</string>
+    <string name="imito_l_08e13ca0a285" formatted="false">Invalid update version.</string>
+    <string name="imito_l_c203b6228c34" formatted="false">Unexpected Epoch update source.</string>
+    <string name="imito_l_facb23c02f13" formatted="false">Unexpected CoA update source.</string>
+    <string name="imito_l_1aa4a060a615" formatted="false">Unexpected Epoch file source.</string>
+    <string name="imito_l_d3e344860f2d" formatted="false">Invalid update file count.</string>
+    <string name="imito_l_4e4f271d042b" formatted="false">Duplicate update path.</string>
+    <string name="imito_l_4b5988e767b4" formatted="false">Invalid update size.</string>
+    <string name="imito_l_a7f1fbe72f12" formatted="false">Invalid update URL.</string>
+    <string name="imito_l_adaec2f1fcdb" formatted="false">Too many update parts.</string>
+    <string name="imito_l_75e13bc1d52c" formatted="false">Invalid update part layout.</string>
+    <string name="imito_l_4a8bc4b9d4e1" formatted="false">Incomplete update parts.</string>
+    <string name="imito_l_3c653b8ae99d" formatted="false">Wrong or empty client update.</string>
+    <string name="imito_l_8bd5b5047c42" formatted="false">Invalid client update list.</string>
+    <string name="imito_l_6607bd3e7af4" formatted="false">Untrusted update address.</string>
+    <string name="imito_l_546bb69428d9" formatted="false">Unsafe update path.</string>
+    <string name="imito_l_4d8ff1caecea" formatted="false">Ambiguous client file names.</string>
+    <string name="imito_l_975cefb46473" formatted="false">Unsafe linked client path.</string>
+    <string name="imito_l_a3a86568f895" formatted="false">Invalid update checksum.</string>
+    <string name="imito_l_22250ae7e5d4" formatted="false">Game Menu</string>
+    <string name="imito_l_42baa5f7a5b4" formatted="false">AddOns</string>
+    <string name="imito_l_fec89304c833" formatted="false">Touch UI</string>
+    <string name="imito_l_ff6e890f5f50" formatted="false">Move UI</string>
+    <string name="imito_l_7c10fb0010f2" formatted="false">Edit action slots</string>
+    <string name="imito_l_e8871b70ebfa" formatted="false">Talents</string>
+    <string name="imito_l_be176b0015c4" formatted="false">Map</string>
+    <string name="imito_l_298ffc494f63" formatted="false">Guild</string>
+    <string name="imito_l_e34fbdd935dd" formatted="false">Dungeon Finder</string>
+    <string name="imito_l_7483b7a27a41" formatted="false">Looking for Group</string>
+    <string name="imito_l_1405a63e8a78" formatted="false">Character</string>
+    <string name="imito_l_5960a44a15a4" formatted="false">Spellbook</string>
+    <string name="imito_l_9acbec706e2d" formatted="false">Quest Log</string>
+    <string name="imito_l_8088c0050d02" formatted="false">Link quest</string>
+    <string name="imito_l_65fed07c6998" formatted="false">Draw / sheath weapons</string>
+    <string name="imito_l_77580c446273" formatted="false">Chat language</string>
+    <string name="imito_l_866dcd98eca7" formatted="false">Macros</string>
+    <string name="imito_l_56dfcde1fcc6" formatted="false">Professions</string>
+    <string name="imito_l_9e6daa4df4e6" formatted="false">Battlegrounds / Arenas</string>
+    <string name="imito_l_2485b7550f91" formatted="false">Battlegrounds</string>
+    <string name="imito_l_71eeea390fa8" formatted="false">Bags</string>
+    <string name="imito_l_bd104d1b98d0" formatted="false">Friends</string>
+    <string name="imito_l_7dabeb6342b3" formatted="false">Raid</string>
+    <string name="imito_l_588d1688c4bf" formatted="false">Raid Browser</string>
+    <string name="imito_l_d11e6e7899fe" formatted="false">Reputation</string>
+    <string name="imito_l_3ac1a9ec4fa7" formatted="false">Currency</string>
+    <string name="imito_l_74cf2bc63fe1" formatted="false">Achievements</string>
+    <string name="imito_l_d5d0a30b517e" formatted="false">Calendar</string>
+    <string name="imito_l_99af6606ff9d" formatted="false">Menu</string>
+    <string name="imito_l_460b3a7da007" formatted="false">Chat</string>
+    <string name="imito_l_3f00927a7193" formatted="false">Write</string>
+    <string name="imito_l_f6f4688ff23d" formatted="false">Send</string>
+    <string name="imito_l_04451160559e" formatted="false">Tap to type</string>
+    <string name="imito_l_3b6aba0409c6" formatted="false">Pin: on</string>
+    <string name="imito_l_826ebc1007c3" formatted="false">Pin: off</string>
+    <string name="imito_l_02206a295efb" formatted="false">Character language</string>
+    <string name="imito_l_cde31665674a" formatted="false">Link quest in chat</string>
+    <string name="imito_l_b94639b25e14" formatted="false">Dismount</string>
+    <string name="imito_l_b56af9edf975" formatted="false">Skip cinematic</string>
+    <string name="imito_l_0487472135c5" formatted="false">Item details / Compare</string>
+    <string name="imito_l_05dacf14ef51" formatted="false">Use / Equip</string>
+    <string name="imito_l_6ecc3df6bffd" formatted="false">Move</string>
+    <string name="imito_l_2ec1e2815946" formatted="false">Sell</string>
+    <string name="imito_l_a0499725f37b" formatted="false">Assign to quick slot</string>
+    <string name="imito_l_ef4221ef570d" formatted="false">Assign to spell slot</string>
+    <string name="imito_l_9ac0f63014cf" formatted="false">Assign to controls</string>
+    <string name="imito_l_d3396c176974" formatted="false">Link in chat</string>
+    <string name="imito_l_1bded57a4b12" formatted="false">Move equipped item</string>
+    <string name="imito_l_36a06330afab" formatted="false">Socket gems</string>
+    <string name="imito_l_c0611842c7e3" formatted="false">Equipped item</string>
+    <string name="imito_l_abb8fd53815a" formatted="false">Selected item</string>
+    <string name="imito_l_613efb765fea" formatted="false">Currently equipped</string>
+    <string name="imito_l_451b37c93f38" formatted="false">Clear selected</string>
+    <string name="imito_l_2c338eb5798a" formatted="false">Second spell row</string>
+    <string name="imito_l_ae368bdbbfb8" formatted="false">Save &amp; reload</string>
+    <string name="imito_l_eef8b44e9bc7" formatted="false">Apply &amp; reload UI</string>
+    <string name="imito_l_49ba63e89af6" formatted="false">Movement</string>
+    <string name="imito_l_9ee0ca3e24d6" formatted="false">Jump</string>
+    <string name="imito_l_978354db0c00" formatted="false">Target</string>
+    <string name="imito_l_33beb414f967" formatted="false">Autorun</string>
+    <string name="imito_l_00417195b1e2" formatted="false">Smaller</string>
+    <string name="imito_l_b05e2520a37f" formatted="false">Larger</string>
+    <string name="imito_l_90fade6fb78e" formatted="false">Mirror</string>
+    <string name="imito_l_2e2a17849c24" formatted="false">Reset layout</string>
+    <string name="imito_l_35b9edf8ce49" formatted="false">Store layout copy</string>
+    <string name="imito_l_3c9cf03b4f6d" formatted="false">Restore layout copy</string>
+    <string name="imito_l_a1830ef94534" formatted="false">Layout slot 1</string>
+    <string name="imito_l_ba5eff4282fe" formatted="false">Layout slot 2</string>
+    <string name="imito_l_0fdad8225d9a" formatted="false">Layout slot 3</string>
+    <string name="imito_l_3385542543ec" formatted="false">Save to keep your layout copies.</string>
+    <string name="imito_l_86a79b84f0b3" formatted="false">Drag to move. Tap a control to resize it.</string>
+    <string name="imito_l_a6c7a84baa67" formatted="false">Finish</string>
+    <string name="imito_l_cae7d57bc067" formatted="false">Stop</string>
+    <string name="imito_l_3420ac0cbf90" formatted="false">Welcome to WoW Imito</string>
+    <string name="imito_l_8eab0f09df01" formatted="false">Experience</string>
+    <string name="imito_l_560d13bb951c" formatted="false">Connect &amp; play</string>
+    <string name="imito_l_cdb0d49d4452" formatted="false">Retry Play</string>
+    <string name="imito_l_623b3f16d237" formatted="false">Sign in once. Your login is saved securely on this device; Play opens your characters.</string>
+    <string name="imito_l_d09d52de75d4" formatted="false">WoW Imito Touch UI</string>
+    <string name="imito_l_92d9f0b7b3ba" formatted="false">4-way turn joystick</string>
+    <string name="imito_l_a754adf9bab3" formatted="false">Pin chat</string>
+    <string name="imito_l_ab675d0abfe7" formatted="false">Pinned chat</string>
+    <string name="imito_l_5cbce0f88013" formatted="false">Default size</string>
+    <string name="imito_l_8bb1aac84839" formatted="false">Tap a control to change its size</string>
+    <string name="imito_l_24bfe67c862d" formatted="false">Walk / Run</string>
+    <string name="imito_l_7ac9a5987d0d" formatted="false">%s: |cffffd56a%s|r</string>
+    <string name="imito_l_a57b08a480b8" formatted="false">Previous</string>
+    <string name="imito_l_64aee8c6cbd0" formatted="false">Player</string>
+    <string name="imito_l_e84b48b5ab15" formatted="false">Item details</string>
+    <string name="imito_l_e87c3e4e4316" formatted="false">Allow access</string>
+    <string name="imito_l_30cbaeca91c8" formatted="false">Use this folder</string>
+    <string name="imito_l_330cc4388c52" formatted="false">Use default server</string>
+    <string name="imito_l_d8b8392e2c54" formatted="false">Try again</string>
+    <string name="imito_l_2a6f7e3ba15d" formatted="false">Save file</string>
+    <string name="imito_l_ade4b0ac61fa" formatted="false">Join a guild to view its roster and information.</string>
+    <string name="imito_l_ed662ee3509a" formatted="false">Achievements unlock after your first achievement.</string>
+    <string name="imito_l_bb47773a6a64" formatted="false">%s unlocks at level %s.</string>
+    <string name="imito_l_3fcc798fd988" formatted="false">Invalid CPU translation option.</string>
+    <string name="imito_l_d862c7a8a3a7" formatted="false">Invalid texture compatibility option.</string>
+    <string name="imito_l_5408534ad6af" formatted="false">Invalid optional addon.</string>
+    <string name="imito_l_8d0531f61425" formatted="false">Spell 1</string>
+    <string name="imito_l_c0f10c231aaa" formatted="false">Spell 2</string>
+    <string name="imito_l_c23328e40095" formatted="false">Spell 3</string>
+    <string name="imito_l_20938e45298f" formatted="false">Spell 4</string>
+    <string name="imito_l_5ced119e8fd0" formatted="false">Spell 5</string>
+    <string name="imito_l_0dc1cbd0cf0c" formatted="false">Spell 6</string>
+    <string name="imito_l_2b47ff5f9de2" formatted="false">Spell 7</string>
+    <string name="imito_l_c87402dd5d2b" formatted="false">Spell 8</string>
+    <string name="imito_l_7381f44c9b65" formatted="false">Spell 9</string>
+    <string name="imito_l_f10938058d8a" formatted="false">Spell 10</string>
+    <string name="imito_l_c51665bc6d32" formatted="false">Spell 11</string>
+    <string name="imito_l_c5ddfeffb275" formatted="false">Item 1</string>
+    <string name="imito_l_0a937478f9bd" formatted="false">Item 2</string>
+    <string name="imito_l_aabe5e23ad25" formatted="false">Item 3</string>
+    <string name="imito_l_6e09cb3f01d2" formatted="false">Tap a learned, active spell in your spellbook.\n\nThen tap the glowing spell slot to place it. A filled slot can also be replaced.</string>
+    <string name="imito_l_c66b4139d6d8" formatted="false">Close the spellbook and tap Done if the action editor is open. Tap a filled slot to cast.\n\nTo remove it: Menu &gt; Edit action slots, select the slot, then Clear selected.\n\nYou keep the spell.</string>
+    <string name="imito_l_325240f00a48" formatted="false">Tap A / B / C to change pages.\n\nSpells and all three item slots switch together.</string>
+    <string name="imito_l_30d849097a66" formatted="false">Try Second spell row in both directions: hide the extra spell slots and show them again. Your assigned spells stay saved.\n\nThen leave one or two rows visible and tap Save &amp; reload.</string>
+    <string name="imito_l_8e9d82206ef8" formatted="false">Tap the Bags button now.\n\nYour spell controls stay available while you use your inventory.</string>
+    <string name="imito_l_4da0895bef55" formatted="false">Tap a bag item to open its actions.\n\nItem details / Compare shows its stats beside your equipped gear.\nUse / Equip uses or equips it.\nMove picks it up. At a merchant, Sell is also available.</string>
+    <string name="imito_l_18f20c89aadf" formatted="false">1. Open Bags and tap food or a usable item.\n2. Choose Assign to quick slot.\n3. Choose one of the three item slots.\n\nTry assigning one now. Food goes here, not into spell slots.</string>
+    <string name="imito_l_5222507ba9b4" formatted="false">Tap a filled item slot to use it.\n\nTap Skip if you want to keep the item for later.</string>
+    <string name="imito_l_6a5acd35c7f0" formatted="false">1. Create and save a macro.\n2. Select it and tap Assign to controls (or Assign to spell slot).\n3. Tap a spell slot.\n\nTry it now, or Skip if you do not use macros.</string>
+    <string name="imito_l_a677594ccdcb" formatted="false">Tap Chat now, then Write to open the keyboard.\n\nA glowing chat button means an unread private, party or guild message.</string>
+    <string name="imito_l_5a968df4b2a0" formatted="false">Open an item\'s actions and choose Link in chat.\n\nThis only adds a link to your draft; it does not send it.</string>
+    <string name="imito_l_a2f59e7ab0ef" formatted="false">Open Menu &gt; Friends to see your social list.\n\nParty and raid options are also available from Menu.</string>
+    <string name="imito_l_38d9ec916219" formatted="false">Tap the name field and give your macro a short name, such as Practice.</string>
+    <string name="imito_l_56ac7ceb07df" formatted="false">Tap an icon for the macro.</string>
+    <string name="imito_l_1c2f687a8ce1" formatted="false">Tap Okay to create the macro.</string>
+    <string name="imito_l_1dbdc229033a" formatted="false">Tap New to create a macro, or select an existing one.</string>
+    <string name="imito_l_816197566493" formatted="false">You can Skip this practice.</string>
+    <string name="imito_l_a04e377eecde" formatted="false">Tap the commands field and enter your macro.</string>
+    <string name="imito_l_6d9f5a7fc100" formatted="false">For practice, /stopcasting makes a button that cancels your current spell cast.</string>
+    <string name="imito_l_22ccd2905224" formatted="false">Tap %s.\n\nThe macro is saved before you choose its spell slot.</string>
+    <string name="imito_l_6b3997514142" formatted="false">Tap the glowing Chat button.</string>
+    <string name="imito_l_ed40dc1102a2" formatted="false">Tap Write to open the keyboard.</string>
+    <string name="imito_l_16bef83c2d87" formatted="false">No message is sent by the tutorial.</string>
+    <string name="imito_l_2b3c45d98bc5" formatted="false">You tried both settings. Leave one or two spell rows visible, then tap Save &amp; reload. Hidden slots keep their spells.</string>
+    <string name="imito_l_2390a2d3968f" formatted="false">Turn Second spell row off to hide the extra spell slots.</string>
+    <string name="imito_l_45c9b4719b40" formatted="false">Turn Second spell row on to show the extra spell slots.</string>
+    <string name="imito_l_63fb8c634055" formatted="false">Hidden slots keep their assigned spells. Try both settings before saving.</string>
+    <string name="imito_l_c69eff79fa49" formatted="false">Tap Save &amp; reload to keep the new size. The guide will continue after reloading.</string>
+    <string name="imito_l_9356efbb93ad" formatted="false">Tap %s once to resize the buttons.\n\nThe movement joystick keeps its size.</string>
+    <string name="imito_l_a9d579182e34" formatted="false">Tap Save &amp; reload to keep the new position. The guide will continue after reloading.</string>
+    <string name="imito_l_e31cd67e5fc8" formatted="false">Drag the glowing Movement control to a comfortable position.</string>
+    <string name="imito_l_b3e342ebe766" formatted="false">Your progress and rested bonus appear here.</string>
+    <string name="imito_l_7684c0d6a0c2" formatted="false">Tap the XP bar again to close the details.</string>
+    <string name="imito_l_a6049a3be46b" formatted="false">These are your character\'s special controls.</string>
+    <string name="imito_l_3755f17ea0e0" formatted="false">Tap the class / pet button again to close the panel.</string>
+    <string name="imito_l_32ed3d742d78" formatted="false">Tap Done to finish action editing first.</string>
+    <string name="imito_l_1d1b9557700f" formatted="false">Tap the window\'s X to uncover the controls.</string>
+    <string name="imito_l_275c47fd9fa7" formatted="false">Tap Close to return from the map first.</string>
+    <string name="imito_l_16584052fd33" formatted="false">Okay</string>
+    <string name="imito_l_83b12c2216ef" formatted="false">Clear</string>
+    <string name="imito_l_31e06f7d89fe" formatted="false">chat</string>
+    <string name="imito_l_32b9ad6bde35" formatted="false">spellbook</string>
+    <string name="imito_l_9fcb84022cc3" formatted="false">macro window</string>
+    <string name="imito_l_9efc55642d5e" formatted="false">quest log</string>
+    <string name="imito_l_1b381334cb8c" formatted="false">Tap Close / X to close %s first.</string>
+    <string name="imito_l_7db9f52590a6" formatted="false">Tap the highlighted %s entry.</string>
+    <string name="imito_l_85ca9170c71f" formatted="false">Swipe up inside the menu to find %s.</string>
+    <string name="imito_l_93d7c08384fc" formatted="false">Swipe down inside the menu to find %s.</string>
+    <string name="imito_l_cc369add5146" formatted="false">Tap the glowing Menu button.</string>
+    <string name="imito_l_c95a55c31288" formatted="false">Tap the glowing spell slot to place your spell.</string>
+    <string name="imito_l_ea6e273d6b7e" formatted="false">Tap the glowing spell slot to place your macro.</string>
+    <string name="imito_l_0b4bf6a9ada7" formatted="false">Your spell is selected. Tap the X to uncover the glowing slot.</string>
+    <string name="imito_l_62684009faa1" formatted="false">Your macro is selected. Tap the X to uncover the glowing slot.</string>
+    <string name="imito_l_026d0f237748" formatted="false">Tap Close to close chat first.</string>
+    <string name="imito_l_986f21cda46f" formatted="false">Tap Menu again to close it and return to the controls.</string>
+    <string name="imito_l_984eebfc2d3d" formatted="false">Tap Assign spells to select a spell without casting it.</string>
+    <string name="imito_l_7d50b109e9ed" formatted="false">Tap a learned, active spell to select it.</string>
+    <string name="imito_l_b24214e76c2b" formatted="false">Tap Done to cancel the held spell before clearing a slot.</string>
+    <string name="imito_l_b926a303ba13" formatted="false">Tap the spellbook\'s X. Leave the action editor open.</string>
+    <string name="imito_l_ce3651752ea2" formatted="false">Tap Clear to remove the selected slot\'s assignment.</string>
+    <string name="imito_l_eef14a5c5834" formatted="false">You keep the learned spell.</string>
+    <string name="imito_l_55a3528e7ec8" formatted="false">Tap a filled spell slot to select it.</string>
+    <string name="imito_l_41f3713a3583" formatted="false">The action editor is open, so this selects the slot without casting.</string>
+    <string name="imito_l_efe278dc05f3" formatted="false">Tap Close, then open your bags.</string>
+    <string name="imito_l_04c28bb656aa" formatted="false">The item stats appear here. Equipment can be compared with what you wear.</string>
+    <string name="imito_l_0651696b980a" formatted="false">Tap Close when done.</string>
+    <string name="imito_l_649277a64275" formatted="false">Choose an item slot. A, B and C are your three pages.</string>
+    <string name="imito_l_642e4e1c9a34" formatted="false">Tap Link in chat to add the item to your draft.</string>
+    <string name="imito_l_3953c8712997" formatted="false">Choose a quick slot. Its page and slot number are shown on the button.</string>
+    <string name="imito_l_b6ce246015da" formatted="false">Tap Item details / Compare.</string>
+    <string name="imito_l_7c7d658026b9" formatted="false">Tap Assign to quick slot.</string>
+    <string name="imito_l_a11e1e1547fd" formatted="false">This item cannot be assigned. Tap Cancel and choose food or another usable item.</string>
+    <string name="imito_l_ae1aa0813210" formatted="false">Tap the Bags button.</string>
+    <string name="imito_l_8a6c3af679ea" formatted="false">Tap Done to leave action editing, then reopen Bags.</string>
+    <string name="imito_l_1c304f0cca84" formatted="false">Tap an item in your bags.</string>
+    <string name="imito_l_e8cd7a7867f0" formatted="false">Tap food, a potion or another usable item in your bags.</string>
+    <string name="imito_l_d4aa5d2811e7" formatted="false">If your bags are empty, tap Skip.</string>
+    <string name="imito_l_276c37294b36" formatted="false">|cffffd67bDrag the joystick|r and walk a few steps.\n\n|cffb7cbd9Release it|r to stop.</string>
+    <string name="imito_l_29637856ea9d" formatted="false">|cffffd67bDrag across an empty part of the world|r to turn the camera. Try it now.\n\nUse |cffffd67btwo fingers|r to pinch the camera closer or farther away.</string>
+    <string name="imito_l_64eae0179170" formatted="false">Tap the |cff9edbffblue arrow|r to jump.</string>
+    <string name="imito_l_9123d4dc1356" formatted="false">Tap the |cffff9f8fred target|r to select a nearby enemy, or tap an NPC in the world.\n\n|cffffd67bDouble-tap an NPC|r to interact or open its quest or shop.</string>
+    <string name="imito_l_0024009deb11" formatted="false">Tap |cffffd67bAutorun|r to keep moving without holding the joystick.</string>
+    <string name="imito_l_303a556f8b64" formatted="false">Tap |cffffd67bW / R|r to switch between walking and running.</string>
+    <string name="imito_l_85237b5c9fe4" formatted="false">Tap |cffffd67bAutorun|r again to stop.</string>
+    <string name="imito_l_69f2bbead057" formatted="false">Tap |cffffd67bW / R|r again to return to your previous movement mode.</string>
+    <string name="imito_l_a3298758e916" formatted="false">|cff7ce6a0Well done! Moving to the next step...|r</string>
+    <string name="imito_l_b69a0d5234da" formatted="false">|cffffd67bTry this step, or tap Skip to continue.|r</string>
+    <string name="imito_l_3b8059b41830" formatted="false">Reset tutorial</string>
+    <string name="imito_l_2af31f69caed" formatted="false">Move your character</string>
+    <string name="imito_l_19f9c9778a7d" formatted="false">Look around</string>
+    <string name="imito_l_a141a1cccae2" formatted="false">Choose a target</string>
+    <string name="imito_l_1f76822bc231" formatted="false">Keep moving</string>
+    <string name="imito_l_aa6cc1255ae1" formatted="false">Walk or run</string>
+    <string name="imito_l_ed9526404ea9" formatted="false">Assign your first spell</string>
+    <string name="imito_l_8b4626b78cbb" formatted="false">Remove a spell from a slot</string>
+    <string name="imito_l_9770bc978215" formatted="false">Three sets of actions</string>
+    <string name="imito_l_39d5ca2c0803" formatted="false">Turn the second spell row on and off</string>
+    <string name="imito_l_36bf0ec39528" formatted="false">Open your bags</string>
+    <string name="imito_l_c1292308795f" formatted="false">Inspect and compare gear</string>
+    <string name="imito_l_2fb58b9e2f1a" formatted="false">Food, potions and other items</string>
+    <string name="imito_l_95af14b1c98c" formatted="false">Use your quick items</string>
+    <string name="imito_l_7bd0c547f601" formatted="false">Assign a macro</string>
+    <string name="imito_l_2e72bb4052a6" formatted="false">Open chat and write</string>
+    <string name="imito_l_fec15abd0fc2" formatted="false">Link an item in chat</string>
+    <string name="imito_l_419887bddcce" formatted="false">Friends and party</string>
+    <string name="imito_l_bf4643db6317" formatted="false">Your game menu</string>
+    <string name="imito_l_6f5b8a5b0c28" formatted="false">Move your joystick</string>
+    <string name="imito_l_dfef4b84b55e" formatted="false">Resize your controls</string>
+    <string name="imito_l_0eea96c0b828" formatted="false">Find your quest log</string>
+    <string name="imito_l_f5987201727b" formatted="false">Close the quest log</string>
+    <string name="imito_l_8e15f62c684e" formatted="false">Open the world map</string>
+    <string name="imito_l_2a25dd7fb517" formatted="false">Explore the map</string>
+    <string name="imito_l_184596c6f272" formatted="false">Class and pet controls</string>
+    <string name="imito_l_cfba76de8442" formatted="false">You are ready</string>
+    <string name="imito_l_20b232c5b955" formatted="false">AI-assisted translations may contain mistakes. Report incorrect wording through Report a problem or a GitHub issue.</string>
+    <string name="imito_l_d24df298dd44" formatted="false">Tap Menu now. Swipe the list to see more.\n\nHere you can open AddOns, Touch UI, spells, talents, quests, the map, professions and other features in your game version.</string>
+    <string name="imito_l_8ed48b75fe0c" formatted="false">Drag the Movement control to a comfortable position, then tap Save.\n\nTry moving it now. Your saved position stays after a restart.</string>
+    <string name="imito_l_40c6e61ae680" formatted="false">Open Menu &gt; Touch UI to adjust the rest.\n\nSmaller / Larger changes button size. Drag each control separately, or use Mirror and Reset layout.\n\nTap Save to keep your changes.</string>
+    <string name="imito_l_7291c6a26cf8" formatted="false">Your Quest Log lists accepted quests. Select a quest to read it, track its objectives or abandon it.</string>
+    <string name="imito_l_0af7e426b97c" formatted="false">Tap the quest log\'s X to return to the world.</string>
+    <string name="imito_l_7eb35f8d1d63" formatted="false">Open the world map from the game menu.</string>
+    <string name="imito_l_5aefc217bea9" formatted="false">Pinch to zoom and drag to pan the map.\n\nWhen you are done, tap the map\'s Close button.</string>
+    <string name="imito_l_98c775d23f35" formatted="false">Tap the XP bar to see your progress to the next level.</string>
+    <string name="imito_l_3df69c369a70" formatted="false">Tap the class / pet button to open its controls.</string>
+    <string name="imito_l_0d5540d00791" formatted="false">Single tap = left click.\nDouble-tap = right click.\nSpread two fingers apart to zoom in.\nPinch them together to zoom out.\n\nRestart this guide through Menu &gt; Touch UI &gt; Show tutorial.\n\nEnjoy Azeroth!</string>
+    <string name="imito_l_1810407f5ab7" formatted="false">Quick actions</string>
+    <string name="imito_l_44f1a0c64c53" formatted="false">Set focus</string>
+    <string name="imito_l_3a41ec8fd827" formatted="false">No mounts learned</string>
+    <string name="imito_l_272fe7c36d40" formatted="false">No free character macro slots.</string>
+    <string name="imito_l_766e174b6856" formatted="false">Could not create the focus macro.</string>
+</resources>

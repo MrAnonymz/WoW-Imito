@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="classic_startup_try_compatibility">Spustit znovu s kompatibilní grafikou</string>
+    <string name="classic_startup_compatibility_profile">Kompatibilní grafika</string>
+    <string name="imito_classic_low_memory_after_exit">Při ukončení hry bylo málo volné paměti. Před dalším pokusem zavřete ostatní aplikace.</string>
+</resources>

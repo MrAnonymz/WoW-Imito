@@ -1,0 +1,8 @@
+# WoW Imito 1.5.21
+
+- WoW Forever nabízí v nastavení grafiky na podporovaných zařízeních s Mali-G1 Ultra ovladač PanVK r10. Při opakovaných testech na Galaxy Tab S12+ se stejnou grafikou odstranil zamrznutí při vstupu do světa. Na OPPO Find X9 Pro je tato volba experimentální.
+- Na dotčených telefonech Moto G 5G (2024) lze WotLK restartovat s kompatibilní grafikou, pokud Vulkan připraví herní plochu, ale nezobrazí první snímek.
+- WoW Forever při spuštění důsledně používá rozpoznaný profil Vulkanu a v hlášeních problémů uvádí více podrobností o nezobrazených snímcích.
+- Akční lišta 4 ve WoW Forever zůstává na místě při získání nebo vypršení dočasného buffu či debuffu.
+
+Zvláštní poděkování patří našemu novému podporovateli Michaelu Dennisovi. Díky dobrému latté byla práce na této verzi a jejích opravách obzvlášť příjemná.

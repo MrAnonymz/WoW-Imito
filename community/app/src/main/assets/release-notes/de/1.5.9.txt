@@ -1,0 +1,13 @@
+# WoW Imito 1.5.9
+
+- Nach einer kurzen Unterbrechung erscheinen Joystick, automatisches Laufen und der Wechsel zwischen Gehen und Laufen wieder gemeinsam, sobald die App das Spielgeschehen erkennt. Ein einzelner fehlerhafter Pixel im Steuersignal blendet sie nicht mehr aus.
+- Wrath zeigt Questmarkierungen wieder an, wenn die Karte im selben Gebiet erneut geöffnet wird.
+- In Forever behalten die Aktionsschaltflächen im Kampf ihre Zauberseite, wenn ein ausgeblendetes Fenster nicht mehr zugänglich ist.
+- Bei der Battle.net-Installation bleiben kleine Dialoge und die erste Anmeldung sichtbar. Vorhandene Einstellungen bleiben erhalten.
+- Texturdekodierung in Forever auf Tablets mit Immortalis-G720 und Bildausgabe in Wrath für betroffene Mali-G720-Treiber angepasst.
+- Bei klassischen Clients mit Vortek und DXVK 1.10.3 lässt die Shader-Kompilierung dem Spiel in belebten Gebieten mehr CPU-Zeit.
+- Beim Betreten der Spielwelt ist der Chat geschlossen. Sobald du ihn öffnest, gilt wieder deine gespeicherte Einstellung zum Anheften.
+- Die Clientsuche findet entpackte Clients auch in tief verschachtelten Ordnern und auf SD-Karten. Die Einführung zeigt, wie du einen Client an seinem Speicherort verwendest.
+- Wrath und andere klassische Clients bauen die Wine-Verbindung im aktiven Android-Profil auf, auch im Sicheren Ordner von Samsung.
+
+Tritt der Fehler in 1.5.9 erneut auf, sende direkt danach einen neuen Bericht aus der App mit der Nummer der bisherigen Meldung.

@@ -1,0 +1,20 @@
+# WoW Imito 1.5.3
+
+## Grafikler
+
+- Otomatik grafik seçimi artık klasik istemciler için Vulkan'ı tercih ediyor. Uygun Mali GPU'larda uygulamayla birlikte gelen PanVK sürücüsü de kullanılıyor. Gerekli kontroller başarısız olursa başka bir grafik çözümü kullanılıyor.
+- Geçerli Vulkan sürücü paketlerinin içe aktarılırken reddedilmesine neden olan hata düzeltildi.
+- Tekrarlanan bellek ayırma işlemlerini azaltmak için grafik komut arabellekleri yeniden kullanılıyor.
+- Bellek eşlemesi başarısız olduktan sonra grafik arabellekleri yüklenirken oluşan çökme düzeltildi.
+- Vanilla'nın yedek bir çözünürlüğe geçerek dar görüntü ve yanlarda siyah şeritler oluşturmasına neden olan hata düzeltildi.
+- Arayüz düzeninin gereksiz yere yeniden hesaplanması ve aynı oyun karesinin tekrar çizilmesi azaltıldı.
+
+## Dokunmatik arayüz
+
+- Dokunmatik eşya menüsündeki Kullan, Kuşan ve Sat işlemleri iyileştirildi.
+
+## Başlatma ve hata raporları
+
+- Önceki oyun oturumundan kalan işlemler artık yeni bir başlatmayı kesintiye uğratmıyor.
+- DXVK'nin kendi yeniden denemeleri kesintiye uğratılmadan başlatma hatalarından kurtarma iyileştirildi.
+- Çökme raporları artık hatanın oluştuğu çalışma zamanı modülünü daha kesin belirtiyor.

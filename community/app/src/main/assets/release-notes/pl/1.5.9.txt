@@ -1,0 +1,13 @@
+# WoW Imito 1.5.9
+
+- Po krótkiej przerwie joystick oraz przyciski automatycznego biegu i przełączania chodu wracają razem, gdy tylko aplikacja wykryje, że postać jest w świecie gry. Pojedynczy uszkodzony piksel w sygnale sterowania już ich nie ukrywa.
+- We Wrath znaczniki zadań wracają po ponownym otwarciu mapy tej samej strefy.
+- W Forever przyciski umiejętności zachowują stronę zaklęć w walce, gdy gra blokuje dostęp do ukrytego panelu.
+- Małe okna i pierwsze logowanie pozostają widoczne podczas instalacji Battle.net. Zapisane preferencje są zachowywane.
+- Zmieniono dekodowanie tekstur w Forever na tabletach z Immortalis-G720 oraz wyświetlanie klatek we Wrath dla dotkniętych problemem sterowników Mali-G720.
+- W klasycznych klientach z Vortek i DXVK 1.10.3 kompilacja shaderów pozostawia grze więcej czasu procesora przy wchodzeniu do zatłoczonych obszarów.
+- Po wejściu do świata gry czat jest zamknięty. Po jego otwarciu znów obowiązuje zapisane ustawienie przypięcia.
+- Wyszukiwanie wykrywa rozpakowane klienty również w głęboko zagnieżdżonych folderach i na kartach SD. Samouczek wyjaśnia, jak użyć klienta w jego obecnej lokalizacji.
+- Wrath i pozostałe klasyczne klienty tworzą połączenie Wine w aktywnym profilu Androida, również w Bezpiecznym folderze Samsunga.
+
+Jeśli błąd powróci w 1.5.9, od razu wyślij nowe zgłoszenie z aplikacji i podaj numer poprzedniego zgłoszenia.

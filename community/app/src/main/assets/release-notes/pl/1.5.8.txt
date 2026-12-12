@@ -1,0 +1,7 @@
+# WoW Imito 1.5.8
+
+- Krótki przewodnik po launcherze pokazuje, jak dodawać i zmieniać klientów, czytać opis zmian i zgłaszać problemy. Można go uruchomić ponownie w opcjach.
+- Przewodnik pokazuje też folder na pliki klienta, pobieranie z bezpośredniego linku ZIP i zalecany limit 40 FPS w trybie oszczędnym.
+- We wszystkich klientach zmieniono dotykowe ikony automatycznego biegu, chodzenia i chowania broni.
+- W Forever przywrócono joystick, menu gry i czat.
+- W Vanilli i OctoWoW obszar dotyku przesuwa się razem z przyciskami alchemii. Kolejne dotknięcia ilości lub wytwarzania działają jak kliknięcia lewym przyciskiem myszy.

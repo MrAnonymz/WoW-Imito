@@ -1,0 +1,46 @@
+# WoW Imito 1.5.2
+
+## Dispositivi portatili con due schermi
+
+- Aggiunta la visualizzazione in tempo reale di minimappa, chat, missioni seguite e informazioni su giocatore e bersaglio su un secondo schermo separato.
+- L’interfaccia di gioco si adatta allo spazio disponibile sul secondo schermo, con pannelli leggibili e sfondi discreti.
+- Passa dall'interfaccia di gioco ai controlli dei bersagli, al touchpad o alla tastiera. Puoi riaprire la scelta dello schermo anche dopo aver annullato o disconnesso.
+- L'interfaccia dello schermo principale viene ripristinata quando disconnetti il secondo schermo o modifichi le impostazioni degli schermi.
+
+## Touch UI
+
+- Il comando per estrarre e riporre le armi è stato spostato dal menu di gioco a un piccolo pulsante con una spada. Spostalo e ridimensionalo in Touch UI, quindi salva la disposizione.
+- Il pannello Amici è stato spostato nel menu di gioco e il tutorial è stato aggiornato.
+- Aggiunti un'icona a ingranaggio e un menu di gioco più ampio e adattabile, con un massimo di tre colonne, per ridurre lo scorrimento.
+- Aggiunti controlli touch per rimuovere i glifi ed eliminare gli oggetti, con conferma prima della rimozione.
+- Corrette le icone delle azioni vuote quando una macro fa riferimento a una texture non disponibile nel client selezionato.
+
+## WoW Forever
+
+- Ora è possibile selezionare un'installazione esistente di WoW Forever nella memoria interna o su una scheda SD. Battle.net gestisce la verifica e gli aggiornamenti; rimuovendo la configurazione locale dell'app, i file di gioco selezionati vengono conservati.
+- Le installazioni esistenti di WoW Forever vengono ora rilevate dalla ricerca automatica dei client.
+
+## Driver grafici
+
+- Aggiunta la possibilità di importare driver Vulkan compatibili per Android (.zip e .wcp) separatamente per ogni client classico, con verifiche di compatibilità e la possibilità di tornare alla selezione automatica.
+
+## Lingue
+
+- Aggiunto lo spagnolo per l'app e Imito Touch UI. Seleziona Español nelle Opzioni; l'inglese rimane la lingua predefinita.
+- Le note di rilascio disponibili offline ora seguono la lingua selezionata nell'app.
+- Completate le traduzioni dei messaggi di caricamento, delle finestre di dialogo, delle guide ai controller e dell’interfaccia touch in tutte le lingue supportate.
+- Le traduzioni sono state realizzate con l'aiuto dell'IA. Segnala eventuali formulazioni errate tramite Segnala un problema o aprendo una issue su GitHub.
+
+## Correzioni
+
+- Corretto l'avvio dei client originali quando il percorso del caricatore dell'ambiente di esecuzione non corrisponde all'installazione corrente dell'app o al profilo Android.
+- Applicata la stessa gestione del caricatore ai processi figli di Wine.
+- Corretto il mancato avvio dopo la disattivazione di add-on facoltativi come NotPlater in Wrath e The Burning Crusade.
+- Le librerie obbligatorie del client mancanti o non valide vengono rilevate prima di avviare il gioco.
+- Viene rilevata la chiusura del gioco prima del primo fotogramma, invece di continuare ad attendere il desktop di Wine.
+- Migliorate le segnalazioni di avvio con le fasi di caricamento e dettagli sintetici sugli errori delle librerie e della grafica.
+- Migliorata l’apertura della tastiera durante l’accesso e nei nuovi campi di testo degli addon. Quando l’apertura automatica non è disponibile, compare un pulsante spostabile per la tastiera, inizialmente nell’angolo in alto a sinistra.
+- Corretti i percorsi della cache grafica dei client originali. L'avvio rimane possibile anche quando lo spazio di archiviazione facoltativo per la cache non è disponibile.
+- Corrette le funzionalità grafiche mancanti sui dispositivi che utilizzano il rendering alternativo VirGL.
+- Corretti errori di sincronizzazione grafica che potevano lasciare i client originali bloccati in attesa durante l’avvio.
+- Corretta la comparsa indesiderata del cursore durante il gioco con comandi touch, mantenendo i controlli con mouse e controller.

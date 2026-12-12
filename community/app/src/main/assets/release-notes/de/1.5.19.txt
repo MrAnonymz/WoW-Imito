@@ -1,0 +1,7 @@
+# WoW Imito 1.5.19
+
+- WoW Forever – Ein Fehler in der Touch-Aktionsleiste wurde behoben, durch den Tasten beim Wechsel zwischen A, B und C oder beim Kampfbeginn nicht mehr reagieren konnten.
+- Klassische Clients – Bei zwei gemeldeten Treiberkombinationen für Adreno 710 und 730 versucht die Einstellung „Automatisch“ nach einem erfolgreichen Grafiktest den mitgelieferten Turnip-Treiber. Dieser Versuch verwendet weiterhin DXVK 1.10.3.
+- WoW Vanilla und TBC – Ein Lua-Kompatibilitätsfehler in der Diagnose von Imito Touch UI wurde behoben. In Vanilla hatte er das Laden des Skripts verhindert.
+- Problemberichte erkennen Fehler bei geschützten Aktionen in WoW Forever besser und zeigen für die betroffenen Adreno-Profile das Ergebnis des Turnip-Tests sowie die Stufe des Ausweichmodus an.
+- Auf GitHub gibt es jetzt häufige Fragen zu Installation, Anmeldung und Sicherheit sowie Videos zur Einrichtung und zur Touch UI mit Untertiteln in allen 11 Sprachen.

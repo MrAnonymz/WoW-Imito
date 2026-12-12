@@ -1,0 +1,1274 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="imito_l_d2bf59972de6" formatted="false">动作条 %s</string>
+    <string name="imito_l_0df9565aac93" formatted="false">坐骑</string>
+    <string name="imito_l_60d40d9b2a83" formatted="false">任务</string>
+    <string name="imito_l_89cf784f1348" formatted="false">分配法术</string>
+    <string name="imito_l_769239f13d47" formatted="false">选择操作</string>
+    <string name="imito_l_d25d24870fbd" formatted="false">完成分配</string>
+    <string name="imito_l_36f92e7f0555" formatted="false">空物品栏位</string>
+    <string name="imito_l_cde36a79cedf" formatted="false">空法术栏位</string>
+    <string name="imito_l_9a7227031b0a" formatted="false">将法术、物品或宏拖到这里。</string>
+    <string name="imito_l_3b0cc2e6b064" formatted="false">请选择已学会的主动法术。</string>
+    <string name="imito_l_693dd5cd90b1" formatted="false">请选择已学会的主动专业技能。</string>
+    <string name="imito_l_ba790cd0f6c0" formatted="false">选择法术、宏或物品，然后轻触栏位</string>
+    <string name="imito_l_04e2e5916562" formatted="false">选择法术、专业技能、宏或物品，然后轻触栏位</string>
+    <string name="imito_l_e978c7a0d0f5" formatted="false">请选择背包中可以使用的物品。</string>
+    <string name="imito_l_2e07b2222f4e" formatted="false">轻触要清空的栏位</string>
+    <string name="imito_l_66360be80845" formatted="false">栏位已清空。轻触其他栏位或“完成”。</string>
+    <string name="imito_l_f90749316b04" formatted="false">轻触 A、B 或 C 组中的法术栏位。</string>
+    <string name="imito_l_4963ed18e730" formatted="false">轻触法术栏位。使用 A/B/C 切换分组。</string>
+    <string name="imito_l_1099a74cbded" formatted="false">请将食物和物品放入三个物品栏位之一。</string>
+    <string name="imito_l_4f78cc250802" formatted="false">请在脱离战斗后分配动作。</string>
+    <string name="imito_l_13f6ea79d0aa" formatted="false">请在脱离战斗后分配物品。</string>
+    <string name="imito_l_4ddf46390c1d" formatted="false">请在脱离战斗后分配法术。</string>
+    <string name="imito_l_9f47b23f57a3" formatted="false">请在战斗结束后修改界面。</string>
+    <string name="imito_l_f0a130069dc9" formatted="false">请在战斗结束后修改界面大小。</string>
+    <string name="imito_l_fbb8a4179a00" formatted="false">请在战斗结束后编辑动作。</string>
+    <string name="imito_l_1cf08d18b521" formatted="false">战斗中无法修改控制设置。</string>
+    <string name="imito_l_94ca2408ebcd" formatted="false">请先脱离战斗再移动控件。</string>
+    <string name="imito_l_9a6c00e588f0" formatted="false">请在触控界面中调整布局。</string>
+    <string name="imito_l_50ef49819ad4" formatted="false">请先选择一个宏。</string>
+    <string name="imito_l_0e92765ab4d4" formatted="false">请先选择法术或宏。</string>
+    <string name="imito_l_2a5e909db7c5" formatted="false">请先选择或创建一个宏。</string>
+    <string name="imito_l_84a2a1d1e4be" formatted="false">载具动作由游戏提供。</string>
+    <string name="imito_l_363b296b8dce" formatted="false">专业技能在战斗结束后可用。</string>
+    <string name="imito_l_b36863b0e9aa" formatted="false">专业技能在非战斗状态下可用。</string>
+    <string name="imito_l_ad9da7f9dc9e" formatted="false">请在战斗结束后修改插件设置。</string>
+    <string name="imito_l_769e1beb02f0" formatted="false">非战斗状态下可修改插件设置。</string>
+    <string name="imito_l_726184b60fc0" formatted="false">在插件中启用 MoveAnything，然后应用更改并重载界面。</string>
+    <string name="imito_l_f812d89774a1" formatted="false">请启用触控界面，并在脱离战斗后开始教程。</string>
+    <string name="imito_l_4dc8cb7d5c39" formatted="false">请在战斗结束后查看物品详情。</string>
+    <string name="imito_l_4c4e50eb637f" formatted="false">战斗中请使用快捷栏位。战斗结束后可调整物品设置。</string>
+    <string name="imito_l_c9686edd2d33" formatted="false">请选择背包中可使用的物品，例如食物或药水。</string>
+    <string name="imito_l_2e516d87e8d8" formatted="false">此物品不在你的背包中。</string>
+    <string name="imito_l_9497d1c18095" formatted="false">物品已变化或正在使用中。请再次轻触它。</string>
+    <string name="imito_l_af300adc86af" formatted="false">所选背包已变化或正在使用中。请再次轻触它。</string>
+    <string name="imito_l_2bcc10273e5d" formatted="false">该背包栏位已变化或正在使用中。请重新选择。</string>
+    <string name="imito_l_aabfa0c39afa" formatted="false">请关闭其他物品窗口，然后重新选择物品。</string>
+    <string name="imito_l_3775594916f2" formatted="false">请先关闭商人、银行或交易窗口。</string>
+    <string name="imito_l_c3f7fbbd513b" formatted="false">请先完成当前操作，再装备背包。</string>
+    <string name="imito_l_10e1557642f7" formatted="false">请先放下手持物品或取消操作。</string>
+    <string name="imito_l_df791d16905b" formatted="false">请先放下手持对象或取消操作。</string>
+    <string name="imito_l_588d264d7d71" formatted="false">轻触空的背包栏位或装备栏位以放置物品。</string>
+    <string name="imito_l_806a741e7c8a" formatted="false">光标上有物品。请将其放入背包栏位或按正常方式取消。</string>
+    <string name="imito_l_c64cd2031ed4" formatted="false">请打开聊天，再次尝试插入链接。</string>
+    <string name="imito_l_3de57ff244fb" formatted="false">请打开聊天以选择聊天语言。</string>
+    <string name="imito_l_f07215fa20f8" formatted="false">当前没有可用的角色语言。</string>
+    <string name="imito_l_6126bc9ac531" formatted="false">此角色已无法使用该语言。</string>
+    <string name="imito_l_6a507d31eb3c" formatted="false">你的任务日志为空。</string>
+    <string name="imito_l_a38fe7162143" formatted="false">此任务已不在你的任务日志中。</string>
+    <string name="imito_l_a558ca503cec" formatted="false">插件选择已保存。下次点击“开始游戏”时，将准备所选插件包。</string>
+    <string name="imito_l_0c34de3120a1" formatted="false">未能完成插件选择更新。请检查存储访问权限后重试。</string>
+    <string name="imito_l_e6a252e81e2c" formatted="false">无法读取此客户端的插件设置。</string>
+    <string name="imito_l_fcbd551179fa" formatted="false">请先安装 WoW Forever，再管理其插件。</string>
+    <string name="imito_l_1a6eaad5f98f" formatted="false">打开插件文件夹</string>
+    <string name="imito_l_5f28a4ce7d0a" formatted="false">打开支持存储提供程序的 Android 文件管理应用，然后在位置列表中选择 WoW Imito。</string>
+    <string name="imito_l_5b4ecd0a2e29" formatted="false">请先选择游戏客户端。</string>
+    <string name="imito_l_9aceb1b4f3c5" formatted="false">无法保存此客户端。请重试。</string>
+    <string name="imito_l_2bc7eee1f0e1" formatted="false">未能删除所有文件。请重试。</string>
+    <string name="imito_l_0ad6b4b3c089" formatted="false">未找到完整的 WoW 客户端。请通过“游戏文件”添加客户端。</string>
+    <string name="imito_l_c6f6714af7a8" formatted="false">快速搜索已完成。检查的文件夹中没有完整客户端。请通过“游戏文件”手动选择文件夹。</string>
+    <string name="imito_l_adfc64e01839" formatted="false">请重新连接客户端所在的存储设备后重试。</string>
+    <string name="imito_l_add8ce4e51b2" formatted="false">原版 WoW</string>
+    <string name="imito_l_e5a8a2334e3c" formatted="false">Rebuffed：安全模式</string>
+    <string name="imito_l_a0174bbdf6e4" formatted="false">Rebuffed：完整模式</string>
+    <string name="imito_l_2c1a26112237" formatted="false">Android / 通用</string>
+    <string name="imito_l_8f369f5b28e2" formatted="false">Odin 2 / Odin 模式</string>
+    <string name="imito_l_c17b560ee5b5" formatted="false">Odin 2 / Xbox 模式</string>
+    <string name="imito_l_907f5a1fa3c1" formatted="false">打开 Battle.net</string>
+    <string name="imito_l_524cd777b3c1" formatted="false">忘记登录信息</string>
+    <string name="imito_l_fedce010cffc" formatted="false">切换账号</string>
+    <string name="imito_l_6ad8b1690df4" formatted="false">已删除保存的登录信息。</string>
+    <string name="imito_l_a0c61a21e471" formatted="false">请登录你的游戏账号。</string>
+    <string name="imito_l_b48905ac98aa" formatted="false">无法检查此客户端的更新。请检查网络连接后重试。</string>
+    <string name="imito_l_7425ebc5f6c6" formatted="false">请先完成此客户端中断的更新，再开始游戏。</string>
+    <string name="imito_l_ec4596354ef9" formatted="false">正在检查 %s 更新……</string>
+    <string name="imito_l_eb2572cfe14b" formatted="false">请释放 %.2f GiB 存储空间以安装此更新。</string>
+    <string name="imito_l_ab20521acd48" formatted="false">所选客户端已更改。请重新选择后再继续。</string>
+    <string name="imito_l_854cd6e1c0cd" formatted="false">请先关闭游戏，再进行更新。</string>
+    <string name="imito_l_7ddc00558c08" formatted="false">此更新不适用于所选客户端。</string>
+    <string name="imito_l_e244da30b7af" formatted="false">游戏客户端组件</string>
+    <string name="imito_l_db31f3e8a0e9" formatted="false">一个更新文件未通过验证。请点击“继续”重试。</string>
+    <string name="imito_l_518950c1c2f0" formatted="false">一个游戏文件未通过验证。请点击“继续”重试。</string>
+    <string name="imito_l_b0ea39754a1f" formatted="false">网络连接不可用。请点击“继续”重试。</string>
+    <string name="imito_l_1b96c1438922" formatted="false">无法建立安全的下载连接。请检查网络和设备日期。</string>
+    <string name="imito_l_4793a9408071" formatted="false">下载失败。请检查网络连接和可用存储空间，然后点击“继续”。</string>
+    <string name="imito_l_e4ea53a05238" formatted="false">存储空间不足。请再释放 %.1f GiB。</string>
+    <string name="imito_l_5a9b0328919f" formatted="false">没有足够空间安装此更新。需要 %.2f GiB 可用空间。</string>
+    <string name="imito_l_c83b168a5595" formatted="false">下载失败。请检查存储空间并点击“继续”。</string>
+    <string name="imito_l_89c69e769dea" formatted="false">下载已中断。请检查 ZIP 链接、网络和存储空间，然后点击“继续”。</string>
+    <string name="imito_l_8ab10c71facc" formatted="false">请在“游戏文件”中允许访问所有文件，以便下载到共享的 Client 文件夹。</string>
+    <string name="imito_l_efdcc36cca67" formatted="false">正在连接 ZIP 服务器……</string>
+    <string name="imito_l_6ff80f367878" formatted="false">大小未知 - 正在解压 %s</string>
+    <string name="imito_l_b0b47d01a067" formatted="false">继续游戏</string>
+    <string name="imito_l_43133e307ebe" formatted="false">无法保存服务器地址。</string>
+    <string name="imito_l_de3189fa62c4" formatted="false">未能保存服务器地址。请重试。</string>
+    <string name="imito_l_a194c063d988" formatted="false">请输入服务器主机名或 IPv4 地址，可附带端口。请勿输入网站 URL。</string>
+    <string name="imito_l_ed46d154fb25" formatted="false">正在下载更新列表……</string>
+    <string name="imito_l_3b1cc1c3837f" formatted="false">WoW Imito 下载</string>
+    <string name="imito_l_0a507c7fd967" formatted="false">应用文件夹</string>
+    <string name="imito_l_115c6093c04d" formatted="false">请选择应用文件夹，或授予权限以使用其他位置的文件夹。</string>
+    <string name="imito_l_646652b66b2d" formatted="false">请保留当前应用，以保留你的设置。</string>
+    <string name="imito_l_e5fd348318a5" formatted="false">登录信息已保存。可再次点击“开始”，无需重新输入。</string>
+    <string name="imito_l_dbe879967daf" formatted="false">确认此客户端的服务器地址，或输入其他地址。</string>
+    <string name="imito_l_89b1110f8b42" formatted="false">请在 Android 设置中允许 WoW Imito 安装更新。</string>
+    <string name="imito_l_d013efd5fd44" formatted="false">请允许访问存储，以选择 WoW 客户端文件夹。</string>
+    <string name="imito_l_fe074390c63e" formatted="false">请允许访问存储，以查找内部存储和 SD 卡中的 WoW 客户端。</string>
+    <string name="imito_l_558b95148833" formatted="false">Android 正在准备更新。安装时 WoW Imito 会关闭。</string>
+    <string name="imito_l_bacb3ae1bc2c" formatted="false">应用更新</string>
+    <string name="imito_l_cada4215d344" formatted="false">安装更新</string>
+    <string name="imito_l_572b4e4107ee" formatted="false">正在安装更新</string>
+    <string name="imito_l_4cafe226d70d" formatted="false">更新未安装</string>
+    <string name="imito_l_71fddde4e39e" formatted="false">无法打开 Android 安装程序。</string>
+    <string name="imito_l_d1e69949dec4" formatted="false">无法更新应用。</string>
+    <string name="imito_l_66a002e95245" formatted="false">已下载的更新已准备就绪。</string>
+    <string name="imito_l_183bc8f6b89a" formatted="false">无法保存此选择。请重试。</string>
+    <string name="imito_l_e56aa8c010e6" formatted="false">查找 WoW 客户端</string>
+    <string name="imito_l_16ebfffa6fd1" formatted="false">完成游戏更新</string>
+    <string name="imito_l_80f810aa591c" formatted="false">游戏更新</string>
+    <string name="imito_l_fd10f03bc8b0" formatted="false">默认图形设置</string>
+    <string name="imito_l_c9172607e1fd" formatted="false">低配置模式</string>
+    <string name="imito_l_5d7ec41c7ae7" formatted="false">游戏已是最新版本。</string>
+    <string name="imito_l_02f088a5524a" formatted="false">登录信息已安全保存在此设备上。</string>
+    <string name="imito_l_5dce076bbd1c" formatted="false">轻触“开始”，并在游戏中使用该服务器的账号登录。</string>
+    <string name="imito_l_fea57eeab62c" formatted="false">请输入服务器提供的 realmlist 地址，并在游戏内登录。</string>
+    <string name="imito_l_40d85e69a024" formatted="false">没有可用的完整客户端。请重新连接其存储设备，或添加完整游戏文件。</string>
+    <string name="imito_l_630b0c531b73" formatted="false">无法访问此文件夹。请选择其他文件夹或检查存储权限。</string>
+    <string name="imito_l_82ce4350b78e" formatted="false">帮助 WoW Imito 持续开发。感谢你的支持！</string>
+    <string name="imito_l_a4070906d04b" formatted="false">没有可用于打开捐赠页面的浏览器。</string>
+    <string name="imito_l_804c5b0a8ac4" formatted="false">正在准备报告……</string>
+    <string name="imito_l_43149eb23c90" formatted="false">服务器已保存。</string>
+    <string name="imito_l_786d73968b8a" formatted="false">文本渲染设置已保存，下次启动游戏时生效。</string>
+    <string name="imito_l_d5022462391f" formatted="false">WoW Imito 更新</string>
+    <string name="imito_l_d6d85ae7b104" formatted="false">正在准备客户端</string>
+    <string name="imito_l_80bc4fd9c9e2" formatted="false">正在下载并解压</string>
+    <string name="imito_l_dcea72088dff" formatted="false">下载已暂停。</string>
+    <string name="imito_l_e8ea57004e45" formatted="false">下载已中断。请轻触“继续”。</string>
+    <string name="imito_l_0c2e76b8ad2d" formatted="false">下载期间可以离开应用。</string>
+    <string name="imito_l_05800780acd3" formatted="false">下载量：最多 %.2f GiB。\n下载期间可以离开应用。</string>
+    <string name="imito_l_2b345aa422ba" formatted="false">取消更新</string>
+    <string name="imito_l_c0fe938fbe15" formatted="false">重试取消</string>
+    <string name="imito_l_30f4798efd65" formatted="false">游戏报告</string>
+    <string name="imito_l_c4dc542b511f" formatted="false">发生了什么？</string>
+    <string name="imito_l_8976ef8e973c" formatted="false">游戏崩溃</string>
+    <string name="imito_l_fe431aa6fd46" formatted="false">游戏卡死</string>
+    <string name="imito_l_ffc85be02d55" formatted="false">低帧率 / 卡顿</string>
+    <string name="imito_l_fbc5706642d1" formatted="false">插件错误</string>
+    <string name="imito_l_f97e9da0e3b8" formatted="false">其他</string>
+    <string name="imito_l_5342e09f2729" formatted="false">启用</string>
+    <string name="imito_l_06a77353be8d" formatted="false">选择最符合的选项。发送前可以补充详情。</string>
+    <string name="imito_l_0f497858236d" formatted="false">请先选择游戏客户端。</string>
+    <string name="imito_l_4c1a34239a0b" formatted="false">自动报告已关闭。已提交的报告仍会公开。</string>
+    <string name="imito_l_af6195ceb1b2" formatted="false">已为今后的游戏会话开启自动报告。</string>
+    <string name="imito_l_776f33873e38" formatted="false">无法导出报告。</string>
+    <string name="imito_l_33c7ec8e9cdc" formatted="false">无法打开分享功能。</string>
+    <string name="imito_l_5e91ac121db2" formatted="false">无法打开分享窗口。</string>
+    <string name="imito_l_2b9798cc9b97" formatted="false">无法打开文件选择器。请改用“分享”。</string>
+    <string name="imito_l_df09236649d2" formatted="false">无法读取游戏崩溃报告。请检查客户端文件夹的访问权限。</string>
+    <string name="imito_l_452cfd57086f" formatted="false">第二屏幕</string>
+    <string name="imito_l_7a32d7fe4e18" formatted="false">Android 无法在此屏幕上打开控制界面。游戏仍保留在当前屏幕。</string>
+    <string name="imito_l_eda5e1c0e3ed" formatted="false">ConsolePort 不可用</string>
+    <string name="imito_l_fbab18e6e913" formatted="false">可选插件</string>
+    <string name="imito_l_7973dd56f16a" formatted="false">未勾选的插件包会被移除，且不会重新安装。角色设置和 Imito 控制会保留。</string>
+    <string name="imito_l_cb58d553f633" formatted="false">Forever 插件</string>
+    <string name="imito_l_1d57a0df1bfa" formatted="false">正在打开 Battle.net……</string>
+    <string name="imito_l_76b9346fb32a" formatted="false">正在准备 Battle.net……</string>
+    <string name="imito_l_8b3b15a590d4" formatted="false">正在加载 Battle.net……</string>
+    <string name="imito_l_77ab51bbb15c" formatted="false">正在启动 WoW Forever……</string>
+    <string name="imito_l_87fb55133db8" formatted="false">移除 Forever 安装环境？</string>
+    <string name="imito_l_96800518d7ac" formatted="false">移除 WoW Forever？</string>
+    <string name="imito_l_487f9c333a2f" formatted="false">移除安装环境</string>
+    <string name="imito_l_8481f9fcafab" formatted="false">正在移除 WoW Forever……</string>
+    <string name="imito_l_71969b7618a1" formatted="false">WoW Forever 已移除</string>
+    <string name="imito_l_ffa530f8c7ea" formatted="false">无法移除 WoW Forever</string>
+    <string name="imito_l_e1cf4657c990" formatted="false">正在删除本地游戏文件。</string>
+    <string name="imito_l_05fbd71d17f3" formatted="false">本地文件已移除。</string>
+    <string name="imito_l_8c583636636e" formatted="false">从此设备删除 WoW Forever、Battle.net、它们的本地设置和已保存的登录信息？</string>
+    <string name="imito_l_499025694892" formatted="false">不会删除其他 WoW 客户端或服务器上保存的角色。再次游玩 Forever 时，需要重新下载并登录。</string>
+    <string name="imito_l_93ee778e4def" formatted="false">正在检查更新…</string>
+    <string name="imito_l_116738fcc3c6" formatted="false">正在准备更新…</string>
+    <string name="imito_l_5527a769c865" formatted="false">正在下载完整更新…</string>
+    <string name="imito_l_69495f20b80a" formatted="false">正在下载 %s</string>
+    <string name="imito_l_54dde5eafd65" formatted="false">重新下载</string>
+    <string name="imito_l_003977f0b57d" formatted="false">立即下载</string>
+    <string name="imito_l_22499848a016" formatted="false">代码 %s</string>
+    <string name="imito_l_50ecf3165cc0" formatted="false">Android 无法自动安装更新。</string>
+    <string name="imito_l_6dcbd9aaf6f1" formatted="false">Android 无法安装更新。</string>
+    <string name="imito_l_a52e5ab727ce" formatted="false">Android 正在取消更新。你可以关闭 WoW Imito。</string>
+    <string name="imito_l_def574b4b7f9" formatted="false">Android 需要更多内部存储空间才能安装此更新。</string>
+    <string name="imito_l_48a4f41e3f3a" formatted="false">Android 拒绝了此更新的签名。</string>
+    <string name="imito_l_6a7824231530" formatted="false">请保留已安装的应用，以免丢失设置。你可以重试，或重新下载完整更新。</string>
+    <string name="imito_l_3838402e97d1" formatted="false">无法下载更新。请检查网络连接和存储空间，然后重试。</string>
+    <string name="imito_l_c153de542d6d" formatted="false">无法开始下载应用。</string>
+    <string name="imito_l_1c684cb352a1" formatted="false">无法验证更新。请重新下载。</string>
+    <string name="imito_l_2bbce23e4ea4" formatted="false">下载此更新前，请释放更多内部存储空间。</string>
+    <string name="imito_l_1102b7fde1a5" formatted="false">无法准备更新所需的存储空间。</string>
+    <string name="imito_l_eff303568ea1" formatted="false">无法保存更新进度。</string>
+    <string name="imito_l_780a64bc0c89" formatted="false">下载的更新不完整或已损坏。</string>
+    <string name="imito_l_eb70999affdb" formatted="false">此 APK 不是此应用的兼容签名更新。</string>
+    <string name="imito_l_a49879cbdb0b" formatted="false">已应用低配置设置。分辨率为 %s。</string>
+    <string name="imito_l_39e0daa35498" formatted="false">画质已设为低，分辨率为 %s。</string>
+    <string name="imito_l_70d983389e51" formatted="false">内部存储空间不足，无法安装。需要 2.00 GiB，可用 %.2f GiB。游戏文件可以保留在 SD 卡上。</string>
+    <string name="imito_l_569ca49f4aaf" formatted="false">安装</string>
+    <string name="imito_l_ac20a57bfde0" formatted="false">隐藏</string>
+    <string name="imito_l_e213c161d5ce" formatted="false">允许</string>
+    <string name="imito_l_2e99a1bc1965" formatted="false">关闭应用</string>
+    <string name="imito_l_d8ffa5d97730" formatted="false">更新说明</string>
+    <string name="imito_l_9012e045c2e6" formatted="false">新版本 %s 已推出</string>
+    <string name="imito_l_22236ec18d7b" formatted="false">存储不可用。</string>
+    <string name="imito_l_c096fe5ed9cc" formatted="false">更新已安装。点按打开WoW Imito。</string>
+    <string name="imito_l_fc465aa60374" formatted="false">图形驱动</string>
+    <string name="imito_l_39702ddc78da" formatted="false">图形驱动：%1$s</string>
+    <string name="imito_l_a73528317046" formatted="false">仅适用于此客户端。自动模式使用推荐的设备驱动。</string>
+    <string name="imito_l_0b392f2f25ab" formatted="false">请选择可信的 Android Vulkan 驱动包（.zip 或兼容的 .wcp）。使用前会检查兼容性。</string>
+    <string name="imito_l_93df8676075d" formatted="false">导入驱动…</string>
+    <string name="imito_l_0c4763b99d8c" formatted="false">使用 Turnip 时，请选择适用于 X11 或 AdrenoTools 的 Android ZIP 包。</string>
+    <string name="imito_l_1f50a5766bc3" formatted="false">恢复自动选择</string>
+    <string name="imito_l_b3e303601bb5" formatted="false">文件选择器不可用。</string>
+    <string name="imito_l_521a68b48110" formatted="false">正在检查驱动兼容性…</string>
+    <string name="imito_l_300b72c850a6" formatted="false">正在应用驱动选择…</string>
+    <string name="imito_l_6ce2dd83fc16" formatted="false">无法重置图形驱动，请重试。</string>
+    <string name="imito_l_5601ffabc5ba" formatted="false">自定义驱动</string>
+    <string name="imito_l_36fecdeaeeac" formatted="false">自定义 Vulkan 驱动仅适用于经典客户端。</string>
+    <string name="imito_l_e1e8fa9564fc" formatted="false">更换图形驱动前，请关闭游戏或等待当前任务完成。</string>
+    <string name="imito_l_0bbee1bf5cbc" formatted="false">这不是有效的 Android Vulkan 驱动包。</string>
+    <string name="imito_l_a58400a487b8" formatted="false">此包包含的是运行环境组件，而非兼容的 Android Vulkan 驱动。</string>
+    <string name="imito_l_3291bdca82d7" formatted="false">此驱动与当前 Android 版本、处理器或内存页大小不兼容。</string>
+    <string name="imito_l_a04ba17c7e44" formatted="false">此驱动未通过 Vulkan 和显示检查。原有驱动保持不变。</string>
+    <string name="imito_l_55884881f49d" formatted="false">无法导入图形驱动。请检查存储访问权限后重试。</string>
+    <string name="imito_l_e665887c2ff4" formatted="false">所选驱动需要重新导入并检查，或恢复自动选择。</string>
+    <string name="imito_l_1d1be9a82c23" formatted="false">不更新直接游玩</string>
+    <string name="imito_l_d0db8b5e364b" formatted="false">选项</string>
+    <string name="imito_l_7d9eb7acb13e" formatted="false">关闭</string>
+    <string name="imito_l_19766ed6ccb2" formatted="false">取消</string>
+    <string name="imito_l_565339bc4d33" formatted="false">确定</string>
+    <string name="imito_l_11a6767d5674" formatted="false">完成</string>
+    <string name="imito_l_76900f1bfd16" formatted="false">返回</string>
+    <string name="imito_l_1ff57a29d7c9" formatted="false">下一步</string>
+    <string name="imito_l_28d03596d24e" formatted="false">跳过</string>
+    <string name="imito_l_1509f561f241" formatted="false">保存</string>
+    <string name="imito_l_daee7606b339" formatted="false">重置</string>
+    <string name="imito_l_c3812fc4acb8" formatted="false">移除</string>
+    <string name="imito_l_e2d0a54968ea" formatted="false">删除</string>
+    <string name="imito_l_942087cc2d41" formatted="false">重试</string>
+    <string name="imito_l_436e61016e26" formatted="false">开始游戏</string>
+    <string name="imito_l_f53a7ab988e2" formatted="false">开始游戏</string>
+    <string name="imito_l_5c412a262086" formatted="false">游戏</string>
+    <string name="imito_l_a874fca87cdd" formatted="false">图形</string>
+    <string name="imito_l_2316810a5de3" formatted="false">键盘</string>
+    <string name="imito_l_31df66dc9f06" formatted="false">手柄</string>
+    <string name="imito_l_be91940b79f4" formatted="false">支持</string>
+    <string name="imito_l_53de38dec81e" formatted="false">报告问题</string>
+    <string name="imito_l_1cf163dcff91" formatted="false">游戏文件</string>
+    <string name="imito_l_1360d633b8e6" formatted="false">查找客户端</string>
+    <string name="imito_l_8bf716b1267e" formatted="false">选择客户端</string>
+    <string name="imito_l_6fc4a3535451" formatted="false">你的游戏</string>
+    <string name="imito_l_4e1c5c5010c0" formatted="false">设置服务器</string>
+    <string name="imito_l_90dab7caecf4" formatted="false">确认服务器</string>
+    <string name="imito_l_16199408c1b3" formatted="false">使用此客户端</string>
+    <string name="imito_l_416af2eda28e" formatted="false">管理插件</string>
+    <string name="imito_l_fb1c9bb29360" formatted="false">Battle.net 账号</string>
+    <string name="imito_l_9793dc5d2828" formatted="false">切换 WoW 账号</string>
+    <string name="imito_l_169ddbe5f0a8" formatted="false">退出 Battle.net 登录</string>
+    <string name="imito_l_e8ec0d9d0dcf" formatted="false">自动查找客户端</string>
+    <string name="imito_l_a4fe65264ef7" formatted="false">语言</string>
+    <string name="imito_l_7ac4ee0cbaec" formatted="false">语言：%1$s</string>
+    <string name="imito_l_3400d717d1e5" formatted="false">选择应用和 Imito Touch UI 的语言。游戏客户端仍使用原来的语言。</string>
+    <string name="imito_l_e660f8034378" formatted="false">性能与图形</string>
+    <string name="imito_l_a467a96e2435" formatted="false">节能模式</string>
+    <string name="imito_l_d1a54a07b127" formatted="false">节能模式（%1$d FPS）</string>
+    <string name="imito_l_fd19c5ecb67b" formatted="false">节能模式上限：%1$d FPS</string>
+    <string name="imito_l_9bd3a08da26d" formatted="false">恢复默认图形设置</string>
+    <string name="imito_l_774e9eb96d92" formatted="false">低配置图形设置</string>
+    <string name="imito_l_c098b25dd92d" formatted="false">文字渲染</string>
+    <string name="imito_l_d6eafe823591" formatted="false">下载</string>
+    <string name="imito_l_c1c1009d3f37" formatted="false">更新</string>
+    <string name="imito_l_3dd175d52e10" formatted="false">更新 %1$s</string>
+    <string name="imito_l_c91ee0f2799d" formatted="false">支持项目</string>
+    <string name="imito_l_b79cac926e0b" formatted="false">帮助</string>
+    <string name="imito_l_49c266baaaa7" formatted="false">搜索</string>
+    <string name="imito_l_31e392d1c037" formatted="false">应用</string>
+    <string name="imito_l_73b6e48a1b55" formatted="false">稍后</string>
+    <string name="imito_l_6b808f0a7fde" formatted="false">开始教程</string>
+    <string name="imito_l_bdc090ec61e3" formatted="false">重新加载</string>
+    <string name="imito_l_aea6cb62ff19" formatted="false">使用摇杆移动。在世界画面空白处拖动可旋转镜头。单击选择目标，双击进行互动。使用“目标”切换敌人，“跳跃”进行跳跃。</string>
+    <string name="imito_l_8fa33b629466" formatted="false">A / B / C 切换动作页面。将已学会的法术、专业技能和宏分配到法术栏位。食物、药水及其他可使用物品放入三个物品快捷栏位。请在非战斗状态下修改分配。</string>
+    <string name="imito_l_70602b19059d" formatted="false">打开“菜单”可访问游戏窗口和触控界面设置。打开“聊天”，再选择“输入”显示键盘。滑动可滚动的列表和任务文本。可通过“菜单 &gt; 触控界面 &gt; 开始教程”重新开始教程。</string>
+    <string name="imito_l_82f3d136d4c9" formatted="false">一次性设置</string>
+    <string name="imito_l_144a6b15703d" formatted="false">**1. 连接手柄**：通过蓝牙或 USB 将手柄连接到 Android 设备。</string>
+    <string name="imito_l_8bb5a1312005" formatted="false">**2. 启用手柄输入**：打开“选项 &gt; 手柄”，启用手柄输入。</string>
+    <string name="imito_l_2d132e6c5e86" formatted="false">**3. 打开插件（AddOns）**：在游戏内输入 /imito，或在角色选择界面打开 AddOns。启用 **ConsolePort**，然后重新加载界面。</string>
+    <string name="imito_l_65ed8aa1d6bc" formatted="false">**4. 保持 WoW Imito Input 启用**，以便手柄和键盘同时正常工作。在原版 Vanilla 和 TBC 中，也请保持 **WoW Imito Touch UI / ImitoLegacy** 启用；ConsolePort Legacy 依赖它提供的输入桥接功能。</string>
+    <string name="imito_l_592f46b4173c" formatted="false">选择操作界面</string>
+    <string name="imito_l_ce4a1e8be857" formatted="false">ConsolePort 和 WoW Imito Touch UI 是两种可供选择的操作界面。在 Vanilla 和 TBC 中，启用 ConsolePort 会隐藏触控动作条；禁用 ConsolePort 并重新加载界面即可恢复触控动作条。</string>
+    <string name="imito_l_7448b3bd6e0b" formatted="false">ConsolePort 是可选插件，默认关闭。连接或断开手柄不会改变你选择的插件。重新加载界面时会保留技能分配和设置。</string>
+    <string name="imito_l_67e469539371" formatted="false">匹配按钮标识</string>
+    <string name="imito_l_028be5bdc829" formatted="false">先在“选项 &gt; 手柄 &gt; 手柄按键标识”中选择**自动**。如果显示的标识与实际按钮不符，请手动选择设备。动作分配请在 ConsolePort 的 **Bindings** 中修改。</string>
+    <string name="imito_l_390e9c49c9db" formatted="false">在原版 **Vanilla 1.12.1 / TBC 2.4.3** 中，请在非战斗状态下将法术、物品或宏拖到手柄栏位上。按住修饰键可为相应动作层分配动作。这些栏位使用游戏原生动作条。点击动作条上的 **ConsolePort**，或输入 **/cp**，可查看旧版客户端指南。</string>
+    <string name="imito_l_a3295a42058f" formatted="false">移动与动作</string>
+    <string name="imito_l_6414f67f4dc8" formatted="false">**左摇杆：**移动。**右摇杆：**转动镜头。</string>
+    <string name="imito_l_36b796d81bfa" formatted="false">**A / Cross：**在基础动作层跳跃。</string>
+    <string name="imito_l_17de9f6eba67" formatted="false">**LT / L2 和 RT / R2：**按住一个或两个扳机键，切换到其他动作层。</string>
+    <string name="imito_l_dd2c28308c75" formatted="false">**正面按钮、肩键和方向键：**执行 ConsolePort 上显示的动作。</string>
+    <string name="imito_l_46e978d0c193" formatted="false">快捷操作</string>
+    <string name="imito_l_0e43fc307a90" formatted="false">下列组合键使用 Xbox 按钮名称。</string>
+    <string name="imito_l_c65c8fa0af71" formatted="false">**View / Share / Create：**背包。**Menu / Options：**游戏菜单。</string>
+    <string name="imito_l_d0f081d809da" formatted="false">**LT + LB：**选择下一个敌人。</string>
+    <string name="imito_l_0c901eb9c1f7" formatted="false">**LT + Menu：**自动奔跑。**RT + Menu：**选择小队或团队成员。</string>
+    <string name="imito_l_7eb5aef8df76" formatted="false">**两个扳机键 + Menu：**聊天。</string>
+    <string name="imito_l_4191aa3ab6ee" formatted="false">**两个扳机键 + A：**功能轮盘。移动左摇杆，然后松开 A 完成选择。</string>
+    <string name="imito_l_477b4e91d783" formatted="false">上述小队选择和功能轮盘快捷操作属于 Wrath/Forever 插件。**ConsolePort Legacy** 将这些位置作为普通动作栏位使用。</string>
+    <string name="imito_l_839565de1cce" formatted="false">窗口与自由光标</string>
+    <string name="imito_l_99fb087f52e2" formatted="false">在窗口中，左摇杆用于导航，右摇杆用于移动光标。按 **R3** 可开启或关闭自由光标。</string>
+    <string name="imito_l_d94ab1b49a8d" formatted="false">在原版 **Vanilla 和 TBC** 中，窗口直接使用光标操作：左摇杆滚动内容，右摇杆移动光标，A 点击，B 关闭。</string>
+    <string name="imito_l_bfb360966d50" formatted="false">**A：**点击或拖动。**X：**右键点击。</string>
+    <string name="imito_l_41a3cdd78c6b" formatted="false">**B：**返回。**Y：**Android 键盘。</string>
+    <string name="imito_l_407ab2fbfe72" formatted="false">**左摇杆：**在自由光标模式下滚动内容。</string>
+    <string name="imito_l_7e302eeda64d" formatted="false">**DualSense 触控板：**移动光标，或在游戏过程中转动镜头。轻触或按压仅在光标模式下执行点击。</string>
+    <string name="imito_l_e2d463f5b49b" formatted="false">宝石与组合点击</string>
+    <string name="imito_l_966e615284ea" formatted="false">使用 ConsolePort 时，按 **R3** 开启自由光标。将光标移到有插槽的物品上，按住 **LT / L2（Shift）**，再按 **X / Square（右键点击）**。先松开 X，再松开 LT。如果已将 ConsolePort 修饰键改为 LB/LT 或 LB/RB，请改为按住 **LB / L1**。</string>
+    <string name="imito_l_928cd2deef10" formatted="false">未使用 ConsolePort 时，打开背包或按 **View / Share / Create** 开启光标，然后按住 **LT / L2** 并按 **X / Square**。在正常游戏操作中，LT 仍用于跳跃。</string>
+    <string name="imito_l_7c1dd70ac0c2" formatted="false">使用触控界面时，轻触物品并选择**镶嵌宝石**。对于已穿戴的装备，先轻触装备栏位，再选择**镶嵌宝石**。在插槽窗口中，从背包拿起宝石并放入插槽，然后点击游戏的确认按钮。</string>
+    <string name="imito_l_456f1a6556f0" formatted="false">Odin 2</string>
+    <string name="imito_l_5815a9a5a159" formatted="false">支持原生 Odin 和 Xbox 固件模式。扳机键可使用 Analog、Digital 或 Both 模式。</string>
+    <string name="imito_l_1819b22eaa23" formatted="false">Xbox 模式下的正面按钮字母不同。如果“自动”无法识别固件模式，请选择对应的 **Odin 2** 按钮标识。M1/M2 使用固件中设置的映射。</string>
+    <string name="imito_l_f1eb07da85fe" formatted="false">适用于 Android 的 Razer Kishi V2</string>
+    <string name="imito_l_49f36aa3fa1b" formatted="false">通过 USB-C 直接连接。ABXY、L1/R1、L2/R2 和 L3/R3 使用 Android 原生输入。</string>
+    <string name="imito_l_23d3abe94208" formatted="false">Nexus 可选装，用于重新映射 M1/M2。使用 WoW Imito 时，请保持其 **Virtual Controller mode 关闭**。Nexus/Share 可能由 Android 系统保留。必要时请手动选择 Kishi 按钮标识。</string>
+    <string name="imito_l_0679a6387e38" formatted="false">其他 Android 手柄</string>
+    <string name="imito_l_53fb9ebf62d4" formatted="false">Xbox、DualShock、DualSense、Backbone、GameSir、8BitDo 及其他 Android HID 手柄使用标准按钮和轴输入。</string>
+    <string name="imito_l_8d2e3090a05b" formatted="false">请使用 **Android/HID** 或兼容的 **X-input** 模式。关闭屏幕触摸映射和虚拟鼠标悬浮层。如果按钮已重新映射，或使用第三方 PlayStation 手柄，请手动选择按钮标识。</string>
+    <string name="imito_l_6876ab2ee6bd" formatted="false">Guide/Home、额外背键和振动功能取决于 Android 系统提供的支持。</string>
+    <string name="imito_l_831d0f72d242" formatted="false">入门</string>
+    <string name="imito_l_d452583a74d0" formatted="false">按键</string>
+    <string name="imito_l_3171372fdc35" formatted="false">设备提示</string>
+    <string name="imito_l_55490a4bf3a8" formatted="false">上</string>
+    <string name="imito_l_b86d11af7918" formatted="false">下</string>
+    <string name="imito_l_58eb9032e3bb" formatted="false">左</string>
+    <string name="imito_l_dcc839a4015c" formatted="false">视图</string>
+    <string name="imito_l_29887a5ff984" formatted="false">分享</string>
+    <string name="imito_l_a0252691b5dc" formatted="false">三角</string>
+    <string name="imito_l_b93d3bcecff5" formatted="false">圆圈</string>
+    <string name="imito_l_1fc0e7076bb4" formatted="false">叉号</string>
+    <string name="imito_l_c11092bc0861" formatted="false">方块</string>
+    <string name="imito_l_546d3268c8ee" formatted="false">手柄聊天</string>
+    <string name="imito_l_8fe421efa183" formatted="false">手柄层 %s，动作 %s</string>
+    <string name="imito_l_9ed054976959" formatted="false">法术 %s - %s</string>
+    <string name="imito_l_0b6182b74aad" formatted="false">物品 %s - %s</string>
+    <string name="imito_l_4f3a9bd00397" formatted="false">职业</string>
+    <string name="imito_l_8f0d1b30eba5" formatted="false">宠物</string>
+    <string name="imito_l_4cd548f3cc29" formatted="false">攻击</string>
+    <string name="imito_l_641d1ef657bd" formatted="false">跟随</string>
+    <string name="imito_l_08fd1de4b04d" formatted="false">停留</string>
+    <string name="imito_l_4ad0cc8ec008" formatted="false">主动攻击</string>
+    <string name="imito_l_892ad8f258bc" formatted="false">防御</string>
+    <string name="imito_l_78c04330e989" formatted="false">被动</string>
+    <string name="imito_l_18e556f7feed" formatted="false">控制</string>
+    <string name="imito_l_c218e58cb1ce" formatted="false">图腾</string>
+    <string name="imito_l_a62394ba4acc" formatted="false">载具</string>
+    <string name="imito_l_d274b1bb8a2c" formatted="false">输入 WoW 3.3.5a 服务器地址。使用其他服务器时，请在游戏内使用该服务器的账号登录。某些服务器需要专用的客户端文件。</string>
+    <string name="imito_l_0b6d7bd99a2a" formatted="false">此已安装版本的更新说明暂不可用。</string>
+    <string name="imito_l_9150c834ed48" formatted="false">是否移除 Battle.net、保存的登录信息以及与所选 Forever 文件夹的关联？</string>
+    <string name="imito_l_fc153324ae23" formatted="false">外部存储中的文件将保留。其他 WoW 客户端和保存在服务器上的角色不会被删除。</string>
+    <string name="imito_l_879e1cfd8125" formatted="false">Battle.net · 应用存储</string>
+    <string name="imito_l_572246d71fae" formatted="false">需要至少 8 GB 物理内存</string>
+    <string name="imito_l_bf451c748837" formatted="false">应用存储 / 客户端</string>
+    <string name="imito_l_8701c297a21e" formatted="false">内部存储</string>
+    <string name="imito_l_c95521535ba8" formatted="false">移除 WoW Forever 和 Battle.net</string>
+    <string name="imito_l_2eee42306797" formatted="false">游戏服务器地址</string>
+    <string name="imito_l_98025033a226" formatted="false">WoW Imito 触控操作</string>
+    <string name="imito_l_c40c747ee79e" formatted="false">游戏界面</string>
+    <string name="imito_l_5a3452eb50bc" formatted="false">屏幕</string>
+    <string name="imito_l_27445f6ab61d" formatted="false">目标</string>
+    <string name="imito_l_2fb10776286d" formatted="false">触控板</string>
+    <string name="imito_l_acfc5be785a9" formatted="false">断开连接</string>
+    <string name="imito_l_707407ae3291" formatted="false">屏幕 %d（%d x %d）</string>
+    <string name="imito_l_fe52b4369bb1" formatted="false">连接此第二屏幕后启动游戏，即可在这里实时显示游戏界面。</string>
+    <string name="imito_l_da3389d0d60e" formatted="false">左键 / 拖动</string>
+    <string name="imito_l_883361d5d682" formatted="false">右</string>
+    <string name="imito_l_c2721de778cf" formatted="false">向上滚动</string>
+    <string name="imito_l_707065cc7879" formatted="false">向下滚动</string>
+    <string name="imito_l_85bc0f95858d" formatted="false">自己</string>
+    <string name="imito_l_46cf87dab082" formatted="false">队友 1</string>
+    <string name="imito_l_6db2585f102c" formatted="false">队友 2</string>
+    <string name="imito_l_1c092aadb8cf" formatted="false">队友 3</string>
+    <string name="imito_l_ad126a0cad17" formatted="false">队友 4</string>
+    <string name="imito_l_fe0548e48566" formatted="false">下一个敌人</string>
+    <string name="imito_l_149d7223044a" formatted="false">上一个敌人</string>
+    <string name="imito_l_e33073da0611" formatted="false">取消目标</string>
+    <string name="imito_l_2e544a292f69" formatted="false">Shift</string>
+    <string name="imito_l_e2ee2909fe27" formatted="false">Ctrl</string>
+    <string name="imito_l_c91da2e0203b" formatted="false">Alt</string>
+    <string name="imito_l_b5d4045c3f46" formatted="false">ABC</string>
+    <string name="imito_l_9491fc41c391" formatted="false">符号</string>
+    <string name="imito_l_52f878edb34f" formatted="false">Esc</string>
+    <string name="imito_l_90ddf1963abb" formatted="false">Tab</string>
+    <string name="imito_l_20eac5aae274" formatted="false">空格</string>
+    <string name="imito_l_292fffe328d0" formatted="false">退格</string>
+    <string name="imito_l_dc8659db6d41" formatted="false">回车</string>
+    <string name="imito_l_b3e322d06a9b" formatted="false">第二屏幕触控板：轻点以点击，双指滑动以滚动</string>
+    <string name="imito_l_1376aac6cb6b" formatted="false">移动指针 · 双指滚动</string>
+    <string name="imito_l_ebf7f0651073" formatted="false">实时游戏界面。轻点以交互，上下拖动以滚动。</string>
+    <string name="imito_l_f421edbd1a55" formatted="false">选择第二屏幕。拖动可移动此按钮。</string>
+    <string name="imito_l_068351b9877c" formatted="false">在独立的第二屏幕上实时显示小地图、聊天和任务追踪，并可使用队友选择、触控板和键盘功能。默认关闭；请在启动游戏前连接第二屏幕。</string>
+    <string name="imito_l_5b0624aadf07" formatted="false">使用 %1$s？</string>
+    <string name="imito_l_bee2ce95d8a6" formatted="false">将记住你的选择。你可以在设置中更改。</string>
+    <string name="imito_l_ed5a760c30e5" formatted="false">选择其他账号</string>
+    <string name="imito_l_ed317470e83f" formatted="false">已找到游戏文件</string>
+    <string name="imito_l_0dd1a307d174" formatted="false">所选的 Forever 文件夹不可用。请重新连接存储设备后重试。</string>
+    <string name="imito_l_457983ef75e7" formatted="false">选择其他安装目录前，请先移除 Forever 的本地安装设置。外部存储中的文件将会保留。</string>
+    <string name="imito_l_c926def94290" formatted="false">请选择内部存储或 SD 卡中的游戏文件夹，而不是存储设备的根目录。</string>
+    <string name="imito_l_72b5c36aefa6" formatted="false">无法连接所选的 Forever 文件夹，其中的游戏文件未被修改。</string>
+    <string name="imito_l_dc12fbf3c797" formatted="false">所选的 Forever 存储位置无效。</string>
+    <string name="imito_l_08f214b4b556" formatted="false">请选择 Android/data 和 Android/obb 以外的游戏文件夹。</string>
+    <string name="imito_l_07a7189d9456" formatted="false">Forever 文件夹已被移动，或指向了其他位置。请重新选择。</string>
+    <string name="imito_l_4742a63f02ed" formatted="false">所选的 Forever 文件夹为只读。请授予存储访问权限，以便 Battle.net 进行更新。</string>
+    <string name="imito_l_54ff02ee50c9" formatted="false">Forever 安装目录的链接与当前选择不匹配。</string>
+    <string name="imito_l_42269551ba9a" formatted="false">不会替换现有的 Forever 安装。</string>
+    <string name="imito_l_1edda1e06d88" formatted="false">不会替换现有的 Forever 安装。如需使用其他文件夹，请先移除其本地安装设置。</string>
+    <string name="imito_l_8ec36d1db722" formatted="false">已保存的 Forever 存储位置无效。</string>
+    <string name="imito_l_b06c61c7e5e9" formatted="false">所选的 Forever 路径过长或无效。</string>
+    <string name="imito_l_ffb679d01c12" formatted="false">Forever 在应用私有存储中的路径无效。</string>
+    <string name="imito_l_fa6546b41875" formatted="false">请选择 Forever 的原始文件夹，而不是指向它的链接。</string>
+    <string name="imito_l_66d5f10f615f" formatted="false">请选择包含 .build.info 和 Data 的 World of Warcraft 文件夹。</string>
+    <string name="imito_l_fb711a860faf" formatted="false">此文件夹中没有可识别的 WoW Forever 数据。请选择包含 .build.info 和 Data 的 World of Warcraft 文件夹。</string>
+    <string name="imito_l_1a03a2e8f1fb" formatted="false">缺少 Forever 的 Data 文件夹。请选择包含完整安装内容的文件夹。</string>
+    <string name="imito_l_aebcf05a182f" formatted="false">要移除 Battle.net、已保存的登录状态，以及与所选 Forever 文件夹的关联吗？\n\n外部存储中的文件将会保留。其他 WoW 客户端和保存在服务器上的角色不会被删除。</string>
+    <string name="imito_l_8edc21470aee" formatted="false">正在移除应用的本地安装设置。外部存储中的文件将会保留。</string>
+    <string name="imito_l_4bd060897b8a" formatted="false">应用的本地安装设置已移除。外部存储中的文件已保留。</string>
+    <string name="imito_l_5bfe440e4997" formatted="false">Battle.net · 已选游戏文件夹</string>
+    <string name="imito_l_7a5f03b5e3a3" formatted="false">要直接使用这个已有的 Forever 文件夹，而不复制其内容吗？登录、验证和更新将由 Battle.net 处理。移除应用的本地安装设置时，外部存储中的文件将会保留。</string>
+    <string name="imito_l_b8f224bcd6e6" formatted="false">Battle.net 必须先完成 Windows ARM64 客户端的下载或修复，才能开始游戏。</string>
+    <string name="imito_l_ef70eb205c81" formatted="false">如果 Battle.net 询问游戏安装位置，请选择查找已安装游戏的选项，然后选择：</string>
+    <string name="imito_l_eabfcc6e5bf3" formatted="false">使用现有的 Forever 文件夹？</string>
+    <string name="imito_l_901c4981e278" formatted="false">使用文件夹</string>
+    <string name="imito_l_1432897a6136" formatted="false">传承</string>
+    <string name="imito_l_9f9feade761d" formatted="false">收藏</string>
+    <string name="imito_l_76f5ad6722c4" formatted="false">住宅</string>
+    <string name="imito_l_e74475faca85" formatted="false">冒险指南</string>
+    <string name="imito_l_d00aae6b7fbf" formatted="false">商店</string>
+    <string name="imito_l_fac71e1cd51d" formatted="false">打开传承进度面板。</string>
+    <string name="imito_l_588696e50a4d" formatted="false">打开收藏日志。</string>
+    <string name="imito_l_6097ea6ff412" formatted="false">打开住宅面板。</string>
+    <string name="imito_l_c169692a8b9a" formatted="false">打开游戏的冒险指南。</string>
+    <string name="imito_l_a06c7e3bda8c" formatted="false">打开游戏商店。</string>
+    <string name="imito_l_848671b553e6" formatted="false">默认图形驱动程序</string>
+    <string name="imito_l_2dffcd68b4b7" formatted="false">PanVK r10（实验性）</string>
+    <string name="imito_l_38ab4bfec727" formatted="false">PanVK r10 不可用。正在使用默认图形驱动程序启动。</string>
+    <string name="imito_l_311d026477f7" formatted="false">缺少随附的启动器字体。</string>
+    <string name="imito_l_70b5a0be864f" formatted="false">缺少必需的 Windows 库。</string>
+    <string name="imito_l_734efe184ab8" formatted="false">缺少必需的 Windows 库：%s</string>
+    <string name="imito_l_b87502a9650b" formatted="false">不能将存储根目录用作游戏安装目录。</string>
+    <string name="imito_l_2db501afceaa" formatted="false">Battle.net / WoW Forever 正在运行。点按即可返回。</string>
+    <string name="imito_l_5eaad4ad58bd" formatted="false">Battle.net 未能及时关闭，下载仍在继续。</string>
+    <string name="imito_l_8210b9f26f7b" formatted="false">Battle.net 下载返回了 HTTP %s。</string>
+    <string name="imito_l_8c3b42209b6b" formatted="false">Battle.net 环境初始化超时。请重试。</string>
+    <string name="imito_l_8f45ed3f4cfe" formatted="false">Battle.net 仍在安装中，请先等待安装完成。</string>
+    <string name="imito_l_b5f6766cdab8" formatted="false">Battle.net 重新加载已中断。</string>
+    <string name="imito_l_7570574d705e" formatted="false">版本元数据超出了允许的大小。</string>
+    <string name="imito_l_66b5c6aec9b6" formatted="false">无法配置 Forever 图形设置。</string>
+    <string name="imito_l_fdf0b8db7ad6" formatted="false">无法创建 Forever 插件文件夹。</string>
+    <string name="imito_l_dbdfad81300a" formatted="false">无法创建 Forever 目录。</string>
+    <string name="imito_l_f20e292053b4" formatted="false">无法准备 Eco 设置。</string>
+    <string name="imito_l_8c816061cc51" formatted="false">无法准备 Forever 插件。</string>
+    <string name="imito_l_9bcffd2af2e0" formatted="false">无法准备 Forever 驱动器。</string>
+    <string name="imito_l_986276168ea4" formatted="false">无法准备插件设置。</string>
+    <string name="imito_l_46ee6c472e7e" formatted="false">无法准备 Forever 的 Windows 环境。</string>
+    <string name="imito_l_2cc3f784d437" formatted="false">无法准备 Forever 运行时。</string>
+    <string name="imito_l_eb8255603fda" formatted="false">无法读取 Forever 游戏目录。</string>
+    <string name="imito_l_7814e1d314f3" formatted="false">无法恢复游戏显示设置。</string>
+    <string name="imito_l_77f4b72c046a" formatted="false">无法更新 Forever 模拟器。</string>
+    <string name="imito_l_06bd33e994b7" formatted="false">重新加载 Battle.net 前，请先关闭 WoW Forever。</string>
+    <string name="imito_l_79310fd77f50" formatted="false">下载已取消。</string>
+    <string name="imito_l_a2712bdba6a1" formatted="false">现有的 Battle.net 数据需要恢复，不会被覆盖。</string>
+    <string name="imito_l_c641b5f7f578" formatted="false">现有的 Forever 驱动器映射需要检查。</string>
+    <string name="imito_l_52831638d522" formatted="false">Forever 插件文件过大。</string>
+    <string name="imito_l_af890e20ed46" formatted="false">Forever 插件文件夹指向游戏目录之外的位置。</string>
+    <string name="imito_l_eacdcb956568" formatted="false">Forever 插件包过大。</string>
+    <string name="imito_l_c6dbdf39f866" formatted="false">Forever 显示设置指向游戏文件夹之外的位置。</string>
+    <string name="imito_l_71fbe07b55c8" formatted="false">Forever 需要单独的文件夹，不能放在现有客户端的文件夹内。</string>
+    <string name="imito_l_34f7c4f796d7" formatted="false">此运行时需要完整的 Windows ARM64 版 Forever 可执行文件。</string>
+    <string name="imito_l_11c666916238" formatted="false">Forever 设置指向游戏文件夹之外的位置。</string>
+    <string name="imito_l_f790a095f871" formatted="false">缺少 Forever 当前版本的构建配置。请在 Battle.net 中修复。</string>
+    <string name="imito_l_b316b1c14a69" formatted="false">缺少 Forever 游戏文件夹或 CASC 数据文件夹。请在 Battle.net 中继续安装。</string>
+    <string name="imito_l_792b7a53bc9d" formatted="false">在 Battle.net 中，从“Play（开始游戏）”上方选择你的 WoW 账号和地区，例如 WoW1 (EU) 或 WoW2 (EU)。然后点击“Play（开始游戏）”。Battle.net 会记住你的选择。</string>
+    <string name="imito_l_5b6bbb7d1a91" formatted="false">Battle.net 下载不完整。</string>
+    <string name="imito_l_f9a9b1e61222" formatted="false">Forever 插件包不完整。</string>
+    <string name="imito_l_293bf4f37f92" formatted="false">Battle.net 安装程序无效。</string>
+    <string name="imito_l_00edc42d8ec2" formatted="false">Eco 恢复记录无效。</string>
+    <string name="imito_l_537ba306189a" formatted="false">Eco 恢复值无效。</string>
+    <string name="imito_l_209c2254213e" formatted="false">Eco 设置文件无效。</string>
+    <string name="imito_l_09fdad313443" formatted="false">Forever 插件条目无效。</string>
+    <string name="imito_l_e679b1b1a1ac" formatted="false">Forever 运行时清单无效。</string>
+    <string name="imito_l_85d8c4907d60" formatted="false">Forever 触控包无效。</string>
+    <string name="imito_l_246d5992ceb8" formatted="false">官方安装程序的重定向无效。</string>
+    <string name="imito_l_de4158a2d28d" formatted="false">缺少 Forever 模拟器版本信息。</string>
+    <string name="imito_l_72aeee4f62c6" formatted="false">缺少 Forever 纹理兼容库。</string>
+    <string name="imito_l_181c4fb69e5c" formatted="false">缺少 Imito Wine 路径桥接组件。</string>
+    <string name="imito_l_3e92a76085df" formatted="false">缺少原生显示依赖项。</string>
+    <string name="imito_l_fe459f388a7d" formatted="false">.build.info 缺失或过大。</string>
+    <string name="imito_l_1c5d47890a12" formatted="false">发现多个 ARM64 可执行文件名。</string>
+    <string name="imito_l_f00629e38f99" formatted="false">未选择 Forever 文件夹。</string>
+    <string name="imito_l_898280fda13e" formatted="false">未选择 Forever 安装位置。</string>
+    <string name="imito_l_fc3efe0408f9" formatted="false">打开 Battle.net 中的个人资料菜单并选择“Log Out（退出登录）”。然后即可使用其他 Battle.net 账号登录。</string>
+    <string name="imito_l_cdf67b157120" formatted="false">运行时元数据过大。</string>
+    <string name="imito_l_b072cca84b2a" formatted="false">会话已停止。</string>
+    <string name="imito_l_12201e202cc9" formatted="false">先点按文本框，再点按“键盘”</string>
+    <string name="imito_l_9ebe5cc99877" formatted="false">Forever 可执行文件缺失或不完整。</string>
+    <string name="imito_l_48ce675eaacb" formatted="false">Forever 安装文件夹不可用。</string>
+    <string name="imito_l_70a7a7d9be3c" formatted="false">尚未验证 Forever 集成运行时是否支持此设备的内存页大小。</string>
+    <string name="imito_l_f3b9502d853b" formatted="false">Forever 运行时已停止（代码 %s）。</string>
+    <string name="imito_l_4c56ee4d6c5a" formatted="false">尚未安装 Windows ARM64 版 Forever 客户端。</string>
+    <string name="imito_l_6fcbf250beb1" formatted="false">运行时无法启动。</string>
+    <string name="imito_l_b40a965e6250" formatted="false">此文件夹已包含其他 WoW 客户端。</string>
+    <string name="imito_l_60d340640215" formatted="false">官方安装程序的大小与预期不符。</string>
+    <string name="imito_l_389afa37c694" formatted="false">Forever Eco 插件路径不安全。</string>
+    <string name="imito_l_185377c8479d" formatted="false">Forever Eco 设置路径不安全。</string>
+    <string name="imito_l_58e1b240edb7" formatted="false">请先关闭 WoW Forever 和 Battle.net，再继续操作。</string>
+    <string name="imito_l_cedcd2100047" formatted="false">Forever 的存储位置无效。</string>
+    <string name="imito_l_9c2b5646ecab" formatted="false">尝试开启和关闭“第二排法术栏位”：隐藏额外栏位，再重新显示。已分配的法术会保留。\n\n然后选择保留一排或两排，并轻触“保存”。</string>
+    <string name="imito_l_8dc01606d345" formatted="false">两种设置都已尝试。保留一排或两排法术栏位，然后轻触“保存”。隐藏栏位中的法术会保留。</string>
+    <string name="imito_l_2ebcead72386" formatted="false">轻触“保存”保留新大小。保存后教程会继续。</string>
+    <string name="imito_l_a3b3bc2cbc24" formatted="false">轻触“保存”保留新位置。保存后教程会继续。</string>
+    <string name="imito_l_019918c12e2f" formatted="false">%1$s 分辨率和最低画质。保留当前节能模式设置。</string>
+    <string name="imito_l_99df812186bf" formatted="false">我会逐步介绍触控操作。\n\n试试移动、分配法术和物品、使用聊天，以及调整界面布局。\n\n现在开始，或稍后通过“菜单 &gt; 触控界面”返回。</string>
+    <string name="imito_l_ebbcdb405812" formatted="false">按住任一扳机键或同时按住两个，可使用四层动作。非战斗状态下可将法术、物品或宏拖入栏位。栏位与游戏原生动作条共用。</string>
+    <string name="imito_l_20c58981f89a" formatted="false">A / Cross：跳跃。View / Share：背包。Menu / Options：游戏菜单。LT + LB：选中目标。LT + Menu：自动奔跑。双扳机 + Menu：聊天。自定义组合键布局使用应用中所选的肩键。</string>
+    <string name="imito_l_094974a2c4e1" formatted="false">窗口中：右摇杆移动光标，左摇杆滚动，A 为左键，X 为右键，B 关闭窗口，Y 打开键盘。R3 切换光标模式。</string>
+    <string name="imito_l_3389facac97e" formatted="false">在插件中禁用 ConsolePort 并重载，即可返回触控界面。</string>
+    <string name="imito_l_7b47361aad19" formatted="false">基础</string>
+    <string name="imito_l_8ba8e47c7b5c" formatted="false">WoW Forever 至少需要 8 GB 物理内存。内存扩展不计入。其他 WoW 客户端仍可使用。</string>
+    <string name="imito_l_3ade4f6125a0" formatted="false">无法验证此设备的内存。WoW Forever 至少需要 8 GB 物理内存。其他 WoW 客户端仍可使用。</string>
+    <string name="imito_l_f239d1b5d52a" formatted="false">在 Android 文件管理器中打开 WoW Imito，可复制、编辑或删除自己的插件文件夹。编辑前请关闭游戏和 Battle.net，并使用适用于此客户端的插件。</string>
+    <string name="imito_l_b4112cb1da24" formatted="false">WoW Imito 的控制插件由应用维护。账号和登录文件不会共享。</string>
+    <string name="imito_l_8bc19e816e08" formatted="false">原版 WoW 使用经典文本渲染。Rebuffed 提供安全模式或完整模式的增强渲染。</string>
+    <string name="imito_l_5ab9af533934" formatted="false">下次启动游戏时生效。“默认图形设置”和“低配置模式”不会改变此选择。</string>
+    <string name="imito_l_d4f83c3dcd40" formatted="false">降低 3D 渲染比例和后台活动。HD 界面仍保持清晰。游戏结束后恢复图形设置。</string>
+    <string name="imito_l_b95d5422795a" formatted="false">选择队伍成员或目标。进入世界且没有文本框处于输入状态时可用。</string>
+    <string name="imito_l_652bcc3a4784" formatted="false">物品</string>
+    <string name="imito_l_f957656cfd9e" formatted="false">替换背包</string>
+    <string name="imito_l_c69334032dc1" formatted="false">已占用</string>
+    <string name="imito_l_c6c094bc0054" formatted="false">空</string>
+    <string name="imito_l_134cc91467a9" formatted="false">装备背包…</string>
+    <string name="imito_l_56c5f41dafd0" formatted="false">装备背包</string>
+    <string name="imito_l_885fd3041d12" formatted="false">装备</string>
+    <string name="imito_l_c36d819e7bc6" formatted="false">使用</string>
+    <string name="imito_l_a2d2f83783ab" formatted="false">使用／阅读</string>
+    <string name="imito_l_9fa53e792497" formatted="false">分配到快捷槽位…</string>
+    <string name="imito_l_07733a243d18" formatted="false">背包槽位%s — %s</string>
+    <string name="imito_l_d07d9cce9fd8" formatted="false">%s — 快捷槽位%s</string>
+    <string name="imito_l_569611d44eb2" formatted="false">请选择背包槽位；替换已有背包需要确认。</string>
+    <string name="imito_l_1b1e27cbb1b0" formatted="false">请选择A、B或C组中的物品槽位。</string>
+    <string name="imito_l_412d27af9f32" formatted="false">是否将%s替换为%s？</string>
+    <string name="imito_l_550212dba407" formatted="false">此物品正在使用中，请重试。</string>
+    <string name="imito_l_a6c0c294816f" formatted="false">请先完成当前操作，再移动其他物品。</string>
+    <string name="imito_l_8afd6733ccd5" formatted="false">请先完成交易或关闭银行。</string>
+    <string name="imito_l_cccd0ab05492" formatted="false">请打开商人的购买标签页以出售物品。</string>
+    <string name="imito_l_b1fa10f7693c" formatted="false">请关闭商人窗口以使用此物品，或选择“出售”。</string>
+    <string name="imito_l_6e51ce7ce97f" formatted="false">此窗口需要%s。%s</string>
+    <string name="imito_l_89d6d533bbe1" formatted="false">请检查客户端的AddOns文件。</string>
+    <string name="imito_l_9af909291a3f" formatted="false">天赋将在10级解锁。</string>
+    <string name="imito_l_d4633398b372" formatted="false">此客户端不提供该窗口。</string>
+    <string name="imito_l_b9d69a0ef576" formatted="false">验证文件</string>
+    <string name="imito_l_41c96e64b3f4" formatted="false">游戏文件已验证。</string>
+    <string name="imito_l_402618139e2f" formatted="false">登录帮助</string>
+    <string name="imito_l_932fe96eaf6f" formatted="false">如果 Google 登录页面无法加载，请点按重新加载。然后使用现有 Battle.net 账号的电子邮箱和密码登录。如需设置或找回密码，请在浏览器中使用 Battle.net 账号恢复功能。</string>
+    <string name="imito_l_71c61fac3dfd" formatted="false">游戏在哪里变慢了？当时你在做什么？</string>
+    <string name="imito_l_83775ed8713f" formatted="false">发生了什么问题？在此之前你做了什么？</string>
+    <string name="imito_l_619d55589e2e" formatted="false">发送前请填写简短说明。</string>
+    <string name="imito_l_12fceb49a96c" formatted="false">内存不足</string>
+    <string name="imito_l_a330c2786496" formatted="false">仍然启动</string>
+    <string name="imito_l_3b1a4a0a8e5a" formatted="false">Android 的可用内存很少。请关闭其他应用后重新点按开始游戏，或者尝试继续启动。</string>
+    <string name="imito_l_bd5b50c9b55e" formatted="false">需要 4 KB 内存页</string>
+    <string name="imito_l_f1519806a901" formatted="false">WoW Forever 需要使用 4 KB 内存页的 Android 系统。其他 WoW 客户端仍可使用。</string>
+    <string name="imito_l_ca9adbf1c6a4" formatted="false">点按|cffffd67b命令输入框|r并输入宏。\n\n试试 |cffffd67b/startattack [harm,nodead]|r，点按该快捷栏位置时就会对当前敌人发起近战自动攻击。</string>
+    <string name="imito_l_7a32bb5ffdcb" formatted="false">**3. 选择 ConsolePort**：在**可选插件**中勾选它，点击**应用**，再点击**开始游戏**进行安装。在角色选择界面打开**插件**并启用 ConsolePort。</string>
+    <string name="imito_l_508e44e58573" formatted="false">游戏已关闭。请再次点击开始游戏，或选择报告问题。</string>
+    <string name="imito_l_bf9b6c433668" formatted="false">重新加载 Battle.net 并等待其窗口打开。如果仍停留在此屏幕，请关闭它，然后在主屏幕上选择报告问题。</string>
+    <string name="imito_l_c29b6f60677d" formatted="false">WoW 界面 + 触控移动</string>
+    <string name="imito_l_8e701e2e6557" formatted="false">Touch UI 布局备份</string>
+    <string name="imito_l_bb8406b7cbba" formatted="false">导出布局</string>
+    <string name="imito_l_bb0d4c9b8125" formatted="false">导入布局</string>
+    <string name="imito_l_eb6dd3164d5f" formatted="false">未找到角色布局。请先启用 Touch UI 并进入游戏。</string>
+    <string name="imito_l_adbdf6966a3d" formatted="false">已保存 Touch UI 布局备份。</string>
+    <string name="imito_l_97bade378973" formatted="false">这些布局已存在，或未找到匹配的角色。</string>
+    <string name="imito_l_482632b553be" formatted="false">匹配的角色：%1$d，已跳过：%2$d。导入将替换这些角色的布局和账号的布局副本。</string>
+    <string name="imito_l_355c013becc7" formatted="false">已恢复 Touch UI 布局。</string>
+    <string name="imito_l_c45185e1f3c3" formatted="false">无法打开布局备份。请关闭游戏并检查所选文件。</string>
+    <string name="imito_l_27a2c106c338" formatted="false">无法恢复中断的 Touch UI 布局导入。已保留在本地更改过的文件。</string>
+    <string name="imito_l_9480cc58cc83" formatted="false">视角触控区（拖动以转动视角）</string>
+    <string name="imito_l_d550abb6bdba" formatted="false">使用 CoA64（Box64）</string>
+    <string name="imito_l_233504921d33" formatted="false">无法读取 CoA64 客户端文件。关闭此选项可使用 Ascension.exe。</string>
+    <string name="imito_l_30ab8ec9f106" formatted="false">CoA64 需要有效的 64 位 %1$s 文件。关闭此选项可使用 Ascension.exe。</string>
+    <string name="imito_l_3a9694f38fde" formatted="false">下载适用于 Adreno 850 的 Turnip</string>
+    <string name="imito_l_72bbd63dad52" formatted="false">导入中断后，有布局文件被修改。请在选项中打开 Touch UI 布局备份，以保留当前布局。</string>
+    <string name="imito_l_4dacd1520d11" formatted="false">导入中断后，部分布局文件被修改。其他文件已恢复。是否保留这些修改并完成恢复？</string>
+    <string name="imito_l_932f4beb5cde" formatted="false">保留当前布局</string>
+    <string name="imito_l_bf3833bcea08" formatted="false">已保留当前布局。现在可以启动游戏。</string>
+    <string name="imito_l_d1271223201b" formatted="false">此客户端的布局导入中断。请在选项中打开 Touch UI 布局备份以完成恢复。</string>
+    <string name="imito_l_4c68c488f059" formatted="false">保留文件并解锁</string>
+    <string name="imito_l_deabc032d0b3" formatted="false">请打开启动导入的应用版本以恢复布局。如果该版本的数据不可用，可以保留现有文件并解锁客户端。部分布局可能已经更改。解锁会取消自动恢复。</string>
+    <string name="imito_l_81c0df1bbada" formatted="false">已取消自动恢复，并保留当前文件。</string>
+    <string name="imito_l_513b692c691e" formatted="false">无法读取客户端文件夹。</string>
+    <string name="imito_l_194fbbb42fda" formatted="false">Rebuffed 更新列表中包含未知组件。</string>
+    <string name="imito_l_a909e4a91b83" formatted="false">删除物品...</string>
+    <string name="imito_l_a163ad6edb08" formatted="false">轻点背包格子以移动或交换物品，或轻点装备栏位以装备该物品。</string>
+    <string name="imito_l_74e59b12c243" formatted="false">移除雕文...</string>
+    <string name="imito_l_6c925412a650" formatted="false">选择当前天赋组中已装备的雕文。</string>
+    <string name="imito_l_70d7fac94c14" formatted="false">请先完成当前操作，再移除雕文。</string>
+    <string name="imito_l_03c628c9e56f" formatted="false">轻点要移除的雕文。</string>
+    <string name="imito_l_94c6a899b2b2" formatted="false">正在准备游戏</string>
+    <string name="imito_l_b97afc0fe07c" formatted="false">正在下载游戏文件</string>
+    <string name="imito_l_42738ac2bf50" formatted="false">正在检查游戏文件</string>
+    <string name="imito_l_af7a40748182" formatted="false">正在完成安装</string>
+    <string name="imito_l_10c1282fcb73" formatted="false">下载已暂停</string>
+    <string name="imito_l_7e3ecb6ac9bf" formatted="false">下载已中断</string>
+    <string name="imito_l_f510fae70e6f" formatted="false">无法下载游戏</string>
+    <string name="imito_l_edc8c1345d15" formatted="false">正在估算剩余时间……</string>
+    <string name="imito_l_ac41be3cb896" formatted="false">剩余不到一分钟</string>
+    <string name="imito_l_498331f88a85" formatted="false">约剩余 %1$d 分钟</string>
+    <string name="imito_l_412146d452e9" formatted="false">约剩余 %1$d 小时 %2$d 分钟</string>
+    <string name="imito_l_69c770fea1a0" formatted="false">正在打开 WoW Imito</string>
+    <string name="imito_l_a248a7ddc93c" formatted="false">无法启动游戏。请重试。</string>
+    <string name="imito_l_308f3237ca9e" formatted="false">无法准备图形驱动。请重试。</string>
+    <string name="imito_l_147cb2830419" formatted="false">关于此应用</string>
+    <string name="imito_l_7e8340cc171e" formatted="false">公开版</string>
+    <string name="imito_l_9be2a7db268d" formatted="false">在游戏登录界面登录。轻触账号或密码输入框即可输入。Android 返回键可关闭键盘。</string>
+    <string name="imito_l_fa1865b0218b" formatted="false">请自备 WoW 客户端。应用不附带游戏文件或默认下载链接。通过“游戏文件”选择客户端或下载自己的 ZIP。在“设置 &gt; 设置服务器”中配置服务器。在游戏内登录，或按所选客户端的要求使用登录窗口。</string>
+    <string name="imito_l_2bbb1d28d1e8" formatted="false">第三方组件保留各自的许可证和署名。</string>
+    <string name="imito_l_982e779d5dcb" formatted="false">将画质重置为低、分辨率重置为 %s？</string>
+    <string name="imito_l_f93ac17bc505" formatted="false">使用 %s 分辨率、最低画质，并关闭地面草丛、血液效果及浮动战斗数字？姓名板可能重叠。</string>
+    <string name="imito_l_729dd71e2189" formatted="false">节能模式设置保持不变。“默认图形设置”将恢复常规低画质和 %s。</string>
+    <string name="imito_l_f6d17cbe5d41" formatted="false">下载的客户端缺少 Wow.exe。自定义服务器需要标准 WoW 3.3.5a 可执行文件。</string>
+    <string name="imito_l_8c36da84a48c" formatted="false">正在查找 WoW 客户端……</string>
+    <string name="imito_l_ea8bc193a8e5" formatted="false">正在检查客户端……</string>
+    <string name="imito_l_7ffb66c2766a" formatted="false">正在准备触控操作……</string>
+    <string name="imito_l_94dff302d974" formatted="false">正在应用游戏和显示设置……</string>
+    <string name="imito_l_88bf641d83e4" formatted="false">正在准备 The Burning Crusade 的操作界面……</string>
+    <string name="imito_l_37568ba63b81" formatted="false">正在准备 WoW 的触控操作……</string>
+    <string name="imito_l_0213409fdfe8" formatted="false">正在准备插件 %1$s/%2$s - %3$s</string>
+    <string name="imito_l_7600f7445bea" formatted="false">正在检查图形功能……</string>
+    <string name="imito_l_c003672e7f3b" formatted="false">正在启动 Battle.net……</string>
+    <string name="imito_l_c643721ca83c" formatted="false">正在安装 Battle.net……</string>
+    <string name="imito_l_01b1f49aaa21" formatted="false">正在重新加载 Battle.net · 下载将继续……</string>
+    <string name="imito_l_8b00b3201a3c" formatted="false">正在关闭……</string>
+    <string name="imito_l_57e88608dc68" formatted="false">WoW Forever · 正在完成安装……</string>
+    <string name="imito_l_11c09ed5b7ff" formatted="false">WoW Forever 更新需要处理%1$s</string>
+    <string name="imito_l_99749bccb72f" formatted="false">WoW Forever · 下载已暂停%1$s</string>
+    <string name="imito_l_32f0ebd45001" formatted="false">正在下载 WoW Forever%1$s · %2$s MB/s</string>
+    <string name="imito_l_faaaab27960e" formatted="false">请登录 · 游戏正在下载%1$s · %2$s MB/s</string>
+    <string name="imito_l_c9c67e9698f2" formatted="false">正在加载 Battle.net · 下载进行中%1$s · %2$s MB/s</string>
+    <string name="imito_l_83be0a10175b" formatted="false">WoW Forever · 已安装</string>
+    <string name="imito_l_21fbdfd1607a" formatted="false">登录 Battle.net</string>
+    <string name="imito_l_f4f8e9189e43" formatted="false">Battle.net · 正在检查 WoW Forever</string>
+    <string name="imito_l_7b3ffd811a38" formatted="false">Battle.net 加载时间比预期更长</string>
+    <string name="imito_l_8a5e7b77422b" formatted="false">WoW Forever · 正在修复游戏文件%1$s</string>
+    <string name="imito_l_107df413b8f5" formatted="false">WoW Forever · 正在扫描游戏文件%1$s</string>
+    <string name="imito_l_1df618e6bd38" formatted="false">WoW Forever · 正在准备下载%1$s</string>
+    <string name="imito_l_d99ba2b9c664" formatted="false">WoW Forever · 正在初始化%1$s</string>
+    <string name="imito_l_31b12e032eb7" formatted="false">WoW Forever · 正在准备%1$s</string>
+    <string name="imito_l_8a577424a298" formatted="false">WoW Forever · 正在下载%1$s</string>
+    <string name="imito_l_fcb38bf98605" formatted="false">WoW Forever · 正在安装%1$s</string>
+    <string name="imito_l_8022afff014d" formatted="false">WoW Forever · 已完成%1$s</string>
+    <string name="imito_l_bb802808fc59" formatted="false">WoW Forever · 正在等待%1$s</string>
+    <string name="imito_l_b8905b3b83a1" formatted="false">WoW Forever · 已暂停%1$s</string>
+    <string name="imito_l_3700ad782610" formatted="false">WoW Forever · 正在扫描%1$s</string>
+    <string name="imito_l_f1d74822c589" formatted="false">WoW Forever · 正在验证%1$s</string>
+    <string name="imito_l_075f90bb8c80" formatted="false">个人资料菜单 &gt; Log Out</string>
+    <string name="imito_l_975e19546afb" formatted="false">在 Play 按钮上方选择 WoW 账号</string>
+    <string name="imito_l_2c2be10244aa" formatted="false">WoW Forever · 需要 8 GB 内存</string>
+    <string name="imito_l_ae379f3bbbcc" formatted="false">游戏启动时间比平时更长。</string>
+    <string name="imito_l_90e5b0ba5ca8" formatted="false">你可以继续等待，或取消启动并在设置中选择“报告问题”。</string>
+    <string name="imito_l_b9ad2e4e8954" formatted="false">继续等待</string>
+    <string name="imito_l_bac12ce8d833" formatted="false">取消启动</string>
+    <string name="imito_l_7514e4fa65ff" formatted="false">仍在等待游戏启动。你可以随时取消启动。</string>
+    <string name="imito_l_f8b932fc23a0" formatted="false">正在取消启动……</string>
+    <string name="imito_l_bbb7b7a9d1cb" formatted="false">正在启动游戏</string>
+    <string name="imito_l_3f75e7e6587a" formatted="false">正在等待游戏的第一帧画面</string>
+    <string name="imito_l_b3aed5a829c4" formatted="false">已收到游戏画面</string>
+    <string name="imito_l_f673b7302083" formatted="false">正在准备游戏运行环境</string>
+    <string name="imito_l_fd30e8ef4268" formatted="false">已用时 %1$s 秒 - 正在检查压缩包内容和可用存储空间。</string>
+    <string name="imito_l_ab80b355aa3b" formatted="false">解压后的总大小未知；已检查 20 GiB 的存储空间需求。已解压 %.2f GiB。</string>
+    <string name="imito_l_8c844e9abc31" formatted="false">当前：|cffffffff%s|r\n重载后：|cffffd100%s|r</string>
+    <string name="imito_l_ccfc53fcbd49" formatted="false">插件</string>
+    <string name="imito_l_162fa2b2f650" formatted="false">聊天语言：%s</string>
+    <string name="imito_l_df106af3711c" formatted="false">界面大小：%s</string>
+    <string name="imito_l_15a2c420aec7" formatted="false">无法加载控制器界面：%s</string>
+    <string name="imito_l_7a7ad3cc857d" formatted="false">无法加载触控界面：%s</string>
+    <string name="imito_l_f5e874c584b4" formatted="false">%s暂不可用。</string>
+    <string name="imito_l_ed7b37714a43" formatted="false">服务器已保存：%s</string>
+    <string name="imito_l_0b545a58df53" formatted="false">设置、退出角色或退出游戏。</string>
+    <string name="imito_l_e68e60c40e50" formatted="false">启用插件，然后应用并重载界面。</string>
+    <string name="imito_l_11ce2cb082ac" formatted="false">调整控件大小、位置或镜像布局，也可开始教程。</string>
+    <string name="imito_l_c749db997adb" formatted="false">调整游戏其他窗口的位置。</string>
+    <string name="imito_l_6c9a46006b2d" formatted="false">替换或移除已分配的法术和宏。</string>
+    <string name="imito_l_f11730f9ab10" formatted="false">选择天赋，培养角色。</string>
+    <string name="imito_l_2e3c9c794619" formatted="false">查看你的位置，双指缩放地图。</string>
+    <string name="imito_l_66c6e5e4de6b" formatted="false">查看公会成员和信息。</string>
+    <string name="imito_l_63fde864d592" formatted="false">寻找地下城队伍。</string>
+    <string name="imito_l_67446e8e3799" formatted="false">寻找一起冒险的玩家。</string>
+    <string name="imito_l_f11c6ce85120" formatted="false">查看已装备物品、属性和数值。</string>
+    <string name="imito_l_20c7e8bb5c48" formatted="false">浏览已学法术并分配到栏位。</string>
+    <string name="imito_l_cbd8a6b6b1b1" formatted="false">阅读已接受的任务，追踪或放弃任务。</string>
+    <string name="imito_l_78226fdb7c1d" formatted="false">将任务链接插入聊天草稿。</string>
+    <string name="imito_l_c39190362b10" formatted="false">拔出或收起已装备的武器。</string>
+    <string name="imito_l_438108ebc114" formatted="false">选择角色掌握的语言。</string>
+    <string name="imito_l_88109a5d1067" formatted="false">创建宏并分配到法术栏位。</string>
+    <string name="imito_l_e6accdfb9087" formatted="false">打开制造、采集及专业技能。</string>
+    <string name="imito_l_1c05cd99b1a4" formatted="false">查看 PvP 选项、队伍和排队信息。</string>
+    <string name="imito_l_83b9f8d81aa7" formatted="false">查看 PvP 选项和战场排队信息。</string>
+    <string name="imito_l_f36ed9b20823" formatted="false">使用、装备、对比或链接物品。</string>
+    <string name="imito_l_403d3fd18777" formatted="false">查看好友、发送密语或邀请玩家。</string>
+    <string name="imito_l_e66fc62abac5" formatted="false">管理团队及其成员。</string>
+    <string name="imito_l_940956b7671c" formatted="false">浏览并加入团队。</string>
+    <string name="imito_l_72cf8a223765" formatted="false">查看你在各阵营的声望。</string>
+    <string name="imito_l_c44657f458e0" formatted="false">查看你拥有的代币和货币。</string>
+    <string name="imito_l_e2fc002b9c08" formatted="false">浏览已完成的成就和目标。</string>
+    <string name="imito_l_80f6a428040e" formatted="false">查看和管理已安排的活动。</string>
+    <string name="imito_l_84f5cb314abd" formatted="false">打开游戏帮助与支持。</string>
+    <string name="imito_l_15981304f884" formatted="false">下载客户端</string>
+    <string name="imito_l_58d0c9958ff9" formatted="false">下载前正在检查手机和 SD 卡。</string>
+    <string name="imito_l_e56e9359c64e" formatted="false">现有客户端</string>
+    <string name="imito_l_0449b57682a5" formatted="false">使用现有客户端</string>
+    <string name="imito_l_024bf14c217a" formatted="false">使用现有客户端，仅下载所需更新。</string>
+    <string name="imito_l_3d1c138df7a5" formatted="false">继续下载此客户端？已完成的文件将保留。</string>
+    <string name="imito_l_64df08a90959" formatted="false">未找到匹配的客户端。如果已复制，请选择其文件夹。仅在需要新副本时下载。</string>
+    <string name="imito_l_15bb395509aa" formatted="false">下载新客户端</string>
+    <string name="imito_l_b90c5ba4ca4a" formatted="false">下载会在后台继续，你可以最小化应用。</string>
+    <string name="imito_l_c10a5961a856" formatted="false">正在检查官方下载列表…</string>
+    <string name="imito_l_0971e75f4a7b" formatted="false">此文件夹已存在。请在“游戏文件”中选择现有客户端。</string>
+    <string name="imito_l_07919ae1187b" formatted="false">已找到现有客户端。请在“游戏文件”中选择它；未下载新副本。</string>
+    <string name="imito_l_7eb409f77298" formatted="false">此次下载需要 %.2f GiB 可用空间，包含安装所需空间。</string>
+    <string name="imito_l_c47510a5f451" formatted="false">下载已中断。检查网络和存储空间，然后点击“继续”。</string>
+    <string name="imito_l_8c8bee8d134d" formatted="false">请先在“游戏文件”中允许存储访问。</string>
+    <string name="imito_l_14b983a06fad" formatted="false">下载前请关闭游戏。</string>
+    <string name="imito_l_984efa46504a" formatted="false">正在下载客户端文件</string>
+    <string name="imito_l_b7d842f44e91" formatted="false">正在检查文件和可用空间…</string>
+    <string name="imito_l_9597f24dcea2" formatted="false">选择游戏文件夹</string>
+    <string name="imito_l_a69c4dece144" formatted="false">存储位置</string>
+    <string name="imito_l_15ab574345cf" formatted="false">正在下载</string>
+    <string name="imito_l_fcae5c55df71" formatted="false">删除已下载的客户端？</string>
+    <string name="imito_l_c34b658fa93a" formatted="false">访问游戏文件夹</string>
+    <string name="imito_l_3664e8f0165e" formatted="false">打开 Android 设置</string>
+    <string name="imito_l_cb46643d1aaf" formatted="false">检查客户端</string>
+    <string name="imito_l_0a28a3a23c57" formatted="false">正在识别你的 WoW 客户端…</string>
+    <string name="imito_l_2dcca4b2e59e" formatted="false">从 %1$s 删除此应用记录的下载文件？你复制或修改的文件及保存的设置将保留，其他文件夹不受影响。</string>
+    <string name="imito_l_46a44e9c53e7" formatted="false">请输入 ZIP 文件的 HTTP 或 HTTPS 直链。</string>
+    <string name="imito_l_4aecd73e6535" formatted="false">请输入不含用户名或密码的 HTTP 或 HTTPS ZIP 直链。</string>
+    <string name="imito_l_d09332037631" formatted="false">删除文件前请暂停下载。</string>
+    <string name="imito_l_f6be2f7de252" formatted="false">无法访问此文件夹。请选择 Android/data 和 Android/obb 之外的文件夹。</string>
+    <string name="imito_l_aa5f3da24b36" formatted="false">请在“游戏文件”中选择受支持的客户端。</string>
+    <string name="imito_l_16f118f06cdf" formatted="false">客户端下载尚未完成。</string>
+    <string name="imito_l_7be3a2cdc610" formatted="false">SD 卡 / 外部存储（%1$s）</string>
+    <string name="imito_l_0da695fedde1" formatted="false">下载文件夹无效。</string>
+    <string name="imito_l_133f51112bb9" formatted="false">无法读取下载文件夹。</string>
+    <string name="imito_l_8fd5a2039e9e" formatted="false">在“游戏文件”中选择手机或 SD 卡上已有的客户端、下载受支持的客户端，或输入 ZIP 文件的直链。</string>
+    <string name="imito_l_fb821ba8ef5f" formatted="false">下载会在后台继续。已有客户端会直接使用，不会再复制一份。客户端就绪后，选择“开始游戏”。在“设置 &gt; 设置服务器”中填写服务器地址，然后在游戏内登录。</string>
+    <string name="imito_l_5f2d704d6e96" formatted="false">本应用不包含游戏文件。你可以在“游戏文件”中选择已有客户端、使用 ZIP 直链，或从官方来源下载受支持的客户端。</string>
+    <string name="imito_l_6b6d379dd1e8" formatted="false">选择受支持的客户端，即可从官方来源下载。应用会先检查设备上是否已有该客户端。下载会在后台继续。</string>
+    <string name="imito_l_f8d132d3846d" formatted="false">节表不完整</string>
+    <string name="imito_l_038e8d29b954" formatted="false">节数据不完整</string>
+    <string name="imito_l_cb824fd9b04e" formatted="false">取消勾选内置插件会将其停用，并保留其文件。</string>
+    <string name="imito_l_9b0e3602cbfc" formatted="false">无法创建设置文件夹。</string>
+    <string name="imito_l_00b4162d32dc" formatted="false">无法禁用测试诊断功能。</string>
+    <string name="imito_l_e5e5eb669861" formatted="false">无法安装触控控件：%s</string>
+    <string name="imito_l_32b4a551a029" formatted="false">无法读取游戏设置。</string>
+    <string name="imito_l_7add09dd2e36" formatted="false">无法读取或准备游戏设置。请检查存储访问权限后重试。</string>
+    <string name="imito_l_330ffbadfc99" formatted="false">无法读取或写入游戏设置。</string>
+    <string name="imito_l_90e60c101e76" formatted="false">无法读取或写入游戏服务器设置。</string>
+    <string name="imito_l_47db6434bb7f" formatted="false">无法读取游戏服务器设置。</string>
+    <string name="imito_l_018933e538df" formatted="false">无法安全地禁用测试诊断功能。</string>
+    <string name="imito_l_3a2004b241dc" formatted="false">无法安全地保存准备状态。</string>
+    <string name="imito_l_0bf169cb852d" formatted="false">无法安全地保存服务器地址。</string>
+    <string name="imito_l_7dc5eedfa4b6" formatted="false">无法保存帧节奏设置。</string>
+    <string name="imito_l_8794a6bd2150" formatted="false">无法保存游戏设置。请检查存储访问权限和可用空间。</string>
+    <string name="imito_l_a0083ebe273c" formatted="false">无法保存图形重置状态。</string>
+    <string name="imito_l_f0bf532cacee" formatted="false">无法保存准备状态。请检查存储访问权限和可用空间。</string>
+    <string name="imito_l_50e52386ac11" formatted="false">无法保存所请求的最终用户许可协议和使用条款接受状态。</string>
+    <string name="imito_l_4324c3281342" formatted="false">无法存储服务器地址。</string>
+    <string name="imito_l_fc564bd22801" formatted="false">无法读取客户端文件。</string>
+    <string name="imito_l_e24a5a3da72b" formatted="false">无法保存安装会话。</string>
+    <string name="imito_l_22298438bb4a" formatted="false">Rebuffed 归档文件不完整：%s。请完成整个客户端的复制。</string>
+    <string name="imito_l_90caf0045fc0" formatted="false">Rebuffed 内容清单无效。</string>
+    <string name="imito_l_dd73a1d98d54" formatted="false">Rebuffed 内容清单无效。请先在电脑上更新完整客户端。</string>
+    <string name="imito_l_572074f67ff3" formatted="false">Rebuffed 内容清单中的归档文件名无效。</string>
+    <string name="imito_l_c2fedea0afb7" formatted="false">游戏数据归档文件无效：%s</string>
+    <string name="imito_l_7e91f000ef54" formatted="false">游戏设置无效。</string>
+    <string name="imito_l_fd7b0fcf0b49" formatted="false">客户端组件缺失或不完整：%s</string>
+    <string name="imito_l_467337d26506" formatted="false">游戏数据缺失或不完整：%s</string>
+    <string name="imito_l_2116450033f6" formatted="false">必需的客户端库缺失或无效：%s。请先从同一完整游戏客户端中恢复该文件，再开始游戏。</string>
+    <string name="imito_l_7515729b9efc" formatted="false">未找到完整的 WoW 客户端。请选择包含游戏可执行文件和 Data 的文件夹。</string>
+    <string name="imito_l_73ef2f551d86" formatted="false">请选择包含 Wow.exe 或 Ascension.exe 以及 Data 的文件夹。</string>
+    <string name="imito_l_c0ca11fbb83a" formatted="false">Data 文件夹缺少语言文件。</string>
+    <string name="imito_l_5aa93faf4984" formatted="false">TBC 客户端缺少语言数据归档文件。</string>
+    <string name="imito_l_eaea0c4fcf9c" formatted="false">客户端的 Data 文件夹缺失。请复制完整游戏文件，或重新连接其所在的存储设备。</string>
+    <string name="imito_l_9b30472d575f" formatted="false">客户端的 Data 语言文件夹缺失。</string>
+    <string name="imito_l_4cd33d05b72d" formatted="false">下载的游戏尚未准备就绪。</string>
+    <string name="imito_l_d32f791c69d1" formatted="false">游戏可执行文件的导入表无效。请恢复完整客户端。</string>
+    <string name="imito_l_57820d435891" formatted="false">游戏文件夹必须可读写。</string>
+    <string name="imito_l_e9d3159aa51f" formatted="false">游戏文件夹必须可读写。请检查存储访问权限。</string>
+    <string name="imito_l_fa4e5a5bedd2" formatted="false">此客户端不支持这个文字渲染选项。</string>
+    <string name="imito_l_feca541b73af" formatted="false">未知的游戏可执行文件</string>
+    <string name="imito_l_f38cbde6065e" formatted="false">无法识别 rebuffed.dll。请使用完整的 Frostmourne Rebuffed 客户端。</string>
+    <string name="imito_l_5a83d6394546" formatted="false">设置路径不安全。</string>
+    <string name="imito_l_a3e9a3fd985b" formatted="false">临时路径不安全。</string>
+    <string name="imito_l_59ea515ddf7c" formatted="false">不支持此 Rebuffed 归档文件头：%s</string>
+    <string name="imito_l_8b8177f77c64" formatted="false">更新已中断。</string>
+    <string name="imito_l_ebc884bf370e" formatted="false">更新大小发生了变化。</string>
+    <string name="imito_l_5876b1b0f581" formatted="false">请使用原版 WoW 客户端：1.12.1 / 1.12.2、2.4.3 或 3.3.5a。</string>
+    <string name="imito_l_92c86d29390c" formatted="false">需要 Wow.exe（CoA 则为 Ascension.exe）以及完整的 Data 文件夹。</string>
+    <string name="imito_l_052daa868046" formatted="false">安装会话已更改。</string>
+    <string name="imito_l_3e54dc6b1f8b" formatted="false">更新校验和已更改。</string>
+    <string name="imito_l_3d4805519f6c" formatted="false">%s 位客户端组件无效：%s</string>
+    <string name="imito_l_37f35da92ebc" formatted="false">诊断信息和你的说明将在 GitHub 上公开。请勿填写密码或个人信息。</string>
+    <string name="imito_l_a223cdf9b960" formatted="false">开启自动报告？</string>
+    <string name="imito_l_d3531ffede85" formatted="false">返回启动器时会发送新的崩溃报告。</string>
+    <string name="imito_l_ff487b469c71" formatted="false">报告将保存，并在报告服务可用时发送。</string>
+    <string name="imito_l_ff7be98a112b" formatted="false">发送前请选择问题类型并添加说明。</string>
+    <string name="imito_l_034c0bf4c77d" formatted="false">选择是否在返回启动器时报告新的崩溃。</string>
+    <string name="imito_l_7aa98c0a1681" formatted="false">通过 Android 保存或分享诊断文件。</string>
+    <string name="imito_l_c35b7c980353" formatted="false">报告问题或管理诊断报告。</string>
+    <string name="imito_l_57cb2dba0fd7" formatted="false">自动报告：开启</string>
+    <string name="imito_l_5e7bf14c0fcf" formatted="false">自动报告：关闭</string>
+    <string name="imito_l_06a8400d6479" formatted="false">导出报告文件</string>
+    <string name="imito_l_556d19d720a5" formatted="false">导出报告</string>
+    <string name="imito_l_7b059e7887ca" formatted="false">游戏报告</string>
+    <string name="imito_l_ef23cb3f9029" formatted="false">发生了什么？（选填）</string>
+    <string name="imito_l_15415b4e785e" formatted="false">保存待发送</string>
+    <string name="imito_l_3664895579f0" formatted="false">导出</string>
+    <string name="imito_l_ea7e47778b32" formatted="false">打开报告</string>
+    <string name="imito_l_2ef6d23987a5" formatted="false">报告已发送给开发者。</string>
+    <string name="imito_l_f8f8d286e29f" formatted="false">已收到。正在等待 GitHub 确认。</string>
+    <string name="imito_l_c66c0afeda38" formatted="false">发送失败。你可以改为导出报告。</string>
+    <string name="imito_l_22f6099fce36" formatted="false">报告已过期。请创建新报告。</string>
+    <string name="imito_l_17f5b2380e22" formatted="false">已取消自动发送。</string>
+    <string name="imito_l_1569d39b1e1c" formatted="false">已保存。正在等待报告服务更新。</string>
+    <string name="imito_l_7a147dd2f369" formatted="false">已保存。返回启动器后继续发送。</string>
+    <string name="imito_l_175546b1ab11" formatted="false">报告已保存。返回启动器时会重试发送。</string>
+    <string name="imito_l_e7ee7d336c89" formatted="false">无法准备报告。请重试。</string>
+    <string name="imito_l_bad785f83037" formatted="false">无法保存报告。请重试。</string>
+    <string name="imito_l_f0ef4a99c182" formatted="false">没有可用的浏览器。</string>
+    <string name="imito_l_13c648a52f83" formatted="false">将诊断文件保存到设备，或选择应用分享。</string>
+    <string name="imito_l_74a883a037bc" formatted="false">设置</string>
+    <string name="imito_l_bfd402b2f6f3" formatted="false">登录</string>
+    <string name="imito_l_bbd173ef813f" formatted="false">游戏服务器</string>
+    <string name="imito_l_045d9ab45d0b" formatted="false">游戏账号</string>
+    <string name="imito_l_8dc4d9048323" formatted="false">游戏分辨率</string>
+    <string name="imito_l_02b14109907d" formatted="false">下次启动时应用于此客户端。更高的分辨率需要更强的性能。</string>
+    <string name="imito_l_2c0b6a3fc4f8" formatted="false">已保存分辨率 %1$s，将在下次启动时生效。</string>
+    <string name="imito_l_0e32a5bbc8e6" formatted="false">客户端与服务器</string>
+    <string name="imito_l_bcbabf142675" formatted="false">更新选中的客户端</string>
+    <string name="imito_l_256c5c044b73" formatted="false">在官方启动器中选择账号或退出登录。游戏会等待你完成选择。</string>
+    <string name="imito_l_e93d39dd0728" formatted="false">打开启动器时搜索。关闭后，可使用搜索按钮查找客户端。</string>
+    <string name="imito_l_a2ce5fe8cf61" formatted="false">可选择 30、40、50 或 60 FPS。在启动器中开启节能模式后，此上限才会生效。</string>
+    <string name="imito_l_ab241b19785a" formatted="false">低画质和默认分辨率。应用前需确认。</string>
+    <string name="imito_l_cb77934aae52" formatted="false">640 x 360 分辨率和最低画质。保留当前节能模式设置。</string>
+    <string name="imito_l_76d476223029" formatted="false">游戏内输入</string>
+    <string name="imito_l_67218fc5aaa3" formatted="false">自动显示屏幕键盘</string>
+    <string name="imito_l_6b7f5267b287" formatted="false">点击游戏中的文本框时打开键盘。若使用实体键盘，可关闭此选项。</string>
+    <string name="imito_l_87cf4f2f7df6" formatted="false">自动放大文本框</string>
+    <string name="imito_l_f3429ca028e4" formatted="false">屏幕键盘打开时，放大当前文本框。</string>
+    <string name="imito_l_214708c4e8ac" formatted="false">使用手柄游玩</string>
+    <string name="imito_l_f32dcaaa2919" formatted="false">蓝牙／USB 手柄</string>
+    <string name="imito_l_a3542cd337c6" formatted="false">使用已连接到 Android 的手柄。在游戏插件菜单中选择 ConsolePort，即可显示手柄界面。</string>
+    <string name="imito_l_8d36a6a8bab4" formatted="false">手柄按键标识：%1$s</string>
+    <string name="imito_l_94a7cbc8de13" formatted="false">手柄按键标识</string>
+    <string name="imito_l_d461a493a375" formatted="false">自动</string>
+    <string name="imito_l_15009806447d" formatted="false">ConsolePort 组合键：%1$s</string>
+    <string name="imito_l_2ded4105603d" formatted="false">ConsolePort 操作层</string>
+    <string name="imito_l_cf74e573d267" formatted="false">选择两个肩键来切换 ConsolePort 操作层，另外两个肩键保留动作栏位。下次启动游戏时生效。</string>
+    <string name="imito_l_72a0fd0fc5fb" formatted="false">手柄指南</string>
+    <string name="imito_l_87372789f37c" formatted="false">第二屏幕控制</string>
+    <string name="imito_l_31c4d4ed7321" formatted="false">启动游戏时选择第二块屏幕。队友选择、触控板和键盘操作同一个游戏会话。默认关闭，下次启动时生效。</string>
+    <string name="imito_l_d67c05cd35c4" formatted="false">支持项目</string>
+    <string name="imito_l_4ff547c5a3da" formatted="false">通过 Stripe 或 Buy Me a Coffee 支持开发。</string>
+    <string name="imito_l_5808deaecd58" formatted="false">应用更新</string>
+    <string name="imito_l_1a41a90e05a6" formatted="false">自动更新 WoW Imito</string>
+    <string name="imito_l_95d45cfef343" formatted="false">下载应用新版本并从启动器安装。可能使用 Wi-Fi 或移动数据。Android 可能要求授予安装权限或确认安装。</string>
+    <string name="imito_l_149678faf218" formatted="false">帮助与应用信息</string>
+    <string name="imito_l_713d1b8a259a" formatted="false">点击窗口顶部的“报告问题”，查看所选客户端的报告。</string>
+    <string name="imito_l_4993686ed817" formatted="false">关于 WoW Imito</string>
+    <string name="imito_l_aa98147ac67a" formatted="false">正在启动……</string>
+    <string name="imito_l_3288a5a29ff9" formatted="false">正在检查设备……</string>
+    <string name="imito_l_8bcaee3c780f" formatted="false">正在检查更新……</string>
+    <string name="imito_l_6146e390d0ee" formatted="false">正在检查游戏文件……</string>
+    <string name="imito_l_2a0c5055806a" formatted="false">正在更新游戏文件……</string>
+    <string name="imito_l_1b01b7043c34" formatted="false">正在等待连接……</string>
+    <string name="imito_l_5f04ae9ed6a8" formatted="false">正在连接……</string>
+    <string name="imito_l_c0c677726434" formatted="false">正在准备游戏文件……</string>
+    <string name="imito_l_d93fcfd4f361" formatted="false">正在准备插件……</string>
+    <string name="imito_l_c67ac0bce9e1" formatted="false">正在重置图形设置……</string>
+    <string name="imito_l_610fbac4586e" formatted="false">更新已暂停。</string>
+    <string name="imito_l_e3a051c43f3e" formatted="false">请先完成更新再开始游戏。</string>
+    <string name="imito_l_858e4ba7a29f" formatted="false">暂停</string>
+    <string name="imito_l_d640c7421da0" formatted="false">继续</string>
+    <string name="imito_l_0747c96a23db" formatted="false">继续</string>
+    <string name="imito_l_a59981d65720" formatted="false">节能模式 FPS 上限</string>
+    <string name="imito_l_c65d9ff6580d" formatted="false">通过“游戏文件”选择 WoW 客户端。</string>
+    <string name="imito_l_6b04c114eb0c" formatted="false">选择游戏客户端</string>
+    <string name="imito_l_caece0c6a771" formatted="false">选择存储位置</string>
+    <string name="imito_l_281d05fc8b8d" formatted="false">客户端不可用</string>
+    <string name="imito_l_898cb8edbee4" formatted="false">此客户端不支持自动更新。</string>
+    <string name="imito_l_864cca2e47bb" formatted="false">请先关闭 WoW Forever 和 Battle.net，然后重新打开此选项。</string>
+    <string name="imito_l_675ab5ba732f" formatted="false">更新文件夹不安全。</string>
+    <string name="imito_l_bf7362c95f4f" formatted="false">请先完成上一个客户端的更新。</string>
+    <string name="imito_l_63cff62d941b" formatted="false">更新校验和不匹配。请继续以重新下载该文件。</string>
+    <string name="imito_l_3f055f952ccc" formatted="false">此提供方没有数据块历史记录。</string>
+    <string name="imito_l_ac70f5d8294e" formatted="false">更新分块的校验和不匹配。请继续以重试。</string>
+    <string name="imito_l_5b7154f62576" formatted="false">更新的字节范围不正确。</string>
+    <string name="imito_l_d3e738b5ec91" formatted="false">更新服务器暂时不可用。</string>
+    <string name="imito_l_a7e3d5031416" formatted="false">更新服务器返回了 HTTP %s。</string>
+    <string name="imito_l_be8b98fbd9b8" formatted="false">更新数据使用了非预期的编码。</string>
+    <string name="imito_l_3b752d5be503" formatted="false">更新响应的大小不正确。</string>
+    <string name="imito_l_760aabd58f4c" formatted="false">收到的更新数据超出了预期大小。</string>
+    <string name="imito_l_798b23f80b89" formatted="false">更新传输已中断。</string>
+    <string name="imito_l_57e5a4cc1ff5" formatted="false">更新列表过大。</string>
+    <string name="imito_l_aef60f6ef7b9" formatted="false">更新列表的传输已中断。</string>
+    <string name="imito_l_b175639dd548" formatted="false">更新检查失败（HTTP %s）。</string>
+    <string name="imito_l_b80f4156d9fe" formatted="false">更新校验和不匹配。请继续以重试。</string>
+    <string name="imito_l_f105f1f7a7d8" formatted="false">更新重定向无效。</string>
+    <string name="imito_l_6ad2fe4088e2" formatted="false">更新重定向次数过多。</string>
+    <string name="imito_l_0cdd7b48207e" formatted="false">客户端文件在验证过程中发生了变化。</string>
+    <string name="imito_l_6852b5176778" formatted="false">更新验证范围无效。</string>
+    <string name="imito_l_d75b4e01cdb5" formatted="false">更新服务器未提供所需的验证范围。</string>
+    <string name="imito_l_ba0013b71b27" formatted="false">更新验证已中断。</string>
+    <string name="imito_l_74a1c573825c" formatted="false">更新验证范围过大。</string>
+    <string name="imito_l_08284805de7b" formatted="false">无法创建更新文件夹。</string>
+    <string name="imito_l_4feb98e343c7" formatted="false">更新状态无效。</string>
+    <string name="imito_l_31db69aefe06" formatted="false">更新状态不安全。</string>
+    <string name="imito_l_356688fbc394" formatted="false">不支持此 Rebuffed 更新列表。</string>
+    <string name="imito_l_5623bc67b088" formatted="false">Rebuffed 组件无效。</string>
+    <string name="imito_l_33c0b3d7374d" formatted="false">Rebuffed 归档文件列表无效。</string>
+    <string name="imito_l_34a522752911" formatted="false">Rebuffed 归档文件名无效。</string>
+    <string name="imito_l_d8b2bcd4afad" formatted="false">Rebuffed 渠道重复。</string>
+    <string name="imito_l_0fe2667178af" formatted="false">此客户端的更新渠道不可用。</string>
+    <string name="imito_l_f30291cbc1fc" formatted="false">Rebuffed 更新条目无效。</string>
+    <string name="imito_l_c8596e71b8d2" formatted="false">Rebuffed 更新校验和无效。</string>
+    <string name="imito_l_6ced0fd61dfb" formatted="false">Rebuffed 更新大小无效。</string>
+    <string name="imito_l_80ac5917b7d8" formatted="false">不支持此 Rebuffed 更新组件。</string>
+    <string name="imito_l_508a277c6f6f" formatted="false">更新中包含保留的归档条目。</string>
+    <string name="imito_l_6986005fd79f" formatted="false">更新列表大小无效。</string>
+    <string name="imito_l_11e99e19e53e" formatted="false">归档条目重复。</string>
+    <string name="imito_l_107b35238439" formatted="false">更新列表超出了客户端大小限制。</string>
+    <string name="imito_l_4f30d8fe2b75" formatted="false">Rebuffed 更新列表不完整。</string>
+    <string name="imito_l_1c37713ad441" formatted="false">服务器发布了另一个更新。请重试。</string>
+    <string name="imito_l_dc26786c5eaf" formatted="false">缺少必需的游戏归档文件。请先添加完整客户端。</string>
+    <string name="imito_l_4ccdeb7d6818" formatted="false">请先完成上一次更新。</string>
+    <string name="imito_l_2faf44a2edfa" formatted="false">已存在一个非预期的暂存归档文件。</string>
+    <string name="imito_l_f9b0e20c0fab" formatted="false">客户端归档文件未通过验证。请继续以重试。</string>
+    <string name="imito_l_aa7c2312eb9c" formatted="false">又有一个更新可用。请继续以完成更新。</string>
+    <string name="imito_l_1b8be9b801d1" formatted="false">客户端归档文件在更新过程中发生了变化。</string>
+    <string name="imito_l_7781effff5df" formatted="false">更新分块不安全。</string>
+    <string name="imito_l_863e06e25956" formatted="false">更新此客户端前，请先关闭两个应用版本中的游戏。</string>
+    <string name="imito_l_447784e51a1e" formatted="false">此客户端正在使用中。请关闭游戏或等待其更新完成。</string>
+    <string name="imito_l_1aafebb3422d" formatted="false">请先完成中断的客户端更新，再点击“开始游戏”。</string>
+    <string name="imito_l_65413b42b64a" formatted="false">游戏客户端在启动过程中发生了变化。</string>
+    <string name="imito_l_eb4e965ee409" formatted="false">客户端准备尚未完成。</string>
+    <string name="imito_l_6623d0cb87d2" formatted="false">未知的更新提供方。</string>
+    <string name="imito_l_57c79f30245c" formatted="false">此更新格式需要较新版本的应用。</string>
+    <string name="imito_l_08e13ca0a285" formatted="false">更新版本无效。</string>
+    <string name="imito_l_c203b6228c34" formatted="false">Epoch 更新来源不符合预期。</string>
+    <string name="imito_l_facb23c02f13" formatted="false">CoA 更新来源不符合预期。</string>
+    <string name="imito_l_1aa4a060a615" formatted="false">Epoch 文件来源不符合预期。</string>
+    <string name="imito_l_d3e344860f2d" formatted="false">更新文件数量无效。</string>
+    <string name="imito_l_4e4f271d042b" formatted="false">更新路径重复。</string>
+    <string name="imito_l_4b5988e767b4" formatted="false">更新大小无效。</string>
+    <string name="imito_l_a7f1fbe72f12" formatted="false">更新 URL 无效。</string>
+    <string name="imito_l_adaec2f1fcdb" formatted="false">更新分块数量过多。</string>
+    <string name="imito_l_75e13bc1d52c" formatted="false">更新分块布局无效。</string>
+    <string name="imito_l_4a8bc4b9d4e1" formatted="false">更新分块不完整。</string>
+    <string name="imito_l_3c653b8ae99d" formatted="false">客户端更新错误或为空。</string>
+    <string name="imito_l_8bd5b5047c42" formatted="false">客户端更新列表无效。</string>
+    <string name="imito_l_6607bd3e7af4" formatted="false">更新地址不受信任。</string>
+    <string name="imito_l_546bb69428d9" formatted="false">更新路径不安全。</string>
+    <string name="imito_l_4d8ff1caecea" formatted="false">客户端文件名存在歧义。</string>
+    <string name="imito_l_975cefb46473" formatted="false">客户端链接路径不安全。</string>
+    <string name="imito_l_a3a86568f895" formatted="false">更新校验和无效。</string>
+    <string name="imito_l_22250ae7e5d4" formatted="false">游戏菜单</string>
+    <string name="imito_l_42baa5f7a5b4" formatted="false">插件</string>
+    <string name="imito_l_fec89304c833" formatted="false">触控界面</string>
+    <string name="imito_l_ff6e890f5f50" formatted="false">移动窗口</string>
+    <string name="imito_l_7c10fb0010f2" formatted="false">编辑技能栏位</string>
+    <string name="imito_l_e8871b70ebfa" formatted="false">天赋</string>
+    <string name="imito_l_be176b0015c4" formatted="false">地图</string>
+    <string name="imito_l_298ffc494f63" formatted="false">公会</string>
+    <string name="imito_l_e34fbdd935dd" formatted="false">地下城查找器</string>
+    <string name="imito_l_7483b7a27a41" formatted="false">寻找队伍</string>
+    <string name="imito_l_1405a63e8a78" formatted="false">角色</string>
+    <string name="imito_l_5960a44a15a4" formatted="false">法术书</string>
+    <string name="imito_l_9acbec706e2d" formatted="false">任务日志</string>
+    <string name="imito_l_8088c0050d02" formatted="false">链接任务</string>
+    <string name="imito_l_65fed07c6998" formatted="false">拔出／收起武器</string>
+    <string name="imito_l_77580c446273" formatted="false">聊天语言</string>
+    <string name="imito_l_866dcd98eca7" formatted="false">宏</string>
+    <string name="imito_l_56dfcde1fcc6" formatted="false">专业技能</string>
+    <string name="imito_l_9e6daa4df4e6" formatted="false">战场／竞技场</string>
+    <string name="imito_l_2485b7550f91" formatted="false">战场</string>
+    <string name="imito_l_71eeea390fa8" formatted="false">背包</string>
+    <string name="imito_l_bd104d1b98d0" formatted="false">好友</string>
+    <string name="imito_l_7dabeb6342b3" formatted="false">团队</string>
+    <string name="imito_l_588d1688c4bf" formatted="false">团队查找器</string>
+    <string name="imito_l_d11e6e7899fe" formatted="false">声望</string>
+    <string name="imito_l_3ac1a9ec4fa7" formatted="false">货币</string>
+    <string name="imito_l_74cf2bc63fe1" formatted="false">成就</string>
+    <string name="imito_l_d5d0a30b517e" formatted="false">日历</string>
+    <string name="imito_l_99af6606ff9d" formatted="false">菜单</string>
+    <string name="imito_l_460b3a7da007" formatted="false">聊天</string>
+    <string name="imito_l_3f00927a7193" formatted="false">输入</string>
+    <string name="imito_l_f6f4688ff23d" formatted="false">发送</string>
+    <string name="imito_l_04451160559e" formatted="false">点击输入</string>
+    <string name="imito_l_3b6aba0409c6" formatted="false">固定：开</string>
+    <string name="imito_l_826ebc1007c3" formatted="false">固定：关</string>
+    <string name="imito_l_02206a295efb" formatted="false">角色语言</string>
+    <string name="imito_l_cde31665674a" formatted="false">在聊天中链接任务</string>
+    <string name="imito_l_b94639b25e14" formatted="false">下坐骑</string>
+    <string name="imito_l_b56af9edf975" formatted="false">跳过过场动画</string>
+    <string name="imito_l_0487472135c5" formatted="false">物品详情／对比</string>
+    <string name="imito_l_05dacf14ef51" formatted="false">使用／装备</string>
+    <string name="imito_l_6ecc3df6bffd" formatted="false">移动</string>
+    <string name="imito_l_2ec1e2815946" formatted="false">出售</string>
+    <string name="imito_l_a0499725f37b" formatted="false">放入快捷栏位</string>
+    <string name="imito_l_ef4221ef570d" formatted="false">放入法术栏位</string>
+    <string name="imito_l_9ac0f63014cf" formatted="false">分配到控件</string>
+    <string name="imito_l_d3396c176974" formatted="false">在聊天中链接</string>
+    <string name="imito_l_1bded57a4b12" formatted="false">移动已装备物品</string>
+    <string name="imito_l_36a06330afab" formatted="false">镶嵌宝石</string>
+    <string name="imito_l_c0611842c7e3" formatted="false">已装备物品</string>
+    <string name="imito_l_abb8fd53815a" formatted="false">选中的物品</string>
+    <string name="imito_l_613efb765fea" formatted="false">当前装备</string>
+    <string name="imito_l_451b37c93f38" formatted="false">清空选中栏位</string>
+    <string name="imito_l_2c338eb5798a" formatted="false">第二排法术栏位</string>
+    <string name="imito_l_ae368bdbbfb8" formatted="false">保存并重载</string>
+    <string name="imito_l_eef8b44e9bc7" formatted="false">应用并重载界面</string>
+    <string name="imito_l_49ba63e89af6" formatted="false">移动</string>
+    <string name="imito_l_9ee0ca3e24d6" formatted="false">跳跃</string>
+    <string name="imito_l_978354db0c00" formatted="false">目标</string>
+    <string name="imito_l_33beb414f967" formatted="false">自动奔跑</string>
+    <string name="imito_l_00417195b1e2" formatted="false">缩小</string>
+    <string name="imito_l_b05e2520a37f" formatted="false">放大</string>
+    <string name="imito_l_90fade6fb78e" formatted="false">镜像</string>
+    <string name="imito_l_2e2a17849c24" formatted="false">重置布局</string>
+    <string name="imito_l_35b9edf8ce49" formatted="false">创建布局副本</string>
+    <string name="imito_l_3c9cf03b4f6d" formatted="false">恢复布局副本</string>
+    <string name="imito_l_a1830ef94534" formatted="false">布局槽位 1</string>
+    <string name="imito_l_ba5eff4282fe" formatted="false">布局槽位 2</string>
+    <string name="imito_l_0fdad8225d9a" formatted="false">布局槽位 3</string>
+    <string name="imito_l_3385542543ec" formatted="false">保存后将保留布局副本。</string>
+    <string name="imito_l_86a79b84f0b3" formatted="false">拖动以移动。点击控件以调整大小。</string>
+    <string name="imito_l_a6c7a84baa67" formatted="false">完成</string>
+    <string name="imito_l_cae7d57bc067" formatted="false">停止</string>
+    <string name="imito_l_3420ac0cbf90" formatted="false">欢迎使用 WoW Imito</string>
+    <string name="imito_l_8eab0f09df01" formatted="false">经验</string>
+    <string name="imito_l_560d13bb951c" formatted="false">连接并开始游戏</string>
+    <string name="imito_l_cdb0d49d4452" formatted="false">重新启动游戏</string>
+    <string name="imito_l_623b3f16d237" formatted="false">只需登录一次。登录信息会安全地保存在此设备上，点击“开始游戏”即可打开角色选择界面。</string>
+    <string name="imito_l_d09d52de75d4" formatted="false">WoW Imito 触控界面</string>
+    <string name="imito_l_92d9f0b7b3ba" formatted="false">四向转向摇杆</string>
+    <string name="imito_l_a754adf9bab3" formatted="false">固定聊天窗口</string>
+    <string name="imito_l_ab675d0abfe7" formatted="false">已固定的聊天窗口</string>
+    <string name="imito_l_5cbce0f88013" formatted="false">默认大小</string>
+    <string name="imito_l_8bb1aac84839" formatted="false">点按控件可调整其大小。</string>
+    <string name="imito_l_24bfe67c862d" formatted="false">步行／奔跑</string>
+    <string name="imito_l_7ac9a5987d0d" formatted="false">%s：|cffffd56a%s|r</string>
+    <string name="imito_l_a57b08a480b8" formatted="false">上一页</string>
+    <string name="imito_l_64aee8c6cbd0" formatted="false">玩家</string>
+    <string name="imito_l_e84b48b5ab15" formatted="false">物品详情</string>
+    <string name="imito_l_e87c3e4e4316" formatted="false">允许访问</string>
+    <string name="imito_l_30cbaeca91c8" formatted="false">使用此文件夹</string>
+    <string name="imito_l_330cc4388c52" formatted="false">使用默认服务器</string>
+    <string name="imito_l_d8b8392e2c54" formatted="false">重试</string>
+    <string name="imito_l_2a6f7e3ba15d" formatted="false">保存文件</string>
+    <string name="imito_l_ade4b0ac61fa" formatted="false">加入公会后即可查看成员名单和公会信息。</string>
+    <string name="imito_l_ed662ee3509a" formatted="false">获得第一个成就后即可打开成就界面。</string>
+    <string name="imito_l_bb47773a6a64" formatted="false">%s将在%s级解锁。</string>
+    <string name="imito_l_3fcc798fd988" formatted="false">CPU指令转换选项无效。</string>
+    <string name="imito_l_d862c7a8a3a7" formatted="false">纹理兼容性选项无效。</string>
+    <string name="imito_l_5408534ad6af" formatted="false">可选插件无效。</string>
+    <string name="imito_l_8d0531f61425" formatted="false">技能1</string>
+    <string name="imito_l_c0f10c231aaa" formatted="false">技能2</string>
+    <string name="imito_l_c23328e40095" formatted="false">技能3</string>
+    <string name="imito_l_20938e45298f" formatted="false">技能4</string>
+    <string name="imito_l_5ced119e8fd0" formatted="false">技能5</string>
+    <string name="imito_l_0dc1cbd0cf0c" formatted="false">技能6</string>
+    <string name="imito_l_2b47ff5f9de2" formatted="false">技能7</string>
+    <string name="imito_l_c87402dd5d2b" formatted="false">技能8</string>
+    <string name="imito_l_7381f44c9b65" formatted="false">技能9</string>
+    <string name="imito_l_f10938058d8a" formatted="false">技能10</string>
+    <string name="imito_l_c51665bc6d32" formatted="false">技能11</string>
+    <string name="imito_l_c5ddfeffb275" formatted="false">物品1</string>
+    <string name="imito_l_0a937478f9bd" formatted="false">物品2</string>
+    <string name="imito_l_aabe5e23ad25" formatted="false">物品3</string>
+    <string name="imito_l_6e09cb3f01d2" formatted="false">在法术书中轻触已学会的主动法术。\n\n然后轻触发光的法术栏位进行分配。也可以替换已占用的栏位。</string>
+    <string name="imito_l_c66b4139d6d8" formatted="false">关闭法术书。如果动作编辑器仍打开，请轻触“完成”。轻触已分配的栏位即可施法。\n\n要移除分配：打开“菜单 &gt; 编辑技能栏位”，选中栏位，然后轻触“清空选中栏位”。\n\n已学会的法术不会消失。</string>
+    <string name="imito_l_325240f00a48" formatted="false">轻触 A / B / C 切换页面。\n\n法术栏位和三个物品栏位会一起切换。</string>
+    <string name="imito_l_30d849097a66" formatted="false">尝试开启和关闭“第二排法术栏位”：隐藏额外栏位，再重新显示。已分配的法术会保留。\n\n然后选择保留一排或两排，并轻触“保存并重载”。</string>
+    <string name="imito_l_8e9d82206ef8" formatted="false">现在轻触“背包”按钮。\n\n使用背包时，法术控制仍可使用。</string>
+    <string name="imito_l_4da0895bef55" formatted="false">轻触背包中的物品以打开操作菜单。\n\n“物品详情 / 对比”会将其属性与已装备物品并排显示。\n“使用 / 装备”可使用或装备物品。\n“移动”会拾起物品。在商人处还可选择“出售”。</string>
+    <string name="imito_l_18f20c89aadf" formatted="false">1. 打开“背包”，轻触食物或可使用的物品。\n2. 选择“分配到快捷栏位”。\n3. 选择三个物品栏位之一。\n\n现在试着分配一个物品。食物应放在这里，而不是法术栏位中。</string>
+    <string name="imito_l_5222507ba9b4" formatted="false">轻触已分配的物品栏位即可使用物品。\n\n如果想留着以后使用，请轻触“跳过”。</string>
+    <string name="imito_l_6a5acd35c7f0" formatted="false">1. 创建并保存一个宏。\n2. 选中它，轻触“分配到控件”（或“分配到法术栏位”）。\n3. 轻触一个法术栏位。\n\n现在试试。如果不使用宏，也可以跳过。</string>
+    <string name="imito_l_a677594ccdcb" formatted="false">轻触“聊天”，再轻触“输入”打开键盘。\n\n聊天按钮发光表示有未读的私聊、队伍或公会消息。</string>
+    <string name="imito_l_5a968df4b2a0" formatted="false">打开物品操作菜单，选择“在聊天中链接”。\n\n这只会将链接加入草稿，不会发送消息。</string>
+    <string name="imito_l_a2f59e7ab0ef" formatted="false">打开“菜单 &gt; 好友”查看社交列表。\n\n队伍和团队选项也可以从“菜单”进入。</string>
+    <string name="imito_l_38d9ec916219" formatted="false">轻触名称输入框，为宏取一个简短名称，例如“练习”。</string>
+    <string name="imito_l_56ac7ceb07df" formatted="false">轻触一个图标，将其设为宏图标。</string>
+    <string name="imito_l_1c2f687a8ce1" formatted="false">轻触“确定”创建宏。</string>
+    <string name="imito_l_1dbdc229033a" formatted="false">轻触“新建”创建宏，或选择已有宏。</string>
+    <string name="imito_l_816197566493" formatted="false">可以跳过此练习。</string>
+    <string name="imito_l_a04e377eecde" formatted="false">轻触命令输入框并输入宏内容。</string>
+    <string name="imito_l_6d9f5a7fc100" formatted="false">作为练习，/stopcasting 会创建一个用于中断当前施法的按钮。</string>
+    <string name="imito_l_22ccd2905224" formatted="false">轻触“%s”。\n\n宏会在选择法术栏位之前保存。</string>
+    <string name="imito_l_6b3997514142" formatted="false">轻触发光的“聊天”按钮。</string>
+    <string name="imito_l_ed40dc1102a2" formatted="false">轻触“输入”打开键盘。</string>
+    <string name="imito_l_16bef83c2d87" formatted="false">教程不会发送任何消息。</string>
+    <string name="imito_l_2b3c45d98bc5" formatted="false">两种设置都已尝试。保留一排或两排法术栏位，然后轻触“保存并重载”。隐藏栏位中的法术会保留。</string>
+    <string name="imito_l_2390a2d3968f" formatted="false">关闭“第二排法术栏位”以隐藏额外栏位。</string>
+    <string name="imito_l_45c9b4719b40" formatted="false">开启“第二排法术栏位”以显示额外栏位。</string>
+    <string name="imito_l_63fb8c634055" formatted="false">隐藏栏位会保留已分配的法术。保存前请尝试两种设置。</string>
+    <string name="imito_l_c69eff79fa49" formatted="false">轻触“保存并重载”保留新大小。重载后教程会继续。</string>
+    <string name="imito_l_9356efbb93ad" formatted="false">轻触一次“%s”调整按钮大小。\n\n移动摇杆的大小保持不变。</string>
+    <string name="imito_l_a9d579182e34" formatted="false">轻触“保存并重载”保留新位置。重载后教程会继续。</string>
+    <string name="imito_l_e31cd67e5fc8" formatted="false">将发光的“移动”控件拖到顺手的位置。</string>
+    <string name="imito_l_b3e342ebe766" formatted="false">这里显示你的进度和休息加成。</string>
+    <string name="imito_l_7684c0d6a0c2" formatted="false">再次轻触经验条关闭详情。</string>
+    <string name="imito_l_a6049a3be46b" formatted="false">这些是你角色的特殊控制。</string>
+    <string name="imito_l_3755f17ea0e0" formatted="false">再次轻触职业 / 宠物按钮关闭面板。</string>
+    <string name="imito_l_32ed3d742d78" formatted="false">请先轻触“完成”结束动作编辑。</string>
+    <string name="imito_l_1d1b9557700f" formatted="false">轻触窗口的 X 以露出控件。</string>
+    <string name="imito_l_275c47fd9fa7" formatted="false">请先轻触“关闭”退出地图。</string>
+    <string name="imito_l_16584052fd33" formatted="false">确定</string>
+    <string name="imito_l_83b12c2216ef" formatted="false">清空</string>
+    <string name="imito_l_31e06f7d89fe" formatted="false">聊天</string>
+    <string name="imito_l_32b9ad6bde35" formatted="false">法术书</string>
+    <string name="imito_l_9fcb84022cc3" formatted="false">宏窗口</string>
+    <string name="imito_l_9efc55642d5e" formatted="false">任务日志</string>
+    <string name="imito_l_1b381334cb8c" formatted="false">请先轻触“关闭 / X”关闭“%s”。</string>
+    <string name="imito_l_7db9f52590a6" formatted="false">轻触高亮的“%s”项目。</string>
+    <string name="imito_l_85ca9170c71f" formatted="false">在菜单中向上滑动以找到“%s”。</string>
+    <string name="imito_l_93d7c08384fc" formatted="false">在菜单中向下滑动以找到“%s”。</string>
+    <string name="imito_l_cc369add5146" formatted="false">轻触发光的“菜单”按钮。</string>
+    <string name="imito_l_c95a55c31288" formatted="false">轻触发光的法术栏位以分配法术。</string>
+    <string name="imito_l_ea6e273d6b7e" formatted="false">轻触发光的法术栏位以分配宏。</string>
+    <string name="imito_l_0b4bf6a9ada7" formatted="false">已选中法术。轻触 X 以露出发光的栏位。</string>
+    <string name="imito_l_62684009faa1" formatted="false">已选中宏。轻触 X 以露出发光的栏位。</string>
+    <string name="imito_l_026d0f237748" formatted="false">请先轻触“关闭”关闭聊天。</string>
+    <string name="imito_l_986f21cda46f" formatted="false">再次轻触“菜单”，关闭菜单并返回控制界面。</string>
+    <string name="imito_l_984eebfc2d3d" formatted="false">轻触“分配法术”以选中法术而不施放。</string>
+    <string name="imito_l_7d50b109e9ed" formatted="false">轻触已学会的主动法术以选中它。</string>
+    <string name="imito_l_b24214e76c2b" formatted="false">清空栏位前，轻触“完成”取消当前拖持的法术。</string>
+    <string name="imito_l_b926a303ba13" formatted="false">轻触法术书的 X。保持动作编辑器打开。</string>
+    <string name="imito_l_ce3651752ea2" formatted="false">轻触“清空”移除所选栏位的分配。</string>
+    <string name="imito_l_eef14a5c5834" formatted="false">已学会的法术会保留。</string>
+    <string name="imito_l_55a3528e7ec8" formatted="false">轻触已分配的法术栏位以选中它。</string>
+    <string name="imito_l_41f3713a3583" formatted="false">动作编辑器已打开，因此这只会选中栏位，不会施法。</string>
+    <string name="imito_l_efe278dc05f3" formatted="false">轻触“关闭”，然后打开背包。</string>
+    <string name="imito_l_04c28bb656aa" formatted="false">这里显示物品属性。装备可以与当前穿戴的物品进行对比。</string>
+    <string name="imito_l_0651696b980a" formatted="false">完成后轻触“关闭”。</string>
+    <string name="imito_l_649277a64275" formatted="false">选择一个物品栏位。A、B 和 C 是你的三个页面。</string>
+    <string name="imito_l_642e4e1c9a34" formatted="false">轻触“在聊天中链接”将物品加入草稿。</string>
+    <string name="imito_l_3953c8712997" formatted="false">选择快捷栏位。按钮上会显示页面和栏位编号。</string>
+    <string name="imito_l_b6ce246015da" formatted="false">轻触“物品详情 / 对比”。</string>
+    <string name="imito_l_7c7d658026b9" formatted="false">轻触“分配到快捷栏位”。</string>
+    <string name="imito_l_a11e1e1547fd" formatted="false">无法分配此物品。请轻触“取消”，选择食物或其他可使用的物品。</string>
+    <string name="imito_l_ae1aa0813210" formatted="false">轻触“背包”按钮。</string>
+    <string name="imito_l_8a6c3af679ea" formatted="false">轻触“完成”退出动作编辑，然后重新打开背包。</string>
+    <string name="imito_l_1c304f0cca84" formatted="false">轻触背包中的物品。</string>
+    <string name="imito_l_e8cd7a7867f0" formatted="false">轻触背包中的食物、药水或其他可使用的物品。</string>
+    <string name="imito_l_d4aa5d2811e7" formatted="false">如果背包为空，请轻触“跳过”。</string>
+    <string name="imito_l_276c37294b36" formatted="false">|cffffd67b拖动摇杆|r，让角色走几步。\n\n|cffb7cbd9松开摇杆|r即可停止。</string>
+    <string name="imito_l_29637856ea9d" formatted="false">|cffffd67b在世界画面的空白处拖动|r即可旋转镜头。现在试试看。\n\n|cffffd67b双指|r张开或捏合，可以拉近或拉远镜头。</string>
+    <string name="imito_l_64eae0179170" formatted="false">点击|cff9edbff蓝色箭头|r即可跳跃。</string>
+    <string name="imito_l_9123d4dc1356" formatted="false">点击|cffff9f8f红色准星|r可选中附近的敌人，也可以点击世界中的 NPC。\n\n|cffffd67b双击 NPC|r可与其互动，打开任务或商店。</string>
+    <string name="imito_l_0024009deb11" formatted="false">点击|cffffd67b自动奔跑|r，无需按住摇杆也能持续移动。</string>
+    <string name="imito_l_303a556f8b64" formatted="false">点击 |cffffd67bW / R|r 可切换行走与奔跑。</string>
+    <string name="imito_l_85237b5c9fe4" formatted="false">再次点击|cffffd67b自动奔跑|r即可停止。</string>
+    <string name="imito_l_69f2bbead057" formatted="false">再次点击 |cffffd67bW / R|r 可恢复之前的移动模式。</string>
+    <string name="imito_l_a3298758e916" formatted="false">|cff7ce6a0做得好！正在进入下一步……|r</string>
+    <string name="imito_l_b69a0d5234da" formatted="false">|cffffd67b尝试完成此步骤，或点击“跳过”继续。|r</string>
+    <string name="imito_l_3b8059b41830" formatted="false">重置教程</string>
+    <string name="imito_l_2af31f69caed" formatted="false">移动角色</string>
+    <string name="imito_l_19f9c9778a7d" formatted="false">环顾四周</string>
+    <string name="imito_l_a141a1cccae2" formatted="false">选择目标</string>
+    <string name="imito_l_1f76822bc231" formatted="false">持续移动</string>
+    <string name="imito_l_aa6cc1255ae1" formatted="false">行走或奔跑</string>
+    <string name="imito_l_ed9526404ea9" formatted="false">分配第一个法术</string>
+    <string name="imito_l_8b4626b78cbb" formatted="false">移除栏位中的法术</string>
+    <string name="imito_l_9770bc978215" formatted="false">三组动作</string>
+    <string name="imito_l_39d5ca2c0803" formatted="false">开关第二排法术栏位</string>
+    <string name="imito_l_36bf0ec39528" formatted="false">打开背包</string>
+    <string name="imito_l_c1292308795f" formatted="false">查看并比较装备</string>
+    <string name="imito_l_2fb58b9e2f1a" formatted="false">食物、药水及其他物品</string>
+    <string name="imito_l_95af14b1c98c" formatted="false">使用快捷物品</string>
+    <string name="imito_l_7bd0c547f601" formatted="false">分配宏</string>
+    <string name="imito_l_2e72bb4052a6" formatted="false">打开聊天并输入</string>
+    <string name="imito_l_fec15abd0fc2" formatted="false">在聊天中链接物品</string>
+    <string name="imito_l_419887bddcce" formatted="false">好友与队伍</string>
+    <string name="imito_l_bf4643db6317" formatted="false">游戏菜单</string>
+    <string name="imito_l_6f5b8a5b0c28" formatted="false">移动摇杆</string>
+    <string name="imito_l_dfef4b84b55e" formatted="false">调整控件大小</string>
+    <string name="imito_l_0eea96c0b828" formatted="false">查看任务日志</string>
+    <string name="imito_l_f5987201727b" formatted="false">关闭任务日志</string>
+    <string name="imito_l_8e15f62c684e" formatted="false">打开世界地图</string>
+    <string name="imito_l_2a25dd7fb517" formatted="false">探索地图</string>
+    <string name="imito_l_184596c6f272" formatted="false">职业与宠物控制</string>
+    <string name="imito_l_cfba76de8442" formatted="false">准备就绪</string>
+    <string name="imito_l_20b232c5b955" formatted="false">AI 辅助翻译可能存在错误。如有不准确的表述，请通过“报告问题”或 GitHub issue 反馈。</string>
+    <string name="imito_l_d24df298dd44" formatted="false">现在轻触“菜单”。滑动列表可查看更多项目。\n\n这里可以打开插件、触控界面、法术、天赋、任务、地图、专业技能以及当前游戏版本的其他功能。</string>
+    <string name="imito_l_8ed48b75fe0c" formatted="false">将“移动”控件拖到顺手的位置，然后轻触“保存”。\n\n现在试着移动它。保存的位置在重启后仍会保留。</string>
+    <string name="imito_l_40c6e61ae680" formatted="false">打开“菜单 &gt; 触控界面”调整其他设置。\n\n“缩小 / 放大”可改变按钮大小。可单独拖动每个控件，也可使用“镜像”和“重置布局”。\n\n轻触“保存”保留更改。</string>
+    <string name="imito_l_7291c6a26cf8" formatted="false">任务日志列出已接受的任务。选择一个任务可阅读内容、追踪目标或放弃任务。</string>
+    <string name="imito_l_0af7e426b97c" formatted="false">轻触任务日志的 X 返回游戏世界。</string>
+    <string name="imito_l_7eb35f8d1d63" formatted="false">从游戏菜单打开世界地图。</string>
+    <string name="imito_l_5aefc217bea9" formatted="false">双指捏合或张开以缩放，拖动以平移地图。\n\n完成后，轻触地图上的“关闭”按钮。</string>
+    <string name="imito_l_98c775d23f35" formatted="false">轻触经验条查看距离下一级的进度。</string>
+    <string name="imito_l_3df69c369a70" formatted="false">轻触职业 / 宠物按钮打开相应控制。</string>
+    <string name="imito_l_0d5540d00791" formatted="false">单次轻触 = 鼠标左键。\n双击 = 鼠标右键。\n双指张开可拉近视角。\n双指捏合可拉远视角。\n\n可通过“菜单 &gt; 触控界面 &gt; 开始教程”重新开始教程。\n\n祝你在艾泽拉斯玩得愉快！</string>
+    <string name="imito_l_1810407f5ab7" formatted="false">快捷操作</string>
+    <string name="imito_l_44f1a0c64c53" formatted="false">设置焦点</string>
+    <string name="imito_l_3a41ec8fd827" formatted="false">尚未学会任何坐骑</string>
+    <string name="imito_l_272fe7c36d40" formatted="false">角色宏栏位已满。</string>
+    <string name="imito_l_766e174b6856" formatted="false">无法创建焦点宏。</string>
+    <string name="wrathrt_phase_preparing" formatted="false">正在准备游戏</string>
+    <string name="wrathrt_phase_downloading" formatted="false">正在下载游戏文件</string>
+    <string name="wrathrt_phase_verifying" formatted="false">正在检查游戏文件</string>
+    <string name="wrathrt_phase_installing" formatted="false">正在完成安装</string>
+    <string name="wrathrt_phase_paused" formatted="false">下载已暂停</string>
+    <string name="wrathrt_phase_interrupted" formatted="false">下载已中断</string>
+    <string name="wrathrt_phase_error" formatted="false">无法下载游戏</string>
+    <string name="wrathrt_eta_pending" formatted="false">正在估算剩余时间……</string>
+    <string name="wrathrt_eta_short" formatted="false">剩余不到一分钟</string>
+    <string name="wrathrt_eta_minutes" formatted="false">约剩余 %1$d 分钟</string>
+    <string name="wrathrt_eta_hours" formatted="false">约剩余 %1$d 小时 %2$d 分钟</string>
+    <string name="wrathrt_play" formatted="false">开始游戏</string>
+    <string name="wrathrt_account" formatted="false">游戏文件</string>
+    <string name="wrathrt_continue" formatted="false">继续</string>
+    <string name="wrathrt_launching" formatted="false">正在打开 WoW Imito</string>
+    <string name="wrathrt_start_failed" formatted="false">无法启动游戏。请重试。</string>
+    <string name="wrathrt_graphics_prepare_failed" formatted="false">无法准备图形驱动。请重试。</string>
+    <string name="wrathrt_touch_help" formatted="false">在游戏登录界面登录。轻触账号或密码输入框即可输入。Android 返回键可关闭键盘。\n\n使用摇杆移动。在世界画面空白处拖动可旋转镜头。单击选择目标，双击进行互动。使用“目标”切换敌人，“跳跃”进行跳跃。\n\nA / B / C 切换动作页面。将已学会的法术、专业技能和宏分配到法术栏位。食物、药水及其他可使用物品放入三个物品快捷栏位。请在非战斗状态下修改分配。\n\n打开“菜单”可访问游戏窗口和触控界面设置。打开“聊天”，再选择“输入”显示键盘。滑动可滚动的列表和任务文本。可通过“菜单 &gt; 触控界面 &gt; 开始教程”重新开始教程。</string>
+    <string name="tour_official_download_body" formatted="false">选择受支持的客户端，即可从官方来源下载。应用会先检查设备上是否已有该客户端。下载会在后台继续。</string>
+    <string name="imito_distribution_title" formatted="false">关于此应用</string>
+    <string name="imito_distribution_notice" formatted="false">本应用不包含游戏文件。你可以在“游戏文件”中选择已有客户端、使用 ZIP 直链，或从官方来源下载受支持的客户端。\n\n第三方组件保留各自的许可证和署名。</string>
+    <string name="wow_play" formatted="false">开始游戏</string>
+    <string name="wow_use_this_folder" formatted="false">使用此文件夹</string>
+    <string name="wow_status_select_folder" formatted="false">通过“游戏文件”选择 WoW 客户端。</string>
+    <string name="wow_resolution" formatted="false">游戏分辨率</string>
+    <string name="wow_save" formatted="false">保存</string>
+    <string name="wow_download_note" formatted="false">在“游戏文件”中选择手机或 SD 卡上已有的客户端、下载受支持的客户端，或输入 ZIP 文件的直链。</string>
+    <string name="wow_help_title" formatted="false">WoW Imito 触控操作</string>
+    <string name="wow_close" formatted="false">关闭</string>
+    <string name="remove" formatted="false">移除</string>
+    <string name="shortcuts" formatted="false">快捷操作</string>
+    <string name="starting_up" formatted="false">正在启动……</string>
+    <string name="keyboard" formatted="false">键盘</string>
+    <string name="ok" formatted="false">确定</string>
+    <string name="cancel" formatted="false">取消</string>
+    <string name="settings" formatted="false">设置</string>
+    <string name="enable" formatted="false">启用</string>
+    <string name="options" formatted="false">选项</string>
+    <string name="export" formatted="false">导出</string>
+    <string name="reset" formatted="false">重置</string>
+    <string name="language" formatted="false">语言</string>
+    <string name="player" formatted="false">玩家</string>
+</resources>

@@ -1,0 +1,6 @@
+# WoW Imito 1.5.16
+
+- Czytelny postęp wysyłania, potwierdzenie dostarczenia i link do wysłanego zgłoszenia.
+- Sprawdź ostatnie zgłoszenie lub ponów wysyłanie bez duplikatów. Po błędzie połączenia wysyłanie jest ponawiane, gdy launcher pozostaje otwarty.
+- Forever: usunięto nieużywaną ścieżkę instalatora. Gotowy launcher Battle.net zachowuje istniejące konta i własne aktualizacje.
+- Usunięto nieużywaną dokumentację dołączonych addonów.

@@ -1,0 +1,32 @@
+# WoW Imito 1.5.12
+
+- Rebuffed-Updates: geringerer Speicherbedarf beim Prüfen großer Dateilisten behebt den reproduzierten Speicherfehler.
+- Rebuffed: die Umgehung des Problems mit der Bildaufzeichnung unterstützt nun die aktuelle offizielle Clientkomponente.
+- Touch-Steuerung: der Zeiger wird bereits beim Drücken einer Zauber- oder Gegenstandstaste vorbereitet, damit das erste Antippen zuverlässiger reagiert.
+- Forever: Aktionstasten werden erneut verbunden, wenn sie erst nach dem Laden der Touch-Oberfläche verfügbar werden.
+- Zusätzliche Aktionsleisten halten Abstand zu Buff- und Debuff-Symbolen, auch wenn sich deren Größe oder Sichtbarkeit ändert.
+- Deaktivierte Zusatzleisten werden korrekt erkannt, während die drei Leisten für die Touch-Seiten A, B und C aktiviert werden.
+- Die Grafikerkennung kann über einen gebundenen Dienst fortgesetzt werden, wenn Android den Start eines Hintergrunddienstes blockiert.
+- Forever: Reload kann den überwachten Battle.net-Installer stoppen und neu starten, wenn sein normales Beenden hängen bleibt.
+- Forever: genaue Texturdekodierung auf die betroffenen Mali-G615- und PanVK-Treiberversionen erweitert.
+- Veraltete Bilder in umgeleiteten Spielfenstern nach Austausch, Größenänderung oder Freigabe der Rendertextur behoben.
+- Ein ungenutztes 32-Bit-Skriptwerkzeug nach einer Windows-Defender-Erkennung aus der Forever-Laufzeit entfernt; Updates entfernen auch seine alten verwalteten Verknüpfungen.
+- Kein Rücksprung zum Launcher mehr, wenn ein vorübergehender Prozess endet, während ein weiterer Spielprozess derselben Sitzung noch läuft.
+- Forever: Eine fehlende Meldung über das Spielende wurde behoben, durch die nach dem Schließen des Spielfensters ein schwarzer Bildschirm bleiben konnte.
+- Forever: Schwarze Bildbereiche und veraltete Bildinhalte bei der betroffenen Kombination aus Mali-G1-Ultra und PanVK-Treiber behoben.
+- Forever: Gelegentlich veraltete Bilder beim betroffenen Xclipse-Treiber behoben, indem vor dem Kopieren auf den Abschluss des Vulkan-Renderings gewartet wird.
+- Klassische Clients: Ein Absturz beim Start während der Abfrage des GPU-Speichers über Vortek wurde behoben.
+- Nicht benötigte Entwicklungsdateien wurden aus dem öffentlichen App-Paket entfernt.
+- Berichte enthalten jetzt konkrete Wine-Startfehler und vorhandene Zähler für Darstellung und Touch UI, um Fehler vor dem Betreten der Spielwelt einzugrenzen.
+- Aktionsleisten 4 und 5 bleiben in einer zentrierten Zeile mit etwas größeren Schaltflächen. Sie verschieben sich beim Öffnen von Zauberbuch oder Taschen nicht mehr über die Touch-Steuerung.
+- Rückkehr zu WoW Imito nach Updates ergänzt, mit einer Benachrichtigung zum Öffnen, wenn Android einen Tipp verlangt.
+- Touch UI: Überlagerte Chat-Beschriftungen und fehlende Berufsbezeichnungen behoben. Der angeheftete Chat liegt standardmäßig über dem Joystick; Symbole zusätzlicher Aktionsleisten werden zusammen mit ihren Rahmen skaliert.
+- Forever: WoW-Account einmal bestätigen; danach startet das Spiel automatisch, sobald Battle.net diesen Account wiederhergestellt hat. Über die Account-Option in den Einstellungen lässt er sich erneut auswählen.
+- Klassische Clients: Der gebündelte PanVK-Pfad mit fehlerhaften Texturen wird bei der gemeldeten Mali-G52-Treiberkombination vermieden.
+- Spieldateien: vollständige OctoWoW-, Triumvirate- und Grimfall-Clients aus offiziellen Quellen herunterladen, mit Fortschritt im Hintergrund, Pause und Fortsetzen.
+- Vor einem neuen Download werden vorhandene Clients auf dem Telefon oder der SD-Karte angeboten. Normale Updates verwenden den ausgewählten Client und behalten seine Einstellungen.
+- Launcher-Dialoge: ausgewogene Schaltflächen, klarere Hauptaktionen und ergänzte Übersetzungen für Spieldateien, Clientauswahl und Speicher.
+- Forever: gezielte Synchronisationsanpassung gegen schwarze oder flackernde Anmeldebildschirme bei der gemeldeten Mali-G720/PanVK-Kombination.
+- Der Launcher-Leitfaden zeigt jetzt den Download vollständiger Clients und die überarbeiteten Schaltflächen unter Spieldateien.
+
+Falls ein Problem nach dem Update auf 1.5.12 weiterhin auftritt, sende bitte einen neuen Bericht aus dieser Version und beschreibe den Ablauf.

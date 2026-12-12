@@ -1,0 +1,20 @@
+# WoW Imito 1.5.3
+
+## Grafika
+
+- Automatyczny wybór grafiki preferuje teraz Vulkan dla klasycznych klientów, w tym dołączony sterownik PanVK na odpowiednich układach Mali. Jeśli wymagane testy nie powiodą się, używane jest inne rozwiązanie graficzne.
+- Naprawiono odrzucanie prawidłowych pakietów sterowników Vulkan podczas importu.
+- Bufory poleceń graficznych są używane ponownie, aby ograniczyć wielokrotne przydzielanie pamięci.
+- Naprawiono awarię podczas przesyłania buforów graficznych po nieudanym mapowaniu pamięci.
+- Naprawiono problem, przez który Vanilla przełączała się na rozdzielczość zastępczą z wąskim obrazem i czarnymi pasami po bokach.
+- Ograniczono zbędne przeliczanie układu interfejsu i ponowne renderowanie tej samej klatki gry.
+
+## Interfejs dotykowy
+
+- Ulepszono działania Użyj, Załóż i Sprzedaj w dotykowym menu przedmiotu.
+
+## Uruchamianie i zgłoszenia błędów
+
+- Procesy pozostałe po poprzedniej sesji gry nie przerywają już nowego uruchomienia.
+- Usprawniono odzyskiwanie po błędach uruchamiania DXVK bez przerywania ponownych prób podejmowanych przez samo DXVK.
+- Raporty awarii dokładniej wskazują teraz moduł środowiska wykonawczego, w którym wystąpił błąd.

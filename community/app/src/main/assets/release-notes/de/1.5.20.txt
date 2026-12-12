@@ -1,0 +1,9 @@
+# WoW Imito 1.5.20
+
+- Auf der betroffenen Mali-G77-Konfiguration versucht WoW Imito, WotLK mit anderen Grafikeinstellungen zu starten, wenn das Spiel vor dem ersten Vulkan-Frame beendet wird.
+- Der angeheftete Chat erscheint beim Betreten der Welt wieder. Bis zu drei Touch-Layouts lassen sich speichern und für andere Charaktere desselben Spielkontos wiederherstellen.
+- Physische Tastaturen funktionieren auch auf Geräten, die sich zusätzlich als Controller melden. Bei einer kurzen Unterbrechung der Bilderfassung löst der Joystickbereich keine Kamerabewegung mehr aus.
+- Die Controller-Anleitung für klassische Clients hilft beim Aktivieren der optionalen ConsolePort-Add-ons.
+- Clients im App-Ordner lassen sich mit eingeschränktem Speicherzugriff auswählen. Nach einer Zeitüberschreitung bei der Initialisierung bietet Battle.net einen erneuten Versuch an.
+- Wenn sich die Battle.net-Anmeldeseite nicht öffnen lässt, bietet der Launcher an, sie neu zu laden.
+- Problemberichte liefern genauere Angaben zum Launcher-Start, zum Ende des Spielprozesses, zu Bildaussetzern in Forever und zur Größe der Spielfläche klassischer Clients.

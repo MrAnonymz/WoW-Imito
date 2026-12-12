@@ -1,0 +1,9 @@
+# WoW Imito 1.5.22
+
+- WoW Forever od prvního snímku zakrývá celý stavový pás Touch UI a opravuje barevné čtverečky ve spodní části obrazovky.
+- Průvodce ovladačem ve Forever nyní vysvětluje použití vestavěného Touch UI a uvádí přiřazení tlačítek.
+- Touch UI uvolní vstup skrytých herních oken a po návratu herního okna jej obnoví. Skryté nabídky ani chat už nezadržují dotyky.
+- U dotčeného grafického profilu OPPO Find X9 Pro vám launcher ukáže, kde vyzkoušet volitelný ovladač PanVK r10. Vaši předchozí volbu respektuje.
+- Pokud Battle.net přijme automatický požadavek na spuštění a hra se neobjeví, aplikace vás odkáže na tlačítko Hrát v Battle.netu. Hlášení rozlišují načítání launcheru, požadavky na spuštění a chyby při startu klasického klienta.
+- Klasické klienty spolehlivěji přijímají pohyb externí myši. Pokud při ukončení hry zbývalo málo volné paměti, launcher doporučí zavřít jiné aplikace.
+- Vanilla a OctoWoW mají přepínač stínů v Možnosti → Grafika. Standardní nastavení stíny zapíná, profil pro slabší zařízení je nadále vypíná.

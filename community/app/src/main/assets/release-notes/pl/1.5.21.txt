@@ -1,0 +1,8 @@
+# WoW Imito 1.5.21
+
+- WoW Forever udostępnia PanVK r10 w ustawieniach grafiki na obsługiwanych urządzeniach z Mali-G1 Ultra. W powtórzonych testach na Galaxy Tab S12+ z tym samym układem graficznym usunięto zawieszanie się gry podczas wchodzenia do świata. Na OPPO Find X9 Pro ta opcja jest eksperymentalna.
+- Na objętych problemem telefonach Moto G 5G (2024) można ponownie uruchomić WotLK w trybie zgodności grafiki, gdy Vulkan przygotuje powierzchnię gry, ale nie wyświetli pierwszej klatki.
+- WoW Forever konsekwentnie stosuje wykryty profil Vulkan podczas uruchamiania i dodaje do raportów o problemach więcej szczegółów o niewyświetlonych klatkach.
+- Pasek akcji 4 w WoW Forever pozostaje na miejscu, gdy pojawia się lub wygasa tymczasowe wzmocnienie albo osłabienie.
+
+Szczególne podziękowania dla naszego nowego wspierającego, Michaela Dennisa. Przy dobrej latte praca nad tym wydaniem i poprawkami była wyjątkowo przyjemna.

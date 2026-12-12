@@ -46,6 +46,15 @@ Esegui client originali e personalizzati di **World of Warcraft** su telefoni, t
 
 <br>
 
+<!-- community -->
+## Codice sorgente e contributi
+
+Vuoi correggere un problema del joystick o migliorare una traduzione? Crea un fork, compila un APK di sviluppo separato e invia una pull request. La versione della community mostra i dati diagnostici in anteprima sul dispositivo. La licenza limita la ridistribuzione del codice originale del progetto. Le licenze di terze parti restano valide.
+
+**[Codice](../../community/)** · **[Compilazione](../../BUILDING.md)** · **[Contribuisci](../../CONTRIBUTING.md)** · **[Licenza](../../LICENSE.md)**
+
+<br>
+
 <a name="faq"></a>
 <details>
 <summary><strong>FAQ — Download, accesso e sicurezza</strong></summary>

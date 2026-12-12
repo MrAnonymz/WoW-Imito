@@ -1,0 +1,10 @@
+# WoW Imito 1.5.11
+
+- Wrath: dokunmatik haritada görev işaretlerini açıp kapatabilir, büyü kitabından öğrendiğin bir bineği seçip eylem yuvasına atayabilirsin.
+- Wrath'ta siyah karelere, Forever'da ise doku bozulmalarına yol açan Mali-G720 sürücüleri için grafik profili seçimi düzeltildi.
+- Klasik istemciler yalnızca gönderilen komutlardaki dokuları yükler ve farklı ayrıntı düzeyleri için aynı bellek eşlemesini kullanır.
+- Forever: Battle.net ilk kurulumda takılırsa Yeniden Yükle ile yeni bir kurulum dosyası indirip oyun verilerini silmeden tekrar deneyebilirsin.
+- A, B ve C dokunmatik sayfaları ana çubuğun, sol alt çubuğun ve sağ alt çubuğun 1–11. yuvalarını gösterir. 4. çubuk alt ortada, 5. çubuk üst ortada görünür. Ek çubukları oyun ayarlarından açabilirsiniz. Çubuğu taşımak için numarasını sürükleyin. Büyü, makro veya eşya atamak için numarasına dokunun. 6. çubuk onu destekleyen istemcilerde kullanılabilir.
+- Kumanda kolu ve dokunmatik düğmeler taşındığında veya yeniden boyutlandırıldığında oluşan titreme düzeltildi. Oyun eksik yerleşim verisi gönderirse arayüz GPU’dan tekrar okumadan son doğrulanan konumları korur.
+- 4. ve 5. çubuklara yiyecek ve eşyaları doğrudan çantadan ekleyebilirsiniz. Forever’da yuva seçim ekranından meslek kitabını ve binek koleksiyonunu da açabilirsiniz.
+- Başlangıç rehberi artık yeni oyuncuları karşılıyor ve geri bildirimin nereden gönderileceğini gösteriyor. Sürüm notlarının üstündeki düğme WoW Imito’nun GitHub sayfasını açar.

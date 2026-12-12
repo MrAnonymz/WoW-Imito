@@ -1,0 +1,9 @@
+# WoW Imito 1.5.22
+
+- WoW Forever nasconde l’intera striscia di stato di Touch UI dal primo fotogramma, eliminando i blocchi colorati nella parte bassa dello schermo.
+- La guida ai controller di Forever spiega come usare la Touch UI integrata e mostra le associazioni dei pulsanti.
+- Touch UI rilascia gli input delle finestre di gioco nascoste e si riconnette quando la finestra riappare. I menu e la chat nascosti non trattengono più i tocchi.
+- Sul profilo grafico interessato di OPPO Find X9 Pro, il launcher indica dove provare il driver facoltativo PanVK r10. La scelta precedente del driver viene rispettata.
+- Se Battle.net accetta l’avvio automatico e il gioco non compare, l’app invita a usare Gioca in Battle.net. Le segnalazioni distinguono caricamento del launcher, richieste di avvio ed errori iniziali dei client classici.
+- I client classici rilevano con maggiore affidabilità i movimenti del mouse esterno. Se al termine del gioco era disponibile poca memoria, il launcher suggerisce di chiudere altre app.
+- Vanilla e OctoWoW hanno un interruttore per le ombre in Opzioni → Grafica. Le impostazioni standard le attivano e il profilo per dispositivi meno potenti continua a disattivarle.

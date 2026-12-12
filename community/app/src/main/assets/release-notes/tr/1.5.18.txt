@@ -1,0 +1,8 @@
+# WoW Imito 1.5.18
+
+- Etkilenen Mali cihazlarda dünyaya girerken oluşabilen VirGL görüntü donması düzeltildi.
+- Otomatik istemci araması artık WoW Vanilla 1.12.2 İspanyolca istemcisini (derleme 6005) tanıyor.
+- Etkilenen Mali GPU’larda WoW Forever için siyah ekran veya görüntü donması tanılaması iyileştirildi.
+- WoW Forever çalışma ortamından kullanılmayan iki 32 bit Wine programı kaldırıldı.
+- Aynı doğrulanmış çökme açıklama eklenmeden yeniden bildirildiğinde mevcut rapor kullanılır.
+- Çalışma ortamı oyunun ilk karesinden önce kapanırsa başlangıç hataları artık raporda korunur.
