@@ -1227,5 +1227,15 @@
  "Set focus": "Fokus setzen",
  "No mounts learned": "Keine Reittiere erlernt",
  "No free character macro slots.": "Keine freien Plätze für Charaktermakros.",
- "Could not create the focus macro.": "Das Fokusmakro konnte nicht erstellt werden."
+ "Could not create the focus macro.": "Das Fokusmakro konnte nicht erstellt werden.",
+ "Quest reward": "Questbelohnung",
+ "Take this reward": "Diese Belohnung nehmen",
+ "Equip: %s": "Anlegen: %s",
+ "Currently equipped: %s": "Derzeit angelegt: %s",
+ "Ring 1": "Ring 1",
+ "Ring 2": "Ring 2",
+ "Trinket 1": "Schmuckstück 1",
+ "Trinket 2": "Schmuckstück 2",
+ "Main hand": "Waffenhand",
+ "Off hand": "Schildhand"
 }

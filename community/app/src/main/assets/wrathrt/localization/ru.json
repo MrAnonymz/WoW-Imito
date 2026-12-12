@@ -1227,5 +1227,15 @@
  "Set focus": "Установить фокус",
  "No mounts learned": "Транспорт не изучен",
  "No free character macro slots.": "Нет свободных ячеек для макросов персонажа.",
- "Could not create the focus macro.": "Не удалось создать макрос фокуса."
+ "Could not create the focus macro.": "Не удалось создать макрос фокуса.",
+ "Quest reward": "Награда за задание",
+ "Take this reward": "Взять эту награду",
+ "Equip: %s": "Надеть: %s",
+ "Currently equipped: %s": "Сейчас надето: %s",
+ "Ring 1": "Кольцо 1",
+ "Ring 2": "Кольцо 2",
+ "Trinket 1": "Аксессуар 1",
+ "Trinket 2": "Аксессуар 2",
+ "Main hand": "Правая рука",
+ "Off hand": "Левая рука"
 }

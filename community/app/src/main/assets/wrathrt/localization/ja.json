@@ -1227,5 +1227,15 @@
  "Set focus": "フォーカスを設定",
  "No mounts learned": "習得済みのマウントがありません",
  "No free character macro slots.": "キャラクター専用マクロに空きがありません。",
- "Could not create the focus macro.": "フォーカスマクロを作成できませんでした。"
+ "Could not create the focus macro.": "フォーカスマクロを作成できませんでした。",
+ "Quest reward": "クエスト報酬",
+ "Take this reward": "この報酬を受け取る",
+ "Equip: %s": "装備：%s",
+ "Currently equipped: %s": "現在の装備：%s",
+ "Ring 1": "指輪1",
+ "Ring 2": "指輪2",
+ "Trinket 1": "装身具1",
+ "Trinket 2": "装身具2",
+ "Main hand": "メインハンド",
+ "Off hand": "オフハンド"
 }

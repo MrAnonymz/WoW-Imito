@@ -1227,5 +1227,15 @@
  "Set focus": "Ustaw cel skupienia",
  "No mounts learned": "Brak poznanych wierzchowców",
  "No free character macro slots.": "Brak wolnych miejsc na makra postaci.",
- "Could not create the focus macro.": "Nie udało się utworzyć makra celu skupienia."
+ "Could not create the focus macro.": "Nie udało się utworzyć makra celu skupienia.",
+ "Quest reward": "Nagroda za zadanie",
+ "Take this reward": "Weź tę nagrodę",
+ "Equip: %s": "Załóż: %s",
+ "Currently equipped: %s": "Obecnie założone: %s",
+ "Ring 1": "Pierścień 1",
+ "Ring 2": "Pierścień 2",
+ "Trinket 1": "Błyskotka 1",
+ "Trinket 2": "Błyskotka 2",
+ "Main hand": "Główna ręka",
+ "Off hand": "Druga ręka"
 }

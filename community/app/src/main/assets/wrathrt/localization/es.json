@@ -1227,5 +1227,15 @@
  "Set focus": "Fijar foco",
  "No mounts learned": "No has aprendido ninguna montura",
  "No free character macro slots.": "No hay espacios libres para macros del personaje.",
- "Could not create the focus macro.": "No se pudo crear la macro de foco."
+ "Could not create the focus macro.": "No se pudo crear la macro de foco.",
+ "Quest reward": "Recompensa de misión",
+ "Take this reward": "Elegir esta recompensa",
+ "Equip: %s": "Equipar: %s",
+ "Currently equipped: %s": "Equipado actualmente: %s",
+ "Ring 1": "Anillo 1",
+ "Ring 2": "Anillo 2",
+ "Trinket 1": "Abalorio 1",
+ "Trinket 2": "Abalorio 2",
+ "Main hand": "Mano derecha",
+ "Off hand": "Mano izquierda"
 }
