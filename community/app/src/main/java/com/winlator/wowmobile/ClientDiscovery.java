@@ -20,8 +20,11 @@ public final class ClientDiscovery {
         final File path; final int depth;
         Entry(File path,int depth){this.path=path;this.depth=depth;}
     }
+    static final int DEFAULT_MAX_NODES=4096;
+    static final int DEFAULT_MAX_DEPTH=5;
+    static final long DEFAULT_MAX_MS=4000L;
     public static Result scan(List<File> roots, Validator validator, BooleanSupplier cancelled) {
-        return scan(roots,validator,cancelled,Integer.MAX_VALUE,Integer.MAX_VALUE,Long.MAX_VALUE);
+        return scan(roots,validator,cancelled,DEFAULT_MAX_NODES,DEFAULT_MAX_DEPTH,DEFAULT_MAX_MS);
     }
     /** Recheck saved installs as well as new ones. Saved paths may be on a
      * disconnected SD card or outside the bounded search (including app storage).
@@ -78,7 +81,7 @@ public final class ClientDiscovery {
                 (isModern ? result.foreverInstallations : result.clients).add(canonical);
             }catch(IOException|SecurityException unavailable){}
         }
-        Result discovered=scan(roots,once,modern,cancelled,Integer.MAX_VALUE,Integer.MAX_VALUE,Long.MAX_VALUE);
+        Result discovered=scan(roots,once,modern,cancelled,DEFAULT_MAX_NODES,DEFAULT_MAX_DEPTH,DEFAULT_MAX_MS);
         result.limited|=discovered.limited;result.visited=discovered.visited;
         for(File path:discovered.clients) {
             if(added.contains(path.getPath()))continue;
@@ -119,8 +122,8 @@ public final class ClientDiscovery {
                         if(name.equals(".build.info"))buildInfo|=Files.isRegularFile(path,LinkOption.NOFOLLOW_LINKS);
                         if(Files.isDirectory(path,LinkOption.NOFOLLOW_LINKS)) {
                             if(name.equals("data"))data=true;
-                            if(!(androidRoot && (name.equals("data") || name.equals("obb"))) && !name.equals("system volume information") &&
-                                    !name.equals("$recycle.bin") && !name.equals("lost.dir") && children.size()<maxNodes)
+                            if(!name.startsWith(".") && !(androidRoot && (name.equals("data") || name.equals("obb"))) && !name.equals("system volume information") &&
+                                    !name.equals("$recycle.bin") && !name.equals("lost.dir") && !name.equals("node_modules") && !name.equals("__pycache__") && children.size()<maxNodes)
                                 children.add(path.toFile());
                         }
                     }

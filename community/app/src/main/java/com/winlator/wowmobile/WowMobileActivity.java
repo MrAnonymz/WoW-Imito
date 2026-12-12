@@ -171,7 +171,7 @@ public class WowMobileActivity extends AppCompatActivity {
         findViewById(R.id.BTGameFiles).setVisibility(View.GONE);
         play.setOnLongClickListener(v -> { clientLibrary.show(); return true; });
         gameFiles = new PublicGameFiles(this, preparationExecutor, () -> { inspectClient(true); renderDownload(); renderClientLibrary(); }, () -> clientLibrary.findClients(), folder -> clientLibrary.choose(folder), () -> clientSelectionBusy() || clientLibrary.working());
-        account.setOnClickListener(v -> gameFiles.show());
+        account.setOnClickListener(v -> { if (clientLibrary != null) clientLibrary.cancelDiscovery(); gameFiles.show(); });
         retry.setOnClickListener(v -> { if (hardwareError != null) inspectHardware(); else startDownload(); });
         findViewById(R.id.WrathRTWordmark).setOnLongClickListener(v -> {
             showHelp();
@@ -302,7 +302,7 @@ public class WowMobileActivity extends AppCompatActivity {
     }
 
     @Override protected void onPause() {
-        if (clientLibrary != null) clientLibrary.cancelPassiveScan();
+        if (clientLibrary != null) clientLibrary.cancelDiscovery();
         if (gameReports != null) gameReports.pause();
         if (appUpdates != null) appUpdates.pause();
         handler.removeCallbacks(refresh);
@@ -817,6 +817,7 @@ public class WowMobileActivity extends AppCompatActivity {
     private void showSettings() {
         if (classicDrivers != null && classicDrivers.busy()) return;
         if (launching || hardwareChecking || GameDownloadService.pending(this)) return;
+        if (clientLibrary != null) clientLibrary.cancelDiscovery();
         if (clientLibrary != null && clientLibrary.working()) return;
         if (clientUpdates.checking() || GameDownloadService.pending(this)) return;
         createSettingsDialog();
