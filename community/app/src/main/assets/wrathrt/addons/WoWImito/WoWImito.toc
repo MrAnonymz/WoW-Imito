@@ -1,0 +1,49 @@
+## Interface: 30300
+## Title: WoW Imito Input
+## Notes: Shared Android input and keyboard support. Keep enabled for Touch UI and ConsolePort.
+## Author: WoW Imito
+## Version: 0.9.0
+## OptionalDeps: Bagnon, Titan, TitanBag, TitanClock, TitanCoords, TitanGoldTracker, TitanPerformance, TitanRepair, TitanVolume, MoveAnything, OmniCC, MBB, NotPlater-3.3.5, SexyMap, XPerl, XPerl_Player, XPerl_Target, Immersion
+## SavedVariablesPerCharacter: WoWImitoDB
+## SavedVariables: ImitoGraphicsDefaultsApplied, ImitoLowSpecsPrevious, ImitoDiagnostics, ImitoDualAtlasAttempt, ImitoDualAtlasDockRequest, ImitoSharedLayoutCopy
+TouchContract.lua
+Core.lua
+Display.lua
+Language.lua
+Arabic.lua
+Localization.lua
+LayoutEditor.lua
+NativeBars.lua
+Experience.lua
+PinnedChat.lua
+Diagnostics.lua
+Presentation.lua
+TitanDefaults.lua
+TitanMobile.lua
+Actions.lua
+TouchSettings.lua
+ClassBars.lua
+ItemChat.lua
+Social.lua
+DualHud.lua
+DualDisplay.lua
+Inventory.lua
+ItemDelete.lua
+ItemDetails.lua
+Glyphs.lua
+Map.lua
+Video.lua
+MenuHelp.lua
+UI.lua
+Input.lua
+NativeScroll.lua
+NPC.lua
+Mobile.lua
+Controller.lua
+TouchTutorial.lua
+TouchTutorialSteps.lua
+TouchTutorialHints.lua
+TouchTutorialView.lua
+TouchTutorialStorage.lua
+TouchTutorialFlow.lua
+Bindings.xml

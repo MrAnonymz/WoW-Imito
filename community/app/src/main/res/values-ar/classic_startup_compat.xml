@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="classic_startup_try_compatibility">إعادة التشغيل برسوميات التوافق</string>
+    <string name="classic_startup_compatibility_profile">رسوميات التوافق</string>
+    <string name="imito_classic_low_memory_after_exit">كانت الذاكرة المتاحة على الجهاز منخفضة عند توقف اللعبة. أغلق التطبيقات الأخرى قبل إعادة المحاولة.</string>
+</resources>

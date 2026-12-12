@@ -46,6 +46,15 @@ Spouštějte původní i upravené klienty **World of Warcraft** na telefonech, 
 
 <br>
 
+<!-- community -->
+## Zdrojový kód a příspěvky
+
+Chceš opravit joystick nebo vylepšit překlad? Vytvoř fork, sestav samostatné vývojové APK a pošli pull request. Komunitní verze zobrazí náhled diagnostiky v zařízení. Licence omezuje šíření vlastního kódu projektu. Licence třetích stran zůstávají v platnosti.
+
+**[Kód](../../community/)** · **[Sestavení](../../BUILDING.md)** · **[Jak přispět](../../CONTRIBUTING.md)** · **[Licence](../../LICENSE.md)**
+
+<br>
+
 <a name="faq"></a>
 <details>
 <summary><strong>FAQ — Stažení, přihlášení a zabezpečení</strong></summary>

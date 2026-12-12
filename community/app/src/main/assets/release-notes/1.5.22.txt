@@ -1,0 +1,9 @@
+# WoW Imito 1.5.22
+
+- WoW Forever now hides the full Touch UI status strip from the first frame, fixing the colored blocks at the bottom of the screen.
+- The Forever controller guide now shows how to use the built-in Touch UI and lists its button mappings.
+- Touch UI releases input from hidden game windows and reconnects when the game window returns. Hidden menus and chat no longer keep control of touches.
+- On the affected OPPO Find X9 Pro graphics profile, the launcher shows where to try the optional PanVK r10 driver. Your previous driver choice is respected.
+- If Battle.net accepts an automatic Play request but the game does not appear, the app points you to Play in Battle.net. Problem reports distinguish launcher loading, Play requests and early classic startup failures.
+- Classic receives external mouse movement more reliably. If free memory was low when the game stopped, the launcher suggests closing other apps.
+- Vanilla and OctoWoW have a shadow switch under Options → Graphics. Standard defaults enable shadows, and the Low-spec preset still disables them.

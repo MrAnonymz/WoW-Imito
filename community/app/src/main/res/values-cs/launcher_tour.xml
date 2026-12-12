@@ -1,0 +1,32 @@
+<resources>
+    <string name="tour_welcome">Vítejte ve WoW Imito</string>
+    <string name="tour_welcome_body">Děkujeme, že používáte WoW Imito! Chcete nám říct, co funguje dobře nebo co by šlo zlepšit? Otevřete %1$s a klepněte na %2$s.</string>
+    <string name="tour_replay">Průvodce spouštěčem</string>
+    <string name="tour_client">Tvůj klient WoW</string>
+    <string name="tour_client_body">Název a pozadí se mění podle vybraného klienta WoW.</string>
+    <string name="tour_files_body">Přes Soubory hry můžeš přidat složku klienta ze svého zařízení.</string>
+    <string name="tour_switch_body">Klepni na šipku vedle tlačítka Hrát a vyber klienta WoW, kterého chceš spustit.</string>
+    <string name="tour_switch_empty">Po přidání klienta můžeš mezi klienty přepínat šipkou vedle tlačítka Hrát.</string>
+    <string name="tour_play_body">Až bude vybraný klient připravený, klepni na Hrát.</string>
+    <string name="tour_eco_body">Zapnutím úsporného režimu omezíš počet snímků za sekundu a snížíš zahřívání zařízení.</string>
+    <string name="tour_notes_body">Klepnutím na verzi aplikace si přečteš změny ve zvoleném jazyce.</string>
+    <string name="tour_options_body">V možnostech můžeš změnit jazyk, grafiku i ovládání nebo znovu spustit tohoto průvodce.</string>
+    <string name="tour_report_body">Když se objeví chyba, otevři možnosti a klepni na Nahlásit problém. Popiš, co se stalo těsně předtím.</string>
+    <string name="tour_choose_folder">Vybrat složku</string>
+    <string name="tour_zip_title">Odkaz na ZIP</string>
+    <string name="tour_download_zip">Stáhnout ZIP</string>
+    <string name="tour_files_public_body">V nabídce Soubory hry můžeš přidat klienta WoW.</string>
+    <string name="tour_copy_body">Pokud hledání klienta nenajde, vyber jeho složku tady.</string>
+    <string name="tour_link_body">Sem vlož přímý odkaz na soubor ZIP.</string>
+    <string name="tour_download_body">Aplikace stáhne ZIP a rozbalí ho do WoW-Imito/Client.</string>
+    <string name="tour_limit_body">Pro plynulejší hraní a menší zahřívání doporučujeme 40 FPS. Limit můžeš později změnit v možnostech.</string>
+    <string name="files_find_installed">Najít nainstalované klienty</string>
+    <string name="files_remove_download">Odebrat stažené soubory</string>
+    <string name="files_on_device">V zařízení</string>
+    <string name="files_from_link">Stáhnout ZIP z odkazu</string>
+    <string name="tour_device_body">Začni tady, pokud už máš hru v telefonu nebo na SD kartě.</string>
+    <string name="tour_find_body">Vyhledá klienty WoW v telefonu i na SD kartě.</string>
+    <string name="tour_zip_source_body">Tuto možnost vyber, pokud máš odkaz na ZIP s klientem.</string>
+    <string name="files_local_help">Použij rozbalenou složku hry, která obsahuje spouštěcí soubor a složku Data. Může zůstat v telefonu nebo na SD kartě.</string>
+    <string name="files_access_help">Povol přístup k souborům, aby WoW Imito mohlo číst a aktualizovat soubory hry.</string>
+</resources>

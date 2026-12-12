@@ -1,0 +1,25 @@
+# WoW Imito 1.5.4
+
+## Gráficos y rendimiento
+
+- Se corrigieron la sincronización de fotogramas de Vulkan y la gestión de recursos gráficos que podían congelar la pantalla de inicio de sesión o el juego mientras el audio seguía funcionando.
+- Se ha corregido la aparición de texturas desactualizadas tras recrear la superficie de renderizado.
+- Se han mejorado la selección y la recuperación de Vulkan en dispositivos Mali que cumplen los requisitos, manteniendo las comprobaciones de funciones gráficas.
+- Los clientes clásicos ahora eligen una resolución inicial más baja en dispositivos con menos RAM. Se conservan los ajustes gráficos existentes.
+- Se han reducido las comprobaciones innecesarias de la geometría de la interfaz táctil y el procesamiento del chat en segundo plano.
+
+## Interfaz táctil
+
+- Se ha añadido un botón de mapa que se puede mover, del mismo tamaño que los botones Bolsas, Menú del juego y Chat.
+- Se ha restaurado la barra de herramientas del mapa en Forever, con controles para acercar, alejar, restablecer la vista y cerrar.
+- Se ha mejorado el ajuste a la pantalla y la legibilidad de la ventana de talentos y de otras ventanas del juego.
+- Se ha unificado el diseño de los iconos de Mapa, Menú del juego, Chat, Envainar armas y Bolsas.
+- Se ha mejorado la distribución predeterminada de los controles, con Caminar/Correr y Envainar armas en el borde inferior. Los controles mantienen su alineación al cambiar la resolución.
+- Se han completado las traducciones que faltaban en los controles táctiles, los ajustes de distribución, las casillas de hechizos y las acciones del inventario en todos los idiomas disponibles.
+- Se corrigió la desaparición de los controles al morir, cerca del cadáver del personaje o en las entradas de las instancias.
+
+## Informes
+
+- Se han añadido datos de diagnóstico más claros sobre las pruebas gráficas y el inicio del juego a los informes exportados.
+- Se ha mantenido el envío automático de informes cuando el servicio utiliza un formato de diagnóstico anterior.
+- Se han corregido los datos de diagnóstico de inicio desactualizados y los ajustes que no correspondían a la sesión en los informes de problemas.

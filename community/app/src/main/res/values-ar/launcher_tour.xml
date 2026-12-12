@@ -1,0 +1,32 @@
+<resources>
+    <string name="tour_welcome">مرحبًا بك في WoW Imito</string>
+    <string name="tour_welcome_body">شكرًا لاستخدامك WoW Imito! يسعدنا أن تخبرنا بما يعجبك أو بما يمكننا تحسينه. افتح «%1$s» ثم اضغط على «%2$s» لإرسال رأيك.</string>
+    <string name="tour_replay">دليل المشغّل</string>
+    <string name="tour_client">نسخة WoW المختارة</string>
+    <string name="tour_client_body">يتغيّر العنوان والخلفية بحسب نسخة WoW التي تختارها.</string>
+    <string name="tour_files_body">افتح ملفات اللعبة لإضافة مجلد نسخة اللعبة من جهازك.</string>
+    <string name="tour_switch_body">اضغط على السهم بجوار زر اللعب لاختيار نسخة WoW التي تريد تشغيلها.</string>
+    <string name="tour_switch_empty">بعد إضافة نسخة من اللعبة، يمكنك التبديل بين النسخ بالسهم بجوار زر اللعب.</string>
+    <string name="tour_play_body">عندما تصبح النسخة التي اخترتها جاهزة، اضغط على زر اللعب.</string>
+    <string name="tour_eco_body">فعّل الوضع الاقتصادي للحد من معدل الإطارات وتقليل سخونة الجهاز.</string>
+    <string name="tour_notes_body">اضغط على رقم إصدار التطبيق لقراءة التغييرات باللغة التي اخترتها.</string>
+    <string name="tour_options_body">يمكنك من الخيارات تغيير اللغة والرسومات وأدوات التحكم أو فتح هذا الدليل مرة أخرى.</string>
+    <string name="tour_report_body">إذا واجهت مشكلة، افتح الخيارات واضغط على زر الإبلاغ عن مشكلة. اذكر ما حدث قبل ظهورها مباشرة.</string>
+    <string name="tour_choose_folder">اختيار مجلد</string>
+    <string name="tour_zip_title">رابط ZIP</string>
+    <string name="tour_download_zip">تنزيل ZIP</string>
+    <string name="tour_files_public_body">افتح ملفات اللعبة لإضافة نسخة WoW.</string>
+    <string name="tour_copy_body">إذا لم يعثر البحث على اللعبة، فاختر مجلدها هنا.</string>
+    <string name="tour_link_body">ألصق هنا الرابط المباشر لملف ZIP.</string>
+    <string name="tour_download_body">ينزّل التطبيق ملف ZIP ويفك ضغطه في WoW-Imito/Client.</string>
+    <string name="tour_limit_body">نوصي باختيار 40 FPS للحصول على معدل إطارات أكثر استقرارًا وحرارة أقل. يمكنك تغيير الحد لاحقًا من الخيارات.</string>
+    <string name="files_find_installed">البحث عن نسخ اللعبة المثبّتة</string>
+    <string name="files_remove_download">إزالة الملفات التي نُزّلت</string>
+    <string name="files_on_device">على هذا الجهاز</string>
+    <string name="files_from_link">تنزيل ZIP من رابط</string>
+    <string name="tour_device_body">ابدأ هنا إذا كانت اللعبة موجودة على الهاتف أو بطاقة SD.</string>
+    <string name="tour_find_body">يبحث عن نسخ WoW على الهاتف وبطاقة SD.</string>
+    <string name="tour_zip_source_body">اختر هذا الخيار إذا كان لديك رابط لملف ZIP الخاص باللعبة.</string>
+    <string name="files_local_help">استخدم مجلد اللعبة بعد فك ضغطه. ستجد فيه ملف التشغيل ومجلد Data. يمكنك تركه على الهاتف أو بطاقة SD.</string>
+    <string name="files_access_help">اسمح للتطبيق بالوصول إلى الملفات حتى يتمكن WoW Imito من قراءة ملفات اللعبة وتحديثها.</string>
+</resources>

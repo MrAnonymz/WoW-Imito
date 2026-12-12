@@ -1,0 +1,48 @@
+# WoW Imito 1.5.6
+
+## Gráficos e inicio
+
+- Se corrigió el inicio de WotLK en Mali-G52 r1 cuando el controlador Vulkan incluido supera la prueba inicial pero no puede mostrar el juego con Direct3D. El lanzador elige automáticamente el perfil gráfico que funciona.
+- Se corrigieron los cuadros negros en la pantalla de inicio de sesión de WotLK con el controlador Mali-G925 afectado. El lanzador selecciona automáticamente el perfil gráfico adecuado.
+- Corregida la pantalla negra antes del primer fotograma en Mali-G57. Vanilla llega al mundo en el Galaxy A15 con el controlador PanVK incluido.
+- Corregido el intercambio de los canales rojo y azul en Mali-G615.
+- Si PanVK pierde el dispositivo después del primer fotograma, la aplicación prueba otra disposición del búfer. Si la prueba falla, el siguiente inicio usa el siguiente perfil de compatibilidad.
+- Corregida la sincronización de texturas compartidas en VirGL. Vortek espera a que termine la lectura de la textura anterior antes de reutilizar el búfer.
+- Se corrigieron el inicio de VirGL y el procesamiento de comandos en el juego cuando Android no permite crear o restaurar un contexto gráfico. Los comandos fallidos ya no envían una solicitud de sincronización.
+- Vortek reutiliza los comandos de copia de fotogramas ya completados y libera los recursos si falla la reconstrucción de la imagen.
+- Corregido el rechazo de paquetes Turnip compatibles con Adreno. Cinco paquetes afectados ya superan la importación y la prueba de inicio de Vulkan.
+- Tras un fallo gráfico, la aplicación puede probar otro perfil en el siguiente inicio. Se conserva el controlador importado.
+- Corregido un cierre al arrancar si el controlador Vulkan devolvía un número distinto de extensiones en la segunda consulta.
+- Corregida la corrupción de datos al pasar el nombre y la descripción del controlador Vulkan de Android al cliente de Windows.
+- Corregida la carga de bibliotecas gráficas auxiliares en teléfonos con páginas de memoria de 4 KB. También admiten páginas de 16 KB.
+
+## Pantalla y rendimiento
+
+- TBC y WotLK comienzan a 800 × 450 en dispositivos de gama baja. El selector del juego ofrece resoluciones superiores, incluidas opciones con la proporción de la pantalla del teléfono.
+- Vanilla conserva la resolución elegida al reiniciar.
+- Restaurado el perfil DXVK más rápido en los Galaxy S26 afectados que conservaban un perfil alternativo antiguo tras actualizar.
+- En el Galaxy S26 con Xclipse 960, el modo Eco opcional de 60 FPS de Forever ajusta la resolución 3D por separado de la interfaz. Eco 40 sigue siendo el predeterminado.
+- En equipos de menor rendimiento, Vanilla empieza a 800 × 480 con la vegetación del suelo desactivada. Se respetan la resolución y la densidad de vegetación guardadas.
+- El menú de Vanilla ya no muestra una sola resolución en pantallas alargadas. Incluye modos compatibles en 4:3, 16:9 y a pantalla completa.
+
+## Controles táctiles y mandos
+
+- Corregida la desaparición del joystick táctil en forma de fantasma. En WotLK se puede cerrar el chat sobre el aviso del cadáver, conservar el borrador y volver a moverse.
+- Restaurado el salto con mando en Vanilla y OctoWoW. Con un hechizo, objeto o macro en el cursor, pulsa un botón frontal para asignarlo a la capa seleccionada.
+- En TBC, al mantener un modificador del mando y tocar Asignar hechizo, el hechizo se asigna a la casilla correcta. El botón ya no tapa la pestaña del demonio del brujo.
+- Abrir el menú o las bolsas en TBC ya no abre el chat. En Vanilla y TBC se han movido las indicaciones del mando que tapaban otros controles.
+- Corregida la activación de ConsolePort en WotLK. El joystick izquierdo, la cámara y los botones de acción funcionan en el juego.
+- El botón del teclado permite escribir en el cuadro de borrado de personajes en WotLK.
+- El mapa, el menú, la mochila y el chat usan tonos más suaves. Desenvainar o envainar, seleccionar objetivo y saltar tienen iconos nuevos.
+- Una bota indica caminar o correr. Dos huellas con una A indican la carrera automática. El botón Escribir sigue siendo legible a baja resolución.
+
+## Forever y sonido
+
+- Corregida la desaparición de los controles táctiles de Forever cuando el combate restringía el acceso a los contadores de acciones, los tiempos de reutilización o el alcance.
+- Con la versión del controlador Adreno 829 comprobada, Forever puede enviar texturas directamente a Vulkan si tanto el controlador como las capas gráficas admiten los formatos comprimidos.
+- Corregido un desbordamiento en la posición de reproducción tras unas tres horas de sonido estéreo.
+
+## Dispositivos con dos pantallas
+
+- En dispositivos con dos pantallas, juegas en la principal y ves en la segunda el minimapa en tiempo real, el chat, el registro de misiones y los datos de tu personaje y de tu objetivo actual.
+- Si la segunda pantalla es táctil, puedes seleccionar a miembros del grupo, usar el panel táctil para mover el puntero o desplazarte con dos dedos y escribir con el teclado en pantalla.

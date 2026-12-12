@@ -1,0 +1,6 @@
+# WoW Imito 1.5.16
+
+- Přehledný průběh odesílání, potvrzení doručení a odkaz na odeslané hlášení.
+- Zkontrolujte poslední hlášení nebo opakujte jeho odeslání bez duplicit. Po výpadku připojení se odesílání opakuje, dokud je launcher otevřený.
+- Forever: odstraněna zastaralá cesta instalátoru. Připravený Battle.net zachovává existující účty i vlastní aktualizace.
+- Odstraněna nepoužívaná přibalená dokumentace addonů.

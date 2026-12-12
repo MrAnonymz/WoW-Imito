@@ -1,0 +1,25 @@
+# WoW Imito 1.5.4
+
+## Grafica e prestazioni
+
+- Corrette la sincronizzazione dei fotogrammi Vulkan e la gestione delle risorse grafiche che potevano bloccare la schermata di accesso o il gioco mentre l'audio continuava.
+- Corrette le texture rimaste obsolete dopo la ricreazione della superficie di rendering.
+- Migliorate la selezione e il ripristino di Vulkan sui dispositivi Mali idonei, mantenendo i controlli delle funzionalità grafiche.
+- I client classici scelgono ora una risoluzione iniziale più bassa sui dispositivi con meno RAM. Le impostazioni grafiche esistenti vengono conservate.
+- Ridotti i controlli superflui della geometria dell'interfaccia touch e l'elaborazione della chat in background.
+
+## Interfaccia touch
+
+- Aggiunto un pulsante Mappa spostabile, con le stesse dimensioni dei pulsanti Borse, Menu di gioco e Chat.
+- Ripristinata la barra degli strumenti della mappa in Forever, con i comandi per ingrandire, ridurre, ripristinare la vista e chiudere.
+- Migliorato l'adattamento allo schermo della finestra dei talenti e delle altre finestre di gioco, rendendole più leggibili.
+- Uniformato il design delle icone di Mappa, Menu di gioco, Chat, Riponi le armi e Borse.
+- Migliorata la disposizione predefinita dei comandi, con Cammina/Corri e Riponi le armi sul bordo inferiore. I comandi restano allineati quando cambia la risoluzione.
+- Completate le traduzioni mancanti dei comandi touch, delle impostazioni di disposizione, degli slot degli incantesimi e delle azioni dell'inventario in tutte le lingue supportate.
+- Risolto il problema dei comandi che scomparivano dopo la morte, vicino al corpo del personaggio o agli ingressi delle istanze.
+
+## Segnalazioni
+
+- Aggiunte informazioni diagnostiche più chiare sui test grafici e sull'avvio del gioco nelle segnalazioni esportate.
+- Mantenuto l'invio automatico delle segnalazioni anche quando il servizio utilizza un formato diagnostico precedente.
+- Corretti i dati diagnostici di avvio non aggiornati e le impostazioni non corrispondenti nelle segnalazioni dei problemi.

@@ -1,0 +1,6 @@
+# WoW Imito 1.5.16
+
+- Klarer Sendestatus, Zustellbestätigung und Link zum gesendeten Bericht.
+- Prüfe deinen letzten Bericht oder wiederhole den Versand ohne Duplikate. Bei Verbindungsfehlern wird der Versand bei geöffnetem Launcher erneut versucht.
+- Forever: Der veraltete Installationsweg wurde entfernt. Der vorbereitete Battle.net-Launcher behält bestehende Konten und seine eigenen Updates.
+- Ungenutzte mitgelieferte Addon-Dokumentation entfernt.

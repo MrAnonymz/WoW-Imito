@@ -1,0 +1,9 @@
+# WoW Imito 1.5.22
+
+- WoW Forever blendet die gesamte Statusleiste der Touch UI ab dem ersten Bild aus. Dadurch verschwinden die farbigen Blöcke am unteren Bildschirmrand.
+- Die Controller-Anleitung für Forever erklärt jetzt die integrierte Touch UI und zeigt ihre Tastenbelegung.
+- Touch UI gibt die Eingabe ausgeblendeter Spielfenster frei und verbindet sich erneut, sobald das Spielfenster zurückkehrt. Ausgeblendete Menüs und Chats halten keine Berührungseingaben mehr fest.
+- Beim betroffenen Grafikprofil des OPPO Find X9 Pro zeigt der Launcher, wo sich der optionale Treiber PanVK r10 ausprobieren lässt. Die bisherige Treiberauswahl wird berücksichtigt.
+- Wenn Battle.net einen automatischen Startauftrag annimmt und das Spiel ausbleibt, verweist die App auf Spielen in Battle.net. Problemberichte unterscheiden das Laden des Launchers, Startaufträge und frühe Startfehler klassischer Clients.
+- Klassische Clients erfassen Bewegungen externer Mäuse zuverlässiger. War beim Spielende wenig Speicher frei, empfiehlt der Launcher, andere Apps zu schließen.
+- Vanilla und OctoWoW bieten unter Optionen → Grafik einen Schalter für Schatten. Die Standardvorgabe aktiviert Schatten, die Vorgabe für schwache Geräte deaktiviert sie weiterhin.

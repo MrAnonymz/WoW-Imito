@@ -1,0 +1,85 @@
+apply plugin: 'com.android.application'
+
+android {
+    compileSdk 34
+
+    defaultConfig {
+        applicationId 'dev.wowimito'
+        minSdkVersion 31
+        targetSdkVersion 34
+        versionCode 238
+        versionName '1.6.0-community'
+        resourceConfigurations += ['en', 'de', 'cs', 'pl', 'ru', 'it', 'zh-rCN', 'ja', 'tr', 'ar', 'es']
+        buildConfigField 'boolean', 'WRATHRT_LOCAL_TEST', 'false'
+        buildConfigField 'boolean', 'IMITO_FOREVER', 'true'
+        buildConfigField 'boolean', 'WRATHRT_DIAGNOSTICS', 'false'
+        manifestPlaceholders = [wrathrtCleartext: "true"]
+        ndk { abiFilters 'arm64-v8a' }
+    }
+
+    variantFilter { variant ->
+        if (variant.buildType.name == 'release') variant.ignore = true
+    }
+
+    packagingOptions {
+        doNotStrip '**/libwrathrt_rt_*.so'
+        // Release-stripped upstream ICDs are pinned by digest in the device probe.
+        doNotStrip '**/libimito_turnip_*.so'
+        doNotStrip '**/libimito_panvk.so'
+        doNotStrip '**/libimito_panvk_r10.so'
+        jniLibs {
+            ['c++_shared', 'file_redirect_hook', 'gladiorenderer', 'gsl_alloc_hook',
+             'hook_impl', 'main_hook', 'virglrenderer', 'vortekrenderer', 'winlator',
+             'zstd-jni-1.5.2-3'].each { pickFirsts.add("**/lib${it}.so") }
+            // WrathRT uses the ALSA socket -> Android AudioTrack backend. These
+            // desktop MIDI / optional PulseAudio components are not game dependencies.
+            ['FLAC', 'fluidsynth-assetloader', 'fluidsynth', 'gio-2.0', 'glib-2.0',
+             'gmodule-2.0', 'gobject-2.0', 'gthread-2.0', 'instpatch-1.0', 'ltdl',
+             'oboe', 'ogg', 'omp', 'opus', 'pcre', 'pcreposix', 'pulse', 'pulseaudio',
+             'pulsecommon-13.0', 'pulsecore-13.0', 'sndfile', 'vorbis', 'vorbisenc',
+             'vorbisfile', 'midihandler'].each { excludes.add("**/lib${it}.so") }
+            // Compressed/extracted native libraries do not depend on ZIP page alignment.
+            useLegacyPackaging true
+        }
+    }
+
+    sourceSets.main {
+        assets.srcDirs = ['src/main/assets', 'runtime/assets', 'generated-touch']
+        jniLibs.srcDir 'runtime/jniLibs'
+        res.srcDir 'runtime/res'
+        java.srcDir 'src/standard/java'
+    }
+
+    ndkVersion '24.0.8215888'
+
+    externalNativeBuild {
+        cmake {
+            version '3.22.1'
+            path 'src/main/cpp/CMakeLists.txt'
+        }
+    }
+}
+
+dependencies {
+    implementation 'androidx.appcompat:appcompat:1.4.0'
+    implementation 'androidx.preference:preference:1.2.1'
+    implementation 'com.google.android.material:material:1.4.0'
+    // Exact upstream 1.5.2-3 Java/JNI ABI; ARM64 rebuilt with 16 KB LOAD/RELRO layout.
+    implementation files('src/main/vendor/zstd-jni-1.5.2-3-16k.aar')
+    implementation 'org.tukaani:xz:1.7'
+    implementation 'org.apache.commons:commons-compress:1.28.0'
+}
+
+tasks.register('checkCommunityRuntime') {
+    doLast {
+        def lock = new groovy.json.JsonSlurper().parse(rootProject.file('runtime.json'))
+        def marker = file('runtime/identity')
+        def expected = lock.sha256 + ':' + android.defaultConfig.applicationId + ':1'
+        if (!marker.isFile() || marker.text.trim() != expected ||
+                file('runtime/assets/wrathrt/WrathRTMobileStart.exe').exists() ||
+                !file('generated-touch/wrathrt/forever/touch.zip').isFile()) {
+            throw new GradleException('Missing or outdated runtime. Move app/runtime outside the project and reimport the APK using BUILDING.md.')
+        }
+    }
+}
+preBuild.dependsOn checkCommunityRuntime

@@ -1,0 +1,32 @@
+# WoW Imito 1.5.12
+
+- Aktualizace Rebuffed: snížena spotřeba paměti při ověřování velkých seznamů aktualizací; odstraněno reprodukované vyčerpání paměti.
+- Rebuffed: oprava záznamníku snímků rozšířena na aktuální oficiální součást klienta.
+- Dotykové ovládání: ukazatel se připraví už při stisknutí tlačítka kouzla nebo předmětu, což zlepšuje reakci na první klepnutí.
+- Forever: znovu připojí akční tlačítka, která jsou dostupná až po prvním načtení dotykového rozhraní.
+- Doplňkové akční lišty se vyhýbají ikonám posílení a oslabení i při změně jejich velikosti nebo viditelnosti.
+- Správné rozpoznání vypnutých doplňkových lišt při zapnutí tří lišt pro dotykové stránky A, B a C.
+- Zjišťování grafických možností může pokračovat přes připojenou službu, pokud Android zakáže spuštění služby na pozadí.
+- Forever: Reload dokáže zastavit a znovu spustit sledovaný instalátor Battle.net, pokud se jeho běžné ukončení zasekne.
+- Forever: přesné dekódování textur rozšířeno na dotčené verze Mali-G615 a ovladače PanVK.
+- Opraven zastaralý obraz v přesměrovaných herních oknech po výměně, změně velikosti nebo zrušení vykreslovací textury.
+- Po nálezu Windows Defenderu odstraněn nepoužívaný 32bitový skriptovací nástroj z prostředí Forever; aktualizace odstraní také jeho staré spravované odkazy.
+- Hra se už nevrátí do spouštěče po ukončení dočasného procesu, pokud jiný herní proces ze stejného spuštění stále běží.
+- Forever: opravena ztracená událost ukončení hry, kvůli které mohla po zavření herního okna zůstat černá obrazovka.
+- Forever: opraveny černé oblasti a zbytky starých snímků u dotčené kombinace Mali-G1-Ultra a ovladače PanVK.
+- Forever: opraveny občasné zastaralé snímky u dotčeného ovladače Xclipse; kopírování obrazu nyní čeká na dokončení vykreslování Vulkanem.
+- Klasičtí klienti: opraven pád při spouštění během zjišťování paměti GPU přes Vortek.
+- Z veřejného balíčku aplikace byly odstraněny nepotřebné vývojové soubory.
+- Reporty nyní obsahují konkrétní chyby spuštění Wine a existující počítadla vykreslování a Touch UI pro určení problémů před vstupem do světa.
+- Akční lišty 4 a 5 mají jeden vycentrovaný řádek s mírně většími tlačítky. Opraveno přesouvání lišt přes dotykové ovládání po otevření knihy kouzel nebo brašen.
+- Přidán návrat do WoW Imito po aktualizaci. Pokud Android vyžaduje klepnutí, aplikaci otevřeš z oznámení.
+- Touch UI: opravené překrývající se popisky chatu a chybějící název profesí. Připnutý chat je ve výchozím umístění nad joystickem a ikony doplňkových lišt se zvětšují spolu s rámy.
+- Forever: účet WoW potvrdíte jednou; další spuštění použije tento účet, jakmile jej Battle.net obnoví. Jiný účet vyberete přes volbu účtu v Nastavení.
+- Klasičtí klienti: automatický výběr obchází přibalený PanVK, který na nahlášené kombinaci Mali-G52 a ovladače poškozuje textury.
+- Soubory hry: stahování celých klientů OctoWoW, Triumvirate a Grimfall z oficiálních zdrojů, s průběhem na pozadí, pozastavením a pokračováním.
+- Před novým stahováním se nabídnou stávající klienti v telefonu nebo na SD kartě. Běžné aktualizace použijí vybraného klienta a zachovají jeho nastavení.
+- Okna aplikace: přehlednější rozmístění tlačítek, výraznější hlavní akce a doplněné překlady v Souborech hry, výběru klienta a úložiště.
+- Forever: přidaná cílená úprava synchronizace snímků pro černou nebo blikající přihlašovací obrazovku na nahlášené kombinaci Mali-G720 a PanVK.
+- Průvodce spouštěčem nově ukazuje stahování celého klienta a odpovídá upraveným tlačítkům v Souborech hry.
+
+Pokud problém přetrvává po aktualizaci na 1.5.12, pošlete nový report z této verze a popište, co se stalo.

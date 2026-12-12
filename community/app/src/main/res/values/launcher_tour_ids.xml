@@ -1,0 +1,9 @@
+<resources>
+    <item type="id" name="ImitoClientZipLink"/>
+    <item type="id" name="ImitoFilesDevice"/>
+    <item type="id" name="ImitoFilesZip"/>
+    <item type="id" name="ImitoFilesDownload"/>
+    <item type="id" name="ImitoFindClients"/>
+    <item type="id" name="ImitoChooseFolder"/>
+    <item type="id" name="ImitoEcoForty"/>
+</resources>

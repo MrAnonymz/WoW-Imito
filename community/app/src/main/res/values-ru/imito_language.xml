@@ -1,0 +1,1261 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="imito_l_d2bf59972de6" formatted="false">Панель команд %s</string>
+    <string name="imito_l_0df9565aac93" formatted="false">Транспорт</string>
+    <string name="imito_l_60d40d9b2a83" formatted="false">Задания</string>
+    <string name="imito_l_89cf784f1348" formatted="false">Назначить заклинания</string>
+    <string name="imito_l_769239f13d47" formatted="false">Выберите действие</string>
+    <string name="imito_l_d25d24870fbd" formatted="false">Завершить назначение</string>
+    <string name="imito_l_36f92e7f0555" formatted="false">Пустая ячейка предмета</string>
+    <string name="imito_l_cde36a79cedf" formatted="false">Пустая ячейка заклинания</string>
+    <string name="imito_l_9a7227031b0a" formatted="false">Перетащите сюда заклинание, предмет или макрос.</string>
+    <string name="imito_l_3b0cc2e6b064" formatted="false">Выберите изученное активное заклинание.</string>
+    <string name="imito_l_693dd5cd90b1" formatted="false">Выберите изученное активное умение профессии.</string>
+    <string name="imito_l_ba790cd0f6c0" formatted="false">Выберите заклинание, макрос или предмет, затем нажмите на ячейку</string>
+    <string name="imito_l_04e2e5916562" formatted="false">Выберите заклинание, профессию, макрос или предмет и нажмите на ячейку</string>
+    <string name="imito_l_e978c7a0d0f5" formatted="false">Выберите пригодный для использования предмет из сумок.</string>
+    <string name="imito_l_2e07b2222f4e" formatted="false">Нажмите на ячейку, которую хотите очистить</string>
+    <string name="imito_l_66360be80845" formatted="false">Ячейка очищена. Нажмите на другую ячейку или «Готово».</string>
+    <string name="imito_l_f90749316b04" formatted="false">Нажмите на ячейку заклинания в наборе A, B или C.</string>
+    <string name="imito_l_4963ed18e730" formatted="false">Нажмите на ячейку заклинания. A/B/C переключает наборы.</string>
+    <string name="imito_l_1099a74cbded" formatted="false">Поместите еду и предметы в одну из трёх ячеек предметов.</string>
+    <string name="imito_l_4f78cc250802" formatted="false">Назначайте действия вне боя.</string>
+    <string name="imito_l_13f6ea79d0aa" formatted="false">Назначайте предметы вне боя.</string>
+    <string name="imito_l_4ddf46390c1d" formatted="false">Назначайте заклинания вне боя.</string>
+    <string name="imito_l_9f47b23f57a3" formatted="false">Изменяйте интерфейс после боя.</string>
+    <string name="imito_l_f0a130069dc9" formatted="false">Изменяйте размер интерфейса после боя.</string>
+    <string name="imito_l_fbb8a4179a00" formatted="false">Изменяйте действия после боя.</string>
+    <string name="imito_l_1cf08d18b521" formatted="false">Управление нельзя изменять во время боя.</string>
+    <string name="imito_l_94ca2408ebcd" formatted="false">Выйдите из боя перед перемещением элементов управления.</string>
+    <string name="imito_l_9a6c00e588f0" formatted="false">Измените расположение в разделе сенсорного интерфейса.</string>
+    <string name="imito_l_50ef49819ad4" formatted="false">Сначала выберите макрос.</string>
+    <string name="imito_l_0e92765ab4d4" formatted="false">Сначала выберите заклинание или макрос.</string>
+    <string name="imito_l_2a5e909db7c5" formatted="false">Сначала выберите или создайте макрос.</string>
+    <string name="imito_l_84a2a1d1e4be" formatted="false">Действия транспорта предоставляются игрой.</string>
+    <string name="imito_l_363b296b8dce" formatted="false">Профессии доступны после боя.</string>
+    <string name="imito_l_b36863b0e9aa" formatted="false">Профессии доступны вне боя.</string>
+    <string name="imito_l_ad9da7f9dc9e" formatted="false">Изменять модификации можно после боя.</string>
+    <string name="imito_l_769e1beb02f0" formatted="false">Изменять модификации можно вне боя.</string>
+    <string name="imito_l_726184b60fc0" formatted="false">Включите MoveAnything в модификациях, примените изменения и перезагрузите интерфейс.</string>
+    <string name="imito_l_f812d89774a1" formatted="false">Запускайте обучение вне боя с включённым сенсорным интерфейсом.</string>
+    <string name="imito_l_4dc8cb7d5c39" formatted="false">Просматривайте сведения о предмете после боя.</string>
+    <string name="imito_l_4c4e50eb637f" formatted="false">В бою используйте быстрые ячейки. Назначить предметы можно после боя.</string>
+    <string name="imito_l_c9686edd2d33" formatted="false">Выберите из сумок предмет для использования, например еду или зелье.</string>
+    <string name="imito_l_2e516d87e8d8" formatted="false">Этого предмета нет в ваших сумках.</string>
+    <string name="imito_l_9497d1c18095" formatted="false">Предмет изменился или занят. Нажмите на него ещё раз.</string>
+    <string name="imito_l_af300adc86af" formatted="false">Выбранная сумка изменилась или занята. Нажмите на неё ещё раз.</string>
+    <string name="imito_l_2bcc10273e5d" formatted="false">Ячейка сумки изменилась или занята. Выберите её снова.</string>
+    <string name="imito_l_aabfa0c39afa" formatted="false">Закройте другие окна предметов и выберите предмет снова.</string>
+    <string name="imito_l_3775594916f2" formatted="false">Сначала закройте окно торговца, банка или обмена.</string>
+    <string name="imito_l_c3f7fbbd513b" formatted="false">Завершите текущее действие перед экипировкой сумки.</string>
+    <string name="imito_l_10e1557642f7" formatted="false">Сначала поместите удерживаемый предмет или отмените действие.</string>
+    <string name="imito_l_df791d16905b" formatted="false">Сначала поместите удерживаемый объект или отмените действие.</string>
+    <string name="imito_l_588d264d7d71" formatted="false">Нажмите на пустую ячейку инвентаря или экипировки, чтобы поместить предмет.</string>
+    <string name="imito_l_806a741e7c8a" formatted="false">На курсоре находится предмет. Поместите его в сумку или отмените действие обычным способом.</string>
+    <string name="imito_l_c64cd2031ed4" formatted="false">Откройте чат и попробуйте вставить ссылку снова.</string>
+    <string name="imito_l_3de57ff244fb" formatted="false">Откройте чат, чтобы выбрать его язык.</string>
+    <string name="imito_l_f07215fa20f8" formatted="false">Языки персонажа недоступны.</string>
+    <string name="imito_l_6126bc9ac531" formatted="false">Этот язык больше недоступен персонажу.</string>
+    <string name="imito_l_6a507d31eb3c" formatted="false">Ваш журнал заданий пуст.</string>
+    <string name="imito_l_a38fe7162143" formatted="false">Этого задания больше нет в вашем журнале.</string>
+    <string name="imito_l_a558ca503cec" formatted="false">Выбор модификаций сохранён. Выбранные пакеты будут подготовлены при следующем нажатии «Играть».</string>
+    <string name="imito_l_0c34de3120a1" formatted="false">Не удалось завершить изменение выбора модификаций. Проверьте доступ к хранилищу и попробуйте снова.</string>
+    <string name="imito_l_e6a252e81e2c" formatted="false">Не удалось прочитать настройки модификаций этого клиента.</string>
+    <string name="imito_l_fcbd551179fa" formatted="false">Установите WoW Forever, прежде чем управлять его модификациями.</string>
+    <string name="imito_l_1a6eaad5f98f" formatted="false">Открыть папку модификаций</string>
+    <string name="imito_l_5f28a4ce7d0a" formatted="false">Откройте файловый менеджер Android с поддержкой поставщиков хранилища и выберите WoW Imito в списке расположений.</string>
+    <string name="imito_l_5b4ecd0a2e29" formatted="false">Сначала выберите игровой клиент.</string>
+    <string name="imito_l_9aceb1b4f3c5" formatted="false">Не удаётся сохранить этот клиент. Попробуйте снова.</string>
+    <string name="imito_l_2bc7eee1f0e1" formatted="false">Не удалось удалить все файлы. Попробуйте снова.</string>
+    <string name="imito_l_0ad6b4b3c089" formatted="false">Полный клиент WoW не найден. Добавьте его через «Файлы игры».</string>
+    <string name="imito_l_c6f6714af7a8" formatted="false">Быстрый поиск завершён. В проверенных папках полный клиент не найден. Выберите папку вручную через «Файлы игры».</string>
+    <string name="imito_l_adfc64e01839" formatted="false">Подключите накопитель с клиентом заново и попробуйте снова.</string>
+    <string name="imito_l_add8ce4e51b2" formatted="false">Оригинальный WoW</string>
+    <string name="imito_l_e5a8a2334e3c" formatted="false">Rebuffed: безопасный</string>
+    <string name="imito_l_a0174bbdf6e4" formatted="false">Rebuffed: полный</string>
+    <string name="imito_l_2c1a26112237" formatted="false">Android / универсальный</string>
+    <string name="imito_l_8f369f5b28e2" formatted="false">Odin 2 / режим Odin</string>
+    <string name="imito_l_c17b560ee5b5" formatted="false">Odin 2 / режим Xbox</string>
+    <string name="imito_l_907f5a1fa3c1" formatted="false">Открыть Battle.net</string>
+    <string name="imito_l_524cd777b3c1" formatted="false">Удалить сохранённый вход</string>
+    <string name="imito_l_fedce010cffc" formatted="false">Сменить учётную запись</string>
+    <string name="imito_l_6ad8b1690df4" formatted="false">Сохранённый вход удалён.</string>
+    <string name="imito_l_a0c61a21e471" formatted="false">Войдите в свою игровую учётную запись.</string>
+    <string name="imito_l_b48905ac98aa" formatted="false">Не удалось проверить обновления этого клиента. Проверьте соединение и попробуйте снова.</string>
+    <string name="imito_l_7425ebc5f6c6" formatted="false">Перед игрой завершите прерванное обновление этого клиента.</string>
+    <string name="imito_l_ec4596354ef9" formatted="false">Проверка обновлений %s…</string>
+    <string name="imito_l_eb2572cfe14b" formatted="false">Освободите %.2f GiB для установки этого обновления.</string>
+    <string name="imito_l_ab20521acd48" formatted="false">Выбранный клиент изменился. Выберите его снова перед продолжением.</string>
+    <string name="imito_l_854cd6e1c0cd" formatted="false">Закройте игру перед обновлением.</string>
+    <string name="imito_l_7ddc00558c08" formatted="false">Это обновление не предназначено для выбранного клиента.</string>
+    <string name="imito_l_e244da30b7af" formatted="false">Компонент игрового клиента</string>
+    <string name="imito_l_db31f3e8a0e9" formatted="false">Файл обновления не прошёл проверку. Нажмите «Продолжить», чтобы повторить попытку.</string>
+    <string name="imito_l_518950c1c2f0" formatted="false">Файл игры не прошёл проверку. Нажмите «Продолжить», чтобы повторить попытку.</string>
+    <string name="imito_l_b0ea39754a1f" formatted="false">Соединение недоступно. Нажмите «Продолжить», чтобы повторить попытку.</string>
+    <string name="imito_l_1b96c1438922" formatted="false">Не удалось установить защищённое соединение для скачивания. Проверьте сеть и дату на устройстве.</string>
+    <string name="imito_l_4793a9408071" formatted="false">Скачивание не удалось. Проверьте соединение и свободное место, затем нажмите «Продолжить».</string>
+    <string name="imito_l_e4ea53a05238" formatted="false">Недостаточно места. Освободите ещё %.1f GiB.</string>
+    <string name="imito_l_5a9b0328919f" formatted="false">Недостаточно места для этого обновления. Требуется %.2f GiB свободного места.</string>
+    <string name="imito_l_c83b168a5595" formatted="false">Скачивание не удалось. Проверьте хранилище и нажмите «Продолжить».</string>
+    <string name="imito_l_89c69e769dea" formatted="false">Скачивание прервано. Проверьте ссылку на ZIP, сеть и хранилище, затем нажмите «Продолжить».</string>
+    <string name="imito_l_8ab10c71facc" formatted="false">Разрешите доступ ко всем файлам в разделе «Файлы игры», чтобы скачивать в общую папку Client.</string>
+    <string name="imito_l_efdcc36cca67" formatted="false">Подключение к серверу ZIP…</string>
+    <string name="imito_l_6ff80f367878" formatted="false">Размер неизвестен — распаковка %s</string>
+    <string name="imito_l_b0b47d01a067" formatted="false">Продолжить игру</string>
+    <string name="imito_l_43133e307ebe" formatted="false">Не удаётся сохранить адрес сервера.</string>
+    <string name="imito_l_de3189fa62c4" formatted="false">Не удалось сохранить адрес сервера. Попробуйте снова.</string>
+    <string name="imito_l_a194c063d988" formatted="false">Введите имя сервера или IPv4-адрес, при необходимости с портом. Не вводите URL веб-сайта.</string>
+    <string name="imito_l_ed46d154fb25" formatted="false">Скачивание списка обновлений…</string>
+    <string name="imito_l_3b1cc1c3837f" formatted="false">WoW Imito — скачивание</string>
+    <string name="imito_l_0a507c7fd967" formatted="false">Папка приложения</string>
+    <string name="imito_l_115c6093c04d" formatted="false">Выберите папку приложения или разрешите доступ к папке в другом месте.</string>
+    <string name="imito_l_646652b66b2d" formatted="false">Не удаляйте текущее приложение, чтобы сохранить настройки.</string>
+    <string name="imito_l_e5fd348318a5" formatted="false">Вход сохранён. Можно снова нажать «Играть», не вводя данные повторно.</string>
+    <string name="imito_l_dbe879967daf" formatted="false">Подтвердите адрес сервера этого клиента или введите другой.</string>
+    <string name="imito_l_89b1110f8b42" formatted="false">Разрешите WoW Imito устанавливать обновления в настройках Android.</string>
+    <string name="imito_l_d013efd5fd44" formatted="false">Разрешите доступ к хранилищу для выбора папки клиента WoW.</string>
+    <string name="imito_l_fe074390c63e" formatted="false">Разрешите доступ к хранилищу для поиска клиентов WoW во внутренней памяти и на SD-картах.</string>
+    <string name="imito_l_558b95148833" formatted="false">Android готовит обновление. WoW Imito закроется при установке.</string>
+    <string name="imito_l_bacb3ae1bc2c" formatted="false">Обновление приложения</string>
+    <string name="imito_l_cada4215d344" formatted="false">Установить обновление</string>
+    <string name="imito_l_572b4e4107ee" formatted="false">Установка обновления</string>
+    <string name="imito_l_4cafe226d70d" formatted="false">Обновление не установлено</string>
+    <string name="imito_l_71fddde4e39e" formatted="false">Не удалось открыть установщик Android.</string>
+    <string name="imito_l_d1e69949dec4" formatted="false">Не удалось обновить приложение.</string>
+    <string name="imito_l_66a002e95245" formatted="false">Загруженное обновление готово.</string>
+    <string name="imito_l_183bc8f6b89a" formatted="false">Не удалось сохранить выбор. Попробуйте снова.</string>
+    <string name="imito_l_e56aa8c010e6" formatted="false">Найти ваши клиенты WoW</string>
+    <string name="imito_l_16ebfffa6fd1" formatted="false">Завершить обновление игры</string>
+    <string name="imito_l_80f810aa591c" formatted="false">Обновление игры</string>
+    <string name="imito_l_fd10f03bc8b0" formatted="false">Стандартная графика</string>
+    <string name="imito_l_c9172607e1fd" formatted="false">Слабые устройства</string>
+    <string name="imito_l_5d7ec41c7ae7" formatted="false">Ваша игра обновлена.</string>
+    <string name="imito_l_02f088a5524a" formatted="false">Данные входа безопасно сохранены на этом устройстве.</string>
+    <string name="imito_l_5dce076bbd1c" formatted="false">Нажмите «Играть» и войдите в игре с аккаунтом этого сервера.</string>
+    <string name="imito_l_fea57eeab62c" formatted="false">Введите адрес realmlist, предоставленный сервером. Войдите внутри игры.</string>
+    <string name="imito_l_40d85e69a024" formatted="false">Полные клиенты недоступны. Подключите их хранилище или добавьте все файлы игры.</string>
+    <string name="imito_l_630b0c531b73" formatted="false">Папка недоступна. Выберите другую или проверьте доступ к хранилищу.</string>
+    <string name="imito_l_82ce4350b78e" formatted="false">Помогите продолжить разработку WoW Imito. Спасибо за поддержку!</string>
+    <string name="imito_l_a4070906d04b" formatted="false">Нет браузера для открытия страницы пожертвований.</string>
+    <string name="imito_l_804c5b0a8ac4" formatted="false">Подготовка отчёта…</string>
+    <string name="imito_l_43149eb23c90" formatted="false">Игровой мир сохранён.</string>
+    <string name="imito_l_786d73968b8a" formatted="false">Отрисовка текста сохранена для следующего запуска игры.</string>
+    <string name="imito_l_d5022462391f" formatted="false">Обновление WoW Imito</string>
+    <string name="imito_l_d6d85ae7b104" formatted="false">Подготовка клиента</string>
+    <string name="imito_l_80bc4fd9c9e2" formatted="false">Загрузка и распаковка</string>
+    <string name="imito_l_dcea72088dff" formatted="false">Загрузка приостановлена.</string>
+    <string name="imito_l_e8ea57004e45" formatted="false">Загрузка прервана. Нажмите «Продолжить».</string>
+    <string name="imito_l_0c2e76b8ad2d" formatted="false">Во время загрузки можно выйти из приложения.</string>
+    <string name="imito_l_05800780acd3" formatted="false">Загрузка: до %.2f GiB.\nВо время загрузки можно выйти из приложения.</string>
+    <string name="imito_l_2b345aa422ba" formatted="false">Отменить обновление</string>
+    <string name="imito_l_c0fe938fbe15" formatted="false">Повторить отмену</string>
+    <string name="imito_l_30f4798efd65" formatted="false">Отчёты об игре</string>
+    <string name="imito_l_c4dc542b511f" formatted="false">Что произошло?</string>
+    <string name="imito_l_8976ef8e973c" formatted="false">Игра вылетела</string>
+    <string name="imito_l_fe431aa6fd46" formatted="false">Игра зависла</string>
+    <string name="imito_l_ffc85be02d55" formatted="false">Низкий FPS / рывки</string>
+    <string name="imito_l_fbc5706642d1" formatted="false">Ошибка модификации</string>
+    <string name="imito_l_f97e9da0e3b8" formatted="false">Другое</string>
+    <string name="imito_l_5342e09f2729" formatted="false">Включить</string>
+    <string name="imito_l_06a77353be8d" formatted="false">Выберите наиболее подходящий вариант. Перед отправкой можно добавить подробности.</string>
+    <string name="imito_l_0f497858236d" formatted="false">Сначала выберите игровой клиент.</string>
+    <string name="imito_l_4c1a34239a0b" formatted="false">Автоотчёты выключены. Уже отправленные отчёты остаются публичными.</string>
+    <string name="imito_l_af6195ceb1b2" formatted="false">Автоотчёты включены для будущих игровых сеансов.</string>
+    <string name="imito_l_776f33873e38" formatted="false">Не удалось экспортировать отчёт.</string>
+    <string name="imito_l_33c7ec8e9cdc" formatted="false">Не удалось открыть меню отправки.</string>
+    <string name="imito_l_5e91ac121db2" formatted="false">Не удалось открыть окно отправки.</string>
+    <string name="imito_l_2b9798cc9b97" formatted="false">Не удалось открыть выбор файла. Используйте отправку через приложение.</string>
+    <string name="imito_l_df09236649d2" formatted="false">Не удалось прочитать отчёт о сбое. Проверьте доступ к папке клиента.</string>
+    <string name="imito_l_452cfd57086f" formatted="false">Второй экран</string>
+    <string name="imito_l_7a32d7fe4e18" formatted="false">Android не смог открыть управление на этом дисплее. Игра остаётся на текущем экране.</string>
+    <string name="imito_l_eda5e1c0e3ed" formatted="false">ConsolePort недоступен</string>
+    <string name="imito_l_fbab18e6e913" formatted="false">Дополнительные модификации</string>
+    <string name="imito_l_7973dd56f16a" formatted="false">Неотмеченные пакеты будут удалены и не установятся повторно. Настройки персонажей и управление Imito сохранятся.</string>
+    <string name="imito_l_cb58d553f633" formatted="false">Модификации Forever</string>
+    <string name="imito_l_1d57a0df1bfa" formatted="false">Открытие Battle.net…</string>
+    <string name="imito_l_76b9346fb32a" formatted="false">Подготовка Battle.net…</string>
+    <string name="imito_l_8b3b15a590d4" formatted="false">Загрузка Battle.net…</string>
+    <string name="imito_l_77ab51bbb15c" formatted="false">Запуск WoW Forever…</string>
+    <string name="imito_l_87fb55133db8" formatted="false">Удалить настройку Forever?</string>
+    <string name="imito_l_96800518d7ac" formatted="false">Удалить WoW Forever?</string>
+    <string name="imito_l_487f9c333a2f" formatted="false">Удалить настройку</string>
+    <string name="imito_l_8481f9fcafab" formatted="false">Удаление WoW Forever…</string>
+    <string name="imito_l_71969b7618a1" formatted="false">WoW Forever удалён</string>
+    <string name="imito_l_ffa530f8c7ea" formatted="false">Не удалось удалить WoW Forever</string>
+    <string name="imito_l_e1cf4657c990" formatted="false">Удаление локальных файлов игры.</string>
+    <string name="imito_l_05fbd71d17f3" formatted="false">Локальные файлы удалены.</string>
+    <string name="imito_l_8c583636636e" formatted="false">Удалить с устройства WoW Forever, Battle.net, их локальные настройки и сохранённый вход?</string>
+    <string name="imito_l_499025694892" formatted="false">Другие клиенты WoW и персонажи на сервере не будут удалены. Для игры в Forever потребуется снова скачать её и войти.</string>
+    <string name="imito_l_93ee778e4def" formatted="false">Проверка обновления…</string>
+    <string name="imito_l_116738fcc3c6" formatted="false">Подготовка обновления…</string>
+    <string name="imito_l_5527a769c865" formatted="false">Скачивание полного обновления…</string>
+    <string name="imito_l_69495f20b80a" formatted="false">Скачивание %s</string>
+    <string name="imito_l_54dde5eafd65" formatted="false">Скачать снова</string>
+    <string name="imito_l_003977f0b57d" formatted="false">Скачать сейчас</string>
+    <string name="imito_l_22499848a016" formatted="false">Код %s</string>
+    <string name="imito_l_50ecf3165cc0" formatted="false">Системе Android не удалось автоматически установить обновление.</string>
+    <string name="imito_l_6dcbd9aaf6f1" formatted="false">Системе Android не удалось установить обновление.</string>
+    <string name="imito_l_a52e5ab727ce" formatted="false">Android отменяет обновление. Можно закрыть WoW Imito.</string>
+    <string name="imito_l_def574b4b7f9" formatted="false">Для установки этого обновления Android нужно больше свободного места во внутренней памяти.</string>
+    <string name="imito_l_48a4f41e3f3a" formatted="false">Android отклонил подпись этого обновления.</string>
+    <string name="imito_l_6a7824231530" formatted="false">Не удаляйте текущую версию приложения, чтобы сохранить настройки. Можно повторить попытку или заново скачать полное обновление.</string>
+    <string name="imito_l_3838402e97d1" formatted="false">Не удалось скачать обновление. Проверьте подключение и хранилище, затем повторите попытку.</string>
+    <string name="imito_l_c153de542d6d" formatted="false">Не удалось начать скачивание приложения.</string>
+    <string name="imito_l_1c684cb352a1" formatted="false">Не удалось проверить обновление. Скачайте его снова.</string>
+    <string name="imito_l_2bbce23e4ea4" formatted="false">Перед скачиванием этого обновления освободите больше места во внутренней памяти.</string>
+    <string name="imito_l_1102b7fde1a5" formatted="false">Не удалось подготовить хранилище для обновления.</string>
+    <string name="imito_l_eff303568ea1" formatted="false">Не удалось сохранить ход обновления.</string>
+    <string name="imito_l_780a64bc0c89" formatted="false">Скачанное обновление неполное или повреждено.</string>
+    <string name="imito_l_eb70999affdb" formatted="false">Этот APK не является совместимым подписанным обновлением для этого приложения.</string>
+    <string name="imito_l_a49879cbdb0b" formatted="false">Применены настройки для слабых устройств. Разрешение: %s.</string>
+    <string name="imito_l_39e0daa35498" formatted="false">Установлено низкое качество графики, разрешение: %s.</string>
+    <string name="imito_l_70d983389e51" formatted="false">Недостаточно места во внутренней памяти для установки. Нужно 2.00 GiB; доступно %.2f GiB. Файлы игры можно оставить на SD-карте.</string>
+    <string name="imito_l_569ca49f4aaf" formatted="false">Установить</string>
+    <string name="imito_l_ac20a57bfde0" formatted="false">Скрыть</string>
+    <string name="imito_l_e213c161d5ce" formatted="false">Разрешить</string>
+    <string name="imito_l_2e99a1bc1965" formatted="false">Закрыть приложение</string>
+    <string name="imito_l_d8ffa5d97730" formatted="false">Список изменений</string>
+    <string name="imito_l_9012e045c2e6" formatted="false">Доступна новая версия %s</string>
+    <string name="imito_l_22236ec18d7b" formatted="false">Хранилище недоступно.</string>
+    <string name="imito_l_c096fe5ed9cc" formatted="false">Обновление установлено. Нажмите, чтобы открыть WoW Imito.</string>
+    <string name="imito_l_fc465aa60374" formatted="false">Графический драйвер</string>
+    <string name="imito_l_39702ddc78da" formatted="false">Графический драйвер: %1$s</string>
+    <string name="imito_l_a73528317046" formatted="false">Только для этого клиента. В автоматическом режиме используется рекомендуемый драйвер для устройства.</string>
+    <string name="imito_l_0b392f2f25ab" formatted="false">Выберите доверенный пакет драйвера Vulkan для Android (.zip или совместимый .wcp). Совместимость проверяется перед использованием.</string>
+    <string name="imito_l_93df8676075d" formatted="false">Импортировать драйвер…</string>
+    <string name="imito_l_0c4763b99d8c" formatted="false">Для Turnip выберите ZIP-пакет для Android с поддержкой X11 или AdrenoTools.</string>
+    <string name="imito_l_1f50a5766bc3" formatted="false">Вернуть автоматический выбор</string>
+    <string name="imito_l_b3e303601bb5" formatted="false">Средство выбора файлов недоступно.</string>
+    <string name="imito_l_521a68b48110" formatted="false">Проверка совместимости драйвера…</string>
+    <string name="imito_l_300b72c850a6" formatted="false">Применение выбора драйвера…</string>
+    <string name="imito_l_6ce2dd83fc16" formatted="false">Не удалось сбросить выбор графического драйвера. Повторите попытку.</string>
+    <string name="imito_l_5601ffabc5ba" formatted="false">Пользовательский драйвер</string>
+    <string name="imito_l_36fecdeaeeac" formatted="false">Пользовательские драйверы Vulkan доступны только для классических клиентов.</string>
+    <string name="imito_l_e1e8fa9564fc" formatted="false">Перед сменой графического драйвера закройте игру или дождитесь завершения текущей задачи.</string>
+    <string name="imito_l_0bbee1bf5cbc" formatted="false">Это некорректный пакет драйвера Vulkan для Android.</string>
+    <string name="imito_l_a58400a487b8" formatted="false">Этот пакет содержит компонент среды выполнения, а не совместимый драйвер Vulkan для Android.</string>
+    <string name="imito_l_3291bdca82d7" formatted="false">Этот драйвер несовместим с данной версией Android, процессором или размером страницы памяти.</string>
+    <string name="imito_l_a04ba17c7e44" formatted="false">Этот драйвер не прошёл проверки Vulkan и отображения. Предыдущий драйвер не изменён.</string>
+    <string name="imito_l_55884881f49d" formatted="false">Не удалось импортировать графический драйвер. Проверьте доступ к хранилищу и повторите попытку.</string>
+    <string name="imito_l_e665887c2ff4" formatted="false">Выбранный драйвер нужно импортировать и проверить заново либо вернуть автоматический выбор.</string>
+    <string name="imito_l_1d1be9a82c23" formatted="false">Играть без обновления</string>
+    <string name="imito_l_d0db8b5e364b" formatted="false">Настройки</string>
+    <string name="imito_l_7d9eb7acb13e" formatted="false">Закрыть</string>
+    <string name="imito_l_19766ed6ccb2" formatted="false">Отмена</string>
+    <string name="imito_l_565339bc4d33" formatted="false">ОК</string>
+    <string name="imito_l_11a6767d5674" formatted="false">Готово</string>
+    <string name="imito_l_76900f1bfd16" formatted="false">Назад</string>
+    <string name="imito_l_1ff57a29d7c9" formatted="false">Далее</string>
+    <string name="imito_l_28d03596d24e" formatted="false">Пропустить</string>
+    <string name="imito_l_1509f561f241" formatted="false">Сохранить</string>
+    <string name="imito_l_daee7606b339" formatted="false">Сбросить</string>
+    <string name="imito_l_c3812fc4acb8" formatted="false">Удалить</string>
+    <string name="imito_l_e2d0a54968ea" formatted="false">Удалить</string>
+    <string name="imito_l_942087cc2d41" formatted="false">Повторить</string>
+    <string name="imito_l_436e61016e26" formatted="false">Играть</string>
+    <string name="imito_l_f53a7ab988e2" formatted="false">ИГРАТЬ</string>
+    <string name="imito_l_5c412a262086" formatted="false">Игра</string>
+    <string name="imito_l_a874fca87cdd" formatted="false">Графика</string>
+    <string name="imito_l_2316810a5de3" formatted="false">Клавиатура</string>
+    <string name="imito_l_31df66dc9f06" formatted="false">Контроллер</string>
+    <string name="imito_l_be91940b79f4" formatted="false">Поддержка</string>
+    <string name="imito_l_53de38dec81e" formatted="false">Сообщить о проблеме</string>
+    <string name="imito_l_1cf163dcff91" formatted="false">Файлы игры</string>
+    <string name="imito_l_1360d633b8e6" formatted="false">Найти клиенты</string>
+    <string name="imito_l_8bf716b1267e" formatted="false">Выбрать клиент</string>
+    <string name="imito_l_6fc4a3535451" formatted="false">Ваша игра</string>
+    <string name="imito_l_4e1c5c5010c0" formatted="false">Указать сервер</string>
+    <string name="imito_l_90dab7caecf4" formatted="false">Подтвердить сервер</string>
+    <string name="imito_l_16199408c1b3" formatted="false">Использовать клиент</string>
+    <string name="imito_l_416af2eda28e" formatted="false">Управление аддонами</string>
+    <string name="imito_l_fb1c9bb29360" formatted="false">Учётные записи Battle.net</string>
+    <string name="imito_l_9793dc5d2828" formatted="false">Сменить учётную запись WoW</string>
+    <string name="imito_l_169ddbe5f0a8" formatted="false">Выйти из Battle.net</string>
+    <string name="imito_l_e8ec0d9d0dcf" formatted="false">Автоматически искать клиенты</string>
+    <string name="imito_l_a4fe65264ef7" formatted="false">Язык</string>
+    <string name="imito_l_7ac4ee0cbaec" formatted="false">Язык: %1$s</string>
+    <string name="imito_l_3400d717d1e5" formatted="false">Выберите язык приложения и Imito Touch UI. Язык игрового клиента не изменится.</string>
+    <string name="imito_l_e660f8034378" formatted="false">Производительность и графика</string>
+    <string name="imito_l_a467a96e2435" formatted="false">Экорежим</string>
+    <string name="imito_l_d1a54a07b127" formatted="false">Экорежим (%1$d FPS)</string>
+    <string name="imito_l_fd19c5ecb67b" formatted="false">Лимит экорежима: %1$d FPS</string>
+    <string name="imito_l_9bd3a08da26d" formatted="false">Сбросить настройки графики</string>
+    <string name="imito_l_774e9eb96d92" formatted="false">Графика для слабых устройств</string>
+    <string name="imito_l_c098b25dd92d" formatted="false">Отрисовка текста</string>
+    <string name="imito_l_d6eafe823591" formatted="false">Скачать</string>
+    <string name="imito_l_c1c1009d3f37" formatted="false">Обновить</string>
+    <string name="imito_l_3dd175d52e10" formatted="false">Обновить %1$s</string>
+    <string name="imito_l_c91ee0f2799d" formatted="false">Поддержать проект</string>
+    <string name="imito_l_b79cac926e0b" formatted="false">Помощь</string>
+    <string name="imito_l_49c266baaaa7" formatted="false">Поиск</string>
+    <string name="imito_l_31e392d1c037" formatted="false">Применить</string>
+    <string name="imito_l_73b6e48a1b55" formatted="false">Позже</string>
+    <string name="imito_l_6b808f0a7fde" formatted="false">Начать обучение</string>
+    <string name="imito_l_bdc090ec61e3" formatted="false">Обновить</string>
+    <string name="imito_l_aea6cb62ff19" formatted="false">Двигайтесь джойстиком. Проведите по пустому месту мира для поворота камеры. Одно нажатие выбирает цель, двойное взаимодействует. Кнопка цели переключает врагов, кнопка прыжка позволяет прыгать.</string>
+    <string name="imito_l_8fa33b629466" formatted="false">A / B / C переключает страницы действий. Назначайте изученные заклинания, умения профессий и макросы в ячейки заклинаний. Еду, зелья и другие используемые предметы помещайте в три быстрые ячейки. Меняйте назначения вне боя.</string>
+    <string name="imito_l_70602b19059d" formatted="false">Откройте меню для игровых окон и настроек сенсорного интерфейса. Для клавиатуры откройте чат и нажмите «Написать». Прокручивайте списки и тексты заданий пальцем. Обучение доступно через Меню &gt; Сенсорный интерфейс &gt; Начать обучение.</string>
+    <string name="imito_l_82f3d136d4c9" formatted="false">Первоначальная настройка</string>
+    <string name="imito_l_144a6b15703d" formatted="false">**1. Подключите** контроллер к Android через Bluetooth или USB.</string>
+    <string name="imito_l_8bb5a1312005" formatted="false">**2. Включите ввод с контроллера** в разделе Настройки &gt; Контроллер.</string>
+    <string name="imito_l_2d132e6c5e86" formatted="false">**3. Откройте «Модификации» (AddOns)** в игре командой /imito или на экране выбора персонажа. Включите **ConsolePort** и перезагрузите интерфейс.</string>
+    <string name="imito_l_65ed8aa1d6bc" formatted="false">**4. Оставьте WoW Imito Input включённым**, чтобы контроллер и клавиатура работали совместно. В оригинальных Vanilla и TBC также оставьте включённым **WoW Imito Touch UI / ImitoLegacy**: ConsolePort Legacy использует его механизм передачи ввода.</string>
+    <string name="imito_l_592f46b4173c" formatted="false">Выберите интерфейс</string>
+    <string name="imito_l_ce4a1e8be857" formatted="false">ConsolePort и WoW Imito Touch UI — альтернативные интерфейсы. В Vanilla и TBC включение ConsolePort скрывает сенсорные панели действий. Чтобы вернуть их, выключите ConsolePort и перезагрузите интерфейс.</string>
+    <string name="imito_l_7448b3bd6e0b" formatted="false">ConsolePort необязателен и по умолчанию выключен. Подключение или отключение контроллера не меняет выбор аддонов. Назначенные заклинания и настройки сохраняются при перезагрузке интерфейса.</string>
+    <string name="imito_l_67e469539371" formatted="false">Настройте обозначения кнопок</string>
+    <string name="imito_l_028be5bdc829" formatted="false">Начните с **Автоматически** в разделе Настройки &gt; Контроллер &gt; Обозначения кнопок. Если обозначения не совпадают с кнопками, выберите устройство вручную. Назначения действий меняются в разделе **Bindings** аддона ConsolePort.</string>
+    <string name="imito_l_390e9c49c9db" formatted="false">В оригинальных **Vanilla 1.12.1 / TBC 2.4.3** перетаскивайте заклинания, предметы или макросы в ячейки контроллера вне боя. Удерживайте модификатор, чтобы назначить действие на соответствующий слой. Эти ячейки используют панели действий игры. Для руководства по старым клиентам откройте **ConsolePort** на панели действий или введите **/cp**.</string>
+    <string name="imito_l_a3295a42058f" formatted="false">Движение и действия</string>
+    <string name="imito_l_6414f67f4dc8" formatted="false">**Левый стик:** движение. **Правый стик:** поворот камеры.</string>
+    <string name="imito_l_36b796d81bfa" formatted="false">**A / Cross:** прыжок на основном слое.</string>
+    <string name="imito_l_17de9f6eba67" formatted="false">**LT / L2 и RT / R2:** удерживайте один или оба триггера для выбора другого слоя действий.</string>
+    <string name="imito_l_dd2c28308c75" formatted="false">**Лицевые кнопки, бамперы и крестовина:** выполняют действия, показанные в ConsolePort.</string>
+    <string name="imito_l_46e978d0c193" formatted="false">Сочетания кнопок</string>
+    <string name="imito_l_0e43fc307a90" formatted="false">Ниже используются названия кнопок Xbox.</string>
+    <string name="imito_l_c65c8fa0af71" formatted="false">**View / Share / Create:** сумки. **Menu / Options:** игровое меню.</string>
+    <string name="imito_l_d0f081d809da" formatted="false">**LT + LB:** следующий противник.</string>
+    <string name="imito_l_0c901eb9c1f7" formatted="false">**LT + Menu:** автоматический бег. **RT + Menu:** выбор участника группы или рейда.</string>
+    <string name="imito_l_7eb5aef8df76" formatted="false">**Оба триггера + Menu:** чат.</string>
+    <string name="imito_l_4191aa3ab6ee" formatted="false">**Оба триггера + A:** кольцо функций. Отклоните левый стик, затем отпустите A для выбора.</string>
+    <string name="imito_l_477b4e91d783" formatted="false">Приведённые выше сочетания для выбора группы и кольца функций относятся к аддонам Wrath/Forever. **ConsolePort Legacy** использует эти позиции как обычные ячейки действий.</string>
+    <string name="imito_l_839565de1cce" formatted="false">Окна и свободный курсор</string>
+    <string name="imito_l_99fb087f52e2" formatted="false">В окнах левый стик служит для навигации, а правый перемещает курсор. Нажмите **R3**, чтобы включить или выключить свободный курсор.</string>
+    <string name="imito_l_d94ab1b49a8d" formatted="false">В оригинальных **Vanilla и TBC** окна управляются непосредственно курсором: левый стик прокручивает, правый указывает, A нажимает, B закрывает.</string>
+    <string name="imito_l_bfb360966d50" formatted="false">**A:** щелчок или перетаскивание. **X:** щелчок правой кнопкой.</string>
+    <string name="imito_l_41a3cdd78c6b" formatted="false">**B:** назад. **Y:** клавиатура Android.</string>
+    <string name="imito_l_407ab2fbfe72" formatted="false">**Левый стик:** прокрутка в режиме свободного курсора.</string>
+    <string name="imito_l_7e302eeda64d" formatted="false">**Сенсорная панель DualSense:** перемещает курсор или поворачивает камеру во время игры. Касание или нажатие выполняет щелчок только в режиме курсора.</string>
+    <string name="imito_l_e2d463f5b49b" formatted="false">Самоцветы и щелчки с модификаторами</string>
+    <string name="imito_l_966e615284ea" formatted="false">С ConsolePort нажмите **R3** для свободного курсора. Наведите его на предмет с гнёздами, удерживайте **LT / L2 (Shift)** и нажмите **X / Square (правая кнопка)**. Отпустите X раньше LT. Если модификаторы ConsolePort изменены на LB/LT или LB/RB, удерживайте вместо этого **LB / L1**.</string>
+    <string name="imito_l_928cd2deef10" formatted="false">Без ConsolePort откройте сумки или нажмите **View / Share / Create** для курсора, затем удерживайте **LT / L2** и нажмите **X / Square**. Во время игры LT по-прежнему отвечает за прыжок.</string>
+    <string name="imito_l_7c1dd70ac0c2" formatted="false">В сенсорном интерфейсе нажмите на предмет и выберите **Вставить самоцветы**. Для надетой экипировки нажмите на её ячейку, затем **Вставить самоцветы**. В окне гнёзд возьмите самоцвет из сумки, поместите в гнездо и подтвердите кнопкой игры.</string>
+    <string name="imito_l_456f1a6556f0" formatted="false">Odin 2</string>
+    <string name="imito_l_5815a9a5a159" formatted="false">Поддерживаются режимы прошивки Odin и Xbox, а также режимы триггеров Analog, Digital и Both.</string>
+    <string name="imito_l_1819b22eaa23" formatted="false">В режиме Xbox буквы на лицевых кнопках отличаются. Выберите соответствующее обозначение **Odin 2**, если автоматический режим не распознал режим прошивки. M1/M2 используют назначение из прошивки.</string>
+    <string name="imito_l_f1eb07da85fe" formatted="false">Razer Kishi V2 для Android</string>
+    <string name="imito_l_49f36aa3fa1b" formatted="false">Подключите напрямую через USB-C. ABXY, L1/R1, L2/R2 и L3/R3 используют штатный ввод Android.</string>
+    <string name="imito_l_23d3abe94208" formatted="false">Nexus необязателен и позволяет переназначить M1/M2. Для WoW Imito оставьте в нём **Virtual Controller mode выключенным**. Nexus/Share могут быть зарезервированы Android. При необходимости выберите обозначения Kishi вручную.</string>
+    <string name="imito_l_0679a6387e38" formatted="false">Другие контроллеры Android</string>
+    <string name="imito_l_53fb9ebf62d4" formatted="false">Xbox, DualShock, DualSense, Backbone, GameSir, 8BitDo и другие Android HID-геймпады используют стандартные кнопки и оси.</string>
+    <string name="imito_l_8d2e3090a05b" formatted="false">Используйте **Android/HID** или совместимый режим **X-input**. Отключите привязку к касаниям экрана и наложения виртуальной мыши. Для переназначенных кнопок или сторонних контроллеров PlayStation выберите обозначения вручную.</string>
+    <string name="imito_l_6876ab2ee6bd" formatted="false">Guide/Home, дополнительные лепестки и вибрация зависят от того, какие функции доступны через Android.</string>
+    <string name="imito_l_831d0f72d242" formatted="false">Начало работы</string>
+    <string name="imito_l_d452583a74d0" formatted="false">Кнопки</string>
+    <string name="imito_l_3171372fdc35" formatted="false">Советы по устройствам</string>
+    <string name="imito_l_55490a4bf3a8" formatted="false">Вверх</string>
+    <string name="imito_l_b86d11af7918" formatted="false">Вниз</string>
+    <string name="imito_l_58eb9032e3bb" formatted="false">Влево</string>
+    <string name="imito_l_dcc839a4015c" formatted="false">Просмотр</string>
+    <string name="imito_l_29887a5ff984" formatted="false">Поделиться</string>
+    <string name="imito_l_a0252691b5dc" formatted="false">Треугольник</string>
+    <string name="imito_l_b93d3bcecff5" formatted="false">Круг</string>
+    <string name="imito_l_1fc0e7076bb4" formatted="false">Крестик</string>
+    <string name="imito_l_c11092bc0861" formatted="false">Квадрат</string>
+    <string name="imito_l_546d3268c8ee" formatted="false">Чат с геймпада</string>
+    <string name="imito_l_8fe421efa183" formatted="false">Слой геймпада %s, действие %s</string>
+    <string name="imito_l_9ed054976959" formatted="false">Заклинание %s - %s</string>
+    <string name="imito_l_0b6182b74aad" formatted="false">Предмет %s - %s</string>
+    <string name="imito_l_4f3a9bd00397" formatted="false">Класс</string>
+    <string name="imito_l_8f0d1b30eba5" formatted="false">Питомец</string>
+    <string name="imito_l_4cd548f3cc29" formatted="false">Атака</string>
+    <string name="imito_l_641d1ef657bd" formatted="false">Следовать</string>
+    <string name="imito_l_08fd1de4b04d" formatted="false">Остаться</string>
+    <string name="imito_l_4ad0cc8ec008" formatted="false">Агрессивный</string>
+    <string name="imito_l_892ad8f258bc" formatted="false">Оборонительный</string>
+    <string name="imito_l_78c04330e989" formatted="false">Пассивный</string>
+    <string name="imito_l_18e556f7feed" formatted="false">Контроль</string>
+    <string name="imito_l_c218e58cb1ce" formatted="false">Тотемы</string>
+    <string name="imito_l_a62394ba4acc" formatted="false">Транспорт</string>
+    <string name="imito_l_d274b1bb8a2c" formatted="false">Введите адрес сервера WoW 3.3.5a. На других серверах входите в самой игре с учётной записью этого сервера. Некоторым серверам нужны собственные файлы клиента.</string>
+    <string name="imito_l_0b6d7bd99a2a" formatted="false">Описание изменений для установленной версии недоступно.</string>
+    <string name="imito_l_9150c834ed48" formatted="false">Удалить Battle.net, сохранённый вход и привязку к выбранной папке Forever?</string>
+    <string name="imito_l_fc153324ae23" formatted="false">Файлы на внешнем накопителе сохранятся. Другие клиенты WoW и персонажи, сохранённые на сервере, не будут удалены.</string>
+    <string name="imito_l_879e1cfd8125" formatted="false">Battle.net · Хранилище приложения</string>
+    <string name="imito_l_572246d71fae" formatted="false">Требуется не менее 8 ГБ физической ОЗУ</string>
+    <string name="imito_l_bf451c748837" formatted="false">Хранилище приложения / Клиент</string>
+    <string name="imito_l_8701c297a21e" formatted="false">Внутренняя память</string>
+    <string name="imito_l_c95521535ba8" formatted="false">Удалить WoW Forever и Battle.net</string>
+    <string name="imito_l_2eee42306797" formatted="false">Адрес игрового сервера</string>
+    <string name="imito_l_98025033a226" formatted="false">Сенсорное управление WoW Imito</string>
+    <string name="imito_l_c40c747ee79e" formatted="false">Интерфейс</string>
+    <string name="imito_l_5a3452eb50bc" formatted="false">Экраны</string>
+    <string name="imito_l_27445f6ab61d" formatted="false">Цели</string>
+    <string name="imito_l_2fb10776286d" formatted="false">Тачпад</string>
+    <string name="imito_l_acfc5be785a9" formatted="false">Отключить</string>
+    <string name="imito_l_707407ae3291" formatted="false">Экран %d (%d x %d)</string>
+    <string name="imito_l_fe52b4369bb1" formatted="false">Запусти игру с подключённым вторым экраном, чтобы видеть здесь игровой интерфейс в реальном времени.</string>
+    <string name="imito_l_da3389d0d60e" formatted="false">ЛКМ / перетаскивание</string>
+    <string name="imito_l_883361d5d682" formatted="false">Вправо</string>
+    <string name="imito_l_c2721de778cf" formatted="false">Прокрутка +</string>
+    <string name="imito_l_707065cc7879" formatted="false">Прокрутка -</string>
+    <string name="imito_l_85bc0f95858d" formatted="false">Себя</string>
+    <string name="imito_l_46cf87dab082" formatted="false">Участник группы 1</string>
+    <string name="imito_l_6db2585f102c" formatted="false">Участник группы 2</string>
+    <string name="imito_l_1c092aadb8cf" formatted="false">Участник группы 3</string>
+    <string name="imito_l_ad126a0cad17" formatted="false">Участник группы 4</string>
+    <string name="imito_l_fe0548e48566" formatted="false">Следующий враг</string>
+    <string name="imito_l_149d7223044a" formatted="false">Предыдущий враг</string>
+    <string name="imito_l_e33073da0611" formatted="false">Снять цель</string>
+    <string name="imito_l_2e544a292f69" formatted="false">Shift</string>
+    <string name="imito_l_e2ee2909fe27" formatted="false">Ctrl</string>
+    <string name="imito_l_c91da2e0203b" formatted="false">Alt</string>
+    <string name="imito_l_b5d4045c3f46" formatted="false">ABC</string>
+    <string name="imito_l_9491fc41c391" formatted="false">Символы</string>
+    <string name="imito_l_52f878edb34f" formatted="false">Esc</string>
+    <string name="imito_l_90ddf1963abb" formatted="false">Tab</string>
+    <string name="imito_l_20eac5aae274" formatted="false">Пробел</string>
+    <string name="imito_l_292fffe328d0" formatted="false">Backspace</string>
+    <string name="imito_l_dc8659db6d41" formatted="false">Enter</string>
+    <string name="imito_l_b3e322d06a9b" formatted="false">Тачпад второго экрана: касание — щелчок, движение двумя пальцами — прокрутка</string>
+    <string name="imito_l_1376aac6cb6b" formatted="false">Перемещение указателя · прокрутка двумя пальцами</string>
+    <string name="imito_l_ebf7f0651073" formatted="false">Игровой интерфейс в реальном времени. Касайся элементов для взаимодействия; проводи вверх или вниз для прокрутки.</string>
+    <string name="imito_l_f421edbd1a55" formatted="false">Выбери второй экран. Перетащи кнопку, чтобы переместить её.</string>
+    <string name="imito_l_068351b9877c" formatted="false">Показывай мини-карту, чат и отслеживаемые задания в реальном времени на отдельном втором экране. Там также доступны выбор участников группы, тачпад и клавиатура. По умолчанию выключено; подключи второй экран перед запуском игры.</string>
+    <string name="imito_l_5b0624aadf07" formatted="false">Использовать %1$s?</string>
+    <string name="imito_l_bee2ce95d8a6" formatted="false">Ваш выбор будет сохранён. Его можно изменить в Настройках.</string>
+    <string name="imito_l_ed5a760c30e5" formatted="false">Выбрать другую учётную запись</string>
+    <string name="imito_l_ed317470e83f" formatted="false">Найдены файлы игры</string>
+    <string name="imito_l_0dd1a307d174" formatted="false">Выбранная папка Forever недоступна. Подключите накопитель заново и повторите попытку.</string>
+    <string name="imito_l_457983ef75e7" formatted="false">Перед выбором другой установки удалите локальную установку и настройки Forever. Файлы на внешнем накопителе сохранятся.</string>
+    <string name="imito_l_c926def94290" formatted="false">Выберите папку игры во внутренней памяти или на SD-карте, а не корневую папку накопителя.</string>
+    <string name="imito_l_72b5c36aefa6" formatted="false">Не удалось подключить выбранную папку Forever. Файлы игры в ней не изменены.</string>
+    <string name="imito_l_dc12fbf3c797" formatted="false">Выбранное расположение файлов Forever недопустимо.</string>
+    <string name="imito_l_08f214b4b556" formatted="false">Выберите папку игры вне Android/data и Android/obb.</string>
+    <string name="imito_l_07a7189d9456" formatted="false">Папка Forever перемещена или ссылается на другое расположение. Выберите её заново.</string>
+    <string name="imito_l_4742a63f02ed" formatted="false">Выбранная папка Forever доступна только для чтения. Разрешите доступ к хранилищу, чтобы Battle.net мог обновлять игру.</string>
+    <string name="imito_l_54ff02ee50c9" formatted="false">Ссылка на установку Forever не соответствует выбранному расположению.</string>
+    <string name="imito_l_42269551ba9a" formatted="false">Существующая установка Forever не будет заменена.</string>
+    <string name="imito_l_1edda1e06d88" formatted="false">Существующая установка Forever не будет заменена. Чтобы использовать другую папку, сначала удалите локальную установку и настройки.</string>
+    <string name="imito_l_8ec36d1db722" formatted="false">Сохранённое расположение файлов Forever недопустимо.</string>
+    <string name="imito_l_b06c61c7e5e9" formatted="false">Выбранный путь к Forever слишком длинный или недопустимый.</string>
+    <string name="imito_l_ffb679d01c12" formatted="false">Путь к файлам Forever в закрытом хранилище приложения недопустим.</string>
+    <string name="imito_l_fa6546b41875" formatted="false">Выберите саму папку Forever, а не ссылку на неё.</string>
+    <string name="imito_l_66d5f10f615f" formatted="false">Выберите папку World of Warcraft, содержащую .build.info и Data.</string>
+    <string name="imito_l_fb711a860faf" formatted="false">В этой папке не найдены распознаваемые данные WoW Forever. Выберите папку World of Warcraft, содержащую .build.info и Data.</string>
+    <string name="imito_l_1a03a2e8f1fb" formatted="false">Отсутствует папка Data игры Forever. Выберите папку с полной установкой.</string>
+    <string name="imito_l_aebcf05a182f" formatted="false">Удалить Battle.net, сохранённый вход в учётную запись и связь с выбранной папкой Forever?\n\nФайлы на внешнем накопителе сохранятся. Другие клиенты WoW и персонажи, сохранённые на сервере, не будут удалены.</string>
+    <string name="imito_l_8edc21470aee" formatted="false">Удаление локальной установки и настроек приложения. Файлы на внешнем накопителе сохранятся.</string>
+    <string name="imito_l_4bd060897b8a" formatted="false">Локальная установка и настройки приложения удалены. Файлы на внешнем накопителе сохранены.</string>
+    <string name="imito_l_5bfe440e4997" formatted="false">Battle.net · Выбранная папка игры</string>
+    <string name="imito_l_7a5f03b5e3a3" formatted="false">Использовать эту папку Forever без копирования? Battle.net обеспечит вход в учётную запись, проверку файлов и обновления. При удалении локальной установки и настроек приложения файлы на внешнем накопителе сохранятся.</string>
+    <string name="imito_l_b8f224bcd6e6" formatted="false">Прежде чем вы сможете играть, Battle.net должен завершить загрузку или восстановить клиент для Windows ARM64.</string>
+    <string name="imito_l_ef70eb205c81" formatted="false">Если Battle.net спросит, где установлена игра, выберите поиск установленной игры и укажите:</string>
+    <string name="imito_l_eabfcc6e5bf3" formatted="false">Использовать существующую папку Forever?</string>
+    <string name="imito_l_901c4981e278" formatted="false">Использовать папку</string>
+    <string name="imito_l_1432897a6136" formatted="false">Наследие</string>
+    <string name="imito_l_9f9feade761d" formatted="false">Коллекции</string>
+    <string name="imito_l_76f5ad6722c4" formatted="false">Жильё</string>
+    <string name="imito_l_e74475faca85" formatted="false">Путеводитель</string>
+    <string name="imito_l_d00aae6b7fbf" formatted="false">Магазин</string>
+    <string name="imito_l_fac71e1cd51d" formatted="false">Откройте панель развития наследия.</string>
+    <string name="imito_l_588696e50a4d" formatted="false">Откройте журнал своих коллекций.</string>
+    <string name="imito_l_6097ea6ff412" formatted="false">Откройте панель жилья.</string>
+    <string name="imito_l_c169692a8b9a" formatted="false">Откройте игровой путеводитель.</string>
+    <string name="imito_l_a06c7e3bda8c" formatted="false">Откройте игровой магазин.</string>
+    <string name="imito_l_848671b553e6" formatted="false">Графический драйвер по умолчанию</string>
+    <string name="imito_l_2dffcd68b4b7" formatted="false">PanVK r10 (экспериментальный)</string>
+    <string name="imito_l_38ab4bfec727" formatted="false">PanVK r10 недоступен. Запуск с графическим драйвером по умолчанию.</string>
+    <string name="imito_l_311d026477f7" formatted="false">Отсутствует шрифт, входящий в комплект лаунчера.</string>
+    <string name="imito_l_70b5a0be864f" formatted="false">Отсутствует необходимая библиотека Windows.</string>
+    <string name="imito_l_734efe184ab8" formatted="false">Отсутствует необходимая библиотека Windows: %s</string>
+    <string name="imito_l_b87502a9650b" formatted="false">Корневой каталог накопителя нельзя использовать как папку установки игры.</string>
+    <string name="imito_l_2db501afceaa" formatted="false">Battle.net / WoW Forever запущен. Нажмите, чтобы вернуться.</string>
+    <string name="imito_l_5eaad4ad58bd" formatted="false">Battle.net не закрылся вовремя. Загрузка продолжается.</string>
+    <string name="imito_l_8210b9f26f7b" formatted="false">При загрузке Battle.net получен код HTTP %s.</string>
+    <string name="imito_l_8c3b42209b6b" formatted="false">Время ожидания инициализации среды Battle.net истекло. Попробуйте ещё раз.</string>
+    <string name="imito_l_8f45ed3f4cfe" formatted="false">Установка Battle.net ещё идёт. Сначала дождитесь её завершения.</string>
+    <string name="imito_l_b5f6766cdab8" formatted="false">Перезагрузка Battle.net прервана.</string>
+    <string name="imito_l_7570574d705e" formatted="false">Метаданные сборки превысили допустимый размер.</string>
+    <string name="imito_l_66b5c6aec9b6" formatted="false">Не удалось настроить графику Forever.</string>
+    <string name="imito_l_fdf0b8db7ad6" formatted="false">Не удалось создать папку аддонов Forever.</string>
+    <string name="imito_l_dbdfad81300a" formatted="false">Не удалось создать папку Forever.</string>
+    <string name="imito_l_f20e292053b4" formatted="false">Не удалось подготовить настройки режима Eco.</string>
+    <string name="imito_l_8c816061cc51" formatted="false">Не удалось подготовить аддон Forever.</string>
+    <string name="imito_l_9bcffd2af2e0" formatted="false">Не удалось подготовить диск для Forever.</string>
+    <string name="imito_l_986276168ea4" formatted="false">Не удалось подготовить настройки аддонов.</string>
+    <string name="imito_l_46ee6c472e7e" formatted="false">Не удалось подготовить среду Windows для Forever.</string>
+    <string name="imito_l_2cc3f784d437" formatted="false">Не удалось подготовить среду выполнения Forever.</string>
+    <string name="imito_l_eb8255603fda" formatted="false">Не удалось прочитать папку игры Forever.</string>
+    <string name="imito_l_7814e1d314f3" formatted="false">Не удалось восстановить настройки отображения игры.</string>
+    <string name="imito_l_77f4b72c046a" formatted="false">Не удалось обновить эмулятор Forever.</string>
+    <string name="imito_l_06bd33e994b7" formatted="false">Закройте WoW Forever перед перезагрузкой Battle.net.</string>
+    <string name="imito_l_79310fd77f50" formatted="false">Загрузка отменена.</string>
+    <string name="imito_l_a2712bdba6a1" formatted="false">Существующие данные Battle.net требуют восстановления. Они не будут перезаписаны.</string>
+    <string name="imito_l_c641b5f7f578" formatted="false">Существующее сопоставление диска Forever требует проверки.</string>
+    <string name="imito_l_52831638d522" formatted="false">Файл аддона Forever слишком большой.</string>
+    <string name="imito_l_af890e20ed46" formatted="false">Папка аддонов Forever указывает на расположение вне папки игры.</string>
+    <string name="imito_l_eacdcb956568" formatted="false">Пакет аддонов Forever слишком большой.</string>
+    <string name="imito_l_c6dbdf39f866" formatted="false">Настройки отображения Forever указывают на расположение вне папки игры.</string>
+    <string name="imito_l_71fbe07b55c8" formatted="false">Для Forever нужна отдельная папка вне папок других клиентов игры.</string>
+    <string name="imito_l_34f7c4f796d7" formatted="false">Для этой среды выполнения Forever требуется полный исполняемый файл для Windows ARM64.</string>
+    <string name="imito_l_11c666916238" formatted="false">Настройки Forever указывают на расположение вне папки игры.</string>
+    <string name="imito_l_f790a095f871" formatted="false">Отсутствует конфигурация активной сборки Forever. Восстановите установку через Battle.net.</string>
+    <string name="imito_l_b316b1c14a69" formatted="false">Отсутствует папка игры Forever или папка данных CASC. Продолжите установку через Battle.net.</string>
+    <string name="imito_l_792b7a53bc9d" formatted="false">В Battle.net выберите учётную запись WoW и регион над кнопкой Play, например WoW1 (EU) или WoW2 (EU). Затем нажмите Play. Battle.net запомнит ваш выбор.</string>
+    <string name="imito_l_5b6bbb7d1a91" formatted="false">Battle.net загружен не полностью.</string>
+    <string name="imito_l_f9a9b1e61222" formatted="false">Пакет аддонов Forever неполный.</string>
+    <string name="imito_l_293bf4f37f92" formatted="false">Недопустимый установщик Battle.net.</string>
+    <string name="imito_l_00edc42d8ec2" formatted="false">Недопустимая запись восстановления режима Eco.</string>
+    <string name="imito_l_537ba306189a" formatted="false">Недопустимое значение восстановления режима Eco.</string>
+    <string name="imito_l_209c2254213e" formatted="false">Недопустимый файл настроек режима Eco.</string>
+    <string name="imito_l_09fdad313443" formatted="false">Недопустимый элемент пакета аддонов Forever.</string>
+    <string name="imito_l_e679b1b1a1ac" formatted="false">Недопустимый манифест среды выполнения Forever.</string>
+    <string name="imito_l_85d8c4907d60" formatted="false">Недопустимый пакет сенсорного управления Forever.</string>
+    <string name="imito_l_246d5992ceb8" formatted="false">Недопустимое перенаправление при загрузке официального установщика.</string>
+    <string name="imito_l_de4158a2d28d" formatted="false">Отсутствуют сведения о версии эмулятора Forever.</string>
+    <string name="imito_l_72aeee4f62c6" formatted="false">Отсутствует библиотека совместимости текстур Forever.</string>
+    <string name="imito_l_181c4fb69e5c" formatted="false">Отсутствует модуль сопоставления путей Imito и Wine.</string>
+    <string name="imito_l_3e92a76085df" formatted="false">Отсутствует компонент, необходимый для нативного отображения.</string>
+    <string name="imito_l_fe459f388a7d" formatted="false">Файл .build.info отсутствует или слишком большой.</string>
+    <string name="imito_l_1c5d47890a12" formatted="false">Найдено несколько имён исполняемых файлов ARM64.</string>
+    <string name="imito_l_f00629e38f99" formatted="false">Папка Forever не выбрана.</string>
+    <string name="imito_l_898280fda13e" formatted="false">Место установки Forever не выбрано.</string>
+    <string name="imito_l_fc3efe0408f9" formatted="false">Откройте меню профиля в Battle.net и выберите Log Out. После этого можно войти в другую учётную запись Battle.net.</string>
+    <string name="imito_l_cdf67b157120" formatted="false">Метаданные среды выполнения слишком большие.</string>
+    <string name="imito_l_b072cca84b2a" formatted="false">Сеанс завершён.</string>
+    <string name="imito_l_12201e202cc9" formatted="false">Нажмите на текстовое поле, затем на кнопку «Клавиатура».</string>
+    <string name="imito_l_9ebe5cc99877" formatted="false">Исполняемый файл Forever отсутствует или неполный.</string>
+    <string name="imito_l_48ce675eaacb" formatted="false">Папка установки Forever недоступна.</string>
+    <string name="imito_l_70a7a7d9be3c" formatted="false">Среда выполнения интеграции Forever не проверена для размера страниц памяти этого устройства.</string>
+    <string name="imito_l_f3b9502d853b" formatted="false">Среда выполнения Forever остановлена (код %s).</string>
+    <string name="imito_l_4c56ee4d6c5a" formatted="false">Клиент Forever для Windows ARM64 не установлен.</string>
+    <string name="imito_l_6fcbf250beb1" formatted="false">Не удалось запустить среду выполнения.</string>
+    <string name="imito_l_b40a965e6250" formatted="false">В этой папке уже находится другой клиент WoW.</string>
+    <string name="imito_l_60d340640215" formatted="false">Неожиданный размер официального установщика.</string>
+    <string name="imito_l_389afa37c694" formatted="false">Небезопасный путь к аддону режима Eco для Forever.</string>
+    <string name="imito_l_185377c8479d" formatted="false">Небезопасный путь к настройкам режима Eco для Forever.</string>
+    <string name="imito_l_58e1b240edb7" formatted="false">Перед продолжением закройте WoW Forever и Battle.net.</string>
+    <string name="imito_l_cedcd2100047" formatted="false">Недопустимое расположение файлов Forever.</string>
+    <string name="imito_l_9c2b5646ecab" formatted="false">Попробуйте оба положения «Второй ряд заклинаний»: скройте дополнительные ячейки и покажите их снова. Назначенные заклинания сохранятся.\n\nЗатем оставьте один или два ряда и нажмите «Сохранить».</string>
+    <string name="imito_l_8dc01606d345" formatted="false">Вы попробовали оба варианта. Оставьте один или два ряда и нажмите «Сохранить». Скрытые ячейки сохраняют заклинания.</string>
+    <string name="imito_l_2ebcead72386" formatted="false">Нажмите «Сохранить», чтобы сохранить новый размер. Обучение продолжится после сохранения.</string>
+    <string name="imito_l_a3b3bc2cbc24" formatted="false">Нажмите «Сохранить», чтобы сохранить новую позицию. Обучение продолжится после сохранения.</string>
+    <string name="imito_l_019918c12e2f" formatted="false">Минимальная детализация при %1$s. Настройка экорежима сохраняется.</string>
+    <string name="imito_l_99df812186bf" formatted="false">Я покажу сенсорное управление шаг за шагом.\n\nПопробуйте движение, назначение заклинаний и предметов, чат и настройку расположения интерфейса.\n\nНачните сейчас или вернитесь через Меню &gt; Сенсорный интерфейс.</string>
+    <string name="imito_l_ebbcdb405812" formatted="false">Удерживайте один или оба триггера для четырёх слоёв действий. Вне боя перетаскивайте заклинания, предметы или макросы в ячейки. Ячейки используют штатные панели действий игры.</string>
+    <string name="imito_l_20c58981f89a" formatted="false">A / Cross: прыжок. View / Share: сумки. Menu / Options: меню игры. LT + LB: цель. LT + Menu: автобег. Оба триггера + Menu: чат. Другие схемы модификаторов используют выбранные в приложении плечевые кнопки.</string>
+    <string name="imito_l_094974a2c4e1" formatted="false">В окнах: правый стик двигает курсор, левый прокручивает, A — щелчок, X — правый щелчок, B — закрыть, Y — клавиатура. R3 переключает курсор.</string>
+    <string name="imito_l_3389facac97e" formatted="false">Выключите ConsolePort в модификациях и перезагрузите интерфейс для возврата к сенсорному управлению.</string>
+    <string name="imito_l_7b47361aad19" formatted="false">Основной</string>
+    <string name="imito_l_8ba8e47c7b5c" formatted="false">WoW Forever требует не менее 8 ГБ физической ОЗУ. Расширение памяти не учитывается. Другие клиенты WoW доступны.</string>
+    <string name="imito_l_3ade4f6125a0" formatted="false">Не удалось проверить ОЗУ устройства. WoW Forever требует не менее 8 ГБ физической ОЗУ. Другие клиенты WoW доступны.</string>
+    <string name="imito_l_f239d1b5d52a" formatted="false">Откройте WoW Imito в приложении «Файлы» Android для работы со своими папками модификаций. Перед изменениями закройте игру и Battle.net. Используйте модификации для этого клиента.</string>
+    <string name="imito_l_b4112cb1da24" formatted="false">Модификации управления WoW Imito обслуживаются приложением. Файлы аккаунтов и входа не предоставляются.</string>
+    <string name="imito_l_8bc19e816e08" formatted="false">Оригинальный WoW использует классическую отрисовку текста. Rebuffed предлагает улучшенную отрисовку в безопасном или полном режиме.</string>
+    <string name="imito_l_5ab9af533934" formatted="false">Применится при следующем запуске игры. Стандартная графика и режим слабых устройств не меняют этот выбор.</string>
+    <string name="imito_l_d4f83c3dcd40" formatted="false">Снижает масштаб 3D-отрисовки и фоновую активность. HD-интерфейс остаётся чётким. После игры настройки графики восстанавливаются.</string>
+    <string name="imito_l_b95d5422795a" formatted="false">Выберите участника группы или цель. Доступно в мире, когда текстовое поле не активно.</string>
+    <string name="imito_l_652bcc3a4784" formatted="false">Предмет</string>
+    <string name="imito_l_f957656cfd9e" formatted="false">Заменить сумку</string>
+    <string name="imito_l_c69334032dc1" formatted="false">Занято</string>
+    <string name="imito_l_c6c094bc0054" formatted="false">Пусто</string>
+    <string name="imito_l_134cc91467a9" formatted="false">Надеть сумку...</string>
+    <string name="imito_l_56c5f41dafd0" formatted="false">Надеть сумку</string>
+    <string name="imito_l_885fd3041d12" formatted="false">Надеть</string>
+    <string name="imito_l_c36d819e7bc6" formatted="false">Использовать</string>
+    <string name="imito_l_a2d2f83783ab" formatted="false">Использовать / прочитать</string>
+    <string name="imito_l_9fa53e792497" formatted="false">Назначить в быструю ячейку...</string>
+    <string name="imito_l_07733a243d18" formatted="false">Ячейка сумки %s — %s</string>
+    <string name="imito_l_d07d9cce9fd8" formatted="false">%s — быстрая ячейка %s</string>
+    <string name="imito_l_569611d44eb2" formatted="false">Выберите ячейку сумки. Замену потребуется подтвердить.</string>
+    <string name="imito_l_1b1e27cbb1b0" formatted="false">Выберите ячейку предмета в наборе A, B или C.</string>
+    <string name="imito_l_412d27af9f32" formatted="false">Заменить %s на %s?</string>
+    <string name="imito_l_550212dba407" formatted="false">Этот предмет сейчас занят. Повторите попытку.</string>
+    <string name="imito_l_a6c0c294816f" formatted="false">Завершите текущее действие, прежде чем перемещать другой предмет.</string>
+    <string name="imito_l_8afd6733ccd5" formatted="false">Сначала завершите обмен или закройте банк.</string>
+    <string name="imito_l_cccd0ab05492" formatted="false">Чтобы продать предмет, откройте вкладку покупки у торговца.</string>
+    <string name="imito_l_b1fa10f7693c" formatted="false">Закройте окно торговца, чтобы использовать предмет, или выберите «Продать».</string>
+    <string name="imito_l_6e51ce7ce97f" formatted="false">Для этого окна требуется %s. %s</string>
+    <string name="imito_l_89d6d533bbe1" formatted="false">Проверьте файлы модификаций клиента.</string>
+    <string name="imito_l_9af909291a3f" formatted="false">Таланты станут доступны на уровне 10.</string>
+    <string name="imito_l_d4633398b372" formatted="false">Это окно недоступно в данном клиенте.</string>
+    <string name="imito_l_b9d69a0ef576" formatted="false">Проверить файлы</string>
+    <string name="imito_l_41c96e64b3f4" formatted="false">Файлы игры проверены.</string>
+    <string name="imito_l_402618139e2f" formatted="false">Помощь со входом</string>
+    <string name="imito_l_932fe96eaf6f" formatted="false">Если страница входа Google не загрузилась, нажмите «Обновить». Затем войдите с адресом электронной почты и паролем существующей учётной записи Battle.net. Если нужен пароль, воспользуйтесь восстановлением учётной записи Battle.net в браузере.</string>
+    <string name="imito_l_71c61fac3dfd" formatted="false">Где игра замедлилась и что вы в этот момент делали?</string>
+    <string name="imito_l_83775ed8713f" formatted="false">Что пошло не так и что вы сделали непосредственно перед этим?</string>
+    <string name="imito_l_619d55589e2e" formatted="false">Добавьте краткое описание перед отправкой.</string>
+    <string name="imito_l_12fceb49a96c" formatted="false">Мало памяти</string>
+    <string name="imito_l_a330c2786496" formatted="false">Всё равно запустить</string>
+    <string name="imito_l_3b1a4a0a8e5a" formatted="false">В Android осталось очень мало свободной памяти. Закройте другие приложения и снова нажмите «Играть» или попробуйте запустить игру с доступной памятью.</string>
+    <string name="imito_l_bd5b50c9b55e" formatted="false">Требуются страницы памяти по 4 КБ</string>
+    <string name="imito_l_f1519806a901" formatted="false">Для WoW Forever нужен Android со страницами памяти по 4 КБ. Другие клиенты WoW остаются доступны.</string>
+    <string name="imito_l_ca9adbf1c6a4" formatted="false">Коснитесь |cffffd67bполя команд|r и введите макрос.\n\nПопробуйте |cffffd67b/startattack [harm,nodead]|r. При касании ячейки начнётся автоматическая атака в ближнем бою по текущему противнику.</string>
+    <string name="imito_l_7a32bb5ffdcb" formatted="false">**3. Выберите ConsolePort** в меню **Дополнительные модификации**, нажмите **Применить**, а затем **Играть**, чтобы установить его. На экране выбора персонажа откройте **Модификации** и включите ConsolePort.</string>
+    <string name="imito_l_508e44e58573" formatted="false">Игра закрылась. Снова нажмите «Играть» или выберите «Сообщить о проблеме».</string>
+    <string name="imito_l_bf9b6c433668" formatted="false">Перезагрузите Battle.net и дождитесь открытия его окна. Если этот экран остаётся открытым, закройте его и выберите «Сообщить о проблеме» на главном экране.</string>
+    <string name="imito_l_c29b6f60677d" formatted="false">Интерфейс WoW с сенсорным управлением</string>
+    <string name="imito_l_8e701e2e6557" formatted="false">Резервная копия раскладок Touch UI</string>
+    <string name="imito_l_bb8406b7cbba" formatted="false">Экспортировать раскладки</string>
+    <string name="imito_l_bb0d4c9b8125" formatted="false">Импортировать раскладки</string>
+    <string name="imito_l_eb6dd3164d5f" formatted="false">Раскладки персонажей не найдены. Сначала войдите в игру с включённым Touch UI.</string>
+    <string name="imito_l_adbdf6966a3d" formatted="false">Резервная копия раскладок Touch UI сохранена.</string>
+    <string name="imito_l_97bade378973" formatted="false">Эти раскладки уже установлены или подходящие персонажи не найдены.</string>
+    <string name="imito_l_482632b553be" formatted="false">Подходящих персонажей: %1$d. Пропущено: %2$d. Импорт заменит их раскладки и копии раскладок учётной записи.</string>
+    <string name="imito_l_355c013becc7" formatted="false">Раскладки Touch UI восстановлены.</string>
+    <string name="imito_l_c45185e1f3c3" formatted="false">Не удалось открыть резервную копию раскладок. Закройте игру и проверьте выбранный файл.</string>
+    <string name="imito_l_27a2c106c338" formatted="false">Не удалось восстановить прерванный импорт раскладок Touch UI. Локально изменённые файлы сохранены.</string>
+    <string name="imito_l_9480cc58cc83" formatted="false">Область камеры (проведите для поворота)</string>
+    <string name="imito_l_d550abb6bdba" formatted="false">Использовать CoA64 (Box64)</string>
+    <string name="imito_l_233504921d33" formatted="false">Не удалось прочитать файлы клиента CoA64. Выключите эту настройку, чтобы запустить Ascension.exe.</string>
+    <string name="imito_l_30ab8ec9f106" formatted="false">Для CoA64 нужна исправная 64-разрядная копия %1$s. Выключите эту настройку, чтобы запустить Ascension.exe.</string>
+    <string name="imito_l_3a9694f38fde" formatted="false">Скачать Turnip для Adreno 850</string>
+    <string name="imito_l_72bbd63dad52" formatted="false">После прерванного импорта был изменён файл раскладки. Чтобы сохранить текущие раскладки, откройте раздел резервного копирования раскладок Touch UI в настройках.</string>
+    <string name="imito_l_4dacd1520d11" formatted="false">Некоторые файлы раскладок были изменены после остановки импорта. Остальные файлы восстановлены. Сохранить изменения и завершить восстановление?</string>
+    <string name="imito_l_932f4beb5cde" formatted="false">Сохранить текущие раскладки</string>
+    <string name="imito_l_bf3833bcea08" formatted="false">Текущие раскладки сохранены. Теперь можно запустить игру.</string>
+    <string name="imito_l_d1271223201b" formatted="false">Для этого клиента остался прерванный импорт раскладок. Откройте раздел резервного копирования раскладок Touch UI в настройках, чтобы завершить восстановление.</string>
+    <string name="imito_l_4c68c488f059" formatted="false">Сохранить файлы и разблокировать</string>
+    <string name="imito_l_deabc032d0b3" formatted="false">Чтобы восстановить раскладки, откройте редакцию приложения, в которой начался импорт. Если её данные недоступны, можно сохранить текущие файлы и разблокировать клиент. Некоторые раскладки уже могли измениться. Разблокирование отменяет автоматическое восстановление.</string>
+    <string name="imito_l_81c0df1bbada" formatted="false">Автоматическое восстановление отменено. Текущие файлы сохранены.</string>
+    <string name="imito_l_513b692c691e" formatted="false">Не удалось прочитать папку клиента.</string>
+    <string name="imito_l_194fbbb42fda" formatted="false">Неизвестный компонент в списке обновления Rebuffed.</string>
+    <string name="imito_l_a909e4a91b83" formatted="false">Уничтожить предмет...</string>
+    <string name="imito_l_a163ad6edb08" formatted="false">Коснись ячейки сумки, чтобы переместить предмет или поменять его местами с другим, либо ячейки экипировки, чтобы надеть его.</string>
+    <string name="imito_l_74e59b12c243" formatted="false">Удалить символ...</string>
+    <string name="imito_l_6c925412a650" formatted="false">Выбери установленный символ в активном наборе талантов.</string>
+    <string name="imito_l_70d7fac94c14" formatted="false">Заверши текущее действие, прежде чем удалять символ.</string>
+    <string name="imito_l_03c628c9e56f" formatted="false">Коснись символа, который хочешь удалить.</string>
+    <string name="imito_l_94c6a899b2b2" formatted="false">Подготовка игры</string>
+    <string name="imito_l_b97afc0fe07c" formatted="false">Загрузка файлов игры</string>
+    <string name="imito_l_42738ac2bf50" formatted="false">Проверка файлов игры</string>
+    <string name="imito_l_af7a40748182" formatted="false">Завершение установки</string>
+    <string name="imito_l_10c1282fcb73" formatted="false">Загрузка приостановлена</string>
+    <string name="imito_l_7e3ecb6ac9bf" formatted="false">Загрузка прервана</string>
+    <string name="imito_l_f510fae70e6f" formatted="false">Не удалось скачать игру</string>
+    <string name="imito_l_edc8c1345d15" formatted="false">Оценка оставшегося времени…</string>
+    <string name="imito_l_ac41be3cb896" formatted="false">Осталось меньше минуты</string>
+    <string name="imito_l_498331f88a85" formatted="false">Осталось около %1$d мин</string>
+    <string name="imito_l_412146d452e9" formatted="false">Осталось около %1$d ч %2$d мин</string>
+    <string name="imito_l_69c770fea1a0" formatted="false">Открытие WoW Imito</string>
+    <string name="imito_l_a248a7ddc93c" formatted="false">Не удалось запустить игру. Попробуйте снова.</string>
+    <string name="imito_l_308f3237ca9e" formatted="false">Не удалось подготовить графический драйвер. Попробуйте снова.</string>
+    <string name="imito_l_147cb2830419" formatted="false">О приложении</string>
+    <string name="imito_l_7e8340cc171e" formatted="false">Публичная версия</string>
+    <string name="imito_l_9be2a7db268d" formatted="false">Войдите на экране входа в игру. Нажмите на поле аккаунта или пароля для ввода. Кнопка «Назад» Android закрывает клавиатуру.</string>
+    <string name="imito_l_fa1865b0218b" formatted="false">Используйте свой клиент WoW. Файлы игры и стандартная ссылка загрузки не включены. В «Файлах игры» выберите клиент или загрузите свой ZIP. Укажите сервер в настройках. Входите в игре или через окно входа, если этого требует выбранный клиент.</string>
+    <string name="imito_l_2bbb1d28d1e8" formatted="false">Сторонние компоненты сохраняют свои лицензии и сведения об авторах.</string>
+    <string name="imito_l_982e779d5dcb" formatted="false">Сбросить графику на низкую и разрешение на %s?</string>
+    <string name="imito_l_f93ac17bc505" formatted="false">Использовать разрешение %s, минимальную графику, без травы, крови и всплывающих чисел боя? Имена могут перекрываться.</string>
+    <string name="imito_l_729dd71e2189" formatted="false">Настройка экорежима сохранится. Сброс вернёт обычную низкую графику и %s.</string>
+    <string name="imito_l_f6d17cbe5d41" formatted="false">В загруженном клиенте отсутствует Wow.exe. Нестандартным серверам нужен обычный исполняемый файл WoW 3.3.5a.</string>
+    <string name="imito_l_8c36da84a48c" formatted="false">Поиск клиентов WoW…</string>
+    <string name="imito_l_ea8bc193a8e5" formatted="false">Проверка клиента…</string>
+    <string name="imito_l_7ffb66c2766a" formatted="false">Подготовка сенсорного управления…</string>
+    <string name="imito_l_94dff302d974" formatted="false">Применение настроек игры и экрана…</string>
+    <string name="imito_l_88bf641d83e4" formatted="false">Подготовка управления для The Burning Crusade…</string>
+    <string name="imito_l_37568ba63b81" formatted="false">Подготовка сенсорного управления WoW…</string>
+    <string name="imito_l_0213409fdfe8" formatted="false">Подготовка модификаций %1$s/%2$s - %3$s</string>
+    <string name="imito_l_7600f7445bea" formatted="false">Проверка графики…</string>
+    <string name="imito_l_c003672e7f3b" formatted="false">Запуск Battle.net…</string>
+    <string name="imito_l_c643721ca83c" formatted="false">Установка Battle.net…</string>
+    <string name="imito_l_01b1f49aaa21" formatted="false">Перезагрузка Battle.net · скачивание продолжается…</string>
+    <string name="imito_l_8b00b3201a3c" formatted="false">Закрытие…</string>
+    <string name="imito_l_57e88608dc68" formatted="false">WoW Forever · Завершение установки…</string>
+    <string name="imito_l_11c09ed5b7ff" formatted="false">Обновление WoW Forever требует внимания%1$s</string>
+    <string name="imito_l_99749bccb72f" formatted="false">WoW Forever · Скачивание приостановлено%1$s</string>
+    <string name="imito_l_32f0ebd45001" formatted="false">Скачивание WoW Forever%1$s · %2$s MB/s</string>
+    <string name="imito_l_faaaab27960e" formatted="false">Войдите · Игра скачивается%1$s · %2$s MB/s</string>
+    <string name="imito_l_c9c67e9698f2" formatted="false">Загрузка Battle.net · Скачивание продолжается%1$s · %2$s MB/s</string>
+    <string name="imito_l_83be0a10175b" formatted="false">WoW Forever · Установлено</string>
+    <string name="imito_l_21fbdfd1607a" formatted="false">Войдите в Battle.net</string>
+    <string name="imito_l_f4f8e9189e43" formatted="false">Battle.net · Проверка WoW Forever</string>
+    <string name="imito_l_7b3ffd811a38" formatted="false">Загрузка Battle.net занимает больше времени, чем ожидалось</string>
+    <string name="imito_l_8a5e7b77422b" formatted="false">WoW Forever · Восстановление файлов игры%1$s</string>
+    <string name="imito_l_107df413b8f5" formatted="false">WoW Forever · Сканирование файлов игры%1$s</string>
+    <string name="imito_l_1df618e6bd38" formatted="false">WoW Forever · Подготовка к скачиванию%1$s</string>
+    <string name="imito_l_d99ba2b9c664" formatted="false">WoW Forever · Инициализация%1$s</string>
+    <string name="imito_l_31b12e032eb7" formatted="false">WoW Forever · Подготовка%1$s</string>
+    <string name="imito_l_8a577424a298" formatted="false">WoW Forever · Скачивание%1$s</string>
+    <string name="imito_l_fcb38bf98605" formatted="false">WoW Forever · Установка%1$s</string>
+    <string name="imito_l_8022afff014d" formatted="false">WoW Forever · Завершено%1$s</string>
+    <string name="imito_l_bb802808fc59" formatted="false">WoW Forever · Ожидание%1$s</string>
+    <string name="imito_l_b8905b3b83a1" formatted="false">WoW Forever · Приостановлено%1$s</string>
+    <string name="imito_l_3700ad782610" formatted="false">WoW Forever · Сканирование%1$s</string>
+    <string name="imito_l_f1d74822c589" formatted="false">WoW Forever · Проверка%1$s</string>
+    <string name="imito_l_075f90bb8c80" formatted="false">Меню профиля &gt; Log Out</string>
+    <string name="imito_l_975e19546afb" formatted="false">Выберите учётную запись WoW над кнопкой «Play»</string>
+    <string name="imito_l_2c2be10244aa" formatted="false">WoW Forever · Требуется 8 ГБ ОЗУ</string>
+    <string name="imito_l_ae379f3bbbcc" formatted="false">Запуск игры занимает больше времени, чем обычно.</string>
+    <string name="imito_l_90e5b0ba5ca8" formatted="false">Можно подождать или отменить запуск и выбрать «Сообщить о проблеме» в настройках.</string>
+    <string name="imito_l_b9ad2e4e8954" formatted="false">Продолжить ожидание</string>
+    <string name="imito_l_bac12ce8d833" formatted="false">Отменить запуск</string>
+    <string name="imito_l_7514e4fa65ff" formatted="false">Ожидание игры продолжается. Запуск можно отменить в любой момент.</string>
+    <string name="imito_l_f8b932fc23a0" formatted="false">Отмена запуска…</string>
+    <string name="imito_l_bbb7b7a9d1cb" formatted="false">Запуск игры</string>
+    <string name="imito_l_3f75e7e6587a" formatted="false">Ожидание первого кадра игры</string>
+    <string name="imito_l_b3aed5a829c4" formatted="false">Кадр игры получен</string>
+    <string name="imito_l_f673b7302083" formatted="false">Подготовка среды запуска игры</string>
+    <string name="imito_l_fd30e8ef4268" formatted="false">Прошло %1$s с — проверка содержимого архива и свободного места.</string>
+    <string name="imito_l_ab80b355aa3b" formatted="false">Размер после распаковки неизвестен; проверено наличие 20 GiB свободного места. Распаковано %.2f GiB.</string>
+    <string name="imito_l_8c844e9abc31" formatted="false">Сейчас: |cffffffff%s|r\nПосле перезагрузки: |cffffd100%s|r</string>
+    <string name="imito_l_ccfc53fcbd49" formatted="false">Модификации</string>
+    <string name="imito_l_162fa2b2f650" formatted="false">Язык чата: %s</string>
+    <string name="imito_l_df106af3711c" formatted="false">Размер интерфейса: %s</string>
+    <string name="imito_l_15a2c420aec7" formatted="false">Не удалось загрузить интерфейс контроллера: %s</string>
+    <string name="imito_l_7a7ad3cc857d" formatted="false">Не удалось загрузить сенсорный интерфейс: %s</string>
+    <string name="imito_l_f5e874c584b4" formatted="false">Функция «%s» пока недоступна.</string>
+    <string name="imito_l_ed7b37714a43" formatted="false">Сервер сохранён: %s</string>
+    <string name="imito_l_0b545a58df53" formatted="false">Настройки, выход из персонажа или игры.</string>
+    <string name="imito_l_e68e60c40e50" formatted="false">Включите модификации, примените изменения и перезагрузите интерфейс.</string>
+    <string name="imito_l_11ce2cb082ac" formatted="false">Измените размер и расположение кнопок. Запустите обучение.</string>
+    <string name="imito_l_c749db997adb" formatted="false">Переместите другие окна игры.</string>
+    <string name="imito_l_6c9a46006b2d" formatted="false">Замените или удалите назначенные заклинания и макросы.</string>
+    <string name="imito_l_f11730f9ab10" formatted="false">Выберите таланты для развития персонажа.</string>
+    <string name="imito_l_2e3c9c794619" formatted="false">Найдите своё местоположение. Меняйте масштаб двумя пальцами.</string>
+    <string name="imito_l_66c6e5e4de6b" formatted="false">Посмотрите состав гильдии и сведения о ней.</string>
+    <string name="imito_l_63fde864d592" formatted="false">Найдите группу для подземелья.</string>
+    <string name="imito_l_67446e8e3799" formatted="false">Найдите игроков для совместных приключений.</string>
+    <string name="imito_l_f11c6ce85120" formatted="false">Посмотрите экипировку, характеристики и показатели.</string>
+    <string name="imito_l_20c7e8bb5c48" formatted="false">Просмотрите изученные заклинания и назначьте их в ячейки.</string>
+    <string name="imito_l_cbd8a6b6b1b1" formatted="false">Читайте принятые задания, отслеживайте или отменяйте их.</string>
+    <string name="imito_l_78226fdb7c1d" formatted="false">Добавьте задание в черновик сообщения.</string>
+    <string name="imito_l_c39190362b10" formatted="false">Достаньте или уберите оружие.</string>
+    <string name="imito_l_438108ebc114" formatted="false">Выберите язык, который знает ваш персонаж.</string>
+    <string name="imito_l_88109a5d1067" formatted="false">Создавайте макросы и назначайте их в ячейки заклинаний.</string>
+    <string name="imito_l_e6accdfb9087" formatted="false">Откройте ремесло, сбор ресурсов и профессиональные навыки.</string>
+    <string name="imito_l_1c05cd99b1a4" formatted="false">Посмотрите режимы PvP, команды и очереди.</string>
+    <string name="imito_l_83b9f8d81aa7" formatted="false">Посмотрите режимы PvP и очереди на поля боя.</string>
+    <string name="imito_l_f36ed9b20823" formatted="false">Используйте, надевайте, сравнивайте предметы или делитесь ссылками.</string>
+    <string name="imito_l_403d3fd18777" formatted="false">Просматривайте друзей, пишите лично и приглашайте игроков.</string>
+    <string name="imito_l_e66fc62abac5" formatted="false">Управляйте рейдом и его участниками.</string>
+    <string name="imito_l_940956b7671c" formatted="false">Просматривайте рейдовые группы и присоединяйтесь к ним.</string>
+    <string name="imito_l_72cf8a223765" formatted="false">Проверьте репутацию у каждой фракции.</string>
+    <string name="imito_l_c44657f458e0" formatted="false">Посмотрите свои жетоны и валюты.</string>
+    <string name="imito_l_e2fc002b9c08" formatted="false">Просмотрите полученные достижения и цели.</string>
+    <string name="imito_l_80f6a428040e" formatted="false">Просматривайте запланированные события и управляйте ими.</string>
+    <string name="imito_l_84f5cb314abd" formatted="false">Откройте справку и поддержку игры.</string>
+    <string name="imito_l_15981304f884" formatted="false">Скачать клиент</string>
+    <string name="imito_l_58d0c9958ff9" formatted="false">Проверяем телефон и SD-карту перед скачиванием.</string>
+    <string name="imito_l_e56e9359c64e" formatted="false">Найденный клиент</string>
+    <string name="imito_l_0449b57682a5" formatted="false">Использовать найденный клиент</string>
+    <string name="imito_l_024bf14c217a" formatted="false">Используйте найденный клиент. Будут скачаны только необходимые обновления.</string>
+    <string name="imito_l_3d1c138df7a5" formatted="false">Продолжить скачивание клиента? Готовые файлы будут сохранены.</string>
+    <string name="imito_l_64df08a90959" formatted="false">Подходящий клиент не найден. Если вы уже скопировали его, выберите его папку. Скачивайте только если нужна новая копия.</string>
+    <string name="imito_l_15bb395509aa" formatted="false">Скачать новый клиент</string>
+    <string name="imito_l_b90c5ba4ca4a" formatted="false">Скачивание продолжается в фоне. Приложение можно свернуть.</string>
+    <string name="imito_l_c10a5961a856" formatted="false">Проверяем официальный список файлов...</string>
+    <string name="imito_l_0971e75f4a7b" formatted="false">Эта папка уже существует. Выберите имеющийся клиент в разделе «Файлы игры».</string>
+    <string name="imito_l_07919ae1187b" formatted="false">Найден существующий клиент. Выберите его в разделе «Файлы игры». Новая копия не скачивалась.</string>
+    <string name="imito_l_7eb409f77298" formatted="false">Для скачивания нужно %.2f ГиБ свободного места, включая место для установки.</string>
+    <string name="imito_l_c47510a5f451" formatted="false">Скачивание прервано. Проверьте соединение и место, затем нажмите «Продолжить».</string>
+    <string name="imito_l_8c8bee8d134d" formatted="false">Сначала разрешите доступ к памяти в разделе «Файлы игры».</string>
+    <string name="imito_l_14b983a06fad" formatted="false">Закройте игру перед скачиванием.</string>
+    <string name="imito_l_984efa46504a" formatted="false">Скачивание файлов клиента</string>
+    <string name="imito_l_b7d842f44e91" formatted="false">Проверяем файлы и свободное место...</string>
+    <string name="imito_l_9597f24dcea2" formatted="false">Выбрать папку игры</string>
+    <string name="imito_l_a69c4dece144" formatted="false">Хранилище</string>
+    <string name="imito_l_15ab574345cf" formatted="false">Идёт скачивание</string>
+    <string name="imito_l_fcae5c55df71" formatted="false">Удалить скачанный клиент?</string>
+    <string name="imito_l_c34b658fa93a" formatted="false">Доступ к папке игры</string>
+    <string name="imito_l_3664e8f0165e" formatted="false">Открыть настройки Android</string>
+    <string name="imito_l_cb46643d1aaf" formatted="false">Проверка клиента</string>
+    <string name="imito_l_0a28a3a23c57" formatted="false">Определяем ваш клиент WoW...</string>
+    <string name="imito_l_2dcca4b2e59e" formatted="false">Удалить учтённые загрузки приложения из %1$s? Скопированные вами и изменённые файлы, а также настройки сохранятся. Другие папки не изменятся.</string>
+    <string name="imito_l_46a44e9c53e7" formatted="false">Введите прямую ссылку HTTP или HTTPS на ZIP-файл.</string>
+    <string name="imito_l_4aecd73e6535" formatted="false">Введите прямую ссылку HTTP или HTTPS на ZIP без имени пользователя и пароля.</string>
+    <string name="imito_l_d09332037631" formatted="false">Приостановите скачивание перед удалением файлов.</string>
+    <string name="imito_l_f6be2f7de252" formatted="false">Эта папка недоступна. Выберите папку вне Android/data и Android/obb.</string>
+    <string name="imito_l_aa5f3da24b36" formatted="false">Выберите поддерживаемый клиент в разделе «Файлы игры».</string>
+    <string name="imito_l_16f118f06cdf" formatted="false">Скачивание клиента не завершено.</string>
+    <string name="imito_l_7be3a2cdc610" formatted="false">SD / внешнее хранилище (%1$s)</string>
+    <string name="imito_l_0da695fedde1" formatted="false">Недопустимая папка скачивания.</string>
+    <string name="imito_l_133f51112bb9" formatted="false">Не удалось прочитать папку скачивания.</string>
+    <string name="imito_l_8fd5a2039e9e" formatted="false">В разделе «Файлы игры» выбери клиент на телефоне или SD-карте, скачай поддерживаемый клиент или укажи прямую ссылку на ZIP.</string>
+    <string name="imito_l_fb821ba8ef5f" formatted="false">Загрузка продолжается в фоне. Существующий клиент используется без создания второй копии. Когда клиент будет готов, нажми ИГРАТЬ. Укажи сервер в Настройках &gt; Указать реалм и войди в самой игре.</string>
+    <string name="imito_l_5f2d704d6e96" formatted="false">Приложение не содержит игровых файлов. В разделе «Файлы игры» можно выбрать существующий клиент, указать прямую ссылку на ZIP или скачать поддерживаемые клиенты из официальных источников.</string>
+    <string name="imito_l_6b6d379dd1e8" formatted="false">Выбери поддерживаемый клиент для загрузки из официального источника. Приложение сначала проверит, нет ли его уже на устройстве. Загрузка продолжается в фоне.</string>
+    <string name="imito_l_f8d132d3846d" formatted="false">Неполная таблица секций</string>
+    <string name="imito_l_038e8d29b954" formatted="false">Неполные данные секции</string>
+    <string name="imito_l_cb824fd9b04e" formatted="false">Снятие флажка отключает встроенный аддон и сохраняет его файлы.</string>
+    <string name="imito_l_9b0e3602cbfc" formatted="false">Не удалось создать папку настроек.</string>
+    <string name="imito_l_00b4162d32dc" formatted="false">Не удалось отключить тестовую инструментализацию.</string>
+    <string name="imito_l_e5e5eb669861" formatted="false">Не удалось установить сенсорное управление: %s</string>
+    <string name="imito_l_32b4a551a029" formatted="false">Не удалось прочитать настройки игры.</string>
+    <string name="imito_l_7add09dd2e36" formatted="false">Не удалось прочитать или подготовить настройки игры. Проверьте доступ к хранилищу и повторите попытку.</string>
+    <string name="imito_l_330ffbadfc99" formatted="false">Не удалось прочитать или записать настройки игры.</string>
+    <string name="imito_l_90e60c101e76" formatted="false">Не удалось прочитать или записать настройку игрового сервера.</string>
+    <string name="imito_l_47db6434bb7f" formatted="false">Не удалось прочитать настройку игрового сервера.</string>
+    <string name="imito_l_018933e538df" formatted="false">Не удалось безопасно отключить тестовую инструментализацию.</string>
+    <string name="imito_l_3a2004b241dc" formatted="false">Не удалось безопасно сохранить состояние подготовки.</string>
+    <string name="imito_l_0bf169cb852d" formatted="false">Не удалось безопасно сохранить адрес сервера.</string>
+    <string name="imito_l_7dc5eedfa4b6" formatted="false">Не удалось сохранить настройки равномерного вывода кадров.</string>
+    <string name="imito_l_8794a6bd2150" formatted="false">Не удалось сохранить настройки игры. Проверьте доступ к хранилищу и свободное место.</string>
+    <string name="imito_l_a0083ebe273c" formatted="false">Не удалось сохранить состояние сброса настроек графики.</string>
+    <string name="imito_l_f0bf532cacee" formatted="false">Не удалось сохранить состояние подготовки. Проверьте доступ к хранилищу и свободное место.</string>
+    <string name="imito_l_50e52386ac11" formatted="false">Не удалось сохранить запрошенное согласие с лицензионным соглашением EULA и условиями использования.</string>
+    <string name="imito_l_4324c3281342" formatted="false">Не удалось сохранить адрес сервера.</string>
+    <string name="imito_l_fc564bd22801" formatted="false">Не удалось прочитать файл клиента.</string>
+    <string name="imito_l_e24a5a3da72b" formatted="false">Не удалось сохранить сеанс установки.</string>
+    <string name="imito_l_22298438bb4a" formatted="false">Неполный архив Rebuffed: %s. Завершите копирование всего клиента.</string>
+    <string name="imito_l_90caf0045fc0" formatted="false">Некорректный манифест содержимого Rebuffed.</string>
+    <string name="imito_l_dd73a1d98d54" formatted="false">Некорректный манифест содержимого Rebuffed. Сначала обновите полный клиент на ПК.</string>
+    <string name="imito_l_572074f67ff3" formatted="false">Недопустимое имя архива в манифесте содержимого Rebuffed.</string>
+    <string name="imito_l_c2fedea0afb7" formatted="false">Некорректный архив игры: %s</string>
+    <string name="imito_l_7e91f000ef54" formatted="false">Недопустимая настройка игры.</string>
+    <string name="imito_l_fd7b0fcf0b49" formatted="false">Отсутствующий или неполный компонент клиента: %s</string>
+    <string name="imito_l_467337d26506" formatted="false">Отсутствующие или неполные данные игры: %s</string>
+    <string name="imito_l_2116450033f6" formatted="false">Отсутствующая или некорректная обязательная библиотека клиента: %s. Перед игрой восстановите её из того же полного игрового клиента.</string>
+    <string name="imito_l_7515729b9efc" formatted="false">Полный клиент WoW не найден. Выберите папку с исполняемым файлом игры и папкой Data.</string>
+    <string name="imito_l_73ef2f551d86" formatted="false">Выберите папку с Wow.exe или Ascension.exe и папкой Data.</string>
+    <string name="imito_l_c0ca11fbb83a" formatted="false">В папке Data отсутствуют языковые файлы.</string>
+    <string name="imito_l_5aa93faf4984" formatted="false">В клиенте TBC отсутствуют языковые архивы.</string>
+    <string name="imito_l_eaea0c4fcf9c" formatted="false">Папка Data клиента отсутствует. Скопируйте все файлы игры или повторно подключите хранилище, где они находятся.</string>
+    <string name="imito_l_9b30472d575f" formatted="false">В папке Data клиента отсутствует языковая подпапка.</string>
+    <string name="imito_l_4cd33d05b72d" formatted="false">Скачанная игра ещё не готова.</string>
+    <string name="imito_l_d32f791c69d1" formatted="false">Исполняемый файл игры содержит некорректную таблицу импорта. Восстановите полный клиент.</string>
+    <string name="imito_l_57820d435891" formatted="false">Папка игры должна быть доступна для чтения и записи.</string>
+    <string name="imito_l_e9d3159aa51f" formatted="false">Папка игры должна быть доступна для чтения и записи. Проверьте доступ к хранилищу.</string>
+    <string name="imito_l_fa4e5a5bedd2" formatted="false">Этот параметр отрисовки текста недоступен для данного клиента.</string>
+    <string name="imito_l_feca541b73af" formatted="false">Неизвестный исполняемый файл игры</string>
+    <string name="imito_l_f38cbde6065e" formatted="false">Нераспознанный файл rebuffed.dll. Используйте полный клиент Frostmourne Rebuffed.</string>
+    <string name="imito_l_5a83d6394546" formatted="false">Небезопасный путь к настройкам.</string>
+    <string name="imito_l_a3e9a3fd985b" formatted="false">Небезопасный путь к временным файлам.</string>
+    <string name="imito_l_59ea515ddf7c" formatted="false">Неподдерживаемый заголовок архива Rebuffed: %s</string>
+    <string name="imito_l_8b8177f77c64" formatted="false">Обновление прервано.</string>
+    <string name="imito_l_ebc884bf370e" formatted="false">Размер обновления изменился.</string>
+    <string name="imito_l_5876b1b0f581" formatted="false">Используйте оригинальный клиент WoW: 1.12.1 / 1.12.2, 2.4.3 или 3.3.5a.</string>
+    <string name="imito_l_92c86d29390c" formatted="false">Необходимы Wow.exe (или Ascension.exe для CoA) и полная папка Data.</string>
+    <string name="imito_l_052daa868046" formatted="false">Сеанс установки изменился.</string>
+    <string name="imito_l_3e54dc6b1f8b" formatted="false">Контрольная сумма обновления изменилась.</string>
+    <string name="imito_l_3d4805519f6c" formatted="false">Некорректный %s-разрядный компонент клиента: %s</string>
+    <string name="imito_l_37f35da92ebc" formatted="false">Диагностика и ваша заметка будут опубликованы на GitHub. Не указывайте пароли и личные данные.</string>
+    <string name="imito_l_a223cdf9b960" formatted="false">Включить автоматические отчёты?</string>
+    <string name="imito_l_d3531ffede85" formatted="false">Новые сбои будут отправлены при возвращении в лаунчер.</string>
+    <string name="imito_l_ff487b469c71" formatted="false">Отчёт будет сохранён и отправлен, когда служба будет готова.</string>
+    <string name="imito_l_ff7be98a112b" formatted="false">Выберите проблему и добавьте заметку перед отправкой.</string>
+    <string name="imito_l_034c0bf4c77d" formatted="false">Выберите, отправлять ли новые сбои при возвращении в лаунчер.</string>
+    <string name="imito_l_7aa98c0a1681" formatted="false">Сохраните или поделитесь файлом диагностики через Android.</string>
+    <string name="imito_l_c35b7c980353" formatted="false">Сообщите о проблеме или управляйте диагностическими отчётами.</string>
+    <string name="imito_l_57cb2dba0fd7" formatted="false">Автоотчёты: ВКЛ.</string>
+    <string name="imito_l_5e7bf14c0fcf" formatted="false">Автоотчёты: ВЫКЛ.</string>
+    <string name="imito_l_06a8400d6479" formatted="false">Экспортировать файл отчёта</string>
+    <string name="imito_l_556d19d720a5" formatted="false">Экспортировать отчёт</string>
+    <string name="imito_l_7b059e7887ca" formatted="false">Отчёт об игре</string>
+    <string name="imito_l_ef23cb3f9029" formatted="false">Что произошло? (необязательно)</string>
+    <string name="imito_l_15415b4e785e" formatted="false">Сохранить для отправки</string>
+    <string name="imito_l_3664895579f0" formatted="false">Экспортировать</string>
+    <string name="imito_l_ea7e47778b32" formatted="false">Открыть отчёт</string>
+    <string name="imito_l_2ef6d23987a5" formatted="false">Отчёт отправлен разработчику.</string>
+    <string name="imito_l_f8f8d286e29f" formatted="false">Получено. Ожидается подтверждение GitHub.</string>
+    <string name="imito_l_c66c0afeda38" formatted="false">Отправка не удалась. Можно экспортировать отчёт.</string>
+    <string name="imito_l_22f6099fce36" formatted="false">Срок отчёта истёк. Создайте новый отчёт.</string>
+    <string name="imito_l_17f5b2380e22" formatted="false">Автоматическая отправка отменена.</string>
+    <string name="imito_l_1569d39b1e1c" formatted="false">Сохранено. Ожидается обновление службы отчётов.</string>
+    <string name="imito_l_7a147dd2f369" formatted="false">Сохранено. Отправка продолжится в лаунчере.</string>
+    <string name="imito_l_175546b1ab11" formatted="false">Отчёт сохранён. При возвращении в лаунчер отправка повторится.</string>
+    <string name="imito_l_e7ee7d336c89" formatted="false">Не удалось подготовить отчёт. Попробуйте снова.</string>
+    <string name="imito_l_bad785f83037" formatted="false">Не удалось сохранить отчёт. Попробуйте снова.</string>
+    <string name="imito_l_f0ef4a99c182" formatted="false">Браузер недоступен.</string>
+    <string name="imito_l_13c648a52f83" formatted="false">Сохраните файл диагностики на устройстве или выберите приложение для отправки.</string>
+    <string name="imito_l_74a883a037bc" formatted="false">Настройки</string>
+    <string name="imito_l_bfd402b2f6f3" formatted="false">Войти</string>
+    <string name="imito_l_bbd173ef813f" formatted="false">Игровой сервер</string>
+    <string name="imito_l_045d9ab45d0b" formatted="false">Игровой аккаунт</string>
+    <string name="imito_l_8dc4d9048323" formatted="false">Разрешение игры</string>
+    <string name="imito_l_02b14109907d" formatted="false">Применяется к этому клиенту при следующем запуске. Более высокое разрешение требует большей производительности.</string>
+    <string name="imito_l_2c0b6a3fc4f8" formatted="false">Разрешение %1$s сохранено для следующего запуска.</string>
+    <string name="imito_l_0e32a5bbc8e6" formatted="false">Клиенты и игровые миры</string>
+    <string name="imito_l_bcbabf142675" formatted="false">Обновить выбранный клиент</string>
+    <string name="imito_l_256c5c044b73" formatted="false">Выберите аккаунт или выйдите из него в официальном лаунчере. Игра подождёт вашего выбора.</string>
+    <string name="imito_l_e93d39dd0728" formatted="false">Поиск при открытии лаунчера. Если выключено, используйте кнопку поиска клиентов.</string>
+    <string name="imito_l_a2ce5fe8cf61" formatted="false">Выберите 30, 40, 50 или 60 FPS. Ограничение действует, когда в лаунчере включён экорежим.</string>
+    <string name="imito_l_ab241b19785a" formatted="false">Низкие настройки графики и стандартное разрешение. Перед применением потребуется подтверждение.</string>
+    <string name="imito_l_cb77934aae52" formatted="false">Минимальная детализация при 640 x 360. Настройка экорежима сохраняется.</string>
+    <string name="imito_l_76d476223029" formatted="false">Ввод текста в игре</string>
+    <string name="imito_l_67218fc5aaa3" formatted="false">Автоматическая экранная клавиатура</string>
+    <string name="imito_l_6b7f5267b287" formatted="false">Открывает клавиатуру при нажатии на текстовое поле в игре. Отключите, если используете физическую клавиатуру.</string>
+    <string name="imito_l_87cf4f2f7df6" formatted="false">Автомасштабирование текста</string>
+    <string name="imito_l_f3429ca028e4" formatted="false">Увеличивает активное текстовое поле, пока открыта экранная клавиатура.</string>
+    <string name="imito_l_214708c4e8ac" formatted="false">Игра с контроллером</string>
+    <string name="imito_l_f32dcaaa2919" formatted="false">Контроллер Bluetooth / USB</string>
+    <string name="imito_l_a3542cd337c6" formatted="false">Используйте контроллер, подключённый к Android. Выберите ConsolePort в меню модификаций игры, чтобы включить его интерфейс.</string>
+    <string name="imito_l_8d36a6a8bab4" formatted="false">Обозначения кнопок: %1$s</string>
+    <string name="imito_l_94a7cbc8de13" formatted="false">Обозначения кнопок</string>
+    <string name="imito_l_d461a493a375" formatted="false">Автоматически</string>
+    <string name="imito_l_15009806447d" formatted="false">Модификаторы ConsolePort: %1$s</string>
+    <string name="imito_l_2ded4105603d" formatted="false">Слои действий ConsolePort</string>
+    <string name="imito_l_cf74e573d267" formatted="false">Выберите две плечевые кнопки для слоёв ConsolePort. Остальные две сохранят свои ячейки действий. Изменение вступит в силу при следующем запуске игры.</string>
+    <string name="imito_l_72a0fd0fc5fb" formatted="false">Руководство по контроллеру</string>
+    <string name="imito_l_87372789f37c" formatted="false">Управление на втором экране</string>
+    <string name="imito_l_31c4d4ed7321" formatted="false">Выберите второй экран при запуске игры. Выбор участников группы, тачпад и клавиатура управляют текущей игровой сессией. По умолчанию выключено; применяется при следующем запуске.</string>
+    <string name="imito_l_d67c05cd35c4" formatted="false">Поддержать проект</string>
+    <string name="imito_l_4ff547c5a3da" formatted="false">Поддержите разработку через Stripe или Buy Me a Coffee.</string>
+    <string name="imito_l_5808deaecd58" formatted="false">Обновления приложения</string>
+    <string name="imito_l_1a41a90e05a6" formatted="false">Автоматически обновлять WoW Imito</string>
+    <string name="imito_l_95d45cfef343" formatted="false">Скачивает новые версии приложения и устанавливает их из лаунчера. Могут использоваться Wi-Fi или мобильные данные. Android может запросить разрешение или подтверждение установки.</string>
+    <string name="imito_l_149678faf218" formatted="false">Справка и сведения о приложении</string>
+    <string name="imito_l_713d1b8a259a" formatted="false">Нажмите «Сообщить о проблеме» вверху окна, чтобы просмотреть отчёт по выбранному клиенту.</string>
+    <string name="imito_l_4993686ed817" formatted="false">О WoW Imito</string>
+    <string name="imito_l_aa98147ac67a" formatted="false">Запуск…</string>
+    <string name="imito_l_3288a5a29ff9" formatted="false">Проверка устройства…</string>
+    <string name="imito_l_8bcaee3c780f" formatted="false">Проверка обновлений…</string>
+    <string name="imito_l_6146e390d0ee" formatted="false">Проверка файлов игры…</string>
+    <string name="imito_l_2a0c5055806a" formatted="false">Обновление файлов игры…</string>
+    <string name="imito_l_1b01b7043c34" formatted="false">Ожидание подключения…</string>
+    <string name="imito_l_5f04ae9ed6a8" formatted="false">Подключение…</string>
+    <string name="imito_l_c0c677726434" formatted="false">Подготовка файлов игры…</string>
+    <string name="imito_l_d93fcfd4f361" formatted="false">Подготовка модификаций…</string>
+    <string name="imito_l_c67ac0bce9e1" formatted="false">Сброс графики…</string>
+    <string name="imito_l_610fbac4586e" formatted="false">Обновление приостановлено.</string>
+    <string name="imito_l_e3a051c43f3e" formatted="false">Завершите обновление перед игрой.</string>
+    <string name="imito_l_858e4ba7a29f" formatted="false">Приостановить</string>
+    <string name="imito_l_d640c7421da0" formatted="false">Продолжить</string>
+    <string name="imito_l_0747c96a23db" formatted="false">ПРОДОЛЖИТЬ</string>
+    <string name="imito_l_a59981d65720" formatted="false">Лимит FPS экорежима</string>
+    <string name="imito_l_c65d9ff6580d" formatted="false">Выберите клиент WoW через «Файлы игры».</string>
+    <string name="imito_l_6b04c114eb0c" formatted="false">Выбрать игровой клиент</string>
+    <string name="imito_l_caece0c6a771" formatted="false">Выбрать хранилище</string>
+    <string name="imito_l_281d05fc8b8d" formatted="false">Клиент недоступен</string>
+    <string name="imito_l_898cb8edbee4" formatted="false">Для этого клиента автоматические обновления недоступны.</string>
+    <string name="imito_l_864cca2e47bb" formatted="false">Сначала закройте WoW Forever и Battle.net, затем снова откройте эту опцию.</string>
+    <string name="imito_l_675ab5ba732f" formatted="false">Небезопасная папка обновления.</string>
+    <string name="imito_l_bf7362c95f4f" formatted="false">Сначала завершите обновление предыдущего клиента.</string>
+    <string name="imito_l_63cff62d941b" formatted="false">Контрольная сумма обновления не совпадает. Возобновите обновление, чтобы скачать файл заново.</string>
+    <string name="imito_l_3f055f952ccc" formatted="false">Для этого поставщика нет истории блоков файлов.</string>
+    <string name="imito_l_ac70f5d8294e" formatted="false">Контрольная сумма части обновления не совпадает. Возобновите обновление для повторной попытки.</string>
+    <string name="imito_l_5b7154f62576" formatted="false">Неверный диапазон байтов обновления.</string>
+    <string name="imito_l_d3e738b5ec91" formatted="false">Сервер обновлений временно недоступен.</string>
+    <string name="imito_l_a7e3d5031416" formatted="false">Сервер обновлений вернул HTTP %s.</string>
+    <string name="imito_l_be8b98fbd9b8" formatted="false">Неожиданная кодировка данных обновления.</string>
+    <string name="imito_l_3b752d5be503" formatted="false">Неверный размер ответа при обновлении.</string>
+    <string name="imito_l_760aabd58f4c" formatted="false">Избыточные данные обновления.</string>
+    <string name="imito_l_798b23f80b89" formatted="false">Передача обновления прервана.</string>
+    <string name="imito_l_57e5a4cc1ff5" formatted="false">Список обновлений слишком большой.</string>
+    <string name="imito_l_aef60f6ef7b9" formatted="false">Передача списка обновлений прервана.</string>
+    <string name="imito_l_b175639dd548" formatted="false">Проверка обновления не удалась (HTTP %s).</string>
+    <string name="imito_l_b80f4156d9fe" formatted="false">Контрольная сумма обновления не совпадает. Возобновите обновление для повторной попытки.</string>
+    <string name="imito_l_f105f1f7a7d8" formatted="false">Недопустимое перенаправление при обновлении.</string>
+    <string name="imito_l_6ad2fe4088e2" formatted="false">Слишком много перенаправлений при обновлении.</string>
+    <string name="imito_l_0cdd7b48207e" formatted="false">Файл клиента изменился во время проверки.</string>
+    <string name="imito_l_6852b5176778" formatted="false">Недопустимый диапазон проверки обновления.</string>
+    <string name="imito_l_d75b4e01cdb5" formatted="false">Сервер обновлений не предоставил требуемый диапазон для проверки.</string>
+    <string name="imito_l_ba0013b71b27" formatted="false">Проверка обновления прервана.</string>
+    <string name="imito_l_74a1c573825c" formatted="false">Диапазон проверки обновления слишком большой.</string>
+    <string name="imito_l_08284805de7b" formatted="false">Не удалось создать папку обновления.</string>
+    <string name="imito_l_4feb98e343c7" formatted="false">Недопустимое состояние обновления.</string>
+    <string name="imito_l_31db69aefe06" formatted="false">Небезопасное состояние обновления.</string>
+    <string name="imito_l_356688fbc394" formatted="false">Неподдерживаемый список обновлений Rebuffed.</string>
+    <string name="imito_l_5623bc67b088" formatted="false">Недопустимый компонент Rebuffed.</string>
+    <string name="imito_l_33c0b3d7374d" formatted="false">Недопустимый список архивов Rebuffed.</string>
+    <string name="imito_l_34a522752911" formatted="false">Недопустимое имя архива Rebuffed.</string>
+    <string name="imito_l_d8b2bcd4afad" formatted="false">Повторяющийся канал Rebuffed.</string>
+    <string name="imito_l_0fe2667178af" formatted="false">Канал обновлений клиента недоступен.</string>
+    <string name="imito_l_f30291cbc1fc" formatted="false">Недопустимая запись обновления Rebuffed.</string>
+    <string name="imito_l_c8596e71b8d2" formatted="false">Недопустимая контрольная сумма обновления Rebuffed.</string>
+    <string name="imito_l_6ced0fd61dfb" formatted="false">Недопустимый размер обновления Rebuffed.</string>
+    <string name="imito_l_80ac5917b7d8" formatted="false">Неподдерживаемый компонент обновления Rebuffed.</string>
+    <string name="imito_l_508a277c6f6f" formatted="false">Зарезервированная запись архива в обновлении.</string>
+    <string name="imito_l_6986005fd79f" formatted="false">Недопустимый размер списка обновлений.</string>
+    <string name="imito_l_11e99e19e53e" formatted="false">Повторяющаяся запись архива.</string>
+    <string name="imito_l_107b35238439" formatted="false">Список обновлений превышает ограничение размера клиента.</string>
+    <string name="imito_l_4f30d8fe2b75" formatted="false">Неполный список обновлений Rebuffed.</string>
+    <string name="imito_l_1c37713ad441" formatted="false">Сервер опубликовал ещё одно обновление. Повторите попытку.</string>
+    <string name="imito_l_dc26786c5eaf" formatted="false">Отсутствует обязательный архив игры. Сначала добавьте полный клиент.</string>
+    <string name="imito_l_4ccdeb7d6818" formatted="false">Сначала завершите предыдущее обновление.</string>
+    <string name="imito_l_2faf44a2edfa" formatted="false">Уже существует неожиданный подготовленный архив.</string>
+    <string name="imito_l_f9b0e20c0fab" formatted="false">Архив клиента не прошёл проверку. Возобновите обновление для повторной попытки.</string>
+    <string name="imito_l_aa7c2312eb9c" formatted="false">Доступно ещё одно обновление. Возобновите процесс, чтобы завершить обновление.</string>
+    <string name="imito_l_1b8be9b801d1" formatted="false">Архив клиента изменился во время обновления.</string>
+    <string name="imito_l_7781effff5df" formatted="false">Небезопасная часть обновления.</string>
+    <string name="imito_l_863e06e25956" formatted="false">Перед обновлением этого клиента закройте игру в обеих редакциях приложения.</string>
+    <string name="imito_l_447784e51a1e" formatted="false">Этот клиент уже используется. Закройте игру или дождитесь завершения его обновления.</string>
+    <string name="imito_l_1aafebb3422d" formatted="false">Завершите прерванное обновление клиента перед нажатием ИГРАТЬ.</string>
+    <string name="imito_l_65413b42b64a" formatted="false">Клиент игры изменился во время запуска.</string>
+    <string name="imito_l_eb4e965ee409" formatted="false">Подготовка клиента ещё не завершена.</string>
+    <string name="imito_l_6623d0cb87d2" formatted="false">Неизвестный поставщик обновлений.</string>
+    <string name="imito_l_57c79f30245c" formatted="false">Для этого формата обновления нужна более новая версия приложения.</string>
+    <string name="imito_l_08e13ca0a285" formatted="false">Недопустимая версия обновления.</string>
+    <string name="imito_l_c203b6228c34" formatted="false">Неожиданный источник обновления Epoch.</string>
+    <string name="imito_l_facb23c02f13" formatted="false">Неожиданный источник обновления CoA.</string>
+    <string name="imito_l_1aa4a060a615" formatted="false">Неожиданный источник файлов Epoch.</string>
+    <string name="imito_l_d3e344860f2d" formatted="false">Недопустимое количество файлов обновления.</string>
+    <string name="imito_l_4e4f271d042b" formatted="false">Повторяющийся путь обновления.</string>
+    <string name="imito_l_4b5988e767b4" formatted="false">Недопустимый размер обновления.</string>
+    <string name="imito_l_a7f1fbe72f12" formatted="false">Недопустимый URL обновления.</string>
+    <string name="imito_l_adaec2f1fcdb" formatted="false">Слишком много частей обновления.</string>
+    <string name="imito_l_75e13bc1d52c" formatted="false">Недопустимое расположение частей обновления.</string>
+    <string name="imito_l_4a8bc4b9d4e1" formatted="false">Неполные части обновления.</string>
+    <string name="imito_l_3c653b8ae99d" formatted="false">Неверное или пустое обновление клиента.</string>
+    <string name="imito_l_8bd5b5047c42" formatted="false">Недопустимый список обновлений клиента.</string>
+    <string name="imito_l_6607bd3e7af4" formatted="false">Недоверенный адрес обновления.</string>
+    <string name="imito_l_546bb69428d9" formatted="false">Небезопасный путь обновления.</string>
+    <string name="imito_l_4d8ff1caecea" formatted="false">Неоднозначные имена файлов клиента.</string>
+    <string name="imito_l_975cefb46473" formatted="false">Небезопасный путь клиента с символической ссылкой.</string>
+    <string name="imito_l_a3a86568f895" formatted="false">Недопустимая контрольная сумма обновления.</string>
+    <string name="imito_l_22250ae7e5d4" formatted="false">Меню игры</string>
+    <string name="imito_l_42baa5f7a5b4" formatted="false">Модификации</string>
+    <string name="imito_l_fec89304c833" formatted="false">Сенсорный интерфейс</string>
+    <string name="imito_l_ff6e890f5f50" formatted="false">Переместить окна</string>
+    <string name="imito_l_7c10fb0010f2" formatted="false">Изменить ячейки действий</string>
+    <string name="imito_l_e8871b70ebfa" formatted="false">Таланты</string>
+    <string name="imito_l_be176b0015c4" formatted="false">Карта</string>
+    <string name="imito_l_298ffc494f63" formatted="false">Гильдия</string>
+    <string name="imito_l_e34fbdd935dd" formatted="false">Поиск подземелий</string>
+    <string name="imito_l_7483b7a27a41" formatted="false">Поиск группы</string>
+    <string name="imito_l_1405a63e8a78" formatted="false">Персонаж</string>
+    <string name="imito_l_5960a44a15a4" formatted="false">Книга заклинаний</string>
+    <string name="imito_l_9acbec706e2d" formatted="false">Журнал заданий</string>
+    <string name="imito_l_8088c0050d02" formatted="false">Ссылка на задание</string>
+    <string name="imito_l_65fed07c6998" formatted="false">Достать / убрать оружие</string>
+    <string name="imito_l_77580c446273" formatted="false">Язык чата</string>
+    <string name="imito_l_866dcd98eca7" formatted="false">Макросы</string>
+    <string name="imito_l_56dfcde1fcc6" formatted="false">Профессии</string>
+    <string name="imito_l_9e6daa4df4e6" formatted="false">Поля боя / арены</string>
+    <string name="imito_l_2485b7550f91" formatted="false">Поля боя</string>
+    <string name="imito_l_71eeea390fa8" formatted="false">Сумки</string>
+    <string name="imito_l_bd104d1b98d0" formatted="false">Друзья</string>
+    <string name="imito_l_7dabeb6342b3" formatted="false">Рейд</string>
+    <string name="imito_l_588d1688c4bf" formatted="false">Поиск рейда</string>
+    <string name="imito_l_d11e6e7899fe" formatted="false">Репутация</string>
+    <string name="imito_l_3ac1a9ec4fa7" formatted="false">Валюта</string>
+    <string name="imito_l_74cf2bc63fe1" formatted="false">Достижения</string>
+    <string name="imito_l_d5d0a30b517e" formatted="false">Календарь</string>
+    <string name="imito_l_99af6606ff9d" formatted="false">Меню</string>
+    <string name="imito_l_460b3a7da007" formatted="false">Чат</string>
+    <string name="imito_l_3f00927a7193" formatted="false">Написать</string>
+    <string name="imito_l_f6f4688ff23d" formatted="false">Отправить</string>
+    <string name="imito_l_04451160559e" formatted="false">Нажмите, чтобы написать</string>
+    <string name="imito_l_3b6aba0409c6" formatted="false">Закрепление: вкл.</string>
+    <string name="imito_l_826ebc1007c3" formatted="false">Закрепление: выкл.</string>
+    <string name="imito_l_02206a295efb" formatted="false">Язык персонажа</string>
+    <string name="imito_l_cde31665674a" formatted="false">Ссылка на задание в чате</string>
+    <string name="imito_l_b94639b25e14" formatted="false">Спешиться</string>
+    <string name="imito_l_b56af9edf975" formatted="false">Пропустить ролик</string>
+    <string name="imito_l_0487472135c5" formatted="false">Сведения / сравнение</string>
+    <string name="imito_l_05dacf14ef51" formatted="false">Использовать / надеть</string>
+    <string name="imito_l_6ecc3df6bffd" formatted="false">Переместить</string>
+    <string name="imito_l_2ec1e2815946" formatted="false">Продать</string>
+    <string name="imito_l_a0499725f37b" formatted="false">В ячейку быстрого доступа</string>
+    <string name="imito_l_ef4221ef570d" formatted="false">В ячейку заклинаний</string>
+    <string name="imito_l_9ac0f63014cf" formatted="false">Назначить на кнопку</string>
+    <string name="imito_l_d3396c176974" formatted="false">Ссылка в чате</string>
+    <string name="imito_l_1bded57a4b12" formatted="false">Переместить надетый предмет</string>
+    <string name="imito_l_36a06330afab" formatted="false">Вставить самоцветы</string>
+    <string name="imito_l_c0611842c7e3" formatted="false">Надетый предмет</string>
+    <string name="imito_l_abb8fd53815a" formatted="false">Выбранный предмет</string>
+    <string name="imito_l_613efb765fea" formatted="false">Сейчас надето</string>
+    <string name="imito_l_451b37c93f38" formatted="false">Очистить выбранное</string>
+    <string name="imito_l_2c338eb5798a" formatted="false">Второй ряд заклинаний</string>
+    <string name="imito_l_ae368bdbbfb8" formatted="false">Сохранить и перезагрузить</string>
+    <string name="imito_l_eef8b44e9bc7" formatted="false">Применить и перезагрузить UI</string>
+    <string name="imito_l_49ba63e89af6" formatted="false">Движение</string>
+    <string name="imito_l_9ee0ca3e24d6" formatted="false">Прыжок</string>
+    <string name="imito_l_978354db0c00" formatted="false">Цель</string>
+    <string name="imito_l_33beb414f967" formatted="false">Автобег</string>
+    <string name="imito_l_00417195b1e2" formatted="false">Меньше</string>
+    <string name="imito_l_b05e2520a37f" formatted="false">Больше</string>
+    <string name="imito_l_90fade6fb78e" formatted="false">Отразить</string>
+    <string name="imito_l_2e2a17849c24" formatted="false">Сбросить расположение</string>
+    <string name="imito_l_35b9edf8ce49" formatted="false">Создать копию раскладки</string>
+    <string name="imito_l_3c9cf03b4f6d" formatted="false">Восстановить копию раскладки</string>
+    <string name="imito_l_a1830ef94534" formatted="false">Ячейка 1</string>
+    <string name="imito_l_ba5eff4282fe" formatted="false">Ячейка 2</string>
+    <string name="imito_l_0fdad8225d9a" formatted="false">Ячейка 3</string>
+    <string name="imito_l_3385542543ec" formatted="false">Сохраните копии раскладки.</string>
+    <string name="imito_l_86a79b84f0b3" formatted="false">Перетаскивайте для перемещения. Нажмите на элемент управления, чтобы изменить его размер.</string>
+    <string name="imito_l_a6c7a84baa67" formatted="false">Завершить</string>
+    <string name="imito_l_cae7d57bc067" formatted="false">Остановить</string>
+    <string name="imito_l_3420ac0cbf90" formatted="false">Добро пожаловать в WoW Imito</string>
+    <string name="imito_l_8eab0f09df01" formatted="false">Опыт</string>
+    <string name="imito_l_560d13bb951c" formatted="false">Подключиться и играть</string>
+    <string name="imito_l_cdb0d49d4452" formatted="false">Повторить запуск</string>
+    <string name="imito_l_623b3f16d237" formatted="false">Войдите один раз. Данные для входа безопасно сохранятся на этом устройстве, а кнопка «Играть» откроет выбор персонажа.</string>
+    <string name="imito_l_d09d52de75d4" formatted="false">WoW Imito — сенсорный интерфейс</string>
+    <string name="imito_l_92d9f0b7b3ba" formatted="false">Джойстик с поворотом в 4 направлениях</string>
+    <string name="imito_l_a754adf9bab3" formatted="false">Закрепить чат</string>
+    <string name="imito_l_ab675d0abfe7" formatted="false">Закреплённый чат</string>
+    <string name="imito_l_5cbce0f88013" formatted="false">Размер по умолчанию</string>
+    <string name="imito_l_8bb1aac84839" formatted="false">Нажмите на элемент управления, чтобы изменить его размер.</string>
+    <string name="imito_l_24bfe67c862d" formatted="false">Ходьба / бег</string>
+    <string name="imito_l_7ac9a5987d0d" formatted="false">%s: |cffffd56a%s|r</string>
+    <string name="imito_l_a57b08a480b8" formatted="false">Назад</string>
+    <string name="imito_l_64aee8c6cbd0" formatted="false">Игрок</string>
+    <string name="imito_l_e84b48b5ab15" formatted="false">Сведения о предмете</string>
+    <string name="imito_l_e87c3e4e4316" formatted="false">Разрешить доступ</string>
+    <string name="imito_l_30cbaeca91c8" formatted="false">Использовать эту папку</string>
+    <string name="imito_l_330cc4388c52" formatted="false">Использовать сервер по умолчанию</string>
+    <string name="imito_l_d8b8392e2c54" formatted="false">Повторить попытку</string>
+    <string name="imito_l_2a6f7e3ba15d" formatted="false">Сохранить файл</string>
+    <string name="imito_l_ade4b0ac61fa" formatted="false">Вступите в гильдию, чтобы просматривать список её участников и сведения о ней.</string>
+    <string name="imito_l_ed662ee3509a" formatted="false">Раздел достижений откроется после получения первого достижения.</string>
+    <string name="imito_l_bb47773a6a64" formatted="false">Функция «%s» станет доступна на уровне %s.</string>
+    <string name="imito_l_3fcc798fd988" formatted="false">Недопустимый параметр трансляции инструкций процессора.</string>
+    <string name="imito_l_d862c7a8a3a7" formatted="false">Недопустимый параметр совместимости текстур.</string>
+    <string name="imito_l_5408534ad6af" formatted="false">Недопустимая дополнительная модификация.</string>
+    <string name="imito_l_8d0531f61425" formatted="false">Заклинание 1</string>
+    <string name="imito_l_c0f10c231aaa" formatted="false">Заклинание 2</string>
+    <string name="imito_l_c23328e40095" formatted="false">Заклинание 3</string>
+    <string name="imito_l_20938e45298f" formatted="false">Заклинание 4</string>
+    <string name="imito_l_5ced119e8fd0" formatted="false">Заклинание 5</string>
+    <string name="imito_l_0dc1cbd0cf0c" formatted="false">Заклинание 6</string>
+    <string name="imito_l_2b47ff5f9de2" formatted="false">Заклинание 7</string>
+    <string name="imito_l_c87402dd5d2b" formatted="false">Заклинание 8</string>
+    <string name="imito_l_7381f44c9b65" formatted="false">Заклинание 9</string>
+    <string name="imito_l_f10938058d8a" formatted="false">Заклинание 10</string>
+    <string name="imito_l_c51665bc6d32" formatted="false">Заклинание 11</string>
+    <string name="imito_l_c5ddfeffb275" formatted="false">Предмет 1</string>
+    <string name="imito_l_0a937478f9bd" formatted="false">Предмет 2</string>
+    <string name="imito_l_aabe5e23ad25" formatted="false">Предмет 3</string>
+    <string name="imito_l_6e09cb3f01d2" formatted="false">Нажмите на изученное активное заклинание в книге заклинаний.\n\nЗатем нажмите на подсвеченную ячейку, чтобы назначить его. Занятую ячейку тоже можно заменить.</string>
+    <string name="imito_l_c66b4139d6d8" formatted="false">Закройте книгу заклинаний и нажмите «Готово», если открыт редактор действий. Нажмите на занятую ячейку, чтобы произнести заклинание.\n\nЧтобы убрать назначение: Меню &gt; Изменить ячейки действий, выберите ячейку и очистите её.\n\nСамо заклинание останется изученным.</string>
+    <string name="imito_l_325240f00a48" formatted="false">Нажимайте A / B / C для смены страниц.\n\nЗаклинания и все три ячейки предметов переключаются вместе.</string>
+    <string name="imito_l_30d849097a66" formatted="false">Попробуйте оба положения «Второй ряд заклинаний»: скройте дополнительные ячейки и покажите их снова. Назначенные заклинания сохранятся.\n\nЗатем оставьте один или два ряда и нажмите «Сохранить и перезагрузить».</string>
+    <string name="imito_l_8e9d82206ef8" formatted="false">Нажмите кнопку «Сумки».\n\nУправление заклинаниями остаётся доступным при работе с инвентарём.</string>
+    <string name="imito_l_4da0895bef55" formatted="false">Нажмите на предмет в сумке, чтобы открыть его действия.\n\n«Сведения / Сравнить» покажет характеристики рядом с вашей экипировкой.\n«Использовать / Надеть» использует или экипирует предмет.\n«Переместить» поднимает его. У торговца также доступна продажа.</string>
+    <string name="imito_l_18f20c89aadf" formatted="false">1. Откройте сумки и нажмите на еду или используемый предмет.\n2. Выберите назначение в быструю ячейку.\n3. Выберите одну из трёх ячеек предметов.\n\nПопробуйте сейчас. Еда назначается сюда, а не в ячейки заклинаний.</string>
+    <string name="imito_l_5222507ba9b4" formatted="false">Нажмите на заполненную ячейку предмета, чтобы использовать его.\n\nНажмите «Пропустить», если хотите сохранить предмет на потом.</string>
+    <string name="imito_l_6a5acd35c7f0" formatted="false">1. Создайте и сохраните макрос.\n2. Выберите его и назначьте на элемент управления или в ячейку заклинания.\n3. Нажмите на ячейку заклинания.\n\nПопробуйте сейчас или пропустите шаг, если не используете макросы.</string>
+    <string name="imito_l_a677594ccdcb" formatted="false">Нажмите «Чат», затем «Написать», чтобы открыть клавиатуру.\n\nПодсветка кнопки чата означает непрочитанное личное, групповое или гильдейское сообщение.</string>
+    <string name="imito_l_5a968df4b2a0" formatted="false">Откройте действия предмета и выберите ссылку в чат.\n\nСсылка добавится в черновик, но сообщение не отправится.</string>
+    <string name="imito_l_a2f59e7ab0ef" formatted="false">Откройте «Меню &gt; Друзья», чтобы увидеть список общения.\n\nНастройки группы и рейда также доступны в меню.</string>
+    <string name="imito_l_38d9ec916219" formatted="false">Нажмите на поле имени и назовите макрос кратко, например «Практика».</string>
+    <string name="imito_l_56ac7ceb07df" formatted="false">Выберите значок для макроса.</string>
+    <string name="imito_l_1c2f687a8ce1" formatted="false">Нажмите ОК, чтобы создать макрос.</string>
+    <string name="imito_l_1dbdc229033a" formatted="false">Нажмите «Создать» или выберите существующий макрос.</string>
+    <string name="imito_l_816197566493" formatted="false">Это упражнение можно пропустить.</string>
+    <string name="imito_l_a04e377eecde" formatted="false">Нажмите на поле команд и введите макрос.</string>
+    <string name="imito_l_6d9f5a7fc100" formatted="false">Для практики /stopcasting создаёт кнопку, прерывающую текущее произнесение заклинания.</string>
+    <string name="imito_l_22ccd2905224" formatted="false">Нажмите «%s».\n\nМакрос сохранится до выбора ячейки заклинания.</string>
+    <string name="imito_l_6b3997514142" formatted="false">Нажмите подсвеченную кнопку чата.</string>
+    <string name="imito_l_ed40dc1102a2" formatted="false">Нажмите «Написать», чтобы открыть клавиатуру.</string>
+    <string name="imito_l_16bef83c2d87" formatted="false">Обучение не отправляет сообщений.</string>
+    <string name="imito_l_2b3c45d98bc5" formatted="false">Вы попробовали оба варианта. Оставьте один или два ряда и нажмите «Сохранить и перезагрузить». Скрытые ячейки сохраняют заклинания.</string>
+    <string name="imito_l_2390a2d3968f" formatted="false">Выключите второй ряд заклинаний, чтобы скрыть дополнительные ячейки.</string>
+    <string name="imito_l_45c9b4719b40" formatted="false">Включите второй ряд заклинаний, чтобы показать дополнительные ячейки.</string>
+    <string name="imito_l_63fb8c634055" formatted="false">Скрытые ячейки сохраняют назначенные заклинания. Перед сохранением попробуйте оба варианта.</string>
+    <string name="imito_l_c69eff79fa49" formatted="false">Нажмите «Сохранить и перезагрузить», чтобы сохранить размер. Обучение продолжится после перезагрузки.</string>
+    <string name="imito_l_9356efbb93ad" formatted="false">Один раз нажмите «%s», чтобы изменить размер кнопок.\n\nРазмер джойстика движения не меняется.</string>
+    <string name="imito_l_a9d579182e34" formatted="false">Нажмите «Сохранить и перезагрузить», чтобы сохранить позицию. Обучение продолжится после перезагрузки.</string>
+    <string name="imito_l_e31cd67e5fc8" formatted="false">Перетащите подсвеченный элемент движения в удобное место.</string>
+    <string name="imito_l_b3e342ebe766" formatted="false">Здесь показаны прогресс и бонус отдыха.</string>
+    <string name="imito_l_7684c0d6a0c2" formatted="false">Снова нажмите на полосу опыта, чтобы закрыть сведения.</string>
+    <string name="imito_l_a6049a3be46b" formatted="false">Это особые элементы управления вашего персонажа.</string>
+    <string name="imito_l_3755f17ea0e0" formatted="false">Снова нажмите кнопку класса или питомца, чтобы закрыть панель.</string>
+    <string name="imito_l_32ed3d742d78" formatted="false">Сначала нажмите «Готово», чтобы завершить редактирование действий.</string>
+    <string name="imito_l_1d1b9557700f" formatted="false">Нажмите X окна, чтобы открыть элементы управления.</string>
+    <string name="imito_l_275c47fd9fa7" formatted="false">Сначала нажмите «Закрыть», чтобы выйти с карты.</string>
+    <string name="imito_l_16584052fd33" formatted="false">ОК</string>
+    <string name="imito_l_83b12c2216ef" formatted="false">Очистить</string>
+    <string name="imito_l_31e06f7d89fe" formatted="false">чат</string>
+    <string name="imito_l_32b9ad6bde35" formatted="false">книга заклинаний</string>
+    <string name="imito_l_9fcb84022cc3" formatted="false">окно макросов</string>
+    <string name="imito_l_9efc55642d5e" formatted="false">журнал заданий</string>
+    <string name="imito_l_1b381334cb8c" formatted="false">Сначала закройте «%s», нажав «Закрыть / X».</string>
+    <string name="imito_l_7db9f52590a6" formatted="false">Нажмите на выделенный пункт «%s».</string>
+    <string name="imito_l_85ca9170c71f" formatted="false">Проведите вверх в меню, чтобы найти «%s».</string>
+    <string name="imito_l_93d7c08384fc" formatted="false">Проведите вниз в меню, чтобы найти «%s».</string>
+    <string name="imito_l_cc369add5146" formatted="false">Нажмите подсвеченную кнопку меню.</string>
+    <string name="imito_l_c95a55c31288" formatted="false">Нажмите на подсвеченную ячейку, чтобы назначить заклинание.</string>
+    <string name="imito_l_ea6e273d6b7e" formatted="false">Нажмите на подсвеченную ячейку, чтобы назначить макрос.</string>
+    <string name="imito_l_0b4bf6a9ada7" formatted="false">Заклинание выбрано. Нажмите X, чтобы открыть подсвеченную ячейку.</string>
+    <string name="imito_l_62684009faa1" formatted="false">Макрос выбран. Нажмите X, чтобы открыть подсвеченную ячейку.</string>
+    <string name="imito_l_026d0f237748" formatted="false">Сначала нажмите «Закрыть», чтобы закрыть чат.</string>
+    <string name="imito_l_986f21cda46f" formatted="false">Снова нажмите «Меню», чтобы закрыть его и вернуться к управлению.</string>
+    <string name="imito_l_984eebfc2d3d" formatted="false">Нажмите «Назначить заклинания», чтобы выбрать заклинание без применения.</string>
+    <string name="imito_l_7d50b109e9ed" formatted="false">Нажмите на изученное активное заклинание, чтобы выбрать его.</string>
+    <string name="imito_l_b24214e76c2b" formatted="false">Нажмите «Готово», чтобы отменить перенос заклинания перед очисткой ячейки.</string>
+    <string name="imito_l_b926a303ba13" formatted="false">Нажмите X в книге заклинаний. Редактор действий оставьте открытым.</string>
+    <string name="imito_l_ce3651752ea2" formatted="false">Нажмите «Очистить», чтобы убрать назначение выбранной ячейки.</string>
+    <string name="imito_l_eef14a5c5834" formatted="false">Изученное заклинание сохранится.</string>
+    <string name="imito_l_55a3528e7ec8" formatted="false">Нажмите на заполненную ячейку заклинания, чтобы выбрать её.</string>
+    <string name="imito_l_41f3713a3583" formatted="false">Редактор действий открыт, поэтому ячейка выбирается без применения заклинания.</string>
+    <string name="imito_l_efe278dc05f3" formatted="false">Нажмите «Закрыть», затем откройте сумки.</string>
+    <string name="imito_l_04c28bb656aa" formatted="false">Здесь показаны характеристики предмета. Экипировку можно сравнить с надетой.</string>
+    <string name="imito_l_0651696b980a" formatted="false">Закончив, нажмите «Закрыть».</string>
+    <string name="imito_l_649277a64275" formatted="false">Выберите ячейку предмета. A, B и C — ваши три страницы.</string>
+    <string name="imito_l_642e4e1c9a34" formatted="false">Нажмите «Ссылка в чате», чтобы добавить предмет в черновик.</string>
+    <string name="imito_l_3953c8712997" formatted="false">Выберите быструю ячейку. На кнопке указаны страница и номер ячейки.</string>
+    <string name="imito_l_b6ce246015da" formatted="false">Нажмите «Сведения / сравнение».</string>
+    <string name="imito_l_7c7d658026b9" formatted="false">Нажмите «В ячейку быстрого доступа».</string>
+    <string name="imito_l_a11e1e1547fd" formatted="false">Этот предмет нельзя назначить. Нажмите «Отмена» и выберите еду или другой используемый предмет.</string>
+    <string name="imito_l_ae1aa0813210" formatted="false">Нажмите кнопку «Сумки».</string>
+    <string name="imito_l_8a6c3af679ea" formatted="false">Нажмите «Готово», чтобы завершить редактирование действий, затем снова откройте сумки.</string>
+    <string name="imito_l_1c304f0cca84" formatted="false">Нажмите на предмет в сумках.</string>
+    <string name="imito_l_e8cd7a7867f0" formatted="false">Нажмите на еду, зелье или другой используемый предмет в сумках.</string>
+    <string name="imito_l_d4aa5d2811e7" formatted="false">Если сумки пусты, нажмите «Пропустить».</string>
+    <string name="imito_l_276c37294b36" formatted="false">|cffffd67bПотяните джойстик|r и пройдите несколько шагов.\n\n|cffb7cbd9Отпустите его|r, чтобы остановиться.</string>
+    <string name="imito_l_29637856ea9d" formatted="false">|cffffd67bПроведите по пустой области мира|r, чтобы повернуть камеру. Попробуйте сейчас.\n\nРазводите или сводите |cffffd67bдва пальца|r, чтобы приблизить или отдалить камеру.</string>
+    <string name="imito_l_64eae0179170" formatted="false">Нажмите на |cff9edbffсинюю стрелку|r, чтобы прыгнуть.</string>
+    <string name="imito_l_9123d4dc1356" formatted="false">Нажмите на |cffff9f8fкрасный прицел|r, чтобы выбрать ближайшего врага, или на NPC в мире.\n\n|cffffd67bДважды нажмите на NPC|r, чтобы взаимодействовать с ним, открыть задание или магазин.</string>
+    <string name="imito_l_0024009deb11" formatted="false">Нажмите |cffffd67bАвтобег|r, чтобы двигаться, не удерживая джойстик.</string>
+    <string name="imito_l_303a556f8b64" formatted="false">Нажмите |cffffd67bW / R|r, чтобы переключиться между ходьбой и бегом.</string>
+    <string name="imito_l_85237b5c9fe4" formatted="false">Снова нажмите |cffffd67bАвтобег|r, чтобы остановиться.</string>
+    <string name="imito_l_69f2bbead057" formatted="false">Снова нажмите |cffffd67bW / R|r, чтобы вернуть прежний режим движения.</string>
+    <string name="imito_l_a3298758e916" formatted="false">|cff7ce6a0Отлично! Переходим к следующему шагу…|r</string>
+    <string name="imito_l_b69a0d5234da" formatted="false">|cffffd67bВыполните этот шаг или нажмите «Пропустить».|r</string>
+    <string name="imito_l_3b8059b41830" formatted="false">Начать обучение заново</string>
+    <string name="imito_l_2af31f69caed" formatted="false">Перемещение персонажа</string>
+    <string name="imito_l_19f9c9778a7d" formatted="false">Осмотритесь</string>
+    <string name="imito_l_a141a1cccae2" formatted="false">Выберите цель</string>
+    <string name="imito_l_1f76822bc231" formatted="false">Автоматическое движение</string>
+    <string name="imito_l_aa6cc1255ae1" formatted="false">Ходьба или бег</string>
+    <string name="imito_l_ed9526404ea9" formatted="false">Назначьте первое заклинание</string>
+    <string name="imito_l_8b4626b78cbb" formatted="false">Уберите заклинание из ячейки</string>
+    <string name="imito_l_9770bc978215" formatted="false">Три набора действий</string>
+    <string name="imito_l_39d5ca2c0803" formatted="false">Включите и выключите второй ряд</string>
+    <string name="imito_l_36bf0ec39528" formatted="false">Откройте сумки</string>
+    <string name="imito_l_c1292308795f" formatted="false">Осмотрите и сравните экипировку</string>
+    <string name="imito_l_2fb58b9e2f1a" formatted="false">Еда, зелья и другие предметы</string>
+    <string name="imito_l_95af14b1c98c" formatted="false">Используйте быстрые предметы</string>
+    <string name="imito_l_7bd0c547f601" formatted="false">Назначьте макрос</string>
+    <string name="imito_l_2e72bb4052a6" formatted="false">Откройте чат и напишите</string>
+    <string name="imito_l_fec15abd0fc2" formatted="false">Добавьте ссылку на предмет</string>
+    <string name="imito_l_419887bddcce" formatted="false">Друзья и группа</string>
+    <string name="imito_l_bf4643db6317" formatted="false">Ваше игровое меню</string>
+    <string name="imito_l_6f5b8a5b0c28" formatted="false">Переместите джойстик</string>
+    <string name="imito_l_dfef4b84b55e" formatted="false">Измените размер кнопок</string>
+    <string name="imito_l_0eea96c0b828" formatted="false">Найдите журнал заданий</string>
+    <string name="imito_l_f5987201727b" formatted="false">Закройте журнал заданий</string>
+    <string name="imito_l_8e15f62c684e" formatted="false">Откройте карту мира</string>
+    <string name="imito_l_2a25dd7fb517" formatted="false">Изучите карту</string>
+    <string name="imito_l_184596c6f272" formatted="false">Управление классом и питомцем</string>
+    <string name="imito_l_cfba76de8442" formatted="false">Всё готово</string>
+    <string name="imito_l_20b232c5b955" formatted="false">Переводы с помощью ИИ могут содержать ошибки. Сообщайте о неточностях через «Сообщить о проблеме» или issue на GitHub.</string>
+    <string name="imito_l_d24df298dd44" formatted="false">Нажмите «Меню». Прокрутите список, чтобы увидеть остальные пункты.\n\nЗдесь доступны модификации, сенсорный интерфейс, заклинания, таланты, задания, карта, профессии и другие функции вашей версии игры.</string>
+    <string name="imito_l_8ed48b75fe0c" formatted="false">Перетащите элемент движения в удобное место и нажмите «Сохранить».\n\nПопробуйте сейчас. Сохранённая позиция останется после перезапуска.</string>
+    <string name="imito_l_40c6e61ae680" formatted="false">Откройте Меню &gt; Сенсорный интерфейс для остальных настроек.\n\n«Меньше / Больше» меняет размер кнопок. Перетаскивайте элементы по отдельности или используйте отражение и сброс расположения.\n\nНажмите «Сохранить», чтобы оставить изменения.</string>
+    <string name="imito_l_7291c6a26cf8" formatted="false">В журнале перечислены принятые задания. Выберите задание, чтобы прочитать его, отслеживать цели или отказаться от него.</string>
+    <string name="imito_l_0af7e426b97c" formatted="false">Нажмите X в журнале заданий, чтобы вернуться в мир.</string>
+    <string name="imito_l_7eb35f8d1d63" formatted="false">Откройте карту мира из игрового меню.</string>
+    <string name="imito_l_5aefc217bea9" formatted="false">Сводите и разводите пальцы для масштаба, перетаскивайте карту для перемещения.\n\nЗакончив, нажмите кнопку закрытия карты.</string>
+    <string name="imito_l_98c775d23f35" formatted="false">Нажмите на полосу опыта, чтобы увидеть прогресс до следующего уровня.</string>
+    <string name="imito_l_3df69c369a70" formatted="false">Нажмите кнопку класса или питомца, чтобы открыть его управление.</string>
+    <string name="imito_l_0d5540d00791" formatted="false">Одно нажатие — левый щелчок.\nДвойное нажатие — правый щелчок.\nРазведите два пальца, чтобы приблизить.\nСведите их, чтобы отдалить.\n\nПовторно открыть обучение: Меню &gt; Сенсорный интерфейс &gt; Начать обучение.\n\nПриятной игры в Азероте!</string>
+    <string name="imito_l_1810407f5ab7" formatted="false">Команды</string>
+    <string name="imito_l_44f1a0c64c53" formatted="false">Установить фокус</string>
+    <string name="imito_l_3a41ec8fd827" formatted="false">Транспорт не изучен</string>
+    <string name="imito_l_272fe7c36d40" formatted="false">Нет свободных ячеек для макросов персонажа.</string>
+    <string name="imito_l_766e174b6856" formatted="false">Не удалось создать макрос фокуса.</string>
+    <string name="wrathrt_phase_preparing" formatted="false">Подготовка игры</string>
+    <string name="wrathrt_phase_downloading" formatted="false">Загрузка файлов игры</string>
+    <string name="wrathrt_phase_verifying" formatted="false">Проверка файлов игры</string>
+    <string name="wrathrt_phase_installing" formatted="false">Завершение установки</string>
+    <string name="wrathrt_phase_paused" formatted="false">Загрузка приостановлена</string>
+    <string name="wrathrt_phase_interrupted" formatted="false">Загрузка прервана</string>
+    <string name="wrathrt_phase_error" formatted="false">Не удалось скачать игру</string>
+    <string name="wrathrt_eta_pending" formatted="false">Оценка оставшегося времени…</string>
+    <string name="wrathrt_eta_short" formatted="false">Осталось меньше минуты</string>
+    <string name="wrathrt_eta_minutes" formatted="false">Осталось около %1$d мин</string>
+    <string name="wrathrt_eta_hours" formatted="false">Осталось около %1$d ч %2$d мин</string>
+    <string name="wrathrt_play" formatted="false">ИГРАТЬ</string>
+    <string name="wrathrt_account" formatted="false">Файлы игры</string>
+    <string name="wrathrt_continue" formatted="false">ПРОДОЛЖИТЬ</string>
+    <string name="wrathrt_launching" formatted="false">Открытие WoW Imito</string>
+    <string name="wrathrt_start_failed" formatted="false">Не удалось запустить игру. Попробуйте снова.</string>
+    <string name="wrathrt_graphics_prepare_failed" formatted="false">Не удалось подготовить графический драйвер. Попробуйте снова.</string>
+    <string name="wrathrt_touch_help" formatted="false">Войдите на экране входа в игру. Нажмите на поле аккаунта или пароля для ввода. Кнопка «Назад» Android закрывает клавиатуру.\n\nДвигайтесь джойстиком. Проведите по пустому месту мира для поворота камеры. Одно нажатие выбирает цель, двойное взаимодействует. Кнопка цели переключает врагов, кнопка прыжка позволяет прыгать.\n\nA / B / C переключает страницы действий. Назначайте изученные заклинания, умения профессий и макросы в ячейки заклинаний. Еду, зелья и другие используемые предметы помещайте в три быстрые ячейки. Меняйте назначения вне боя.\n\nОткройте меню для игровых окон и настроек сенсорного интерфейса. Для клавиатуры откройте чат и нажмите «Написать». Прокручивайте списки и тексты заданий пальцем. Обучение доступно через Меню &gt; Сенсорный интерфейс &gt; Начать обучение.</string>
+    <string name="tour_official_download_body" formatted="false">Выбери поддерживаемый клиент для загрузки из официального источника. Приложение сначала проверит, нет ли его уже на устройстве. Загрузка продолжается в фоне.</string>
+    <string name="imito_distribution_title" formatted="false">О приложении</string>
+    <string name="imito_distribution_notice" formatted="false">Приложение не содержит игровых файлов. В разделе «Файлы игры» можно выбрать существующий клиент, указать прямую ссылку на ZIP или скачать поддерживаемые клиенты из официальных источников.\n\nСторонние компоненты сохраняют свои лицензии и сведения об авторах.</string>
+    <string name="wow_play" formatted="false">Играть</string>
+    <string name="wow_use_this_folder" formatted="false">Использовать эту папку</string>
+    <string name="wow_status_select_folder" formatted="false">Выберите клиент WoW через «Файлы игры».</string>
+    <string name="wow_resolution" formatted="false">Разрешение игры</string>
+    <string name="wow_save" formatted="false">Сохранить</string>
+    <string name="wow_download_note" formatted="false">В разделе «Файлы игры» выбери клиент на телефоне или SD-карте, скачай поддерживаемый клиент или укажи прямую ссылку на ZIP.</string>
+    <string name="wow_help_title" formatted="false">Сенсорное управление WoW Imito</string>
+    <string name="wow_close" formatted="false">Закрыть</string>
+</resources>

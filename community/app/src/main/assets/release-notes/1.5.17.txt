@@ -1,0 +1,32 @@
+# WoW Imito 1.5.17
+
+- Optional add-ons keep imported and customized files when you turn bundles off or back on.
+- App update checks retry after temporary connection problems.
+- Forever checks its memory page requirement before Play and retries temporary launch failures.
+- Forever ECO uses one foreground frame limit when the game finishes downloading in the open Battle.net session.
+- Improved joystick recovery when Android repeatedly returns unreadable frames.
+- Fixed a Lua error when Forever displays the active stance or shapeshift form.
+- Fixed action bar 4 moving to the right when mounting after a MoveAnything position reset.
+- Fixed mouse clicks that Android sends without a separate button event.
+- Kept the Forever resolution confirmation centered over Settings while the game window resizes.
+- Fixed camera drags that stopped when another touch control changed position.
+- Fixed startup remaining on the loading screen if Wine moves a game window after it renders its first frame.
+- Fixed WoW Forever sometimes choosing a hidden window instead of the visible game image.
+- Fixed tracking of the new Battle.net process after using Reload during a download.
+- Improved Forever reports for Lua errors, game-process exits and Google sign-in loading.
+- Added Battle.net sign-in help for when the Google page will not load in WoW Forever.
+- Fixed classic startup staying on the loading screen when a window resize reveals an already rendered game frame.
+- Classic clients warn before starting when Android has very little memory available.
+- Performance and Other reports now ask for a short description before sending.
+- Classic reports distinguish system, bundled and imported graphics drivers.
+- The touch tutorial shows how to put melee auto-attack on a touch slot.
+- Classic reports include the last measured resident memory of the game process.
+- Fixed the classic game view shrinking when a frame is redirected to a tiny helper window.
+- Classic crash reports skip the normal Android process restart when returning from the game.
+- VirGL reconnects the frame source if the cached framebuffer becomes incomplete.
+- Classic Vulkan startup retries when the driver returns an incomplete extension list.
+- Classic crash reports can distinguish Wine memory access errors from privileged instruction errors.
+- OctoWoW can verify and repair game files even if their size and modification time match an earlier check.
+- ConsolePort preserves keyboard changes made while the controller is inactive and skips redundant binding writes on logout.
+- Classic crash reports preserve the last memory pressure sample and the game's activity state when the process is killed.
+- Version 1.5.16 downloads a smaller update. Earlier versions download the full APK.

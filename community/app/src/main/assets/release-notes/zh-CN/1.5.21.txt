@@ -1,0 +1,8 @@
+# WoW Imito 1.5.21
+
+- 在支持的 Mali-G1 Ultra 设备上，可以在 WoW Forever 的图形设置中选择 PanVK r10。我们在配备相同 GPU 的 Galaxy Tab S12+ 上反复测试，确认进入游戏世界时不再卡住。在 OPPO Find X9 Pro 上，此选项仍处于实验阶段。
+- 在受影响的 Moto G 5G (2024) 上，如果 Vulkan 已准备好游戏画面却未呈现第一帧，可以使用兼容图形模式重启 WotLK。
+- WoW Forever 在整个启动过程中一致使用检测到的 Vulkan 配置，并在问题报告中提供更多有关未呈现帧的细节。
+- 在 WoW Forever 中，临时增益或减益出现或消失时，动作条 4 会保持原位。
+
+特别感谢我们的新支持者 Michael Dennis。一杯好喝的拿铁让这个版本的开发和修复工作格外愉快。

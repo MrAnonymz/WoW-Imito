@@ -1,0 +1,25 @@
+# WoW Imito 1.5.4
+
+## Grafika a výkon
+
+- Opravena synchronizace snímků ve Vulkanu a správa grafických prostředků, které mohly způsobit zamrznutí přihlašovací obrazovky nebo hry, zatímco zvuk pokračoval.
+- Opraveno zobrazování neaktuálních textur po opětovném vytvoření vykreslovací plochy.
+- Vylepšen výběr a obnovení Vulkanu na vhodných zařízeních s Mali. Kontroly grafických funkcí zůstávají zachovány.
+- Klasické klienty nyní na zařízeních s menší pamětí RAM volí nižší výchozí rozlišení. Stávající grafická nastavení se nemění.
+- Omezeny zbytečné kontroly geometrie dotykového rozhraní a zpracování chatu na pozadí.
+
+## Dotykové rozhraní
+
+- Přidáno přesouvatelné tlačítko mapy ve stejné velikosti jako tlačítka brašen, herního menu a chatu.
+- Obnoven panel mapy ve Forever s tlačítky pro přiblížení, oddálení, obnovení výchozího zobrazení a zavření.
+- Upravena velikost okna talentů a dalších herních oken, aby se lépe vešla na obrazovku a byla čitelnější.
+- Ikony mapy, herního menu, chatu, schování zbraní a brašen mají sjednocený vzhled.
+- Vylepšeno výchozí rozmístění ovládacích prvků, včetně chůze/běhu a schování zbraní u spodního okraje. Ovládací prvky zůstávají zarovnané i po změně rozlišení.
+- Doplněny chybějící překlady ovládacích prvků, nastavení rozvržení, slotů kouzel a akcí v inventáři ve všech podporovaných jazycích.
+- Opraveno mizení ovládacích prvků po smrti, v blízkosti vlastní mrtvoly nebo u vstupů do instancí.
+
+## Hlášení problémů
+
+- Do exportovaných hlášení přidány srozumitelnější diagnostické údaje z grafické zkoušky a spouštění hry.
+- Zachováno automatické odesílání hlášení i v případě, že služba používá starší formát diagnostiky.
+- Opraveny zastaralé diagnostické údaje ze spouštění a nesprávně přiřazená nastavení v hlášeních problémů.

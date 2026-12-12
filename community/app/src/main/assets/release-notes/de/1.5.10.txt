@@ -1,0 +1,5 @@
+# WoW Imito 1.5.10
+
+- In den Spieldateien wählst du zuerst, ob du einen Spielordner auf deinem Gerät verwenden oder den Client über einen ZIP-Link herunterladen möchtest.
+- Die Suche nach installierten Clients durchsucht jetzt den internen Speicher und SD-Karten. Du kannst den Spielordner auch selbst auswählen.
+- Die Einführung hebt jeweils ein Bedienelement hervor und zeigt dir die Ordnerauswahl, das Eingabefeld für den ZIP-Link und die Schaltfläche zum Herunterladen.

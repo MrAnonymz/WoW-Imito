@@ -1,0 +1,10 @@
+# WoW Imito 1.5.14
+
+- Corretto l'arresto del joystick quando si chiudono bottino o borse durante un gesto di movimento.
+- Corretta la barra 4 che si spostava a destra salendo su una cavalcatura o cambiando lo stato del famiglio. Posizioni e dimensioni personalizzate restano invariate.
+- Aggiunte impostazioni di compatibilità Turnip per Adreno 710/720/732 e dispositivi Samsung con Adreno 740.
+- Modificate la decodifica delle texture sulle GPU Qualcomm e la mappatura della memoria Box64 su Mali, mantenendo le correzioni specifiche delle GPU.
+- Corretta la gestione del buffer audio che poteva peggiorare i crepitii dopo un’interruzione; ora può adattarsi al carico.
+- Le segnalazioni conservano i dettagli dell’ultimo errore di lettura dei controlli touch, senza registrazione continua.
+- I report di Forever conservano gli ultimi errori del launcher e i tempi osservati delle fasi di avvio, anche dopo un accesso prolungato.
+- Se il problema persiste in 1.5.14, invia un nuovo report dall’app subito dopo che si verifica, indicando la schermata o l’errore visualizzato.

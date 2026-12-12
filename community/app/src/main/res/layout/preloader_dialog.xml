@@ -1,0 +1,125 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#030914">
+
+    <ImageView
+        android:id="@+id/ImitoLoadingHero"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:src="@drawable/wrathrt_hero"
+        android:scaleType="centerCrop"
+        android:importantForAccessibility="no"/>
+
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="160dp"
+        android:layout_gravity="top"
+        android:background="@drawable/wrathrt_top_shade"
+        android:importantForAccessibility="no"/>
+
+    <LinearLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="top|center_horizontal"
+        android:layout_marginTop="24dp"
+        android:gravity="center_vertical"
+        android:orientation="horizontal"
+        android:layoutDirection="ltr"
+        android:contentDescription="@string/wrathrt_wordmark">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="W"
+            android:fontFamily="@font/wow_friz"
+            android:textSize="24sp"
+            android:textColor="@color/imito_wordmark_gold"
+            android:shadowColor="#D0000000"
+            android:shadowRadius="8"
+            android:shadowDy="2"
+            android:includeFontPadding="false"
+            android:importantForAccessibility="no"/>
+
+        <ImageView
+            android:layout_width="21.9sp"
+            android:layout_height="25.4sp"
+            android:layout_marginStart="1.4dp"
+            android:layout_marginEnd="2.1dp"
+            android:src="@drawable/imito_wordmark_helmet"
+            android:scaleType="fitXY"
+            android:tint="@color/imito_wordmark_gold"
+            android:importantForAccessibility="no"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="W Imito"
+            android:fontFamily="@font/wow_friz"
+            android:letterSpacing="0.22"
+            android:textSize="24sp"
+            android:textColor="@color/imito_wordmark_gold"
+            android:shadowColor="#D0000000"
+            android:shadowRadius="8"
+            android:shadowDy="2"
+            android:includeFontPadding="false"
+            android:importantForAccessibility="no"/>
+    </LinearLayout>
+
+    <TextView
+        android:id="@+id/ImitoLoadingSubtitle"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="top|center_horizontal"
+        android:layout_marginTop="62dp"
+        android:text="@string/imito_scene_wotlk"
+        android:fontFamily="@font/wow_friz"
+        android:letterSpacing="0.12"
+        android:textSize="11sp"
+        android:textColor="#C4E5F5"
+        android:shadowColor="#FF000000"
+        android:shadowRadius="4"
+        android:shadowDy="1"
+        android:includeFontPadding="false"/>
+
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="200dp"
+        android:layout_gravity="bottom"
+        android:background="@drawable/wrathrt_bottom_shade"
+        android:importantForAccessibility="no"/>
+
+    <LinearLayout
+        android:layout_width="240dp"
+        android:layout_height="wrap_content"
+        android:layout_gravity="bottom|center_horizontal"
+        android:layout_marginBottom="32dp"
+        android:gravity="center_horizontal"
+        android:orientation="vertical">
+
+        <com.winlator.wowmobile.WrathRTLoadingView
+            android:layout_width="44dp"
+            android:layout_height="44dp"
+            android:layout_marginBottom="12dp"/>
+
+        <TextView
+            android:id="@+id/TextView"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center"
+            android:fontFamily="@font/wow_friz"
+            android:textSize="15sp"
+            android:textColor="#DFE9EF"
+            android:accessibilityLiveRegion="polite"/>
+
+        <ProgressBar
+            style="?android:attr/progressBarStyleHorizontal"
+            android:layout_width="match_parent"
+            android:layout_height="3dp"
+            android:layout_marginTop="14dp"
+            android:indeterminate="true"
+            android:indeterminateTint="#E2C98D"
+            android:importantForAccessibility="no"/>
+    </LinearLayout>
+</FrameLayout>

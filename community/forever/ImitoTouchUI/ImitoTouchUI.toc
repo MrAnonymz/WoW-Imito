@@ -1,0 +1,9 @@
+## Interface: 16001
+## Title: WoW Imito Touch UI
+## Notes: Touch buttons and mobile HUD. Enabling this disables ConsolePort after reload.
+## Author: Mr Anonymz / WoW Imito
+## Version: 1.1.1
+## DefaultState: enabled
+## LoadOnDemand: 1
+## RequiredDeps: WoWImito
+Enable.lua

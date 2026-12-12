@@ -1,0 +1,10 @@
+# WoW Imito 1.5.14
+
+- Naprawiono zatrzymywanie joysticka po zamknięciu okna łupów lub toreb podczas gestu ruchu.
+- Naprawiono przesuwanie paska 4 w prawo po dosiadaniu wierzchowca lub zmianie stanu zwierzaka. Własne pozycje i rozmiary są zachowane.
+- Dodano ustawienia zgodności Turnip dla Adreno 710/720/732 i urządzeń Samsung z Adreno 740.
+- Dostosowano dekodowanie tekstur na GPU Qualcomm i mapowanie pamięci Box64 na Mali, zachowując dotychczasowe poprawki dla poszczególnych GPU.
+- Naprawiono regulację bufora dźwięku, która mogła nasilać trzaski po przerwie. Bufor może teraz dostosować się do obciążenia.
+- Raporty zachowują szczegóły ostatniego błędu odczytu sterowania dotykowego bez ciągłego zapisywania logów.
+- Raporty Forever zachowują teraz najnowsze błędy launchera i zarejestrowane czasy etapów uruchamiania, także po długim logowaniu.
+- Jeśli problem występuje w 1.5.14, wyślij nowy raport z aplikacji od razu po jego wystąpieniu i dołącz widoczny ekran lub błąd.

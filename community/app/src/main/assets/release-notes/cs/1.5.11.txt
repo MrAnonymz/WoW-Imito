@@ -1,0 +1,10 @@
+# WoW Imito 1.5.11
+
+- Wrath: na dotykové mapě lze přepínat značky úkolů a v knize kouzel vybrat naučeného jízdního tvora a přiřadit ho do akčního slotu.
+- Opraven výběr grafického profilu pro černé čtverce ve Wrath a chyby textur ve Forever u dotčených ovladačů Mali-G720.
+- Klasičtí klienti nyní zpracují jen přenosy textur z odeslaných příkazů. Pro více úrovní detailu využijí stejné mapování paměti.
+- Forever: pokud se první instalace Battle.net zasekne, tlačítko pro opětovné načtení stáhne nový instalátor a zopakuje instalaci se zachováním herních dat.
+- Dotykové stránky A, B a C zobrazují pozice 1–11 hlavní, levé dolní a pravé dolní lišty. Lišta 4 se zobrazí dole uprostřed a lišta 5 nahoře uprostřed. Další lišty zapnete v nastavení hry. Přetažením čísla lištu přesunete, klepnutím přiřadíte kouzlo, makro nebo předmět. Lišta 6 je dostupná v klientech, které ji podporují.
+- Opraveno problikávání joysticku a dotykových tlačítek po přesunutí nebo změně velikosti. Při neúplné aktualizaci rozložení si rozhraní ponechá poslední potvrzené pozice bez dalšího čtení z GPU.
+- Na lišty 4 a 5 můžete vybrat jídlo nebo předmět přímo z tašky. Ve Forever lze při výběru slotu otevřít také knihu profesí a sbírku jízdních tvorů.
+- Průvodce aplikací nyní přivítá nové hráče a ukáže, kam poslat zpětnou vazbu. Tlačítko nahoře v přehledu změn otevře WoW Imito na GitHubu.

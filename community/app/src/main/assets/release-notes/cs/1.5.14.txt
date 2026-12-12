@@ -1,0 +1,10 @@
+# WoW Imito 1.5.14
+
+- Opraveno zastavení joysticku při zavření kořisti nebo batohů během pohybu prstem.
+- Opraveno přesouvání lišty 4 doprava po nasednutí na mounta nebo změně stavu mazlíčka; vlastní pozice a velikosti zůstávají zachovány.
+- Přidána nastavení kompatibility Turnipu pro Adreno 710/720/732 a zařízení Samsung s Adreno 740.
+- Upraveno dekódování textur na GPU Qualcomm a mapování paměti Box64 na Mali; stávající opravy pro jednotlivá GPU zůstávají zachovány.
+- Opravena obnova zvukové vyrovnávací paměti, která mohla po výpadku zhoršovat praskání; přehrávání se nyní může přizpůsobit zátěži.
+- Hlášení problémů uchovají údaje o posledním selhání načtení stavu dotykového ovládání bez průběžného logování.
+- Hlášení Forever nyní zachovají nejnovější chyby launcheru a zaznamenané časy fází spouštění, včetně chyb po dlouhém přihlašování.
+- Pokud problém přetrvává v 1.5.14, odešlete nový report z aplikace hned po jeho výskytu a přidejte zobrazenou obrazovku nebo chybu.

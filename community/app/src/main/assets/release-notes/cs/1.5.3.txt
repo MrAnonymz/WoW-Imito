@@ -1,0 +1,20 @@
+# WoW Imito 1.5.3
+
+## Grafika
+
+- Automatický výběr grafiky nyní u klasických klientů upřednostňuje Vulkan, včetně přibaleného ovladače PanVK na vhodných GPU Mali. Pokud požadované kontroly neprojdou, použije se jiné grafické řešení.
+- Opravena chyba, kvůli které byly při importu odmítány platné balíčky ovladačů Vulkan.
+- Grafické příkazové buffery se znovu používají, aby se omezilo opakované přidělování paměti.
+- Opraven pád při nahrávání grafických bufferů po neúspěšném mapování paměti.
+- Opraven problém, kdy Vanilla přepnula na náhradní rozlišení s úzkým obrazem a černými pruhy po stranách.
+- Omezeny zbytečné přepočty rozvržení rozhraní a opakované vykreslování stejného herního snímku.
+
+## Dotykové rozhraní
+
+- Vylepšeny akce Použít, Vybavit a Prodat v dotykové nabídce předmětu.
+
+## Spouštění a hlášení chyb
+
+- Procesy z předchozí herní relace již nepřerušují nové spuštění hry.
+- Vylepšeno zotavení z chyb při spouštění DXVK, aniž by se přerušovaly jeho vlastní opakované pokusy.
+- Hlášení pádů nyní přesněji určují modul běhového prostředí, ve kterém došlo k chybě.

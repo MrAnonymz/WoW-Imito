@@ -1,0 +1,9 @@
+# WoW Imito 1.5.22
+
+- WoW Forever, Touch UI durum şeridinin tamamını ilk kareden itibaren gizler ve ekranın altındaki renkli blokları düzeltir.
+- Forever kumanda kılavuzu, yerleşik Touch UI kullanımını ve tuş eşleştirmelerini gösterir.
+- Touch UI, gizlenen oyun pencerelerinin girişini bırakır ve pencere geri gelince yeniden bağlanır. Gizli menüler ve sohbet artık dokunmaları engellemez.
+- Etkilenen OPPO Find X9 Pro grafik profilinde başlatıcı, isteğe bağlı PanVK r10 sürücüsünü nerede deneyebileceğinizi gösterir. Önceki sürücü seçiminiz dikkate alınır.
+- Battle.net otomatik başlatma isteğini kabul ettiği hâlde oyun açılmazsa uygulama sizi Battle.net'teki Oyna düğmesine yönlendirir. Sorun raporları başlatıcının yüklenmesini, oynatma isteklerini ve klasik istemcilerin ilk açılış hatalarını ayırır.
+- Klasik istemciler, harici fare hareketlerini daha güvenilir biçimde algılar. Oyun durduğunda boş bellek azsa başlatıcı diğer uygulamaları kapatmanızı önerir.
+- Vanilla ve OctoWoW için Seçenekler → Grafik bölümünde bir gölge anahtarı var. Standart ayarlar gölgeleri açar, düşük donanım ön ayarı ise kapalı tutar.

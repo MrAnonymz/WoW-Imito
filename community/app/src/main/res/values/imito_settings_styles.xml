@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="ImitoSettingsAction" parent="android:style/Widget.Material.Button.Borderless">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:layout_marginBottom">8dp</item>
+        <item name="android:minHeight">52dp</item>
+        <item name="android:minWidth">48dp</item>
+        <item name="android:paddingHorizontal">16dp</item>
+        <item name="android:paddingVertical">12dp</item>
+        <item name="android:gravity">start|center_vertical</item>
+        <item name="android:textAllCaps">false</item>
+        <item name="android:textSize">16sp</item>
+        <item name="android:fontFamily">@font/wow_friz</item>
+        <item name="android:textColor">@color/imito_settings_text</item>
+        <item name="android:background">@drawable/imito_settings_row</item>
+        <item name="android:backgroundTint">@null</item>
+        <item name="android:stateListAnimator">@null</item>
+    </style>
+    <style name="ImitoSettingsTab" parent="ImitoSettingsAction">
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_marginEnd">8dp</item>
+        <item name="android:layout_marginBottom">0dp</item>
+        <item name="android:minHeight">48dp</item>
+        <item name="android:gravity">center</item>
+        <item name="android:background">@drawable/imito_settings_tab</item>
+    </style>
+    <style name="ImitoSettingsHeading">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:layout_marginTop">6dp</item>
+        <item name="android:layout_marginBottom">12dp</item>
+        <item name="android:fontFamily">@font/wow_friz</item>
+        <item name="android:textSize">20sp</item>
+        <item name="android:textColor">#E7C77E</item>
+        <item name="android:accessibilityHeading">true</item>
+    </style>
+    <style name="ImitoSettingsHint">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:layout_marginBottom">18dp</item>
+        <item name="android:fontFamily">sans-serif</item>
+        <item name="android:textSize">14sp</item>
+        <item name="android:textColor">#AFBEC9</item>
+        <item name="android:lineSpacingExtra">3dp</item>
+    </style>
+    <style name="ImitoSettingsSwitch" parent="android:style/Widget.Material.CompoundButton.Switch">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:minHeight">52dp</item>
+        <item name="android:fontFamily">sans-serif-medium</item>
+        <item name="android:textSize">16sp</item>
+        <item name="android:textColor">#DFE9EF</item>
+        <item name="android:switchPadding">20dp</item>
+        <item name="android:paddingVertical">8dp</item>
+    </style>
+</resources>

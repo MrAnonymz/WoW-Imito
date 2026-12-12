@@ -1,0 +1,10 @@
+# WoW Imito 1.5.11
+
+- Wrath: puoi mostrare o nascondere gli indicatori delle missioni sulla mappa touch e scegliere una cavalcatura appresa dal grimorio per assegnarla a uno slot azione.
+- Corretta la scelta del profilo grafico sui driver Mali-G720 interessati da riquadri neri in Wrath e difetti delle texture in Forever.
+- I client classici elaborano solo i caricamenti delle texture dei comandi inviati e riutilizzano la stessa mappatura della memoria per più livelli di dettaglio.
+- Forever: se la prima installazione di Battle.net si blocca, Ricarica scarica un nuovo programma di installazione e riprova senza eliminare i dati di gioco.
+- Le pagine touch A, B e C mostrano gli slot 1–11 della barra principale, di quella in basso a sinistra e di quella in basso a destra. La barra 4 appare al centro in basso e la 5 al centro in alto. Attiva le barre aggiuntive nelle impostazioni di gioco. Trascina il numero per spostare la barra o toccalo per assegnare una magia, una macro o un oggetto. La barra 6 è disponibile nei client che la supportano.
+- Risolto lo sfarfallio del joystick e dei comandi touch dopo uno spostamento o una modifica delle dimensioni. Se il gioco invia dati incompleti, l’interfaccia mantiene le ultime posizioni confermate senza una nuova lettura dalla GPU.
+- Per le barre 4 e 5 puoi scegliere cibo e oggetti direttamente dalle borse. In Forever puoi anche aprire il libro delle professioni e la collezione delle cavalcature dalla finestra di assegnazione.
+- La guida dà il benvenuto ai nuovi giocatori e indica dove inviare commenti. Il pulsante in cima alle note di versione apre WoW Imito su GitHub.

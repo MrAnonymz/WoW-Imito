@@ -1,0 +1,46 @@
+# WoW Imito 1.5.2
+
+## Handheldy z dwoma ekranami
+
+- Dodano możliwość wyświetlania na żywo minimapy, czatu, śledzonych zadań oraz informacji o graczu i celu na osobnym drugim ekranie.
+- HUD dopasowuje się do dostępnego miejsca na drugim ekranie, z czytelnymi panelami i subtelnym tłem.
+- Przełączaj się między interfejsem gry, wyborem celów, panelem dotykowym i klawiaturą. Wybór ekranu można ponownie otworzyć po anulowaniu lub rozłączeniu.
+- Po rozłączeniu lub zmianie ustawień ekranów przywracany jest interfejs na głównym ekranie.
+
+## Touch UI
+
+- Wyciąganie i chowanie broni przeniesiono z menu gry na mały przycisk z mieczem. W Touch UI możesz go przesunąć i zmienić jego rozmiar, a następnie zapisać układ.
+- Sekcję Znajomi przeniesiono do menu gry i zaktualizowano samouczek.
+- Dodano ikonę koła zębatego oraz szersze, elastyczne menu gry z maksymalnie trzema kolumnami, aby ograniczyć przewijanie.
+- Dodano dotykowe sterowanie usuwaniem glifów i przedmiotów, z potwierdzeniem przed usunięciem.
+- Naprawiono puste ikony akcji występujące, gdy makro odwołuje się do tekstury niedostępnej w wybranym kliencie.
+
+## WoW Forever
+
+- Dodano możliwość wybrania istniejącej instalacji WoW Forever w pamięci wewnętrznej lub na karcie SD. Battle.net odpowiada za weryfikację i aktualizacje; usunięcie lokalnej instalacji i ustawień aplikacji nie usuwa wybranych plików gry.
+- Istniejące instalacje WoW Forever są teraz wykrywane podczas automatycznego wyszukiwania klientów.
+
+## Sterowniki graficzne
+
+- Dodano import zgodnych sterowników Vulkan dla Androida (.zip i .wcp) osobno dla każdego klasycznego klienta, z kontrolą zgodności i możliwością powrotu do wyboru automatycznego.
+
+## Języki
+
+- Dodano język hiszpański w aplikacji i Imito Touch UI. Wybierz Español w Opcjach; domyślnym językiem pozostaje angielski.
+- Informacje o wydaniu dostępne offline są teraz wyświetlane w języku wybranym w aplikacji.
+- Uzupełniono tłumaczenia komunikatów ładowania, okien dialogowych, instrukcji kontrolerów i interfejsu dotykowego we wszystkich obsługiwanych językach.
+- Tłumaczenia powstały z pomocą AI. Nieprawidłowe sformułowania zgłaszaj przez Zgłoś problem lub tworząc zgłoszenie na GitHubie.
+
+## Poprawki
+
+- Naprawiono uruchamianie oryginalnych klientów, gdy ścieżka programu ładującego środowisko uruchomieniowe nie odpowiada bieżącej instalacji aplikacji lub profilowi Androida.
+- Tę samą obsługę programu ładującego zastosowano do procesów potomnych Wine.
+- Naprawiono błąd uruchamiania po wyłączeniu opcjonalnych dodatków, takich jak NotPlater, we Wrath i The Burning Crusade.
+- Przed uruchomieniem gry wykrywane są brakujące lub nieprawidłowe wymagane biblioteki klienta.
+- Wykrywane jest zakończenie gry przed wyświetleniem pierwszej klatki, zamiast dalszego oczekiwania na pulpit Wine.
+- Raporty dotyczące uruchamiania rozszerzono o etapy ładowania i zwięzłe informacje o błędach bibliotek oraz grafiki.
+- Usprawniono otwieranie klawiatury podczas logowania i w nowo utworzonych polach tekstowych dodatków. Gdy automatyczne otwieranie jest niedostępne, pojawia się przesuwalny przycisk klawiatury, domyślnie w lewym górnym rogu.
+- Poprawiono ścieżki pamięci podręcznej grafiki w oryginalnych klientach. Uruchomienie pozostaje możliwe, gdy opcjonalny magazyn pamięci podręcznej jest niedostępny.
+- Naprawiono brakujące funkcje graficzne na urządzeniach korzystających z rezerwowej ścieżki renderowania VirGL.
+- Naprawiono błędy synchronizacji grafiki, przez które oryginalne klienty mogły utknąć podczas uruchamiania.
+- Naprawiono niepożądane wyświetlanie kursora podczas gry dotykowej, zachowując obsługę myszy i kontrolera.

@@ -1,0 +1,72 @@
+# WoW Imito 1.5.7
+
+1.5.7 sürümüne güncelleyin ve önceki raporunuzdaki adımları tekrarlayın. Sorun devam ederse hemen ardından uygulama içinden yeni bir rapor gönderin ve biliyorsanız önceki raporun numarasını ekleyin.
+
+## Klasik istemcilerde grafikler
+
+- Geniş ekranlarda WotLK'nin açılmasını engelleyen bir hata düzeltildi. Uygulama, Mali Vulkan sürücüsü pencere boyutunu desteklese bile 2048 pikselden geniş oyun pencerelerini reddediyordu.
+- Klasik istemciler, Poco X7 Pro'daki blok biçimli görüntü hatalarını önlemek için etkilenen Mali-G720 r1 sürücüsünde Vulkan dokularını kayıpsız çözer. Aynı sürücünün elle içe aktarılan kopyası da bu düzeltmeyi kullanır.
+- Sorunlu Mali-G720 sürücüsüyle WotLK giriş ekranında görünen siyah kareler düzeltildi. Klasik istemciler artık çalışan grafik profilini otomatik olarak seçiyor.
+- İlk kareyi gösterirken sürekli hata veren Mali-G615, G1-Ultra ve G720 sürücü sürümlerinde klasik istemciler, başlamadan önce Vulkan ile doğrusal bellek düzeninde görüntü çıkışını sınar. Test başarısız olursa OpenGL ES kullanılır.
+- Uygulamayla gelen Mali Vulkan sürücüsü ilk kareden sonra GPU bağlantısını kaybederse klasik istemciler bir sonraki açılışta farklı bir tampon düzeni deniyor. Oyun hemen kapansa bile bu seçim hatırlanıyor.
+- Klasik istemci, ilk kareyi kopyalayamazsa veya boyut değişiminden sonraki kopyalama başarısız olursa yeniden dener. Önceden oyun yeni kareler gönderse bile yükleme ekranı takılı kalabiliyordu.
+- Vulkan kullanan klasik istemciler, ilk görüntü kopyalanamazsa veya kopyalama sırasında oyun penceresi değişirse son görünen kareyi korur.
+- İlk OpenGL karesi görüntülenemezse VirGL ve Gladio önceki görüntüyü korur. Sonraki geçerli kare oyun penceresi boşalmadan görüntülenir.
+- VirGL, art arda gelen oyun komutlarının her grubunda OpenGL bağlamını iki kez değiştirmekten kaçınır. GPU’nun önceki işi tamamladığını denetlemeye devam eder.
+- TBC ve WotLK oyun içi çözünürlük menülerinde artık 800 × 450 gibi standart boyutların yanında telefonun ekran oranına uygun seçenekler ve ekranın tam çözünürlüğü de yer alıyor.
+- VirGL artık küp haritalarının istenen tüm yüzlerini ve sıkıştırılmış dokuların istenen tüm katmanlarını yüklüyor. Dikey çevrilmiş dokuların küçük mip düzeyleri de doğru konumda güncelleniyor.
+- VirGL artık istenen her yüzü veya katmanı kendi satırlarına geri okuyor. Oyun bir dokunun yalnızca bir bölümünü okuduğunda komşu veriler korunuyor.
+- Klasik istemcilerde Vulkan başlatılırken ekran biçimleri ve sunum modlarının eksik listelenmesi düzeltildi. Bağlantı kesilirse oyun grafikleri yeniden başlatabilir.
+- Klasik Vulkan istemcilerinin GPU’yu beklerken donmasına yol açan iki sorun giderildi. Sistem sinyalleri kare bildirimini artık kesmiyor ve iş parçacığı azlığı beklemeyi sonlandıran oyun komutunu engellemiyor.
+- VirGL’de kaynak ve hedefin yüzü, konumu veya mip düzeyi farklı olduğunda dokunun yanlış bölümünün kopyalanması düzeltildi. Artık yalnızca kopyalanan pikseller için bellek ayrılıyor.
+- Wine pencereyi geç gösterdiğinde veya tanıdığında yükleme ekranının çizilmiş giriş penceresini örtmesi düzeltildi. Oyun ekranı yalnızca bir kez çizse bile VirGL ve Gladio ilk tamamlanan kareyi bildiriyor.
+- Klasik istemcilerde OpenGL ES ile yeni bir bölge yüklenirken görüntünün donabilmesi düzeltildi. Görünürlük sorgularının sonuçları artık doğru bağlamdan okunuyor ve oyunun istediği arabellek konumuna yazılıyor.
+- Gerekli işlevleri Vulkan 1.1 ile sunan ancak isteğe bağlı uzantı adlarını bildirmeyen sürücülerde klasik istemcilerin başlatılması düzeltildi. Grafik bağdaştırıcısı algılanamazsa istemci başlatma hatasını alır.
+- Klasik istemcilerin bir grafik arabelleğini veya zaten sinyal vermiş bir Vulkan eşitleme nesnesini beklerken donması düzeltildi. Vulkan ve Gladio, aktarılacak dosya tanımlayıcısı olmadığında da yanıt veriyor.
+- Klasik istemciler artık Vulkan başlatılırken DXVK’nin istediği özellikleri koruyor. Önceden transform feedback desteği denetlenirken aygıt oluşturma sırasında başka grafik seçenekleri de açılabiliyordu.
+- Klasik istemcilerde birden fazla oyun tamponu aynı Vulkan bellek alanını paylaştığında oluşan hata düzeltildi. Sürücü belleği dışa aktaramazsa otomatik mod Android’in desteklediği bir içe aktarma yöntemiyle yeniden dener.
+- Klasik istemcilerde Vulkan artık hangi eşzamanlama tanıtıcılarını dışa aktarabildiğini doğru bildirir. Böylece açılışta desteklenmeyen bir içe aktarma yolu seçilmez ve yanlış tanıtıcı türü istenmez.
+
+## Forever grafikleri ve performansı
+
+- Etkilenen Mali-G925 sürücüsünde Forever'ın sıkıştırılmış dokularındaki hatalı renkler ve saydamlık düzeltildi.
+- Forever, etkilenen Mali-G1-Ultra sürücüsünde dokuları kopyalarken renkleri ve saydamlığı korumak için tam doğrulukta kod çözme kullanır.
+- Forever, yerleşik BC sıkıştırması olmayan PowerVR sürücülerinde Vulkan doku katmanını yüklüyor. Adreno 829 doku katmanının kaydı da düzeltildi.
+- Forever, pencere kare güncellemelerine abone olduğunda görüntüyü korur. Yazılım ve Vulkan kareleri arasında geçişte pencerenin kararması ve görüntünün bir kısmının kaybolması düzeltildi.
+- Forever, oyun penceresi yeniden boyutlandırıldığında bekleyen kareyi tamamlar ve yazılımla çizilip doğrudan Vulkan penceresine gönderilen görüntüleri gösterir. İlk Vulkan karesi yüklenemezse önceki görüntü ekranda kalır ve oyun sonraki kareyi gösterebilir. Giriş ve oyun pencereleri aynı boyuttaysa öndeki pencere ilk karesini çizdiğinde görüntülenir.
+- Vulkan pencerenin yalnızca bir bölümünü güncellediğinde Forever görüntünün kalanını korur. Klasik istemciler ve Forever, paylaşılan grafik arabelleğini içe aktarırken artık tam boyutlu ikinci bir arabellek ayırmaz.
+- Android bellek yetersizliği bildirirse veya önceki Forever oturumunu bu nedenle sonlandırdıysa sonraki açılışta gölgelendirici derlemesi ve önbellek daha az bellek kullanır.
+- Android oyun işlemlerinin listesini okuyamadığında Forever, Battle.net’i erişilebilir tutuyor. Oturum açarken veya boyut değiştirirken oyun penceresi yenilenirse bekleyen çıkış denetimi iptal ediliyor.
+- Forever art arda gelen pencere değişikliklerini tek bir görüntü güncellemesinde işler. Oyun görünürken bir iletişim kutusunu veya önceki giriş penceresini kapatmak artık oyunun sona erip ermediğinin kontrolünü başlatmaz.
+- 8 GB belleğe sahip cihazlarda kayıtlı geçerli bir çözünürlük yoksa Forever 600p ile başlar. Oyuncunun seçtiği çözünürlük korunur.
+
+## Kurulum, istemci dosyaları ve ağ
+
+- Klasik istemci klasörü, içinde kullanılmayan bir Battle.net bildirim dosyası veya Forever dizini kalsa bile artık seçilebilir.
+- Tam bir klasik istemci, klasörü daha önce Forever olarak kaydedilmiş ve içinde yarım kalan Battle.net kurulumunun geçerli bildirim dosyası duruyor olsa bile kitaplıkta görünür.
+- WotLK, arşivleri sağlamsa Config.wtf içinde seçilen dili korur. Dil yaması eksikse tam yüklü başka bir dili kullanır veya bozuk dosyanın adını gösterir.
+- WotLK, anket tablosunu okuyamadığı için #121 hatasıyla kapanırsa başlatıcı bu tabloyu içeren ve aynı oyun sunucusunu kullanan başka bir yüklü dili seçebilir.
+- OctoWoW başlatılırken bir ses veya görüntü kitaplığı eksik ya da bozuksa hata iletisinden resmî onarımı açabilirsiniz. Bu seçenek güncellemeler az önce denetlenmiş olsa bile kullanılabilir.
+- Başlatıcı, klasik istemcileri tanırken yalnızca sürüm bilgilerini okur. Büyük oyun dosyalarında bellek kullanımı azalır. Oyun açılmadan önce yapılan kontroller de çalıştırılabilir dosyayı ve gerekli kitaplıkları küçük bloklar hâlinde okur.
+- Klasik istemciler, İngilizce veya İspanyolca Direct3D hızlandırma hatası ekrandayken grafikleri yeniden başlatmayı deneyebilir.
+- Klasik istemciler, grafik başlatma hatasından sonra yeniden denemeden önce klasör taramasının bitmesini bekler. İstemciyi değiştirmek yeniden denemeyi iptal eder.
+- Battle.net yükleyicisinin indirilmesi yarıda kalırsa Forever, kaydedilen dosya 1 MB’ı aşsa bile sonraki kurulum denemesinde dosyayı yeniden indirir. Battle.net kurulum sırasında kullanıcı girdisi beklediğinde kurulum penceresi artık görünür.
+- Battle.net kurulumu yarıda kesilirse iki kurulum klasöründeki eksiksiz başlatıcı kullanılır. Bulunamazsa resmî kurulum yeniden başlar.
+- IPv4 ve IPv6 kullanan ağlarda Android önce IPv6 sunucusunu listelese bile Forever, Windows uygulamalarına kullanılabilir bir IPv4 DNS sunucusu bildirir.
+- Eski sürüm imzasını kullanan değiştirilmiş WotLK istemcileri artık oyun başlatılırken, grafik sürücüsü seçilirken ve eklentiler yönetilirken de doğru tanınıyor. Önceden klasör doğrulansa bile oyun başlatılamayabiliyordu.
+- WoW Forever’ı güncelle seçeneği Battle.net’i açar. Buradan duraklatılmış indirmeyi sürdürebilir veya güncellemeyi tamamlayabilirsiniz. Oyna’ya bastığınızda da indirme duraklatılmışsa oyun otomatik açılmaz.
+- Klasik istemciler, paketle gelen eklentileri doğrularken ve kurarken daha az bellek kullanır. Eski bir Imito eklentisiyle aynı klasör adına sahip başka bir eklenti artık oyunun açılmasını engellemez.
+- Klasik istemciler Imito dokunmatik kontrolleri ve MoveAnything ile başlar. Diğer yerleşik eklentileri Seçenekler → Eklentiler bölümünden açabilirsiniz. Önceki seçimler ve karakter ayarları korunur.
+- İçe aktardığınız isteğe bağlı eklentinin kendine ait bir TOC dosyası varsa klasörünün adı yerleşik bir eklentiyle aynı olsa bile oyun açılırken korunur.
+
+## Dokunmatik kontroller ve oyun kumandaları
+
+- Ekrandaki işaretçinin görüntüsü kopyalanırken oluşan çökme giderildi. Satır sonunda dolgu bulunan görüntüler de doğru kopyalanıyor.
+- Zindandaki ceset bildirimi bir hareket düğmesinin üzerine geldiğinde oyun çubuğunun kaybolması düzeltildi. Bildirim açıkken de hayalet yürümeye devam edebiliyor.
+- Ganimet toplarken oyun çubuğu kullanılabilir durumda kalır. Ganimet penceresi oyun çubuğunun üzerinde açılsa bile listedeki bir eşyaya dokunarak onu seçebilirsiniz.
+- Oyun çubuğu, otomatik koşu, yürüme/koşma ve zıplama, başka bir düğme eksik olsa bile oyun her birinin konumunu bildirdiği anda kullanılabilir. Yerleşim güncellendiğinde aynı yerde kalan hareket düğmesini basılı tutmaya devam edebilirsiniz.
+- Sürüklerken ekrana ikinci parmakla dokunulduğunda kameranın aniden dönmesi düzeltildi. İki parmağı birlikte kaydırırken yakınlaştırma düzeyi korunur.
+- Wrath dokunmatik kontrolleri, bekleme süresi, imleç veya arayüz güncellenirken Lua hatası oluşsa da savaş ve menü durumunu almaya devam eder.
+- Forever'da oyun paneli saydamlaştığında dokunmatik kontroller geri gelir. Korumalı paneller artık dokunmatik arayüzü kesintiye uğratmaz.
+- Forever, açılışta dokunmatik arayüzün eksik veya yarım kalmış betiklerini geri yükler ve kayıtlı eklenti seçimlerini korur.
+- Vanilla, OctoWoW ve TBC’nin tuş atama ekranı artık oyun kumandasının ön yüzündeki dört düğmeyi tanır. Kaydedilen atamalar menü yeniden açıldığında veya arayüz yeniden yüklendiğinde korunur.

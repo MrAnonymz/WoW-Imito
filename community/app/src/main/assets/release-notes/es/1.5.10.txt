@@ -1,0 +1,5 @@
+# WoW Imito 1.5.10
+
+- Archivos del juego ahora te permite elegir entre usar una carpeta del dispositivo o descargar el cliente desde un enlace a un ZIP.
+- La búsqueda de clientes instalados ahora revisa el almacenamiento interno y las tarjetas SD. También puedes elegir la carpeta del juego manualmente.
+- La guía del lanzador resalta un control por paso y te muestra dónde elegir la carpeta, pegar el enlace al ZIP e iniciar la descarga.

@@ -1,0 +1,1 @@
+-- Replaced with the selected app language before startup. English is the default.

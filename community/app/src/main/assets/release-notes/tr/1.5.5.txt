@@ -1,0 +1,14 @@
+# WoW Imito 1.5.5
+
+## Hızlı düzeltmeler
+
+- Oyunla iletişim sırasında donmaya veya kontrollerin yanıt vermemesine yol açabilen aktarım tıkanmaları ve eksik veri aktarımı düzeltildi.
+- Grafik başlatılırken desteklenmeyen Vulkan özelliklerinin istenmesi düzeltildi.
+- Kareler ekrana sunulurken kullanılan Vulkan pencere arabelleği biçimleri ve görüntü düzenleri düzeltildi.
+- Bellek ayırma veya çalışma ortamına bağlanma hatalarından sonra kaynakların serbest bırakılması iyileştirildi.
+- Sorun raporlarına Vulkan başlatma hataları hakkında daha ayrıntılı bilgiler eklendi.
+
+## Dokunmatik arayüz ve dil
+
+- İlk açılışta dil seçimi eklendi. Daha önce seçilen dil korunur.
+- Dokunmatik arayüz ayarlarına “Eğitimi sıfırla” eklendi. Kayıtlı kontrol ayarları ve büyü yuvaları korunur.

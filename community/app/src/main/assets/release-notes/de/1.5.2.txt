@@ -1,0 +1,46 @@
+# WoW Imito 1.5.2
+
+## Handhelds mit zwei Bildschirmen
+
+- Minikarte, Chat, Questverfolgung sowie Spieler- und Zielinformationen können jetzt auf einem separaten zweiten Bildschirm live angezeigt werden.
+- Das HUD passt sich an den verfügbaren Platz auf dem zweiten Bildschirm an, mit gut lesbaren Bereichen und dezenten Hintergründen.
+- Wechsle zwischen HUD, Zielauswahl, Touchpad und Tastatur. Die Bildschirmauswahl lässt sich auch nach Abbrechen oder Trennen wieder öffnen.
+- Beim Trennen oder Ändern der Bildschirmeinstellungen wird die Oberfläche auf dem Hauptbildschirm wiederhergestellt.
+
+## Touch UI
+
+- Waffen ziehen und wegstecken wurde aus dem Spielmenü auf eine kleine Schwert-Schaltfläche verlegt. Verschiebe sie in der Touch UI, passe ihre Größe an und speichere dein Layout.
+- Der Bereich Freunde befindet sich jetzt im Spielmenü; das Tutorial wurde entsprechend aktualisiert.
+- Ein Zahnrad-Symbol und ein breiteres, anpassungsfähiges Spielmenü mit bis zu drei Spalten verringern den Scrollaufwand.
+- Touch-Steuerung zum Entfernen von Glyphen und Löschen von Gegenständen hinzugefügt; vor dem Entfernen ist eine Bestätigung erforderlich.
+- Leere Aktionssymbole behoben, wenn ein Makro auf eine Textur verweist, die im ausgewählten Client nicht verfügbar ist.
+
+## WoW Forever
+
+- Vorhandene WoW Forever-Installationen im internen Speicher oder auf einer SD-Karte können jetzt ausgewählt werden. Battle.net übernimmt Überprüfung und Updates; beim Entfernen der lokalen Einrichtung bleiben die ausgewählten Spieldateien erhalten.
+- Vorhandene WoW Forever-Installationen werden jetzt bei der automatischen Clientsuche gefunden.
+
+## Grafiktreiber
+
+- Für klassische Clients lassen sich kompatible Android-Vulkan-Treiber (.zip und .wcp) pro Client importieren. Die Kompatibilität wird geprüft; eine Rückkehr zu Automatisch ist jederzeit möglich.
+
+## Sprachen
+
+- Spanisch für die App und Imito Touch UI hinzugefügt. Wähle Español in den Optionen; Englisch bleibt die Standardsprache.
+- Offline-Versionshinweise verwenden jetzt die in der App gewählte Sprache.
+- Übersetzungen für Ladehinweise, Dialoge, Controller-Anleitungen und die Touch UI in allen unterstützten Sprachen vervollständigt.
+- Die Übersetzungen wurden mit KI-Unterstützung erstellt. Bitte melde unpassende Formulierungen über „Problem melden“ oder ein GitHub-Issue.
+
+## Fehlerbehebungen
+
+- Startprobleme der ursprünglichen Clients behoben, wenn der Pfad zum Laufzeit-Loader nicht zur aktuellen Android-App-Installation oder zum aktuellen Profil passt.
+- Dieselbe Loader-Behandlung gilt jetzt auch für von Wine gestartete Unterprozesse.
+- Startfehler nach dem Deaktivieren optionaler Addons wie NotPlater in Wrath und The Burning Crusade behoben.
+- Fehlende oder ungültige erforderliche Client-Bibliotheken werden vor dem Spielstart erkannt.
+- Beendet sich das Spiel vor dem ersten Bild, wird dies erkannt, statt weiter auf den Wine-Desktop zu warten.
+- Startberichte enthalten jetzt Ladephasen und kurze Angaben zu Bibliotheks- und Grafikfehlern.
+- Die Aktivierung der Tastatur beim Anmelden und in neu erstellten Addon-Textfeldern wurde verbessert. Wenn die automatische Aktivierung nicht verfügbar ist, erscheint zunächst oben links eine verschiebbare Tastatur-Schaltfläche.
+- Grafik-Cache-Pfade der ursprünglichen Clients korrigiert. Der Start bleibt auch möglich, wenn der optionale Cache-Speicher nicht verfügbar ist.
+- Fehlende Grafikfunktionen auf Geräten mit dem VirGL-Fallback korrigiert.
+- Grafiksynchronisationsfehler behoben, durch die ursprüngliche Clients beim Start hängen bleiben konnten.
+- Unerwünschte Mauszeiger beim Spielen per Touch wurden behoben; Maus und Controller bleiben nutzbar.

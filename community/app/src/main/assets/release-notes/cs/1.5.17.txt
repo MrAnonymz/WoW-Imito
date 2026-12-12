@@ -1,0 +1,32 @@
+# WoW Imito 1.5.17
+
+- Vypnutí nebo opětovné zapnutí volitelných doplňků zachová importované i upravené soubory.
+- Po dočasných problémech s připojením se kontrola aktualizací aplikace zopakuje.
+- Forever ověřuje velikost paměťových stránek před spuštěním a po přechodné chybě zkusí hru spustit znovu.
+- Když se hra stáhne v otevřeném Battle.netu, Forever ECO používá na popředí jediný limit FPS.
+- Joystick se lépe obnoví, když Android opakovaně vrací nečitelné snímky.
+- Opravena chyba Lua při zobrazení aktivního postoje nebo proměny ve Forever.
+- Opraven přesun lišty schopností 4 doprava při nasednutí po obnovení pozice v MoveAnything.
+- Opraveny kliky myší, které Android posílá bez samostatné události tlačítka.
+- Potvrzení změny rozlišení ve Forever zůstává uprostřed panelu nastavení i při změně velikosti herního okna.
+- Opraveno přerušení otáčení kamery při změně polohy jiného dotykového ovládacího prvku.
+- Opraveno uvíznutí na načítací obrazovce, když Wine přesunulo herní okno po vykreslení prvního snímku.
+- Opraven výběr skrytého okna ve WoW Forever, když byl viditelný obraz hry.
+- Opraveno sledování nového procesu Battle.net po obnovení launcheru během stahování.
+- Vylepšena hlášení Forever pro chyby Lua, ukončení herních procesů a načítání přihlášení přes Google.
+- Přidána nápověda k přihlášení do Battle.net, pokud se ve WoW Forever nenačte stránka Google.
+- Opraveno uvíznutí klasického klienta na načítací obrazovce, když změna velikosti okna odkryje vykreslený snímek hry.
+- Klasické klienty před spuštěním upozorní, pokud má Android velmi málo volné paměti.
+- Hlášení výkonu a ostatních problémů nyní před odesláním vyžadují krátký popis.
+- Hlášení klasických klientů rozlišují systémové, přibalené a importované grafické ovladače.
+- Dotykový průvodce ukazuje, jak přiřadit automatický útok zblízka do dotykového slotu.
+- Hlášení klasických klientů zahrnují poslední naměřenou rezidentní paměť herního procesu.
+- Opraveno zmenšení obrazu klasického klienta při přesměrování snímku do malého pomocného okna.
+- Hlášení pádů klasického klienta vynechávají běžný restart procesu Androidu při návratu ze hry.
+- VirGL znovu připojí zdroj snímku, pokud se uložený framebuffer stane neúplným.
+- Klasický klient při spuštění Vulkanu zopakuje dotaz, pokud ovladač vrátí neúplný seznam rozšíření.
+- Hlášení pádu klasického klienta rozlišuje chyby přístupu do paměti od chyb privilegovaných instrukcí ve Wine.
+- OctoWoW může ověřit a opravit herní soubory i v případě, že jejich velikost a čas úpravy odpovídají předchozí kontrole.
+- ConsolePort zachovává změny kláves provedené při neaktivním ovladači a při odhlášení vynechává zbytečné přepisy.
+- Hlášení pádu klasického klienta při nuceném ukončení zachová poslední vzorek tlaku na paměť a stav aktivity hry.
+- Verze 1.5.16 stáhne menší aktualizaci. Starší verze stáhnou celé APK.

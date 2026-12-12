@@ -50,6 +50,15 @@ Run original and custom **World of Warcraft** clients on Android phones, tablets
 
 <br>
 
+<!-- community -->
+## Source access & contributions
+
+Want to fix a joystick issue or improve a translation? Fork the project, build a separate development APK and send a pull request. The community build previews diagnostics on your device. The license limits redistribution of original project code. Third-party licenses still apply.
+
+**[Source](community/)** · **[Build guide](BUILDING.md)** · **[Contribute](CONTRIBUTING.md)** · **[License](LICENSE.md)**
+
+<br>
+
 <a name="faq"></a>
 <details>
 <summary><strong>FAQ — Download, sign-in and security</strong></summary>

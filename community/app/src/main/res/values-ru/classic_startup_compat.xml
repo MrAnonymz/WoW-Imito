@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="classic_startup_try_compatibility">Перезапустить в режиме графической совместимости</string>
+    <string name="classic_startup_compatibility_profile">Режим графической совместимости</string>
+    <string name="imito_classic_low_memory_after_exit">При остановке игры было мало свободной памяти. Закройте другие приложения и попробуйте снова.</string>
+</resources>

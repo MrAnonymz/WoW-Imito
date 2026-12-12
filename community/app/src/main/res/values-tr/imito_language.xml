@@ -1,0 +1,1274 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="imito_l_d2bf59972de6" formatted="false">Eylem çubuğu %s</string>
+    <string name="imito_l_0df9565aac93" formatted="false">Binekler</string>
+    <string name="imito_l_60d40d9b2a83" formatted="false">Görevler</string>
+    <string name="imito_l_89cf784f1348" formatted="false">Büyü ata</string>
+    <string name="imito_l_769239f13d47" formatted="false">Eylem seç</string>
+    <string name="imito_l_d25d24870fbd" formatted="false">Atamayı bitir</string>
+    <string name="imito_l_36f92e7f0555" formatted="false">Boş eşya yuvası</string>
+    <string name="imito_l_cde36a79cedf" formatted="false">Boş büyü yuvası</string>
+    <string name="imito_l_9a7227031b0a" formatted="false">Buraya bir büyü, eşya veya makro sürükle.</string>
+    <string name="imito_l_3b0cc2e6b064" formatted="false">Öğrendiğin etkin bir büyüyü seç.</string>
+    <string name="imito_l_693dd5cd90b1" formatted="false">Öğrendiğin etkin bir meslek yeteneğini seç.</string>
+    <string name="imito_l_ba790cd0f6c0" formatted="false">Bir büyü, makro veya eşya seç, ardından bir yuvaya dokun</string>
+    <string name="imito_l_04e2e5916562" formatted="false">Bir büyü, meslek, makro veya eşya seç, ardından bir yuvaya dokun</string>
+    <string name="imito_l_e978c7a0d0f5" formatted="false">Çantalarından kullanılabilir bir eşya seç.</string>
+    <string name="imito_l_2e07b2222f4e" formatted="false">Boşaltmak istediğin yuvaya dokun</string>
+    <string name="imito_l_66360be80845" formatted="false">Yuva boşaltıldı. Başka bir yuvaya veya Bitti\'ye dokun.</string>
+    <string name="imito_l_f90749316b04" formatted="false">A, B veya C setindeki bir büyü yuvasına dokun.</string>
+    <string name="imito_l_4963ed18e730" formatted="false">Bir büyü yuvasına dokun. Set değiştirmek için A/B/C kullan.</string>
+    <string name="imito_l_1099a74cbded" formatted="false">Yiyecek ve eşyaları üç eşya yuvasından birine yerleştir.</string>
+    <string name="imito_l_4f78cc250802" formatted="false">Eylemleri çatışma dışında ata.</string>
+    <string name="imito_l_13f6ea79d0aa" formatted="false">Eşyaları çatışma dışında ata.</string>
+    <string name="imito_l_4ddf46390c1d" formatted="false">Büyüleri çatışma dışında ata.</string>
+    <string name="imito_l_9f47b23f57a3" formatted="false">Arayüzü çatışmadan sonra değiştir.</string>
+    <string name="imito_l_f0a130069dc9" formatted="false">Arayüz boyutunu çatışmadan sonra değiştir.</string>
+    <string name="imito_l_fbb8a4179a00" formatted="false">Eylemleri çatışmadan sonra düzenle.</string>
+    <string name="imito_l_1cf08d18b521" formatted="false">Çatışma sırasında kontroller değiştirilemez.</string>
+    <string name="imito_l_94ca2408ebcd" formatted="false">Kontrolleri taşımadan önce çatışmadan çık.</string>
+    <string name="imito_l_9a6c00e588f0" formatted="false">Düzeni değiştirmek için Dokunmatik Arayüzü kullan.</string>
+    <string name="imito_l_50ef49819ad4" formatted="false">Önce bir makro seç.</string>
+    <string name="imito_l_0e92765ab4d4" formatted="false">Önce bir büyü veya makro seç.</string>
+    <string name="imito_l_2a5e909db7c5" formatted="false">Önce bir makro seç veya oluştur.</string>
+    <string name="imito_l_84a2a1d1e4be" formatted="false">Araç eylemleri oyun tarafından sağlanır.</string>
+    <string name="imito_l_363b296b8dce" formatted="false">Meslekler çatışmadan sonra kullanılabilir.</string>
+    <string name="imito_l_b36863b0e9aa" formatted="false">Meslekler çatışma dışında kullanılabilir.</string>
+    <string name="imito_l_ad9da7f9dc9e" formatted="false">Eklenti değişiklikleri çatışmadan sonra yapılabilir.</string>
+    <string name="imito_l_769e1beb02f0" formatted="false">Eklenti değişiklikleri çatışma dışında yapılabilir.</string>
+    <string name="imito_l_726184b60fc0" formatted="false">Eklentilerden MoveAnything\'i etkinleştir, değişiklikleri uygula ve arayüzü yeniden yükle.</string>
+    <string name="imito_l_f812d89774a1" formatted="false">Öğreticiyi Dokunmatik Arayüz açıkken ve çatışma dışındayken başlat.</string>
+    <string name="imito_l_4dc8cb7d5c39" formatted="false">Eşya ayrıntılarını çatışmadan sonra görüntüle.</string>
+    <string name="imito_l_4c4e50eb637f" formatted="false">Çatışmada hızlı yuvaları kullan. Eşya ayarları çatışmadan sonra yapılabilir.</string>
+    <string name="imito_l_c9686edd2d33" formatted="false">Çantalarından yiyecek veya iksir gibi kullanılabilir bir eşya seç.</string>
+    <string name="imito_l_2e516d87e8d8" formatted="false">Bu eşya çantalarında değil.</string>
+    <string name="imito_l_9497d1c18095" formatted="false">Eşya değişti veya kullanımda. Tekrar dokun.</string>
+    <string name="imito_l_af300adc86af" formatted="false">Seçilen çanta değişti veya kullanımda. Tekrar dokun.</string>
+    <string name="imito_l_2bcc10273e5d" formatted="false">Çanta yuvası değişti veya kullanımda. Tekrar seç.</string>
+    <string name="imito_l_aabfa0c39afa" formatted="false">Diğer eşya pencerelerini kapat ve eşyayı tekrar seç.</string>
+    <string name="imito_l_3775594916f2" formatted="false">Önce tüccar, banka veya takas penceresini kapat.</string>
+    <string name="imito_l_c3f7fbbd513b" formatted="false">Çanta takmadan önce mevcut eylemi bitir.</string>
+    <string name="imito_l_10e1557642f7" formatted="false">Önce tuttuğun eşyayı yerleştir veya işlemi iptal et.</string>
+    <string name="imito_l_df791d16905b" formatted="false">Önce tuttuğun nesneyi yerleştir veya işlemi iptal et.</string>
+    <string name="imito_l_588d264d7d71" formatted="false">Eşyayı yerleştirmek için boş bir envanter veya ekipman yuvasına dokun.</string>
+    <string name="imito_l_806a741e7c8a" formatted="false">İmleçte bir eşya var. Çantaya yerleştir veya normal şekilde iptal et.</string>
+    <string name="imito_l_c64cd2031ed4" formatted="false">Sohbeti aç ve bağlantıyı yeniden eklemeyi dene.</string>
+    <string name="imito_l_3de57ff244fb" formatted="false">Dilini seçmek için sohbeti aç.</string>
+    <string name="imito_l_f07215fa20f8" formatted="false">Kullanılabilir karakter dili yok.</string>
+    <string name="imito_l_6126bc9ac531" formatted="false">Bu dil artık bu karakter için kullanılamıyor.</string>
+    <string name="imito_l_6a507d31eb3c" formatted="false">Görev günlüğün boş.</string>
+    <string name="imito_l_a38fe7162143" formatted="false">Bu görev artık görev günlüğünde değil.</string>
+    <string name="imito_l_a558ca503cec" formatted="false">Eklenti seçimleri kaydedildi. Seçilen paketler, Oyna düğmesine bir sonraki basışında hazırlanacak.</string>
+    <string name="imito_l_0c34de3120a1" formatted="false">Eklenti seçimleri güncellenemedi. Depolama erişimini kontrol edip tekrar dene.</string>
+    <string name="imito_l_e6a252e81e2c" formatted="false">Bu istemcinin eklenti ayarları okunamadı.</string>
+    <string name="imito_l_fcbd551179fa" formatted="false">Eklentilerini yönetmeden önce WoW Forever\'ı yükle.</string>
+    <string name="imito_l_1a6eaad5f98f" formatted="false">Eklenti klasörünü aç</string>
+    <string name="imito_l_5f28a4ce7d0a" formatted="false">Depolama sağlayıcılarını destekleyen bir Android dosya uygulaması aç, ardından konumlar arasından WoW Imito\'yu seç.</string>
+    <string name="imito_l_5b4ecd0a2e29" formatted="false">Önce bir oyun istemcisi seç.</string>
+    <string name="imito_l_9aceb1b4f3c5" formatted="false">Bu istemci kaydedilemiyor. Lütfen tekrar dene.</string>
+    <string name="imito_l_2bc7eee1f0e1" formatted="false">Tüm dosyalar kaldırılamadı. Tekrar dene.</string>
+    <string name="imito_l_0ad6b4b3c089" formatted="false">Eksiksiz bir WoW istemcisi bulunamadı. Oyun dosyaları üzerinden istemcini ekle.</string>
+    <string name="imito_l_c6f6714af7a8" formatted="false">Hızlı arama tamamlandı. Kontrol edilen klasörlerde eksiksiz bir istemci bulunamadı. Oyun dosyaları üzerinden bir klasörü elle seç.</string>
+    <string name="imito_l_adfc64e01839" formatted="false">İstemcinin bulunduğu depolamayı yeniden bağla ve tekrar dene.</string>
+    <string name="imito_l_add8ce4e51b2" formatted="false">Orijinal WoW</string>
+    <string name="imito_l_e5a8a2334e3c" formatted="false">Rebuffed: güvenli</string>
+    <string name="imito_l_a0174bbdf6e4" formatted="false">Rebuffed: tam</string>
+    <string name="imito_l_2c1a26112237" formatted="false">Android / genel</string>
+    <string name="imito_l_8f369f5b28e2" formatted="false">Odin 2 / Odin modu</string>
+    <string name="imito_l_c17b560ee5b5" formatted="false">Odin 2 / Xbox modu</string>
+    <string name="imito_l_907f5a1fa3c1" formatted="false">Battle.net\'i aç</string>
+    <string name="imito_l_524cd777b3c1" formatted="false">Kayıtlı girişi unut</string>
+    <string name="imito_l_fedce010cffc" formatted="false">Hesap değiştir</string>
+    <string name="imito_l_6ad8b1690df4" formatted="false">Kayıtlı giriş bilgileri kaldırıldı.</string>
+    <string name="imito_l_a0c61a21e471" formatted="false">Oyun hesabına giriş yap.</string>
+    <string name="imito_l_b48905ac98aa" formatted="false">Bu istemcinin güncellemeleri kontrol edilemedi. Bağlantını kontrol edip tekrar dene.</string>
+    <string name="imito_l_7425ebc5f6c6" formatted="false">Oynamadan önce bu istemcinin yarım kalan güncellemesini tamamla.</string>
+    <string name="imito_l_ec4596354ef9" formatted="false">%s güncellemeleri kontrol ediliyor…</string>
+    <string name="imito_l_eb2572cfe14b" formatted="false">Bu güncellemeyi yüklemek için %.2f GiB depolama alanı aç.</string>
+    <string name="imito_l_ab20521acd48" formatted="false">Seçilen istemci değişti. Devam etmeden önce yeniden seç.</string>
+    <string name="imito_l_854cd6e1c0cd" formatted="false">Güncellemeden önce oyunu kapat.</string>
+    <string name="imito_l_7ddc00558c08" formatted="false">Bu güncelleme seçilen istemciye ait değil.</string>
+    <string name="imito_l_e244da30b7af" formatted="false">Oyun istemcisi bileşeni</string>
+    <string name="imito_l_db31f3e8a0e9" formatted="false">Bir güncelleme dosyası doğrulanamadı. Tekrar denemek için Sürdür\'e dokun.</string>
+    <string name="imito_l_518950c1c2f0" formatted="false">Bir oyun dosyası doğrulanamadı. Tekrar denemek için Sürdür\'e dokun.</string>
+    <string name="imito_l_b0ea39754a1f" formatted="false">Bağlantı kullanılamıyor. Tekrar denemek için Sürdür\'e dokun.</string>
+    <string name="imito_l_1b96c1438922" formatted="false">Güvenli indirme bağlantısı kurulamadı. Ağını ve cihaz tarihini kontrol et.</string>
+    <string name="imito_l_4793a9408071" formatted="false">İndirme başarısız oldu. Bağlantını ve kullanılabilir depolama alanını kontrol edip Sürdür\'e dokun.</string>
+    <string name="imito_l_e4ea53a05238" formatted="false">Yeterli depolama alanı yok. %.1f GiB daha yer aç.</string>
+    <string name="imito_l_5a9b0328919f" formatted="false">Bu güncelleme için yeterli depolama alanı yok. %.2f GiB boş alan gerekiyor.</string>
+    <string name="imito_l_c83b168a5595" formatted="false">İndirme başarısız oldu. Depolamayı kontrol edip Sürdür\'e dokun.</string>
+    <string name="imito_l_89c69e769dea" formatted="false">İndirme kesildi. ZIP bağlantısını, ağı ve depolamayı kontrol edip Sürdür\'e dokun.</string>
+    <string name="imito_l_8ab10c71facc" formatted="false">Paylaşılan Client klasörüne indirmek için Oyun dosyaları bölümünden tüm dosyalara erişim izni ver.</string>
+    <string name="imito_l_efdcc36cca67" formatted="false">ZIP sunucusuna bağlanılıyor…</string>
+    <string name="imito_l_6ff80f367878" formatted="false">Boyut bilinmiyor - %s çıkarılıyor</string>
+    <string name="imito_l_b0b47d01a067" formatted="false">Oynamaya devam et</string>
+    <string name="imito_l_43133e307ebe" formatted="false">Sunucu adresi kaydedilemiyor.</string>
+    <string name="imito_l_de3189fa62c4" formatted="false">Sunucu adresi kaydedilemedi. Tekrar dene.</string>
+    <string name="imito_l_a194c063d988" formatted="false">Bir sunucu ana bilgisayar adı veya IPv4 adresi gir; istersen port da belirtebilirsin. Web sitesi URL\'si girme.</string>
+    <string name="imito_l_ed46d154fb25" formatted="false">Güncelleme listesi indiriliyor…</string>
+    <string name="imito_l_3b1cc1c3837f" formatted="false">WoW Imito indirmesi</string>
+    <string name="imito_l_0a507c7fd967" formatted="false">Uygulama klasörü</string>
+    <string name="imito_l_115c6093c04d" formatted="false">Uygulama klasörünü seç veya başka bir klasörü kullanmak için erişime izin ver.</string>
+    <string name="imito_l_646652b66b2d" formatted="false">Ayarlarını korumak için mevcut uygulamayı yüklü bırak.</string>
+    <string name="imito_l_e5fd348318a5" formatted="false">Girişin kaydedildi. Bilgileri yeniden girmeden Oyna\'yı tekrar deneyebilirsin.</string>
+    <string name="imito_l_dbe879967daf" formatted="false">Bu istemcinin sunucu adresini onayla veya farklı bir adres gir.</string>
+    <string name="imito_l_89b1110f8b42" formatted="false">Android ayarlarında WoW Imito\'nun güncelleme yüklemesine izin ver.</string>
+    <string name="imito_l_d013efd5fd44" formatted="false">WoW istemci klasörünü seçmek için depolama erişimine izin ver.</string>
+    <string name="imito_l_fe074390c63e" formatted="false">Dahili depolamada ve SD kartlarda WoW istemcilerini bulmak için depolama erişimine izin ver.</string>
+    <string name="imito_l_558b95148833" formatted="false">Android güncellemeyi hazırlıyor. Yükleme sırasında WoW Imito kapanır.</string>
+    <string name="imito_l_bacb3ae1bc2c" formatted="false">Uygulama güncellemesi</string>
+    <string name="imito_l_cada4215d344" formatted="false">Güncellemeyi yükle</string>
+    <string name="imito_l_572b4e4107ee" formatted="false">Güncelleme yükleniyor</string>
+    <string name="imito_l_4cafe226d70d" formatted="false">Güncelleme yüklenmedi</string>
+    <string name="imito_l_71fddde4e39e" formatted="false">Android yükleyicisi açılamadı.</string>
+    <string name="imito_l_d1e69949dec4" formatted="false">Uygulama güncellenemedi.</string>
+    <string name="imito_l_66a002e95245" formatted="false">İndirilen güncelleme hazır.</string>
+    <string name="imito_l_183bc8f6b89a" formatted="false">Seçim kaydedilemiyor. Tekrar dene.</string>
+    <string name="imito_l_e56aa8c010e6" formatted="false">WoW istemcilerini bul</string>
+    <string name="imito_l_16ebfffa6fd1" formatted="false">Oyun güncellemesini bitir</string>
+    <string name="imito_l_80f810aa591c" formatted="false">Oyun güncellemesi</string>
+    <string name="imito_l_fd10f03bc8b0" formatted="false">Varsayılan grafik</string>
+    <string name="imito_l_c9172607e1fd" formatted="false">Düşük donanım</string>
+    <string name="imito_l_5d7ec41c7ae7" formatted="false">Oyunun güncel.</string>
+    <string name="imito_l_02f088a5524a" formatted="false">Giriş bilgilerin bu cihazda güvenle saklanıyor.</string>
+    <string name="imito_l_5dce076bbd1c" formatted="false">Oyna\'ya dokun ve oyunda bu sunucunun hesabıyla giriş yap.</string>
+    <string name="imito_l_fea57eeab62c" formatted="false">Sunucunun verdiği realmlist adresini gir. Oyunun içinden giriş yap.</string>
+    <string name="imito_l_40d85e69a024" formatted="false">Tam istemci bulunamadı. Depolamalarını yeniden bağla veya eksiksiz oyun dosyalarını ekle.</string>
+    <string name="imito_l_630b0c531b73" formatted="false">Bu klasöre erişilemiyor. Başka bir klasör seç veya depolama erişimini kontrol et.</string>
+    <string name="imito_l_82ce4350b78e" formatted="false">WoW Imito\'nun geliştirilmesine destek ol. Desteğin için teşekkürler!</string>
+    <string name="imito_l_a4070906d04b" formatted="false">Bağış sayfasını açacak tarayıcı yok.</string>
+    <string name="imito_l_804c5b0a8ac4" formatted="false">Rapor hazırlanıyor…</string>
+    <string name="imito_l_43149eb23c90" formatted="false">Diyar kaydedildi.</string>
+    <string name="imito_l_786d73968b8a" formatted="false">Metin işleme ayarı sonraki oyun başlangıcı için kaydedildi.</string>
+    <string name="imito_l_d5022462391f" formatted="false">WoW Imito güncellemesi</string>
+    <string name="imito_l_d6d85ae7b104" formatted="false">İstemcin hazırlanıyor</string>
+    <string name="imito_l_80bc4fd9c9e2" formatted="false">İndiriliyor ve çıkarılıyor</string>
+    <string name="imito_l_dcea72088dff" formatted="false">İndirme duraklatıldı.</string>
+    <string name="imito_l_e8ea57004e45" formatted="false">İndirme kesildi. Sürdür\'e dokun.</string>
+    <string name="imito_l_0c2e76b8ad2d" formatted="false">İndirme sırasında uygulamadan çıkabilirsin.</string>
+    <string name="imito_l_05800780acd3" formatted="false">İndirme: en fazla %.2f GiB.\nİndirme sırasında uygulamadan çıkabilirsin.</string>
+    <string name="imito_l_2b345aa422ba" formatted="false">Güncellemeyi iptal et</string>
+    <string name="imito_l_c0fe938fbe15" formatted="false">İptali yeniden dene</string>
+    <string name="imito_l_30f4798efd65" formatted="false">Oyun raporları</string>
+    <string name="imito_l_c4dc542b511f" formatted="false">Ne oldu?</string>
+    <string name="imito_l_8976ef8e973c" formatted="false">Oyun çöktü</string>
+    <string name="imito_l_fe431aa6fd46" formatted="false">Oyun dondu</string>
+    <string name="imito_l_ffc85be02d55" formatted="false">Düşük FPS / takılma</string>
+    <string name="imito_l_fbc5706642d1" formatted="false">Eklenti hatası</string>
+    <string name="imito_l_f97e9da0e3b8" formatted="false">Diğer</string>
+    <string name="imito_l_5342e09f2729" formatted="false">Etkinleştir</string>
+    <string name="imito_l_06a77353be8d" formatted="false">En uygun seçeneği seç. Göndermeden önce ayrıntı ekleyebilirsin.</string>
+    <string name="imito_l_0f497858236d" formatted="false">Önce oyun istemcini seç.</string>
+    <string name="imito_l_4c1a34239a0b" formatted="false">Otomatik raporlar KAPALI. Gönderilmiş raporlar herkese açık kalır.</string>
+    <string name="imito_l_af6195ceb1b2" formatted="false">Sonraki oyun oturumları için otomatik raporlar AÇIK.</string>
+    <string name="imito_l_776f33873e38" formatted="false">Rapor dışa aktarılamadı.</string>
+    <string name="imito_l_33c7ec8e9cdc" formatted="false">Paylaşım açılamadı.</string>
+    <string name="imito_l_5e91ac121db2" formatted="false">Paylaşım penceresi açılamadı.</string>
+    <string name="imito_l_2b9798cc9b97" formatted="false">Dosya seçici açılamadı. Bunun yerine Paylaş\'ı kullan.</string>
+    <string name="imito_l_df09236649d2" formatted="false">Oyun çökme raporu okunamadı. İstemci klasörüne erişimi kontrol et.</string>
+    <string name="imito_l_452cfd57086f" formatted="false">İkinci ekran</string>
+    <string name="imito_l_7a32d7fe4e18" formatted="false">Android bu ekranda kontrolleri açamadı. Oyun mevcut ekranında kalır.</string>
+    <string name="imito_l_eda5e1c0e3ed" formatted="false">ConsolePort kullanılamıyor</string>
+    <string name="imito_l_fbab18e6e913" formatted="false">İsteğe bağlı eklentiler</string>
+    <string name="imito_l_7973dd56f16a" formatted="false">İşaretlenmeyen paketler kaldırılır ve kaldırılmış kalır. Karakter ayarların ve Imito kontrollerin korunur.</string>
+    <string name="imito_l_cb58d553f633" formatted="false">Forever eklentileri</string>
+    <string name="imito_l_1d57a0df1bfa" formatted="false">Battle.net açılıyor…</string>
+    <string name="imito_l_76b9346fb32a" formatted="false">Battle.net hazırlanıyor…</string>
+    <string name="imito_l_8b3b15a590d4" formatted="false">Battle.net yükleniyor…</string>
+    <string name="imito_l_77ab51bbb15c" formatted="false">WoW Forever başlatılıyor…</string>
+    <string name="imito_l_87fb55133db8" formatted="false">Forever kurulumu kaldırılsın mı?</string>
+    <string name="imito_l_96800518d7ac" formatted="false">WoW Forever kaldırılsın mı?</string>
+    <string name="imito_l_487f9c333a2f" formatted="false">Kurulumu kaldır</string>
+    <string name="imito_l_8481f9fcafab" formatted="false">WoW Forever kaldırılıyor…</string>
+    <string name="imito_l_71969b7618a1" formatted="false">WoW Forever kaldırıldı</string>
+    <string name="imito_l_ffa530f8c7ea" formatted="false">WoW Forever kaldırılamadı</string>
+    <string name="imito_l_e1cf4657c990" formatted="false">Yerel oyun dosyaları siliniyor.</string>
+    <string name="imito_l_05fbd71d17f3" formatted="false">Yerel dosyalar kaldırıldı.</string>
+    <string name="imito_l_8c583636636e" formatted="false">Bu cihazdan WoW Forever, Battle.net, yerel ayarları ve kayıtlı giriş bilgileri silinsin mi?</string>
+    <string name="imito_l_499025694892" formatted="false">Diğer WoW istemcileri ve sunucudaki karakterler silinmez. Forever\'ı tekrar oynamak için yeniden indirip giriş yapman gerekir.</string>
+    <string name="imito_l_93ee778e4def" formatted="false">Güncelleme kontrol ediliyor…</string>
+    <string name="imito_l_116738fcc3c6" formatted="false">Güncelleme hazırlanıyor…</string>
+    <string name="imito_l_5527a769c865" formatted="false">Tam güncelleme indiriliyor…</string>
+    <string name="imito_l_69495f20b80a" formatted="false">%s indiriliyor</string>
+    <string name="imito_l_54dde5eafd65" formatted="false">Yeniden indir</string>
+    <string name="imito_l_003977f0b57d" formatted="false">Şimdi indir</string>
+    <string name="imito_l_22499848a016" formatted="false">Kod %s</string>
+    <string name="imito_l_50ecf3165cc0" formatted="false">Android güncellemeyi otomatik olarak yükleyemedi.</string>
+    <string name="imito_l_6dcbd9aaf6f1" formatted="false">Android güncellemeyi yükleyemedi.</string>
+    <string name="imito_l_a52e5ab727ce" formatted="false">Android güncellemeyi iptal ediyor. WoW Imito\'yu kapatabilirsin.</string>
+    <string name="imito_l_def574b4b7f9" formatted="false">Android\'in bu güncellemeyi yüklemesi için dahili depolamada daha fazla boş alan gerekiyor.</string>
+    <string name="imito_l_48a4f41e3f3a" formatted="false">Android bu güncellemenin imzasını reddetti.</string>
+    <string name="imito_l_6a7824231530" formatted="false">Ayarlarını korumak için mevcut uygulamayı kaldırma. Yeniden deneyebilir veya tam güncellemeyi tekrar indirebilirsin.</string>
+    <string name="imito_l_3838402e97d1" formatted="false">Güncelleme indirilemedi. Bağlantını ve depolama alanını kontrol edip yeniden dene.</string>
+    <string name="imito_l_c153de542d6d" formatted="false">Uygulama indirmesi başlatılamadı.</string>
+    <string name="imito_l_1c684cb352a1" formatted="false">Güncelleme doğrulanamadı. Lütfen yeniden indir.</string>
+    <string name="imito_l_2bbce23e4ea4" formatted="false">Bu güncellemeyi indirmeden önce dahili depolamada daha fazla yer aç.</string>
+    <string name="imito_l_1102b7fde1a5" formatted="false">Güncelleme için depolama alanı hazırlanamadı.</string>
+    <string name="imito_l_eff303568ea1" formatted="false">Güncelleme ilerlemesi kaydedilemedi.</string>
+    <string name="imito_l_780a64bc0c89" formatted="false">İndirilen güncelleme eksik veya bozuk.</string>
+    <string name="imito_l_eb70999affdb" formatted="false">Bu APK, bu uygulama için uyumlu ve imzalı bir güncelleme değil.</string>
+    <string name="imito_l_a49879cbdb0b" formatted="false">Düşük donanım ayarları uygulandı. Çözünürlük: %s.</string>
+    <string name="imito_l_39e0daa35498" formatted="false">Grafik kalitesi Düşük olarak ayarlandı. Çözünürlük: %s.</string>
+    <string name="imito_l_70d983389e51" formatted="false">Yükleme için dahili depolamada yeterli alan yok. Gereken: 2.00 GiB; kullanılabilir: %.2f GiB. Oyun dosyaları SD kartında kalabilir.</string>
+    <string name="imito_l_569ca49f4aaf" formatted="false">Yükle</string>
+    <string name="imito_l_ac20a57bfde0" formatted="false">Gizle</string>
+    <string name="imito_l_e213c161d5ce" formatted="false">İzin ver</string>
+    <string name="imito_l_2e99a1bc1965" formatted="false">Uygulamayı kapat</string>
+    <string name="imito_l_d8ffa5d97730" formatted="false">Güncelleme notları</string>
+    <string name="imito_l_9012e045c2e6" formatted="false">Yeni %s sürümü mevcut</string>
+    <string name="imito_l_22236ec18d7b" formatted="false">Depolama alanı kullanılamıyor.</string>
+    <string name="imito_l_c096fe5ed9cc" formatted="false">Güncelleme yüklendi. WoW Imito\'yu açmak için dokun.</string>
+    <string name="imito_l_fc465aa60374" formatted="false">Grafik sürücüsü</string>
+    <string name="imito_l_39702ddc78da" formatted="false">Grafik sürücüsü: %1$s</string>
+    <string name="imito_l_a73528317046" formatted="false">Yalnızca bu istemci için geçerlidir. Otomatik seçim, cihaz için önerilen sürücüyü kullanır.</string>
+    <string name="imito_l_0b392f2f25ab" formatted="false">Güvenilir bir Android Vulkan sürücü paketi seçin (.zip veya uyumlu .wcp). Kullanmadan önce uyumluluğu kontrol edilir.</string>
+    <string name="imito_l_93df8676075d" formatted="false">Sürücü içe aktar…</string>
+    <string name="imito_l_0c4763b99d8c" formatted="false">Turnip için X11 veya AdrenoTools uyumlu Android ZIP paketini seçin.</string>
+    <string name="imito_l_1f50a5766bc3" formatted="false">Otomatik seçime dön</string>
+    <string name="imito_l_b3e303601bb5" formatted="false">Dosya seçici kullanılamıyor.</string>
+    <string name="imito_l_521a68b48110" formatted="false">Sürücü uyumluluğu kontrol ediliyor…</string>
+    <string name="imito_l_300b72c850a6" formatted="false">Sürücü seçimi uygulanıyor…</string>
+    <string name="imito_l_6ce2dd83fc16" formatted="false">Grafik sürücüsü sıfırlanamadı. Lütfen tekrar deneyin.</string>
+    <string name="imito_l_5601ffabc5ba" formatted="false">Özel sürücü</string>
+    <string name="imito_l_36fecdeaeeac" formatted="false">Özel Vulkan sürücüleri yalnızca klasik istemciler için kullanılabilir.</string>
+    <string name="imito_l_e1e8fa9564fc" formatted="false">Grafik sürücüsünü değiştirmeden önce oyunu kapatın veya mevcut işlemin tamamlanmasını bekleyin.</string>
+    <string name="imito_l_0bbee1bf5cbc" formatted="false">Bu, geçerli bir Android Vulkan sürücü paketi değil.</string>
+    <string name="imito_l_a58400a487b8" formatted="false">Bu paket, uyumlu bir Android Vulkan sürücüsü değil, bir çalışma zamanı bileşeni içeriyor.</string>
+    <string name="imito_l_3291bdca82d7" formatted="false">Bu sürücü, bu Android sürümüyle, işlemciyle veya bellek sayfası boyutuyla uyumlu değil.</string>
+    <string name="imito_l_a04ba17c7e44" formatted="false">Bu sürücü Vulkan ve görüntüleme kontrollerini geçemedi. Önceki sürücünüz değiştirilmedi.</string>
+    <string name="imito_l_55884881f49d" formatted="false">Grafik sürücüsü içe aktarılamadı. Depolama erişimini kontrol edip tekrar deneyin.</string>
+    <string name="imito_l_e665887c2ff4" formatted="false">Seçilen sürücünün yeniden içe aktarılıp kontrol edilmesi veya otomatik seçime dönülmesi gerekiyor.</string>
+    <string name="imito_l_1d1be9a82c23" formatted="false">Güncellemeden oyna</string>
+    <string name="imito_l_d0db8b5e364b" formatted="false">Seçenekler</string>
+    <string name="imito_l_7d9eb7acb13e" formatted="false">Kapat</string>
+    <string name="imito_l_19766ed6ccb2" formatted="false">İptal</string>
+    <string name="imito_l_565339bc4d33" formatted="false">Tamam</string>
+    <string name="imito_l_11a6767d5674" formatted="false">Bitti</string>
+    <string name="imito_l_76900f1bfd16" formatted="false">Geri</string>
+    <string name="imito_l_1ff57a29d7c9" formatted="false">İleri</string>
+    <string name="imito_l_28d03596d24e" formatted="false">Atla</string>
+    <string name="imito_l_1509f561f241" formatted="false">Kaydet</string>
+    <string name="imito_l_daee7606b339" formatted="false">Sıfırla</string>
+    <string name="imito_l_c3812fc4acb8" formatted="false">Kaldır</string>
+    <string name="imito_l_e2d0a54968ea" formatted="false">Sil</string>
+    <string name="imito_l_942087cc2d41" formatted="false">Yeniden dene</string>
+    <string name="imito_l_436e61016e26" formatted="false">Oyna</string>
+    <string name="imito_l_f53a7ab988e2" formatted="false">OYNA</string>
+    <string name="imito_l_5c412a262086" formatted="false">Oyun</string>
+    <string name="imito_l_a874fca87cdd" formatted="false">Grafik</string>
+    <string name="imito_l_2316810a5de3" formatted="false">Klavye</string>
+    <string name="imito_l_31df66dc9f06" formatted="false">Kontrolcü</string>
+    <string name="imito_l_be91940b79f4" formatted="false">Destek</string>
+    <string name="imito_l_53de38dec81e" formatted="false">Sorun bildir</string>
+    <string name="imito_l_1cf163dcff91" formatted="false">Oyun dosyaları</string>
+    <string name="imito_l_1360d633b8e6" formatted="false">İstemcileri bul</string>
+    <string name="imito_l_8bf716b1267e" formatted="false">İstemci seç</string>
+    <string name="imito_l_6fc4a3535451" formatted="false">Oyununuz</string>
+    <string name="imito_l_4e1c5c5010c0" formatted="false">Sunucu ayarla</string>
+    <string name="imito_l_90dab7caecf4" formatted="false">Sunucuyu onayla</string>
+    <string name="imito_l_16199408c1b3" formatted="false">İstemciyi kullan</string>
+    <string name="imito_l_416af2eda28e" formatted="false">Eklentileri yönet</string>
+    <string name="imito_l_fb1c9bb29360" formatted="false">Battle.net hesapları</string>
+    <string name="imito_l_9793dc5d2828" formatted="false">WoW hesabını değiştir</string>
+    <string name="imito_l_169ddbe5f0a8" formatted="false">Battle.net oturumunu kapat</string>
+    <string name="imito_l_e8ec0d9d0dcf" formatted="false">İstemcileri otomatik bul</string>
+    <string name="imito_l_a4fe65264ef7" formatted="false">Dil</string>
+    <string name="imito_l_7ac4ee0cbaec" formatted="false">Dil: %1$s</string>
+    <string name="imito_l_3400d717d1e5" formatted="false">Uygulamanın ve Imito Touch UI\'ın dilini seçin. Oyun istemcisinin dili değişmez.</string>
+    <string name="imito_l_e660f8034378" formatted="false">Performans ve grafik</string>
+    <string name="imito_l_a467a96e2435" formatted="false">Eko modu</string>
+    <string name="imito_l_d1a54a07b127" formatted="false">Eko modu (%1$d FPS)</string>
+    <string name="imito_l_fd19c5ecb67b" formatted="false">Eko sınırı: %1$d FPS</string>
+    <string name="imito_l_9bd3a08da26d" formatted="false">Varsayılan grafiği geri yükle</string>
+    <string name="imito_l_774e9eb96d92" formatted="false">Düşük donanım için grafik</string>
+    <string name="imito_l_c098b25dd92d" formatted="false">Metin işleme</string>
+    <string name="imito_l_d6eafe823591" formatted="false">İndir</string>
+    <string name="imito_l_c1c1009d3f37" formatted="false">Güncelle</string>
+    <string name="imito_l_3dd175d52e10" formatted="false">%1$s güncelle</string>
+    <string name="imito_l_c91ee0f2799d" formatted="false">Bağış yap</string>
+    <string name="imito_l_b79cac926e0b" formatted="false">Yardım</string>
+    <string name="imito_l_49c266baaaa7" formatted="false">Ara</string>
+    <string name="imito_l_31e392d1c037" formatted="false">Uygula</string>
+    <string name="imito_l_73b6e48a1b55" formatted="false">Daha sonra</string>
+    <string name="imito_l_6b808f0a7fde" formatted="false">Eğitimi başlat</string>
+    <string name="imito_l_bdc090ec61e3" formatted="false">Yenile</string>
+    <string name="imito_l_aea6cb62ff19" formatted="false">Oyun çubuğuyla hareket et. Kamerayı döndürmek için dünyadaki boş bir alanda sürükle. Hedef seçmek için dokun, etkileşim için çift dokun. Hedef ile düşman değiştir, Zıpla ile zıpla.</string>
+    <string name="imito_l_8fa33b629466" formatted="false">A / B / C eylem sayfalarını değiştirir. Öğrenilen büyüleri, meslek yeteneklerini ve makroları büyü yuvalarına ata. Yiyecek, iksir ve diğer kullanılabilir eşyaları üç hızlı eşya yuvasına koy. Atamaları çatışma dışında düzenle.</string>
+    <string name="imito_l_70602b19059d" formatted="false">Oyun pencereleri ve dokunmatik ayarlar için Menü\'yü aç. Klavye için Sohbet\'i, sonra Yaz\'ı aç. Listeleri ve görev metinlerini kaydır. Menü &gt; Dokunmatik Arayüz &gt; Eğitimi başlat yolundan rehberi yeniden başlat.</string>
+    <string name="imito_l_82f3d136d4c9" formatted="false">İlk kurulum</string>
+    <string name="imito_l_144a6b15703d" formatted="false">**1. Bağla:** Kontrolcünü Bluetooth veya USB ile Android cihazına bağla.</string>
+    <string name="imito_l_8bb5a1312005" formatted="false">**2. Kontrolcü girişini etkinleştir:** Seçenekler &gt; Kontrolcü bölümünden etkinleştir.</string>
+    <string name="imito_l_2d132e6c5e86" formatted="false">**3. Eklentiler\'i (AddOns) aç:** Oyun içinde /imito komutunu kullan veya karakter seçimi ekranından aç. **ConsolePort**\'u etkinleştir ve arayüzü yeniden yükle.</string>
+    <string name="imito_l_65ed8aa1d6bc" formatted="false">**4. WoW Imito Input\'u etkin bırak:** Kontrolcü ve klavyenin birlikte çalışması için gereklidir. Orijinal Vanilla ve TBC\'de **WoW Imito Touch UI / ImitoLegacy** de etkin kalmalıdır; ConsolePort Legacy bunun giriş köprüsünü kullanır.</string>
+    <string name="imito_l_592f46b4173c" formatted="false">Arayüzünü seç</string>
+    <string name="imito_l_ce4a1e8be857" formatted="false">ConsolePort ve WoW Imito Touch UI, aralarından seçim yapabileceğin iki arayüzdür. Vanilla ve TBC\'de ConsolePort\'u etkinleştirmek dokunmatik eylem çubuklarını gizler. Bunları geri getirmek için ConsolePort\'u devre dışı bırakıp arayüzü yeniden yükle.</string>
+    <string name="imito_l_7448b3bd6e0b" formatted="false">ConsolePort isteğe bağlıdır ve varsayılan olarak kapalıdır. Kontrolcüyü bağlamak veya bağlantısını kesmek, eklenti seçimini değiştirmez. Arayüz yeniden yüklendiğinde büyü atamaların ve ayarların korunur.</string>
+    <string name="imito_l_67e469539371" formatted="false">Düğme etiketlerini eşleştir</string>
+    <string name="imito_l_028be5bdc829" formatted="false">Önce Seçenekler &gt; Kontrolcü &gt; Kontrolcü simgeleri bölümünde **Otomatik** seçeneğini dene. Etiketler gerçek düğmelerle eşleşmiyorsa cihazını elle seç. Eylem atamalarını ConsolePort\'un **Bindings** bölümünde değiştir.</string>
+    <string name="imito_l_390e9c49c9db" formatted="false">Orijinal **Vanilla 1.12.1 / TBC 2.4.3** istemcilerinde, savaş dışında büyüleri, eşyaları veya makroları kontrolcü yuvalarına sürükle. Bir katmana atama yapmak için ilgili değiştirici düğmeyi basılı tut. Bu yuvalar oyunun kendi eylem çubuklarını kullanır. Eski istemci kılavuzu için eylem çubuğundaki **ConsolePort** düğmesine bas veya **/cp** yaz.</string>
+    <string name="imito_l_a3295a42058f" formatted="false">Hareket ve eylemler</string>
+    <string name="imito_l_6414f67f4dc8" formatted="false">**Sol çubuk:** hareket. **Sağ çubuk:** kamerayı çevirme.</string>
+    <string name="imito_l_36b796d81bfa" formatted="false">**A / Cross:** temel katmanda zıplama.</string>
+    <string name="imito_l_17de9f6eba67" formatted="false">**LT / L2 ve RT / R2:** başka bir eylem katmanı seçmek için tetiklerden birini veya ikisini birden basılı tut.</string>
+    <string name="imito_l_dd2c28308c75" formatted="false">**Ön yüz düğmeleri, üst omuz düğmeleri ve yön tuşları:** ConsolePort\'ta gösterilen eylemleri kullanır.</string>
+    <string name="imito_l_46e978d0c193" formatted="false">Kısayollar</string>
+    <string name="imito_l_0e43fc307a90" formatted="false">Aşağıdaki kombinasyonlarda Xbox düğme adları kullanılır.</string>
+    <string name="imito_l_c65c8fa0af71" formatted="false">**View / Share / Create:** çantalar. **Menu / Options:** oyun menüsü.</string>
+    <string name="imito_l_d0f081d809da" formatted="false">**LT + LB:** sonraki düşman.</string>
+    <string name="imito_l_0c901eb9c1f7" formatted="false">**LT + Menu:** otomatik koşu. **RT + Menu:** grup veya raid üyesi seçimi.</string>
+    <string name="imito_l_7eb5aef8df76" formatted="false">**İki tetik + Menu:** sohbet.</string>
+    <string name="imito_l_4191aa3ab6ee" formatted="false">**İki tetik + A:** işlev halkası. Sol çubuğu hareket ettir, ardından seçmek için A\'yı bırak.</string>
+    <string name="imito_l_477b4e91d783" formatted="false">Yukarıdaki grup seçimi ve işlev halkası kısayolları Wrath/Forever eklentilerine aittir. **ConsolePort Legacy** bu konumları normal eylem yuvaları olarak kullanır.</string>
+    <string name="imito_l_839565de1cce" formatted="false">Pencereler ve serbest imleç</string>
+    <string name="imito_l_99fb087f52e2" formatted="false">Pencerelerde sol çubukla gezinir, sağ çubukla imleci hareket ettirirsin. Serbest imleci açıp kapatmak için **R3**\'e bas.</string>
+    <string name="imito_l_d94ab1b49a8d" formatted="false">Orijinal **Vanilla ve TBC** istemcilerinde pencereler doğrudan imleçle kullanılır: sol çubuk içeriği kaydırır, sağ çubuk imleci hareket ettirir, A tıklar ve B kapatır.</string>
+    <string name="imito_l_bfb360966d50" formatted="false">**A:** tıklama veya sürükleme. **X:** sağ tıklama.</string>
+    <string name="imito_l_41a3cdd78c6b" formatted="false">**B:** geri. **Y:** Android klavyesi.</string>
+    <string name="imito_l_407ab2fbfe72" formatted="false">**Sol çubuk:** serbest imleç modunda içeriği kaydırır.</string>
+    <string name="imito_l_7e302eeda64d" formatted="false">**DualSense dokunmatik yüzeyi:** imleci hareket ettirir veya oynarken kamerayı çevirir. Dokunma ya da basma, yalnızca imleç modunda tıklama yapar.</string>
+    <string name="imito_l_e2d463f5b49b" formatted="false">Mücevherler ve değiştiriciyle tıklama</string>
+    <string name="imito_l_966e615284ea" formatted="false">ConsolePort kullanırken serbest imleç için **R3**\'e bas. İmleci soketli eşyanın üzerine getir, **LT / L2 (Shift)** düğmesini basılı tut ve **X / Square (sağ tıklama)** düğmesine bas. LT\'den önce X\'i bırak. ConsolePort değiştiricilerini LB/LT veya LB/RB olarak değiştirdiysen bunun yerine **LB / L1** düğmesini basılı tut.</string>
+    <string name="imito_l_928cd2deef10" formatted="false">ConsolePort olmadan imleç için çantalarını aç veya **View / Share / Create** düğmesine bas. Ardından **LT / L2** düğmesini basılı tutup **X / Square** düğmesine bas. Oynarken LT, Zıplama işlevini korur.</string>
+    <string name="imito_l_7c1dd70ac0c2" formatted="false">Dokunmatik arayüzde eşyaya dokunup **Mücevher yerleştir** seçeneğini seç. Kuşanılmış eşyalarda önce ekipman yuvasına, ardından **Mücevher yerleştir** seçeneğine dokun. Soket penceresinde çantandan bir mücevher al, sokete yerleştir ve oyunun düğmesiyle onayla.</string>
+    <string name="imito_l_456f1a6556f0" formatted="false">Odin 2</string>
+    <string name="imito_l_5815a9a5a159" formatted="false">Yerleşik Odin ve Xbox firmware modları desteklenir. Analog, Digital ve Both tetik modları kullanılabilir.</string>
+    <string name="imito_l_1819b22eaa23" formatted="false">Xbox modunda ön yüz düğmelerinin harfleri farklıdır. Otomatik seçeneği firmware modunu tanıyamazsa uygun **Odin 2** etiket seçeneğini seç. M1/M2, firmware içindeki atamalarını kullanır.</string>
+    <string name="imito_l_f1eb07da85fe" formatted="false">Android için Razer Kishi V2</string>
+    <string name="imito_l_49f36aa3fa1b" formatted="false">Doğrudan USB-C ile bağla. ABXY, L1/R1, L2/R2 ve L3/R3, Android\'in yerleşik girişini kullanır.</string>
+    <string name="imito_l_23d3abe94208" formatted="false">M1/M2 atamalarını değiştirmek için Nexus kullanılabilir; zorunlu değildir. WoW Imito için Nexus\'un **Virtual Controller mode seçeneğini kapalı tut**. Nexus/Share, Android tarafından ayrılmış olabilir. Gerekirse Kishi etiketlerini elle seç.</string>
+    <string name="imito_l_0679a6387e38" formatted="false">Diğer Android kontrolcüleri</string>
+    <string name="imito_l_53fb9ebf62d4" formatted="false">Xbox, DualShock, DualSense, Backbone, GameSir, 8BitDo ve diğer Android HID oyun kumandaları standart düğmeleri ve eksenleri kullanır.</string>
+    <string name="imito_l_8d2e3090a05b" formatted="false">**Android/HID** veya uyumlu bir **X-input** modu kullan. Ekrana dokunma eşlemesini ve sanal fare kaplamalarını devre dışı bırak. Düğmeleri yeniden atanmış veya üçüncü taraf PlayStation kontrolcülerinde etiketleri elle seç.</string>
+    <string name="imito_l_6876ab2ee6bd" formatted="false">Guide/Home, ek arka düğmeler ve titreşim desteği, Android\'in sunduğu özelliklere bağlıdır.</string>
+    <string name="imito_l_831d0f72d242" formatted="false">Başlangıç</string>
+    <string name="imito_l_d452583a74d0" formatted="false">Tuşlar</string>
+    <string name="imito_l_3171372fdc35" formatted="false">Cihaz ipuçları</string>
+    <string name="imito_l_55490a4bf3a8" formatted="false">Yukarı</string>
+    <string name="imito_l_b86d11af7918" formatted="false">Aşağı</string>
+    <string name="imito_l_58eb9032e3bb" formatted="false">Sol</string>
+    <string name="imito_l_dcc839a4015c" formatted="false">Görünüm</string>
+    <string name="imito_l_29887a5ff984" formatted="false">Paylaş</string>
+    <string name="imito_l_a0252691b5dc" formatted="false">Üçgen</string>
+    <string name="imito_l_b93d3bcecff5" formatted="false">Daire</string>
+    <string name="imito_l_1fc0e7076bb4" formatted="false">Çarpı</string>
+    <string name="imito_l_c11092bc0861" formatted="false">Kare</string>
+    <string name="imito_l_546d3268c8ee" formatted="false">Kontrolcü sohbeti</string>
+    <string name="imito_l_8fe421efa183" formatted="false">Kontrolcü katmanı %s, eylem %s</string>
+    <string name="imito_l_9ed054976959" formatted="false">Büyü %s - %s</string>
+    <string name="imito_l_0b6182b74aad" formatted="false">Eşya %s - %s</string>
+    <string name="imito_l_4f3a9bd00397" formatted="false">Sınıf</string>
+    <string name="imito_l_8f0d1b30eba5" formatted="false">Evcil hayvan</string>
+    <string name="imito_l_4cd548f3cc29" formatted="false">Saldır</string>
+    <string name="imito_l_641d1ef657bd" formatted="false">Takip et</string>
+    <string name="imito_l_08fd1de4b04d" formatted="false">Bekle</string>
+    <string name="imito_l_4ad0cc8ec008" formatted="false">Agresif</string>
+    <string name="imito_l_892ad8f258bc" formatted="false">Savunmacı</string>
+    <string name="imito_l_78c04330e989" formatted="false">Pasif</string>
+    <string name="imito_l_18e556f7feed" formatted="false">Kontrol altına alma</string>
+    <string name="imito_l_c218e58cb1ce" formatted="false">Totemler</string>
+    <string name="imito_l_a62394ba4acc" formatted="false">Araç</string>
+    <string name="imito_l_d274b1bb8a2c" formatted="false">Bir WoW 3.3.5a sunucu adresi gir. Diğer sunucularda, o sunucunun hesabıyla oyun içinden giriş yap. Bazı sunucular kendi istemci dosyalarını gerektirir.</string>
+    <string name="imito_l_0b6d7bd99a2a" formatted="false">Yüklü sürümün sürüm notları kullanılamıyor.</string>
+    <string name="imito_l_9150c834ed48" formatted="false">Battle.net, kayıtlı oturum açma bilgileri ve seçilen Forever klasörünün bağlantısı kaldırılsın mı?</string>
+    <string name="imito_l_fc153324ae23" formatted="false">Harici depolamadaki dosyalar korunur. Diğer WoW istemcileri ve sunucuda kayıtlı karakterler silinmez.</string>
+    <string name="imito_l_879e1cfd8125" formatted="false">Battle.net · Uygulama depolaması</string>
+    <string name="imito_l_572246d71fae" formatted="false">En az 8 GB fiziksel RAM gerektirir</string>
+    <string name="imito_l_bf451c748837" formatted="false">Uygulama depolaması / İstemci</string>
+    <string name="imito_l_8701c297a21e" formatted="false">Dahili depolama</string>
+    <string name="imito_l_c95521535ba8" formatted="false">WoW Forever ve Battle.net\'i kaldır</string>
+    <string name="imito_l_2eee42306797" formatted="false">Oyun sunucusu adresi</string>
+    <string name="imito_l_98025033a226" formatted="false">WoW Imito dokunmatik kontrolleri</string>
+    <string name="imito_l_c40c747ee79e" formatted="false">Oyun arayüzü</string>
+    <string name="imito_l_5a3452eb50bc" formatted="false">Ekranlar</string>
+    <string name="imito_l_27445f6ab61d" formatted="false">Hedefler</string>
+    <string name="imito_l_2fb10776286d" formatted="false">Dokunmatik yüzey</string>
+    <string name="imito_l_acfc5be785a9" formatted="false">Bağlantıyı kes</string>
+    <string name="imito_l_707407ae3291" formatted="false">Ekran %d (%d x %d)</string>
+    <string name="imito_l_fe52b4369bb1" formatted="false">Canlı oyun arayüzünü burada görmek için bu ikinci ekran bağlıyken oyunu başlat.</string>
+    <string name="imito_l_da3389d0d60e" formatted="false">Sol / sürükle</string>
+    <string name="imito_l_883361d5d682" formatted="false">Sağ</string>
+    <string name="imito_l_c2721de778cf" formatted="false">Yukarı kaydır</string>
+    <string name="imito_l_707065cc7879" formatted="false">Aşağı kaydır</string>
+    <string name="imito_l_85bc0f95858d" formatted="false">Kendim</string>
+    <string name="imito_l_46cf87dab082" formatted="false">Grup üyesi 1</string>
+    <string name="imito_l_6db2585f102c" formatted="false">Grup üyesi 2</string>
+    <string name="imito_l_1c092aadb8cf" formatted="false">Grup üyesi 3</string>
+    <string name="imito_l_ad126a0cad17" formatted="false">Grup üyesi 4</string>
+    <string name="imito_l_fe0548e48566" formatted="false">Sonraki düşman</string>
+    <string name="imito_l_149d7223044a" formatted="false">Önceki düşman</string>
+    <string name="imito_l_e33073da0611" formatted="false">Hedefi bırak</string>
+    <string name="imito_l_2e544a292f69" formatted="false">Shift</string>
+    <string name="imito_l_e2ee2909fe27" formatted="false">Ctrl</string>
+    <string name="imito_l_c91da2e0203b" formatted="false">Alt</string>
+    <string name="imito_l_b5d4045c3f46" formatted="false">ABC</string>
+    <string name="imito_l_9491fc41c391" formatted="false">Semboller</string>
+    <string name="imito_l_52f878edb34f" formatted="false">Esc</string>
+    <string name="imito_l_90ddf1963abb" formatted="false">Tab</string>
+    <string name="imito_l_20eac5aae274" formatted="false">Boşluk</string>
+    <string name="imito_l_292fffe328d0" formatted="false">Geri sil</string>
+    <string name="imito_l_dc8659db6d41" formatted="false">Enter</string>
+    <string name="imito_l_b3e322d06a9b" formatted="false">İkinci ekran dokunmatik yüzeyi: tıklamak için dokun; kaydırmak için iki parmağını kullan</string>
+    <string name="imito_l_1376aac6cb6b" formatted="false">İşaretçiyi hareket ettir · iki parmakla kaydır</string>
+    <string name="imito_l_ebf7f0651073" formatted="false">Canlı oyun arayüzü. Etkileşim için dokun; kaydırmak için yukarı veya aşağı sürükle.</string>
+    <string name="imito_l_f421edbd1a55" formatted="false">İkinci ekranı seç. Düğmeyi taşımak için sürükle.</string>
+    <string name="imito_l_068351b9877c" formatted="false">Canlı mini haritayı, sohbeti ve görev takibini ayrı bir ikinci ekranda göster. Grup üyesi seçimi, dokunmatik yüzey ve klavye de kullanılabilir. Varsayılan olarak kapalıdır; oyunu başlatmadan önce ikinci ekranı bağla.</string>
+    <string name="imito_l_5b0624aadf07" formatted="false">%1$s kullanılsın mı?</string>
+    <string name="imito_l_bee2ce95d8a6" formatted="false">Seçiminiz hatırlanacak. Ayarlar\'dan değiştirebilirsiniz.</string>
+    <string name="imito_l_ed5a760c30e5" formatted="false">Başka bir hesap seç</string>
+    <string name="imito_l_ed317470e83f" formatted="false">Oyun dosyaları bulundu</string>
+    <string name="imito_l_0dd1a307d174" formatted="false">Seçilen Forever klasörüne erişilemiyor. Depolama aygıtını yeniden bağlayıp tekrar dene.</string>
+    <string name="imito_l_457983ef75e7" formatted="false">Başka bir kurulumu seçmeden önce Forever\'ın yerel kurulumunu kaldır. Harici depolamadaki dosyalar korunacak.</string>
+    <string name="imito_l_c926def94290" formatted="false">Dahili depolamada veya SD kartta bir oyun klasörü seç; depolamanın kök dizinini seçme.</string>
+    <string name="imito_l_72b5c36aefa6" formatted="false">Seçilen Forever klasörü bağlanamadı. İçindeki oyun dosyaları değiştirilmedi.</string>
+    <string name="imito_l_dc12fbf3c797" formatted="false">Forever için seçilen depolama konumu geçersiz.</string>
+    <string name="imito_l_08f214b4b556" formatted="false">Android/data ve Android/obb dışında bir oyun klasörü seç.</string>
+    <string name="imito_l_07a7189d9456" formatted="false">Forever klasörü taşınmış veya başka bir konuma işaret ediyor. Klasörü yeniden seç.</string>
+    <string name="imito_l_4742a63f02ed" formatted="false">Seçilen Forever klasörü salt okunur. Battle.net\'in güncelleme yapabilmesi için depolama erişimine izin ver.</string>
+    <string name="imito_l_54ff02ee50c9" formatted="false">Forever kurulum bağlantısı bu seçimle eşleşmiyor.</string>
+    <string name="imito_l_42269551ba9a" formatted="false">Mevcut Forever kurulumu değiştirilmeyecek.</string>
+    <string name="imito_l_1edda1e06d88" formatted="false">Mevcut Forever kurulumu değiştirilmeyecek. Başka bir klasör kullanmak istiyorsan önce yerel kurulumu kaldır.</string>
+    <string name="imito_l_8ec36d1db722" formatted="false">Forever için kaydedilmiş depolama seçimi geçersiz.</string>
+    <string name="imito_l_b06c61c7e5e9" formatted="false">Seçilen Forever yolu çok uzun veya geçersiz.</string>
+    <string name="imito_l_ffb679d01c12" formatted="false">Uygulamanın özel depolamasındaki Forever yolu geçersiz.</string>
+    <string name="imito_l_fa6546b41875" formatted="false">Bağlantı olan bir klasör yerine asıl Forever klasörünü seç.</string>
+    <string name="imito_l_66d5f10f615f" formatted="false">İçinde .build.info ve Data bulunan World of Warcraft klasörünü seç.</string>
+    <string name="imito_l_fb711a860faf" formatted="false">Bu klasörde tanınan WoW Forever verileri bulunmuyor. İçinde .build.info ve Data bulunan World of Warcraft klasörünü seç.</string>
+    <string name="imito_l_1a03a2e8f1fb" formatted="false">Forever\'ın Data klasörü eksik. Kurulumun tamamını içeren klasörü seç.</string>
+    <string name="imito_l_aebcf05a182f" formatted="false">Battle.net, kayıtlı oturum bilgileri ve seçilen Forever klasörünün bağlantısı kaldırılsın mı?\n\nHarici depolamadaki dosyalar korunacak. Diğer WoW istemcileri ve sunucuda kayıtlı karakterler silinmeyecek.</string>
+    <string name="imito_l_8edc21470aee" formatted="false">Uygulamanın yerel kurulumu kaldırılıyor. Harici depolamadaki dosyalar korunacak.</string>
+    <string name="imito_l_4bd060897b8a" formatted="false">Uygulamanın yerel kurulumu kaldırıldı. Harici depolamadaki dosyalar korundu.</string>
+    <string name="imito_l_5bfe440e4997" formatted="false">Battle.net · Seçilen oyun klasörü</string>
+    <string name="imito_l_7a5f03b5e3a3" formatted="false">Mevcut Forever klasörü kopyalanmadan kullanılsın mı? Oturum açma, doğrulama ve güncellemeleri Battle.net yönetecek. Uygulamanın yerel kurulumunu kaldırdığında harici depolamadaki dosyalar korunacak.</string>
+    <string name="imito_l_b8f224bcd6e6" formatted="false">Oynayabilmen için Battle.net\'in Windows ARM64 istemcisini indirmeyi tamamlaması veya onarması gerekiyor.</string>
+    <string name="imito_l_ef70eb205c81" formatted="false">Battle.net oyunun nerede kurulu olduğunu sorarsa oyunun konumunu bulma seçeneğini kullan ve şurayı seç:</string>
+    <string name="imito_l_eabfcc6e5bf3" formatted="false">Mevcut Forever klasörü kullanılsın mı?</string>
+    <string name="imito_l_901c4981e278" formatted="false">Klasörü kullan</string>
+    <string name="imito_l_1432897a6136" formatted="false">Miras</string>
+    <string name="imito_l_9f9feade761d" formatted="false">Koleksiyonlar</string>
+    <string name="imito_l_76f5ad6722c4" formatted="false">Konut</string>
+    <string name="imito_l_e74475faca85" formatted="false">Macera rehberi</string>
+    <string name="imito_l_d00aae6b7fbf" formatted="false">Mağaza</string>
+    <string name="imito_l_fac71e1cd51d" formatted="false">Miras ilerleme panelini aç.</string>
+    <string name="imito_l_588696e50a4d" formatted="false">Koleksiyon günlüğünü aç.</string>
+    <string name="imito_l_6097ea6ff412" formatted="false">Konut panelini aç.</string>
+    <string name="imito_l_c169692a8b9a" formatted="false">Oyunun macera rehberini aç.</string>
+    <string name="imito_l_a06c7e3bda8c" formatted="false">Oyun mağazasını aç.</string>
+    <string name="imito_l_848671b553e6" formatted="false">Varsayılan grafik sürücüsü</string>
+    <string name="imito_l_2dffcd68b4b7" formatted="false">PanVK r10 (deneysel)</string>
+    <string name="imito_l_38ab4bfec727" formatted="false">PanVK r10 kullanılamadı. Varsayılan grafik sürücüsüyle başlatılıyor.</string>
+    <string name="imito_l_311d026477f7" formatted="false">Birlikte gelen başlatıcı yazı tipi eksik.</string>
+    <string name="imito_l_70b5a0be864f" formatted="false">Gerekli bir Windows kitaplığı eksik.</string>
+    <string name="imito_l_734efe184ab8" formatted="false">Gerekli bir Windows kitaplığı eksik: %s</string>
+    <string name="imito_l_b87502a9650b" formatted="false">Depolamanın kök dizini oyun kurulum klasörü olarak kullanılamaz.</string>
+    <string name="imito_l_2db501afceaa" formatted="false">Battle.net / WoW Forever çalışıyor. Geri dönmek için dokunun.</string>
+    <string name="imito_l_5eaad4ad58bd" formatted="false">Battle.net zamanında kapanmadı. İndirme çalışır durumda bırakıldı.</string>
+    <string name="imito_l_8210b9f26f7b" formatted="false">Battle.net indirmesi HTTP %s yanıtını döndürdü.</string>
+    <string name="imito_l_8c3b42209b6b" formatted="false">Battle.net ortamı başlatılırken zaman aşımına uğradı. Lütfen yeniden dene.</string>
+    <string name="imito_l_8f45ed3f4cfe" formatted="false">Battle.net hâlâ yükleniyor. Önce kurulumun bitmesini bekleyin.</string>
+    <string name="imito_l_b5f6766cdab8" formatted="false">Battle.net\'in yeniden yüklenmesi kesintiye uğradı.</string>
+    <string name="imito_l_7570574d705e" formatted="false">Derleme meta verileri izin verilen boyutu aştı.</string>
+    <string name="imito_l_66b5c6aec9b6" formatted="false">Forever grafik ayarları yapılandırılamıyor.</string>
+    <string name="imito_l_fdf0b8db7ad6" formatted="false">Forever eklenti klasörü oluşturulamıyor.</string>
+    <string name="imito_l_dbdfad81300a" formatted="false">Forever dizini oluşturulamıyor.</string>
+    <string name="imito_l_f20e292053b4" formatted="false">Eco ayarları hazırlanamıyor.</string>
+    <string name="imito_l_8c816061cc51" formatted="false">Forever eklentisi hazırlanamıyor.</string>
+    <string name="imito_l_9bcffd2af2e0" formatted="false">Forever sürücüsü hazırlanamıyor.</string>
+    <string name="imito_l_986276168ea4" formatted="false">Eklenti ayarları hazırlanamıyor.</string>
+    <string name="imito_l_46ee6c472e7e" formatted="false">Forever için Windows ortamı hazırlanamıyor.</string>
+    <string name="imito_l_2cc3f784d437" formatted="false">Forever çalışma ortamı hazırlanamıyor.</string>
+    <string name="imito_l_eb8255603fda" formatted="false">Forever oyun dizini okunamıyor.</string>
+    <string name="imito_l_7814e1d314f3" formatted="false">Oyunun görüntü ayarları geri yüklenemiyor.</string>
+    <string name="imito_l_77f4b72c046a" formatted="false">Forever emülatörü güncellenemiyor.</string>
+    <string name="imito_l_06bd33e994b7" formatted="false">Battle.net\'i yeniden yüklemeden önce WoW Forever\'ı kapatın.</string>
+    <string name="imito_l_79310fd77f50" formatted="false">İndirme iptal edildi.</string>
+    <string name="imito_l_a2712bdba6a1" formatted="false">Mevcut Battle.net verilerinin kurtarılması gerekiyor; üzerlerine yazılmayacak.</string>
+    <string name="imito_l_c641b5f7f578" formatted="false">Mevcut Forever sürücü eşlemesinin incelenmesi gerekiyor.</string>
+    <string name="imito_l_52831638d522" formatted="false">Forever eklenti dosyası çok büyük.</string>
+    <string name="imito_l_af890e20ed46" formatted="false">Forever eklenti klasörü oyunun dışındaki bir konuma işaret ediyor.</string>
+    <string name="imito_l_eacdcb956568" formatted="false">Forever eklenti paketi çok büyük.</string>
+    <string name="imito_l_c6dbdf39f866" formatted="false">Forever görüntü ayarları oyun klasörünün dışındaki bir konuma işaret ediyor.</string>
+    <string name="imito_l_71fbe07b55c8" formatted="false">Forever için mevcut istemcilerinizin dışında ayrı bir klasör gerekir.</string>
+    <string name="imito_l_34f7c4f796d7" formatted="false">Bu çalışma ortamı için Forever\'ın eksiksiz bir Windows ARM64 yürütülebilir dosyası gerekir.</string>
+    <string name="imito_l_11c666916238" formatted="false">Forever ayarları oyun klasörünün dışındaki bir konuma işaret ediyor.</string>
+    <string name="imito_l_f790a095f871" formatted="false">Forever\'ın etkin derleme yapılandırması eksik. Battle.net üzerinden onarın.</string>
+    <string name="imito_l_b316b1c14a69" formatted="false">Forever\'ın oyun veya CASC veri klasörü eksik. Battle.net üzerinden kuruluma devam edin.</string>
+    <string name="imito_l_792b7a53bc9d" formatted="false">Battle.net\'te Play düğmesinin üstünden WoW hesabınızı ve bölgenizi seçin; örneğin WoW1 (EU) veya WoW2 (EU). Ardından Play\'e basın. Battle.net seçiminizi hatırlar.</string>
+    <string name="imito_l_5b6bbb7d1a91" formatted="false">Battle.net indirmesi eksik.</string>
+    <string name="imito_l_f9a9b1e61222" formatted="false">Forever eklenti paketi eksik.</string>
+    <string name="imito_l_293bf4f37f92" formatted="false">Battle.net yükleyicisi geçersiz.</string>
+    <string name="imito_l_00edc42d8ec2" formatted="false">Eco geri yükleme kaydı geçersiz.</string>
+    <string name="imito_l_537ba306189a" formatted="false">Eco geri yükleme değeri geçersiz.</string>
+    <string name="imito_l_209c2254213e" formatted="false">Eco ayar dosyası geçersiz.</string>
+    <string name="imito_l_09fdad313443" formatted="false">Forever eklenti girdisi geçersiz.</string>
+    <string name="imito_l_e679b1b1a1ac" formatted="false">Forever çalışma ortamı bildirimi geçersiz.</string>
+    <string name="imito_l_85d8c4907d60" formatted="false">Forever dokunmatik kontrol paketi geçersiz.</string>
+    <string name="imito_l_246d5992ceb8" formatted="false">Resmî yükleyici yönlendirmesi geçersiz.</string>
+    <string name="imito_l_de4158a2d28d" formatted="false">Forever emülatörünün sürüm bilgisi eksik.</string>
+    <string name="imito_l_72aeee4f62c6" formatted="false">Forever doku uyumluluk kitaplığı eksik.</string>
+    <string name="imito_l_181c4fb69e5c" formatted="false">Imito Wine yol köprüsü eksik.</string>
+    <string name="imito_l_3e92a76085df" formatted="false">Yerel görüntü bileşeninin bir bağımlılığı eksik.</string>
+    <string name="imito_l_fe459f388a7d" formatted="false">.build.info eksik veya çok büyük.</string>
+    <string name="imito_l_1c5d47890a12" formatted="false">Birden fazla ARM64 yürütülebilir dosya adı bulundu.</string>
+    <string name="imito_l_f00629e38f99" formatted="false">Forever klasörü seçilmedi.</string>
+    <string name="imito_l_898280fda13e" formatted="false">Forever kurulum konumu seçilmedi.</string>
+    <string name="imito_l_fc3efe0408f9" formatted="false">Battle.net\'te profil menüsünü açıp Log Out\'u seçin. Ardından başka bir Battle.net hesabıyla giriş yapabilirsiniz.</string>
+    <string name="imito_l_cdf67b157120" formatted="false">Çalışma ortamının meta verileri çok büyük.</string>
+    <string name="imito_l_b072cca84b2a" formatted="false">Oturum durduruldu.</string>
+    <string name="imito_l_12201e202cc9" formatted="false">Bir metin alanına, ardından Klavye\'ye dokunun</string>
+    <string name="imito_l_9ebe5cc99877" formatted="false">Forever yürütülebilir dosyası yok veya eksik.</string>
+    <string name="imito_l_48ce675eaacb" formatted="false">Forever kurulum klasörü kullanılamıyor.</string>
+    <string name="imito_l_70a7a7d9be3c" formatted="false">Forever entegrasyon çalışma ortamı bu cihazın bellek sayfası boyutu için doğrulanmadı.</string>
+    <string name="imito_l_f3b9502d853b" formatted="false">Forever çalışma ortamı durdu (kod %s).</string>
+    <string name="imito_l_4c56ee4d6c5a" formatted="false">Windows ARM64 Forever istemcisi yüklü değil.</string>
+    <string name="imito_l_6fcbf250beb1" formatted="false">Çalışma ortamı başlatılamadı.</string>
+    <string name="imito_l_b40a965e6250" formatted="false">Bu klasörde zaten başka bir WoW istemcisi var.</string>
+    <string name="imito_l_60d340640215" formatted="false">Resmî yükleyicinin boyutu beklenenden farklı.</string>
+    <string name="imito_l_389afa37c694" formatted="false">Forever Eco eklentisinin yolu güvenli değil.</string>
+    <string name="imito_l_185377c8479d" formatted="false">Forever Eco ayarlarının yolu güvenli değil.</string>
+    <string name="imito_l_58e1b240edb7" formatted="false">Devam etmeden önce WoW Forever ve Battle.net\'i kapat.</string>
+    <string name="imito_l_cedcd2100047" formatted="false">Forever\'ın depolama konumu geçersiz.</string>
+    <string name="imito_l_9c2b5646ecab" formatted="false">İkinci büyü sırasının iki ayarını da dene: ek yuvaları gizle ve yeniden göster. Atadığın büyüler kayıtlı kalır.\n\nSonra bir veya iki sırayı görünür bırakıp Kaydet\'e dokun.</string>
+    <string name="imito_l_8dc01606d345" formatted="false">İki ayarı da denedin. Bir veya iki büyü sırasını görünür bırak, ardından Kaydet\'e dokun. Gizli yuvalar büyülerini korur.</string>
+    <string name="imito_l_2ebcead72386" formatted="false">Yeni boyutu korumak için Kaydet\'e dokun. Rehber, kaydettikten sonra devam eder.</string>
+    <string name="imito_l_a3b3bc2cbc24" formatted="false">Yeni konumu korumak için Kaydet\'e dokun. Rehber, kaydettikten sonra devam eder.</string>
+    <string name="imito_l_019918c12e2f" formatted="false">%1$s çözünürlükte en düşük ayrıntı. Eko ayarını korur.</string>
+    <string name="imito_l_99df812186bf" formatted="false">Dokunmatik kontrolleri adım adım göstereceğim.\n\nHareket etmeyi, büyü ve eşya atamayı, sohbeti ve arayüzünü düzenlemeyi dene.\n\nŞimdi başla veya Menü &gt; Dokunmatik Arayüz yolundan geri dön.</string>
+    <string name="imito_l_ebbcdb405812" formatted="false">Dört eylem katmanı için tetiklerden birini veya ikisini basılı tut. Çatışma dışında büyü, eşya veya makroları yuvalara sürükle. Yuvalar oyunun kendi eylem çubuklarıyla ortaktır.</string>
+    <string name="imito_l_20c58981f89a" formatted="false">A / Cross: zıplama. View / Share: çantalar. Menu / Options: oyun menüsü. LT + LB: hedef. LT + Menu: otomatik koşu. İki tetik + Menu: sohbet. Özel değiştirici düzenleri uygulamada seçilen omuz düğmelerini kullanır.</string>
+    <string name="imito_l_094974a2c4e1" formatted="false">Pencerelerde: sağ çubuk imleci taşır, sol çubuk kaydırır, A tıklar, X sağ tıklar, B kapatır, Y klavyeyi açar. R3 imleci açıp kapatır.</string>
+    <string name="imito_l_3389facac97e" formatted="false">Dokunmatik Arayüze dönmek için Eklentilerden ConsolePort\'u kapat ve yeniden yükle.</string>
+    <string name="imito_l_7b47361aad19" formatted="false">Temel</string>
+    <string name="imito_l_8ba8e47c7b5c" formatted="false">WoW Forever en az 8 GB fiziksel RAM gerektirir. RAM genişletme sayılmaz. Diğer WoW istemcileri kullanılabilir.</string>
+    <string name="imito_l_3ade4f6125a0" formatted="false">Cihazın RAM\'i doğrulanamadı. WoW Forever en az 8 GB fiziksel RAM gerektirir. Diğer WoW istemcileri kullanılabilir.</string>
+    <string name="imito_l_f239d1b5d52a" formatted="false">Kendi eklenti klasörlerini kopyalamak, düzenlemek veya silmek için Android Dosyalar\'da WoW Imito\'yu aç. Önce oyunu ve Battle.net\'i kapat. Bu istemci için yapılmış eklentileri kullan.</string>
+    <string name="imito_l_b4112cb1da24" formatted="false">WoW Imito kontrol eklentilerini uygulama yönetir. Hesap ve giriş dosyaları paylaşılmaz.</string>
+    <string name="imito_l_8bc19e816e08" formatted="false">Orijinal WoW klasik metin işlemeyi kullanır. Rebuffed, geliştirilmiş işleyiciyi güvenli veya tam modda sunar.</string>
+    <string name="imito_l_5ab9af533934" formatted="false">Sonraki oyun başlangıcında uygulanır. Varsayılan grafik ve Düşük donanım bu seçimi değiştirmez.</string>
+    <string name="imito_l_d4f83c3dcd40" formatted="false">3D işleme ölçeğini ve arka plan etkinliğini azaltır. HD arayüz net kalır. Oyun sonrası grafik ayarları geri yüklenir.</string>
+    <string name="imito_l_b95d5422795a" formatted="false">Bir grup üyesi veya hedef seç. Dünyadayken ve metin alanı etkin değilken kullanılabilir.</string>
+    <string name="imito_l_652bcc3a4784" formatted="false">Eşya</string>
+    <string name="imito_l_f957656cfd9e" formatted="false">Çantayı değiştir</string>
+    <string name="imito_l_c69334032dc1" formatted="false">Dolu</string>
+    <string name="imito_l_c6c094bc0054" formatted="false">Boş</string>
+    <string name="imito_l_134cc91467a9" formatted="false">Çantayı kuşan...</string>
+    <string name="imito_l_56c5f41dafd0" formatted="false">Çantayı kuşan</string>
+    <string name="imito_l_885fd3041d12" formatted="false">Kuşan</string>
+    <string name="imito_l_c36d819e7bc6" formatted="false">Kullan</string>
+    <string name="imito_l_a2d2f83783ab" formatted="false">Kullan / oku</string>
+    <string name="imito_l_9fa53e792497" formatted="false">Hızlı yuvaya ata...</string>
+    <string name="imito_l_07733a243d18" formatted="false">Çanta yuvası %s – %s</string>
+    <string name="imito_l_d07d9cce9fd8" formatted="false">%s – hızlı yuva %s</string>
+    <string name="imito_l_569611d44eb2" formatted="false">Bir çanta yuvası seçin. Mevcut çantayı değiştirmek için onay istenir.</string>
+    <string name="imito_l_1b1e27cbb1b0" formatted="false">A, B veya C grubundan bir eşya yuvası seçin.</string>
+    <string name="imito_l_412d27af9f32" formatted="false">%s yerine %s kuşanılsın mı?</string>
+    <string name="imito_l_550212dba407" formatted="false">Bu eşya şu anda kullanımda. Tekrar deneyin.</string>
+    <string name="imito_l_a6c0c294816f" formatted="false">Başka bir eşyayı taşımadan önce mevcut işlemi tamamlayın.</string>
+    <string name="imito_l_8afd6733ccd5" formatted="false">Önce takası tamamlayın veya bankayı kapatın.</string>
+    <string name="imito_l_cccd0ab05492" formatted="false">Satış yapmak için tüccarın Satın Al sekmesini açın.</string>
+    <string name="imito_l_b1fa10f7693c" formatted="false">Bu eşyayı kullanmak için tüccarı kapatın veya Sat seçeneğini seçin.</string>
+    <string name="imito_l_6e51ce7ce97f" formatted="false">Bu pencere için %s gereklidir. %s</string>
+    <string name="imito_l_89d6d533bbe1" formatted="false">İstemcinin AddOns dosyalarını kontrol edin.</string>
+    <string name="imito_l_9af909291a3f" formatted="false">Yetenekler 10. seviyede açılır.</string>
+    <string name="imito_l_d4633398b372" formatted="false">Bu pencere bu istemcide kullanılamıyor.</string>
+    <string name="imito_l_b9d69a0ef576" formatted="false">Dosyaları doğrula</string>
+    <string name="imito_l_41c96e64b3f4" formatted="false">Oyun dosyaları doğrulandı.</string>
+    <string name="imito_l_402618139e2f" formatted="false">Oturum açma yardımı</string>
+    <string name="imito_l_932fe96eaf6f" formatted="false">Google oturum açma sayfası yüklenmezse Yenile’ye dokunun. Ardından mevcut Battle.net hesabınızın e-posta adresi ve parolasıyla oturum açın. Parolaya ihtiyacınız varsa tarayıcınızda Battle.net hesap kurtarmayı kullanın.</string>
+    <string name="imito_l_71c61fac3dfd" formatted="false">Oyun nerede yavaşladı ve o sırada ne yapıyordunuz?</string>
+    <string name="imito_l_83775ed8713f" formatted="false">Ne ters gitti ve hemen öncesinde ne yaptınız?</string>
+    <string name="imito_l_619d55589e2e" formatted="false">Göndermeden önce kısa bir açıklama ekleyin.</string>
+    <string name="imito_l_12fceb49a96c" formatted="false">Bellek az</string>
+    <string name="imito_l_a330c2786496" formatted="false">Yine de başlat</string>
+    <string name="imito_l_3b1a4a0a8e5a" formatted="false">Android’de çok az kullanılabilir bellek var. Diğer uygulamaları kapatıp tekrar Oyna’ya dokunun veya oyunu yine de başlatmayı deneyin.</string>
+    <string name="imito_l_bd5b50c9b55e" formatted="false">4 KB bellek sayfaları gerekir</string>
+    <string name="imito_l_f1519806a901" formatted="false">WoW Forever, 4 KB bellek sayfaları kullanan Android gerektirir. Diğer WoW istemcileri kullanılabilir.</string>
+    <string name="imito_l_ca9adbf1c6a4" formatted="false">|cffffd67bKomut alanına|r dokunup makronuzu girin.\n\n|cffffd67b/startattack [harm,nodead]|r komutunu deneyin. Yuvaya dokunduğunuzda seçili düşmana yakın dövüş otomatik saldırısı başlar.</string>
+    <string name="imito_l_7a32bb5ffdcb" formatted="false">**3. ConsolePort\'u seçin**: **İsteğe bağlı eklentiler** menüsünde ConsolePort\'u işaretleyin, **Uygula**\'ya ve ardından kurmak için **Oyna**\'ya dokunun. Karakter seçimi ekranında **Eklentiler**\'i açıp ConsolePort\'u etkinleştirin.</string>
+    <string name="imito_l_508e44e58573" formatted="false">Oyun kapandı. Tekrar Oyna\'ya dokunun veya Sorun bildir\'i seçin.</string>
+    <string name="imito_l_bf9b6c433668" formatted="false">Battle.net\'i yeniden yükleyin ve penceresinin açılmasını bekleyin. Bu ekran açık kalırsa kapatın ve ana ekrandan Sorun bildir\'i seçin.</string>
+    <string name="imito_l_c29b6f60677d" formatted="false">WoW arayüzü + dokunmatik hareket</string>
+    <string name="imito_l_8e701e2e6557" formatted="false">Touch UI düzen yedeği</string>
+    <string name="imito_l_bb8406b7cbba" formatted="false">Düzenleri dışa aktar</string>
+    <string name="imito_l_bb0d4c9b8125" formatted="false">Düzenleri içe aktar</string>
+    <string name="imito_l_eb6dd3164d5f" formatted="false">Karakter düzeni bulunamadı. Önce Touch UI açıkken oyuna gir.</string>
+    <string name="imito_l_adbdf6966a3d" formatted="false">Touch UI düzen yedeği kaydedildi.</string>
+    <string name="imito_l_97bade378973" formatted="false">Bu düzenler zaten uygulanmış veya eşleşen karakter bulunamadı.</string>
+    <string name="imito_l_482632b553be" formatted="false">Eşleşen karakter: %1$d. Atlanan: %2$d. İçe aktarma, bu karakterlerin düzenlerini ve hesaptaki düzen kopyalarını değiştirir.</string>
+    <string name="imito_l_355c013becc7" formatted="false">Touch UI düzenleri geri yüklendi.</string>
+    <string name="imito_l_c45185e1f3c3" formatted="false">Düzen yedeği açılamadı. Oyunu kapat ve seçili dosyayı kontrol et.</string>
+    <string name="imito_l_27a2c106c338" formatted="false">Yarım kalan Touch UI düzeni içe aktarma işlemi kurtarılamadı. Yerel olarak değiştirilmiş dosyalar korundu.</string>
+    <string name="imito_l_9480cc58cc83" formatted="false">Kamera alanı (döndürmek için sürükle)</string>
+    <string name="imito_l_d550abb6bdba" formatted="false">CoA64 kullan (Box64)</string>
+    <string name="imito_l_233504921d33" formatted="false">CoA64 istemci dosyaları okunamadı. Ascension.exe kullanmak için bu seçeneği kapat.</string>
+    <string name="imito_l_30ab8ec9f106" formatted="false">CoA64 için %1$s dosyasının geçerli 64 bit sürümü gerekir. Ascension.exe kullanmak için bu seçeneği kapat.</string>
+    <string name="imito_l_3a9694f38fde" formatted="false">Adreno 850 için Turnip indir</string>
+    <string name="imito_l_72bbd63dad52" formatted="false">Yarım kalan bir içe aktarma işleminden sonra bir düzen dosyası değişti. Mevcut düzenlerini korumak için Seçenekler’den Touch UI düzen yedeğini aç.</string>
+    <string name="imito_l_4dacd1520d11" formatted="false">İçe aktarma durduktan sonra bazı düzen dosyaları değiştirildi. Diğer dosyalar geri yüklendi. Değişiklikler korunsun ve kurtarma tamamlansın mı?</string>
+    <string name="imito_l_932f4beb5cde" formatted="false">Mevcut düzenleri koru</string>
+    <string name="imito_l_bf3833bcea08" formatted="false">Mevcut düzenlerin korundu. Artık oyunu başlatabilirsin.</string>
+    <string name="imito_l_d1271223201b" formatted="false">Bu istemcinin düzen içe aktarma işlemi yarım kaldı. Kurtarmayı tamamlamak için Seçenekler’den Touch UI düzen yedeğini aç.</string>
+    <string name="imito_l_4c68c488f059" formatted="false">Dosyaları koru ve kilidi aç</string>
+    <string name="imito_l_deabc032d0b3" formatted="false">Düzenleri geri yüklemek için içe aktarmayı başlatan uygulama sürümünü aç. Verilerine erişilemiyorsa dosyaları oldukları gibi koruyup istemcinin kilidini açabilirsin. Bazı düzenler değişmiş olabilir. Kilidi açmak otomatik geri yüklemeyi iptal eder.</string>
+    <string name="imito_l_81c0df1bbada" formatted="false">Otomatik geri yükleme iptal edildi. Mevcut dosyalar korundu.</string>
+    <string name="imito_l_513b692c691e" formatted="false">İstemci klasörü okunamadı.</string>
+    <string name="imito_l_194fbbb42fda" formatted="false">Rebuffed güncelleme listesinde bilinmeyen bileşen var.</string>
+    <string name="imito_l_a909e4a91b83" formatted="false">Eşyayı sil...</string>
+    <string name="imito_l_a163ad6edb08" formatted="false">Eşyayı taşımak veya başka bir eşyayla yer değiştirmek için bir çanta yuvasına, kuşanmak için bir ekipman yuvasına dokun.</string>
+    <string name="imito_l_74e59b12c243" formatted="false">Glifi kaldır...</string>
+    <string name="imito_l_6c925412a650" formatted="false">Etkin yetenek diziliminde takılı bir glif seç.</string>
+    <string name="imito_l_70d7fac94c14" formatted="false">Bir glifi kaldırmadan önce mevcut işlemi tamamla.</string>
+    <string name="imito_l_03c628c9e56f" formatted="false">Kaldırmak istediğin glife dokun.</string>
+    <string name="imito_l_94c6a899b2b2" formatted="false">Oyunun hazırlanıyor</string>
+    <string name="imito_l_b97afc0fe07c" formatted="false">Oyun dosyaları indiriliyor</string>
+    <string name="imito_l_42738ac2bf50" formatted="false">Oyun dosyaları kontrol ediliyor</string>
+    <string name="imito_l_af7a40748182" formatted="false">Kurulum tamamlanıyor</string>
+    <string name="imito_l_10c1282fcb73" formatted="false">İndirme duraklatıldı</string>
+    <string name="imito_l_7e3ecb6ac9bf" formatted="false">İndirme kesildi</string>
+    <string name="imito_l_f510fae70e6f" formatted="false">Oyun indirilemiyor</string>
+    <string name="imito_l_edc8c1345d15" formatted="false">Kalan süre hesaplanıyor…</string>
+    <string name="imito_l_ac41be3cb896" formatted="false">Bir dakikadan az kaldı</string>
+    <string name="imito_l_498331f88a85" formatted="false">Yaklaşık %1$d dk kaldı</string>
+    <string name="imito_l_412146d452e9" formatted="false">Yaklaşık %1$d sa %2$d dk kaldı</string>
+    <string name="imito_l_69c770fea1a0" formatted="false">WoW Imito açılıyor</string>
+    <string name="imito_l_a248a7ddc93c" formatted="false">Oyun başlatılamadı. Tekrar dene.</string>
+    <string name="imito_l_308f3237ca9e" formatted="false">Grafik sürücüsü hazırlanamadı. Tekrar dene.</string>
+    <string name="imito_l_147cb2830419" formatted="false">Bu uygulama hakkında</string>
+    <string name="imito_l_7e8340cc171e" formatted="false">Herkese açık sürüm</string>
+    <string name="imito_l_9be2a7db268d" formatted="false">Oyunun giriş ekranında giriş yap. Yazmak için hesap veya şifre alanına dokun. Android Geri düğmesi klavyeyi kapatır.</string>
+    <string name="imito_l_fa1865b0218b" formatted="false">Kendi WoW istemcini kullan. Oyun dosyaları veya varsayılan indirme bağlantısı dahil değildir. Oyun dosyalarından istemci seç veya kendi ZIP dosyanı indir. Sunucuyu Ayarlar &gt; Diyar ayarla yolundan belirle. Oyunda ya da seçtiğin istemci gerektiriyorsa giriş penceresinde oturum aç.</string>
+    <string name="imito_l_2bbb1d28d1e8" formatted="false">Üçüncü taraf bileşenler kendi lisanslarını ve atıflarını korur.</string>
+    <string name="imito_l_982e779d5dcb" formatted="false">Grafik Düşük ve çözünürlük %s olarak sıfırlansın mı?</string>
+    <string name="imito_l_f93ac17bc505" formatted="false">%s çözünürlük, en düşük grafik; çimen, kan efektleri ve kayan savaş sayıları kapalı olsun mu? İsim plakaları üst üste gelebilir.</string>
+    <string name="imito_l_729dd71e2189" formatted="false">Eko modu mevcut ayarını korur. Varsayılanlar normal Düşük grafiği ve %s ayarını geri getirir.</string>
+    <string name="imito_l_f6d17cbe5d41" formatted="false">İndirilen istemcide Wow.exe eksik. Özel sunucular standart WoW 3.3.5a çalıştırılabilir dosyasını gerektirir.</string>
+    <string name="imito_l_8c36da84a48c" formatted="false">WoW istemcileri aranıyor…</string>
+    <string name="imito_l_ea8bc193a8e5" formatted="false">İstemci kontrol ediliyor…</string>
+    <string name="imito_l_7ffb66c2766a" formatted="false">Dokunmatik kontroller hazırlanıyor…</string>
+    <string name="imito_l_94dff302d974" formatted="false">Oyun ve görüntü ayarları uygulanıyor…</string>
+    <string name="imito_l_88bf641d83e4" formatted="false">The Burning Crusade kontrolleri hazırlanıyor…</string>
+    <string name="imito_l_37568ba63b81" formatted="false">WoW dokunmatik kontrolleri hazırlanıyor…</string>
+    <string name="imito_l_0213409fdfe8" formatted="false">Eklentiler hazırlanıyor %1$s/%2$s - %3$s</string>
+    <string name="imito_l_7600f7445bea" formatted="false">Grafikler kontrol ediliyor…</string>
+    <string name="imito_l_c003672e7f3b" formatted="false">Battle.net başlatılıyor…</string>
+    <string name="imito_l_c643721ca83c" formatted="false">Battle.net yükleniyor…</string>
+    <string name="imito_l_01b1f49aaa21" formatted="false">Battle.net yeniden yükleniyor · indirme devam ediyor…</string>
+    <string name="imito_l_8b00b3201a3c" formatted="false">Kapatılıyor…</string>
+    <string name="imito_l_57e88608dc68" formatted="false">WoW Forever · Kurulum tamamlanıyor…</string>
+    <string name="imito_l_11c09ed5b7ff" formatted="false">WoW Forever güncellemesi müdahale gerektiriyor%1$s</string>
+    <string name="imito_l_99749bccb72f" formatted="false">WoW Forever · İndirme duraklatıldı%1$s</string>
+    <string name="imito_l_32f0ebd45001" formatted="false">WoW Forever indiriliyor%1$s · %2$s MB/s</string>
+    <string name="imito_l_faaaab27960e" formatted="false">Oturum aç · Oyun indiriliyor%1$s · %2$s MB/s</string>
+    <string name="imito_l_c9c67e9698f2" formatted="false">Battle.net yükleniyor · İndirme devam ediyor%1$s · %2$s MB/s</string>
+    <string name="imito_l_83be0a10175b" formatted="false">WoW Forever · Yüklendi</string>
+    <string name="imito_l_21fbdfd1607a" formatted="false">Battle.net\'e giriş yap</string>
+    <string name="imito_l_f4f8e9189e43" formatted="false">Battle.net · WoW Forever kontrol ediliyor</string>
+    <string name="imito_l_7b3ffd811a38" formatted="false">Battle.net beklenenden uzun sürüyor</string>
+    <string name="imito_l_8a5e7b77422b" formatted="false">WoW Forever · Oyun dosyaları onarılıyor%1$s</string>
+    <string name="imito_l_107df413b8f5" formatted="false">WoW Forever · Oyun dosyaları taranıyor%1$s</string>
+    <string name="imito_l_1df618e6bd38" formatted="false">WoW Forever · İndirme hazırlanıyor%1$s</string>
+    <string name="imito_l_d99ba2b9c664" formatted="false">WoW Forever · Başlatılıyor%1$s</string>
+    <string name="imito_l_31b12e032eb7" formatted="false">WoW Forever · Hazırlanıyor%1$s</string>
+    <string name="imito_l_8a577424a298" formatted="false">WoW Forever · İndiriliyor%1$s</string>
+    <string name="imito_l_fcb38bf98605" formatted="false">WoW Forever · Yükleniyor%1$s</string>
+    <string name="imito_l_8022afff014d" formatted="false">WoW Forever · Tamamlandı%1$s</string>
+    <string name="imito_l_bb802808fc59" formatted="false">WoW Forever · Bekleniyor%1$s</string>
+    <string name="imito_l_b8905b3b83a1" formatted="false">WoW Forever · Duraklatıldı%1$s</string>
+    <string name="imito_l_3700ad782610" formatted="false">WoW Forever · Taranıyor%1$s</string>
+    <string name="imito_l_f1d74822c589" formatted="false">WoW Forever · Doğrulanıyor%1$s</string>
+    <string name="imito_l_075f90bb8c80" formatted="false">Profil menüsü &gt; Log Out</string>
+    <string name="imito_l_975e19546afb" formatted="false">Play düğmesinin üstünden WoW hesabını seç</string>
+    <string name="imito_l_2c2be10244aa" formatted="false">WoW Forever · 8 GB RAM gerektirir</string>
+    <string name="imito_l_ae379f3bbbcc" formatted="false">Oyunun başlaması normalden uzun sürüyor.</string>
+    <string name="imito_l_90e5b0ba5ca8" formatted="false">Beklemeye devam edebilir veya başlatmayı iptal edip Ayarlar\'daki Sorun bildir seçeneğini kullanabilirsin.</string>
+    <string name="imito_l_b9ad2e4e8954" formatted="false">Beklemeye devam et</string>
+    <string name="imito_l_bac12ce8d833" formatted="false">Başlatmayı iptal et</string>
+    <string name="imito_l_7514e4fa65ff" formatted="false">Oyun hâlâ bekleniyor. Başlatmayı istediğin zaman iptal edebilirsin.</string>
+    <string name="imito_l_f8b932fc23a0" formatted="false">Başlatma iptal ediliyor…</string>
+    <string name="imito_l_bbb7b7a9d1cb" formatted="false">Oyun başlatılıyor</string>
+    <string name="imito_l_3f75e7e6587a" formatted="false">Oyunun ilk karesi bekleniyor</string>
+    <string name="imito_l_b3aed5a829c4" formatted="false">Oyun karesi alındı</string>
+    <string name="imito_l_f673b7302083" formatted="false">Oyun çalışma ortamı hazırlanıyor</string>
+    <string name="imito_l_fd30e8ef4268" formatted="false">Geçen süre: %1$s sn - arşiv içeriği ve kullanılabilir alan kontrol ediliyor.</string>
+    <string name="imito_l_ab80b355aa3b" formatted="false">Çıkarılmış toplam boyut bilinmiyor; 20 GiB depolama alanı gereksinimi kontrol edildi. %.2f GiB çıkarıldı.</string>
+    <string name="imito_l_8c844e9abc31" formatted="false">Etkin: |cffffffff%s|r\nYeniden yükledikten sonra: |cffffd100%s|r</string>
+    <string name="imito_l_ccfc53fcbd49" formatted="false">Eklentiler</string>
+    <string name="imito_l_162fa2b2f650" formatted="false">Sohbet dili: %s</string>
+    <string name="imito_l_df106af3711c" formatted="false">Arayüz boyutu: %s</string>
+    <string name="imito_l_15a2c420aec7" formatted="false">Kontrolcü arayüzü yüklenemedi: %s</string>
+    <string name="imito_l_7a7ad3cc857d" formatted="false">Dokunmatik arayüz yüklenemedi: %s</string>
+    <string name="imito_l_f5e874c584b4" formatted="false">%s henüz kullanılamıyor.</string>
+    <string name="imito_l_ed7b37714a43" formatted="false">Sunucu kaydedildi: %s</string>
+    <string name="imito_l_0b545a58df53" formatted="false">Ayarlar, karakterden çıkış veya oyunu kapatma.</string>
+    <string name="imito_l_e68e60c40e50" formatted="false">Eklentileri etkinleştir, uygula ve yeniden yükle.</string>
+    <string name="imito_l_11ce2cb082ac" formatted="false">Kontrolleri boyutlandır, taşı veya aynala. Rehberi başlat.</string>
+    <string name="imito_l_c749db997adb" formatted="false">Oyunun diğer pencerelerinin yerini değiştir.</string>
+    <string name="imito_l_6c9a46006b2d" formatted="false">Atanmış büyü ve makroları değiştir veya kaldır.</string>
+    <string name="imito_l_f11730f9ab10" formatted="false">Karakterini geliştirmek için yetenek seç.</string>
+    <string name="imito_l_2e3c9c794619" formatted="false">Konumunu bul. İki parmakla yakınlaştır.</string>
+    <string name="imito_l_66c6e5e4de6b" formatted="false">Lonca üyelerini ve bilgilerini görüntüle.</string>
+    <string name="imito_l_63fde864d592" formatted="false">Zindan için bir grup bul.</string>
+    <string name="imito_l_67446e8e3799" formatted="false">Birlikte maceraya atılacak oyuncular bul.</string>
+    <string name="imito_l_f11c6ce85120" formatted="false">Kuşanılan ekipmanı, nitelikleri ve istatistikleri görüntüle.</string>
+    <string name="imito_l_20c7e8bb5c48" formatted="false">Öğrenilen büyülere göz at ve yuvalara ata.</string>
+    <string name="imito_l_cbd8a6b6b1b1" formatted="false">Kabul edilen görevleri oku, takip et veya bırak.</string>
+    <string name="imito_l_78226fdb7c1d" formatted="false">Sohbet taslağına bir görev ekle.</string>
+    <string name="imito_l_c39190362b10" formatted="false">Kuşandığın silahları çek veya kınına koy.</string>
+    <string name="imito_l_438108ebc114" formatted="false">Karakterinin bildiği bir dili seç.</string>
+    <string name="imito_l_88109a5d1067" formatted="false">Makrolar oluştur ve büyü yuvalarına ata.</string>
+    <string name="imito_l_e6accdfb9087" formatted="false">Üretim, toplama ve meslek becerilerini aç.</string>
+    <string name="imito_l_1c05cd99b1a4" formatted="false">PvP seçeneklerini, takımları ve sıraları görüntüle.</string>
+    <string name="imito_l_83b9f8d81aa7" formatted="false">PvP seçeneklerini ve savaş alanı sıralarını görüntüle.</string>
+    <string name="imito_l_f36ed9b20823" formatted="false">Eşyaları kullan, kuşan, karşılaştır veya bağlantılarını paylaş.</string>
+    <string name="imito_l_403d3fd18777" formatted="false">Arkadaşlarını gör, özel mesaj gönder ve oyuncu davet et.</string>
+    <string name="imito_l_e66fc62abac5" formatted="false">Baskın grubunu ve üyelerini yönet.</string>
+    <string name="imito_l_940956b7671c" formatted="false">Baskın gruplarına göz at ve katıl.</string>
+    <string name="imito_l_72cf8a223765" formatted="false">Her gruptaki itibarını kontrol et.</string>
+    <string name="imito_l_c44657f458e0" formatted="false">Sahip olduğun jetonları ve para birimlerini görüntüle.</string>
+    <string name="imito_l_e2fc002b9c08" formatted="false">Tamamlanan başarımlara ve hedeflere göz at.</string>
+    <string name="imito_l_80f6a428040e" formatted="false">Planlanan etkinlikleri görüntüle ve yönet.</string>
+    <string name="imito_l_84f5cb314abd" formatted="false">Oyunun yardım ve destek seçeneklerini aç.</string>
+    <string name="imito_l_15981304f884" formatted="false">İstemci indir</string>
+    <string name="imito_l_58d0c9958ff9" formatted="false">İndirmeden önce telefon ve SD kart kontrol ediliyor.</string>
+    <string name="imito_l_e56e9359c64e" formatted="false">Mevcut istemci</string>
+    <string name="imito_l_0449b57682a5" formatted="false">Mevcut istemciyi kullan</string>
+    <string name="imito_l_024bf14c217a" formatted="false">Mevcut istemciyi kullanın. Yalnızca gerekli güncellemeler indirilecek.</string>
+    <string name="imito_l_3d1c138df7a5" formatted="false">İstemci indirmesine devam edilsin mi? Tamamlanan dosyalar korunacak.</string>
+    <string name="imito_l_64df08a90959" formatted="false">Uygun istemci bulunamadı. Zaten kopyaladıysanız klasörünü seçin. Yalnızca yeni bir kopya gerekiyorsa indirin.</string>
+    <string name="imito_l_15bb395509aa" formatted="false">Yeni istemci indir</string>
+    <string name="imito_l_b90c5ba4ca4a" formatted="false">İndirme arka planda devam eder. Uygulamayı küçültebilirsiniz.</string>
+    <string name="imito_l_c10a5961a856" formatted="false">Resmî indirme listesi kontrol ediliyor...</string>
+    <string name="imito_l_0971e75f4a7b" formatted="false">Bu klasör zaten var. Oyun dosyalarından mevcut istemcinizi seçin.</string>
+    <string name="imito_l_07919ae1187b" formatted="false">Mevcut bir istemci bulundu. Oyun dosyalarından seçin; yeni bir kopya indirilmedi.</string>
+    <string name="imito_l_7eb409f77298" formatted="false">Bu indirme, kurulum alanı dahil %.2f GiB boş alan gerektirir.</string>
+    <string name="imito_l_c47510a5f451" formatted="false">İndirme kesildi. Bağlantıyı ve depolamayı kontrol edip Devam\'a dokunun.</string>
+    <string name="imito_l_8c8bee8d134d" formatted="false">Önce Oyun dosyalarından depolama erişimine izin verin.</string>
+    <string name="imito_l_14b983a06fad" formatted="false">İndirmeden önce oyunu kapatın.</string>
+    <string name="imito_l_984efa46504a" formatted="false">İstemci dosyaları indiriliyor</string>
+    <string name="imito_l_b7d842f44e91" formatted="false">Dosyalar ve boş alan kontrol ediliyor...</string>
+    <string name="imito_l_9597f24dcea2" formatted="false">Oyun klasörünü seç</string>
+    <string name="imito_l_a69c4dece144" formatted="false">Depolama</string>
+    <string name="imito_l_15ab574345cf" formatted="false">İndirme sürüyor</string>
+    <string name="imito_l_fcae5c55df71" formatted="false">İndirilen istemci kaldırılsın mı?</string>
+    <string name="imito_l_c34b658fa93a" formatted="false">Oyun klasörüne erişim</string>
+    <string name="imito_l_3664e8f0165e" formatted="false">Android ayarlarını aç</string>
+    <string name="imito_l_cb46643d1aaf" formatted="false">İstemci kontrol ediliyor</string>
+    <string name="imito_l_0a28a3a23c57" formatted="false">WoW istemciniz tanımlanıyor...</string>
+    <string name="imito_l_2dcca4b2e59e" formatted="false">Uygulamanın kayıtlı indirmeleri %1$s konumundan kaldırılsın mı? Kopyaladığınız veya değiştirdiğiniz dosyalar ve ayarlar korunur. Diğer klasörlere dokunulmaz.</string>
+    <string name="imito_l_46a44e9c53e7" formatted="false">ZIP dosyasına doğrudan HTTP veya HTTPS bağlantısı girin.</string>
+    <string name="imito_l_4aecd73e6535" formatted="false">Kullanıcı adı veya parola içermeyen doğrudan bir HTTP veya HTTPS ZIP bağlantısı girin.</string>
+    <string name="imito_l_d09332037631" formatted="false">Dosyalarını kaldırmadan önce indirmeyi duraklatın.</string>
+    <string name="imito_l_f6be2f7de252" formatted="false">Bu klasöre erişilemiyor. Android/data ve Android/obb dışında bir klasör seçin.</string>
+    <string name="imito_l_aa5f3da24b36" formatted="false">Oyun dosyalarından desteklenen bir istemci seçin.</string>
+    <string name="imito_l_16f118f06cdf" formatted="false">İstemci indirmesi tamamlanmadı.</string>
+    <string name="imito_l_7be3a2cdc610" formatted="false">SD / harici depolama (%1$s)</string>
+    <string name="imito_l_0da695fedde1" formatted="false">Geçersiz indirme klasörü.</string>
+    <string name="imito_l_133f51112bb9" formatted="false">İndirme klasörü okunamıyor.</string>
+    <string name="imito_l_8fd5a2039e9e" formatted="false">Oyun dosyaları bölümünde telefondaki veya SD karttaki istemciyi seç, desteklenen bir istemciyi indir ya da doğrudan ZIP bağlantısı gir.</string>
+    <string name="imito_l_fb821ba8ef5f" formatted="false">İndirmeler arka planda sürer. Mevcut istemciler ikinci bir kopya oluşturmadan kullanılır. İstemci hazır olunca OYNA\'yı seç. Ayarlar &gt; Realm ayarla bölümünden sunucuyu belirle ve oyun içinde giriş yap.</string>
+    <string name="imito_l_5f2d704d6e96" formatted="false">Bu uygulama oyun dosyalarını içermez. Oyun dosyaları bölümünde mevcut bir istemciyi seçebilir, doğrudan ZIP bağlantısı kullanabilir veya desteklenen istemcileri resmi kaynaklarından indirebilirsin.</string>
+    <string name="imito_l_6b6d379dd1e8" formatted="false">Resmi kaynağından indirmek için desteklenen bir istemci seç. Uygulama önce istemcinin zaten bulunup bulunmadığını kontrol eder. İndirme arka planda sürer.</string>
+    <string name="imito_l_f8d132d3846d" formatted="false">Bölüm tablosu eksik</string>
+    <string name="imito_l_038e8d29b954" formatted="false">Bölüm verileri eksik</string>
+    <string name="imito_l_cb824fd9b04e" formatted="false">Paketle gelen eklentinin işaretini kaldırmak eklentiyi devre dışı bırakır ve dosyalarını korur.</string>
+    <string name="imito_l_9b0e3602cbfc" formatted="false">Ayarlar klasörü oluşturulamıyor.</string>
+    <string name="imito_l_00b4162d32dc" formatted="false">Test ölçüm araçları devre dışı bırakılamıyor.</string>
+    <string name="imito_l_e5e5eb669861" formatted="false">Dokunmatik kontroller yüklenemiyor: %s</string>
+    <string name="imito_l_32b4a551a029" formatted="false">Oyun ayarları okunamıyor.</string>
+    <string name="imito_l_7add09dd2e36" formatted="false">Oyun ayarları okunamıyor veya hazırlanamıyor. Depolama erişimini kontrol edip tekrar deneyin.</string>
+    <string name="imito_l_330ffbadfc99" formatted="false">Oyun ayarları okunamıyor veya yazılamıyor.</string>
+    <string name="imito_l_90e60c101e76" formatted="false">Oyun sunucusu ayarı okunamıyor veya yazılamıyor.</string>
+    <string name="imito_l_47db6434bb7f" formatted="false">Oyun sunucusu ayarı okunamıyor.</string>
+    <string name="imito_l_018933e538df" formatted="false">Test ölçüm araçları güvenli bir şekilde devre dışı bırakılamıyor.</string>
+    <string name="imito_l_3a2004b241dc" formatted="false">Hazırlık durumu güvenli bir şekilde kaydedilemiyor.</string>
+    <string name="imito_l_0bf169cb852d" formatted="false">Sunucu adresi güvenli bir şekilde kaydedilemiyor.</string>
+    <string name="imito_l_7dc5eedfa4b6" formatted="false">Kare zamanlama ayarları kaydedilemiyor.</string>
+    <string name="imito_l_8794a6bd2150" formatted="false">Oyun ayarları kaydedilemiyor. Depolama erişimini ve boş alanı kontrol edin.</string>
+    <string name="imito_l_a0083ebe273c" formatted="false">Grafik sıfırlama durumu kaydedilemiyor.</string>
+    <string name="imito_l_f0bf532cacee" formatted="false">Hazırlık durumu kaydedilemiyor. Depolama erişimini ve boş alanı kontrol edin.</string>
+    <string name="imito_l_50e52386ac11" formatted="false">İstenen EULA ve Kullanım Koşulları onayı kaydedilemiyor.</string>
+    <string name="imito_l_4324c3281342" formatted="false">Sunucu adresi saklanamıyor.</string>
+    <string name="imito_l_fc564bd22801" formatted="false">İstemci dosyası okunamıyor.</string>
+    <string name="imito_l_e24a5a3da72b" formatted="false">Kurulum oturumu kaydedilemedi.</string>
+    <string name="imito_l_22298438bb4a" formatted="false">Rebuffed arşivi eksik: %s. İstemcinin tamamını kopyalamayı bitirin.</string>
+    <string name="imito_l_90caf0045fc0" formatted="false">Rebuffed içerik bildirimi geçersiz.</string>
+    <string name="imito_l_dd73a1d98d54" formatted="false">Rebuffed içerik bildirimi geçersiz. Önce bilgisayarda istemcinin tamamını güncelleyin.</string>
+    <string name="imito_l_572074f67ff3" formatted="false">Rebuffed içerik bildirimindeki arşiv adı geçersiz.</string>
+    <string name="imito_l_c2fedea0afb7" formatted="false">Oyun arşivi geçersiz: %s</string>
+    <string name="imito_l_7e91f000ef54" formatted="false">Oyun ayarı geçersiz.</string>
+    <string name="imito_l_fd7b0fcf0b49" formatted="false">İstemci bileşeni yok veya eksik: %s</string>
+    <string name="imito_l_467337d26506" formatted="false">Oyun verileri yok veya eksik: %s</string>
+    <string name="imito_l_2116450033f6" formatted="false">Gerekli istemci kitaplığı yok veya geçersiz: %s. Oynamadan önce aynı eksiksiz oyun istemcisinden geri yükleyin.</string>
+    <string name="imito_l_7515729b9efc" formatted="false">Eksiksiz bir WoW istemcisi bulunamadı. Oyunun yürütülebilir dosyasını ve Data klasörünü içeren klasörü seçin.</string>
+    <string name="imito_l_73ef2f551d86" formatted="false">Wow.exe veya Ascension.exe ile Data klasörünü içeren klasörü seçin.</string>
+    <string name="imito_l_c0ca11fbb83a" formatted="false">Data klasörünün dil dosyaları eksik.</string>
+    <string name="imito_l_5aa93faf4984" formatted="false">TBC istemcisinin dil arşivleri eksik.</string>
+    <string name="imito_l_eaea0c4fcf9c" formatted="false">İstemcinin Data klasörü eksik. Oyun dosyalarının tamamını kopyalayın veya bulundukları depolamayı yeniden bağlayın.</string>
+    <string name="imito_l_9b30472d575f" formatted="false">İstemcinin Data dil klasörü eksik.</string>
+    <string name="imito_l_4cd33d05b72d" formatted="false">İndirilen oyun hazır değil.</string>
+    <string name="imito_l_d32f791c69d1" formatted="false">Oyunun yürütülebilir dosyasında geçersiz bir içe aktarma tablosu var. İstemcinin tamamını geri yükleyin.</string>
+    <string name="imito_l_57820d435891" formatted="false">Oyun klasörü okunabilir ve yazılabilir olmalıdır.</string>
+    <string name="imito_l_e9d3159aa51f" formatted="false">Oyun klasörü okunabilir ve yazılabilir olmalıdır. Depolama erişimini kontrol edin.</string>
+    <string name="imito_l_fa4e5a5bedd2" formatted="false">Bu metin işleme seçeneği bu istemcide kullanılamaz.</string>
+    <string name="imito_l_feca541b73af" formatted="false">Bilinmeyen oyun yürütülebilir dosyası</string>
+    <string name="imito_l_f38cbde6065e" formatted="false">rebuffed.dll tanınmıyor. Eksiksiz Frostmourne Rebuffed istemcisini kullanın.</string>
+    <string name="imito_l_5a83d6394546" formatted="false">Ayarlar yolu güvenli değil.</string>
+    <string name="imito_l_a3e9a3fd985b" formatted="false">Geçici yol güvenli değil.</string>
+    <string name="imito_l_59ea515ddf7c" formatted="false">Desteklenmeyen Rebuffed arşiv başlığı: %s</string>
+    <string name="imito_l_8b8177f77c64" formatted="false">Güncelleme kesintiye uğradı.</string>
+    <string name="imito_l_ebc884bf370e" formatted="false">Güncelleme boyutu değişti.</string>
+    <string name="imito_l_5876b1b0f581" formatted="false">Orijinal bir WoW istemcisi kullanın: 1.12.1 / 1.12.2, 2.4.3 veya 3.3.5a.</string>
+    <string name="imito_l_92c86d29390c" formatted="false">Wow.exe (CoA için Ascension.exe) ve eksiksiz Data klasörü gerekir.</string>
+    <string name="imito_l_052daa868046" formatted="false">Kurulum oturumu değişti.</string>
+    <string name="imito_l_3e54dc6b1f8b" formatted="false">Güncellemenin sağlama toplamı değişti.</string>
+    <string name="imito_l_3d4805519f6c" formatted="false">Geçersiz %s bit istemci bileşeni: %s</string>
+    <string name="imito_l_37f35da92ebc" formatted="false">Tanılama verileri ve notun GitHub\'da herkese açık olur. Şifre veya kişisel bilgi ekleme.</string>
+    <string name="imito_l_a223cdf9b960" formatted="false">Otomatik raporlar etkinleştirilsin mi?</string>
+    <string name="imito_l_d3531ffede85" formatted="false">Başlatıcıya döndüğünde yeni çökmeler gönderilir.</string>
+    <string name="imito_l_ff487b469c71" formatted="false">Raporun kaydedilir ve rapor hizmeti hazır olduğunda gönderilir.</string>
+    <string name="imito_l_ff7be98a112b" formatted="false">Göndermeden önce sorunu seç ve not ekle.</string>
+    <string name="imito_l_034c0bf4c77d" formatted="false">Başlatıcıya dönünce yeni çökmelerin raporlanıp raporlanmayacağını seç.</string>
+    <string name="imito_l_7aa98c0a1681" formatted="false">Android üzerinden tanılama dosyasını kaydet veya paylaş.</string>
+    <string name="imito_l_c35b7c980353" formatted="false">Sorun bildir veya tanılama raporlarını yönet.</string>
+    <string name="imito_l_57cb2dba0fd7" formatted="false">Otomatik raporlar: AÇIK</string>
+    <string name="imito_l_5e7bf14c0fcf" formatted="false">Otomatik raporlar: KAPALI</string>
+    <string name="imito_l_06a8400d6479" formatted="false">Rapor dosyasını dışa aktar</string>
+    <string name="imito_l_556d19d720a5" formatted="false">Raporu dışa aktar</string>
+    <string name="imito_l_7b059e7887ca" formatted="false">Oyun raporu</string>
+    <string name="imito_l_ef23cb3f9029" formatted="false">Ne oldu? (isteğe bağlı)</string>
+    <string name="imito_l_15415b4e785e" formatted="false">Göndermek üzere kaydet</string>
+    <string name="imito_l_3664895579f0" formatted="false">Dışa aktar</string>
+    <string name="imito_l_ea7e47778b32" formatted="false">Raporu aç</string>
+    <string name="imito_l_2ef6d23987a5" formatted="false">Rapor geliştiriciye gönderildi.</string>
+    <string name="imito_l_f8f8d286e29f" formatted="false">Alındı. GitHub onayı bekleniyor.</string>
+    <string name="imito_l_c66c0afeda38" formatted="false">Gönderim başarısız. Bunun yerine raporu dışa aktarabilirsin.</string>
+    <string name="imito_l_22f6099fce36" formatted="false">Raporun süresi doldu. Yeni bir rapor oluştur.</string>
+    <string name="imito_l_17f5b2380e22" formatted="false">Otomatik gönderim iptal edildi.</string>
+    <string name="imito_l_1569d39b1e1c" formatted="false">Kaydedildi. Rapor hizmetinin güncellenmesi bekleniyor.</string>
+    <string name="imito_l_7a147dd2f369" formatted="false">Kaydedildi. Gönderim başlatıcıda devam eder.</string>
+    <string name="imito_l_175546b1ab11" formatted="false">Rapor kaydedildi. Başlatıcıya döndüğünde gönderim yeniden denenecek.</string>
+    <string name="imito_l_e7ee7d336c89" formatted="false">Rapor hazırlanamadı. Tekrar dene.</string>
+    <string name="imito_l_bad785f83037" formatted="false">Rapor kaydedilemedi. Tekrar dene.</string>
+    <string name="imito_l_f0ef4a99c182" formatted="false">Kullanılabilir tarayıcı yok.</string>
+    <string name="imito_l_13c648a52f83" formatted="false">Tanılama dosyasını cihazına kaydet veya paylaşmak için bir uygulama seç.</string>
+    <string name="imito_l_74a883a037bc" formatted="false">Ayarlar</string>
+    <string name="imito_l_bfd402b2f6f3" formatted="false">Giriş yap</string>
+    <string name="imito_l_bbd173ef813f" formatted="false">Oyun sunucusu</string>
+    <string name="imito_l_045d9ab45d0b" formatted="false">Oyun hesabı</string>
+    <string name="imito_l_8dc4d9048323" formatted="false">Oyun çözünürlüğü</string>
+    <string name="imito_l_02b14109907d" formatted="false">Bir sonraki açılışta bu istemciye uygulanır. Daha yüksek çözünürlükler daha fazla performans gerektirir.</string>
+    <string name="imito_l_2c0b6a3fc4f8" formatted="false">%1$s çözünürlüğü bir sonraki açılış için kaydedildi.</string>
+    <string name="imito_l_0e32a5bbc8e6" formatted="false">İstemciler ve diyarlar</string>
+    <string name="imito_l_bcbabf142675" formatted="false">Seçili istemciyi güncelle</string>
+    <string name="imito_l_256c5c044b73" formatted="false">Resmî başlatıcıda bir hesap seç veya oturumu kapat. Oyun, seçimini yapmanı bekler.</string>
+    <string name="imito_l_e93d39dd0728" formatted="false">Başlatıcı açıldığında ara. Kapalıysa istemcileri bulmak için arama düğmesini kullan.</string>
+    <string name="imito_l_a2ce5fe8cf61" formatted="false">30, 40, 50 veya 60 FPS seç. Sınır, başlatıcıda Eko modu açıkken uygulanır.</string>
+    <string name="imito_l_ab241b19785a" formatted="false">Düşük grafik ve varsayılan çözünürlük. Uygulamadan önce onay istenir.</string>
+    <string name="imito_l_cb77934aae52" formatted="false">640 x 360 çözünürlükte en düşük ayrıntı. Eko ayarını korur.</string>
+    <string name="imito_l_76d476223029" formatted="false">Oyunda yazı yazma</string>
+    <string name="imito_l_67218fc5aaa3" formatted="false">Otomatik ekran klavyesi</string>
+    <string name="imito_l_6b7f5267b287" formatted="false">Oyundaki bir metin alanına dokunduğunda klavyeyi açar. Fiziksel klavye kullanıyorsan kapat.</string>
+    <string name="imito_l_87cf4f2f7df6" formatted="false">Otomatik metin yakınlaştırma</string>
+    <string name="imito_l_f3429ca028e4" formatted="false">Ekran klavyesi açıkken etkin metin alanını büyütür.</string>
+    <string name="imito_l_214708c4e8ac" formatted="false">Kontrolcüyle oyna</string>
+    <string name="imito_l_f32dcaaa2919" formatted="false">Bluetooth / USB kontrolcü</string>
+    <string name="imito_l_a3542cd337c6" formatted="false">Android\'e bağlı bir kontrolcü kullan. Kontrolcü arayüzünü göstermek için oyunun Eklentiler menüsünden ConsolePort\'u seç.</string>
+    <string name="imito_l_8d36a6a8bab4" formatted="false">Kontrolcü simgeleri: %1$s</string>
+    <string name="imito_l_94a7cbc8de13" formatted="false">Kontrolcü simgeleri</string>
+    <string name="imito_l_d461a493a375" formatted="false">Otomatik</string>
+    <string name="imito_l_15009806447d" formatted="false">ConsolePort değiştiricileri: %1$s</string>
+    <string name="imito_l_2ded4105603d" formatted="false">ConsolePort eylem katmanları</string>
+    <string name="imito_l_cf74e573d267" formatted="false">ConsolePort katmanları için iki omuz düğmesi seç. Diğer ikisi eylem yuvalarını korur. Bir sonraki oyun açılışında uygulanır.</string>
+    <string name="imito_l_72a0fd0fc5fb" formatted="false">Kontrolcü rehberi</string>
+    <string name="imito_l_87372789f37c" formatted="false">İkinci ekran kontrolleri</string>
+    <string name="imito_l_31c4d4ed7321" formatted="false">Oyun açılırken ikinci ekranı seç. Grup üyesi seçimi, dokunmatik yüzey ve klavye aynı oyun oturumunu kullanır. Varsayılan olarak kapalıdır; sonraki açılışta uygulanır.</string>
+    <string name="imito_l_d67c05cd35c4" formatted="false">Projeyi destekle</string>
+    <string name="imito_l_4ff547c5a3da" formatted="false">Stripe veya Buy Me a Coffee üzerinden geliştirmeyi destekle.</string>
+    <string name="imito_l_5808deaecd58" formatted="false">Uygulama güncellemeleri</string>
+    <string name="imito_l_1a41a90e05a6" formatted="false">WoW Imito\'yu otomatik güncelle</string>
+    <string name="imito_l_95d45cfef343" formatted="false">Yeni uygulama sürümlerini indirip başlatıcıdan yükler. Wi-Fi veya mobil veri kullanılabilir. Android kurulum izni veya onayı isteyebilir.</string>
+    <string name="imito_l_149678faf218" formatted="false">Yardım ve uygulama bilgileri</string>
+    <string name="imito_l_713d1b8a259a" formatted="false">Seçili istemci raporunu incelemek için pencerenin üstündeki Sorun bildir düğmesini kullan.</string>
+    <string name="imito_l_4993686ed817" formatted="false">WoW Imito hakkında</string>
+    <string name="imito_l_aa98147ac67a" formatted="false">Başlatılıyor…</string>
+    <string name="imito_l_3288a5a29ff9" formatted="false">Cihaz kontrol ediliyor…</string>
+    <string name="imito_l_8bcaee3c780f" formatted="false">Güncellemeler kontrol ediliyor…</string>
+    <string name="imito_l_6146e390d0ee" formatted="false">Oyun dosyaları kontrol ediliyor…</string>
+    <string name="imito_l_2a0c5055806a" formatted="false">Oyun dosyaları güncelleniyor…</string>
+    <string name="imito_l_1b01b7043c34" formatted="false">Bağlantı bekleniyor…</string>
+    <string name="imito_l_5f04ae9ed6a8" formatted="false">Bağlanıyor…</string>
+    <string name="imito_l_c0c677726434" formatted="false">Oyun dosyaları hazırlanıyor…</string>
+    <string name="imito_l_d93fcfd4f361" formatted="false">Eklentiler hazırlanıyor…</string>
+    <string name="imito_l_c67ac0bce9e1" formatted="false">Grafik ayarları sıfırlanıyor…</string>
+    <string name="imito_l_610fbac4586e" formatted="false">Güncelleme duraklatıldı.</string>
+    <string name="imito_l_e3a051c43f3e" formatted="false">Oynamadan önce güncellemeyi tamamla.</string>
+    <string name="imito_l_858e4ba7a29f" formatted="false">Duraklat</string>
+    <string name="imito_l_d640c7421da0" formatted="false">Sürdür</string>
+    <string name="imito_l_0747c96a23db" formatted="false">SÜRDÜR</string>
+    <string name="imito_l_a59981d65720" formatted="false">Eko FPS sınırı</string>
+    <string name="imito_l_c65d9ff6580d" formatted="false">Oyun dosyaları üzerinden WoW istemcini seç.</string>
+    <string name="imito_l_6b04c114eb0c" formatted="false">Oyun istemcisi seç</string>
+    <string name="imito_l_caece0c6a771" formatted="false">Depolama seç</string>
+    <string name="imito_l_281d05fc8b8d" formatted="false">İstemci kullanılamıyor</string>
+    <string name="imito_l_898cb8edbee4" formatted="false">Bu istemci için otomatik güncellemeler kullanılamıyor.</string>
+    <string name="imito_l_864cca2e47bb" formatted="false">Önce WoW Forever ve Battle.net\'i kapat, ardından bu seçeneği yeniden aç.</string>
+    <string name="imito_l_675ab5ba732f" formatted="false">Güncelleme klasörü güvenli değil.</string>
+    <string name="imito_l_bf7362c95f4f" formatted="false">Önce önceki istemcinin güncellemesini tamamla.</string>
+    <string name="imito_l_63cff62d941b" formatted="false">Güncelleme sağlama toplamı eşleşmiyor. Dosyayı yeniden indirmek için sürdür.</string>
+    <string name="imito_l_3f055f952ccc" formatted="false">Bu sağlayıcı için blok geçmişi yok.</string>
+    <string name="imito_l_ac70f5d8294e" formatted="false">Güncelleme parçasının sağlama toplamı eşleşmiyor. Tekrar denemek için sürdür.</string>
+    <string name="imito_l_5b7154f62576" formatted="false">Güncelleme bayt aralığı yanlış.</string>
+    <string name="imito_l_d3e738b5ec91" formatted="false">Güncelleme sunucusu geçici olarak kullanılamıyor.</string>
+    <string name="imito_l_a7e3d5031416" formatted="false">Güncelleme sunucusu HTTP %s yanıtı verdi.</string>
+    <string name="imito_l_be8b98fbd9b8" formatted="false">Beklenmeyen güncelleme kodlaması.</string>
+    <string name="imito_l_3b752d5be503" formatted="false">Güncelleme yanıtının boyutu yanlış.</string>
+    <string name="imito_l_760aabd58f4c" formatted="false">Güncelleme verileri beklenen boyutu aşıyor.</string>
+    <string name="imito_l_798b23f80b89" formatted="false">Güncelleme aktarımı kesildi.</string>
+    <string name="imito_l_57e5a4cc1ff5" formatted="false">Güncelleme listesi çok büyük.</string>
+    <string name="imito_l_aef60f6ef7b9" formatted="false">Güncelleme listesinin aktarımı kesildi.</string>
+    <string name="imito_l_b175639dd548" formatted="false">Güncelleme kontrolü başarısız oldu (HTTP %s).</string>
+    <string name="imito_l_b80f4156d9fe" formatted="false">Güncelleme sağlama toplamı eşleşmiyor. Tekrar denemek için sürdür.</string>
+    <string name="imito_l_f105f1f7a7d8" formatted="false">Geçersiz güncelleme yönlendirmesi.</string>
+    <string name="imito_l_6ad2fe4088e2" formatted="false">Çok fazla güncelleme yönlendirmesi var.</string>
+    <string name="imito_l_0cdd7b48207e" formatted="false">İstemci dosyası doğrulama sırasında değişti.</string>
+    <string name="imito_l_6852b5176778" formatted="false">Güncelleme doğrulama aralığı geçersiz.</string>
+    <string name="imito_l_d75b4e01cdb5" formatted="false">Güncelleme sunucusu gerekli doğrulama aralığını sağlamadı.</string>
+    <string name="imito_l_ba0013b71b27" formatted="false">Güncelleme doğrulaması kesildi.</string>
+    <string name="imito_l_74a1c573825c" formatted="false">Güncelleme doğrulama aralığı çok büyük.</string>
+    <string name="imito_l_08284805de7b" formatted="false">Güncelleme klasörü oluşturulamıyor.</string>
+    <string name="imito_l_4feb98e343c7" formatted="false">Geçersiz güncelleme durumu.</string>
+    <string name="imito_l_31db69aefe06" formatted="false">Güncelleme durumu güvenli değil.</string>
+    <string name="imito_l_356688fbc394" formatted="false">Desteklenmeyen Rebuffed güncelleme listesi.</string>
+    <string name="imito_l_5623bc67b088" formatted="false">Geçersiz Rebuffed bileşeni.</string>
+    <string name="imito_l_33c0b3d7374d" formatted="false">Geçersiz Rebuffed arşiv listesi.</string>
+    <string name="imito_l_34a522752911" formatted="false">Geçersiz Rebuffed arşiv adı.</string>
+    <string name="imito_l_d8b2bcd4afad" formatted="false">Yinelenen Rebuffed kanalı.</string>
+    <string name="imito_l_0fe2667178af" formatted="false">İstemcinin güncelleme kanalı kullanılamıyor.</string>
+    <string name="imito_l_f30291cbc1fc" formatted="false">Geçersiz Rebuffed güncelleme girdisi.</string>
+    <string name="imito_l_c8596e71b8d2" formatted="false">Geçersiz Rebuffed güncelleme sağlama toplamı.</string>
+    <string name="imito_l_6ced0fd61dfb" formatted="false">Geçersiz Rebuffed güncelleme boyutu.</string>
+    <string name="imito_l_80ac5917b7d8" formatted="false">Desteklenmeyen Rebuffed güncelleme bileşeni.</string>
+    <string name="imito_l_508a277c6f6f" formatted="false">Güncellemede ayrılmış bir arşiv girdisi var.</string>
+    <string name="imito_l_6986005fd79f" formatted="false">Güncelleme listesinin boyutu geçersiz.</string>
+    <string name="imito_l_11e99e19e53e" formatted="false">Yinelenen arşiv girdisi.</string>
+    <string name="imito_l_107b35238439" formatted="false">Güncelleme listesi istemci boyut sınırını aşıyor.</string>
+    <string name="imito_l_4f30d8fe2b75" formatted="false">Rebuffed güncelleme listesi eksik.</string>
+    <string name="imito_l_1c37713ad441" formatted="false">Sunucu başka bir güncelleme yayımladı. Lütfen tekrar dene.</string>
+    <string name="imito_l_dc26786c5eaf" formatted="false">Gerekli bir oyun arşivi eksik. Önce eksiksiz bir istemci ekle.</string>
+    <string name="imito_l_4ccdeb7d6818" formatted="false">Önce önceki güncellemeyi tamamla.</string>
+    <string name="imito_l_2faf44a2edfa" formatted="false">Beklenmeyen bir geçici arşiv zaten mevcut.</string>
+    <string name="imito_l_f9b0e20c0fab" formatted="false">İstemci arşivi doğrulanamadı. Tekrar denemek için sürdür.</string>
+    <string name="imito_l_aa7c2312eb9c" formatted="false">Başka bir güncelleme mevcut. Güncellemeyi tamamlamak için sürdür.</string>
+    <string name="imito_l_1b8be9b801d1" formatted="false">İstemci arşivi güncelleme sırasında değişti.</string>
+    <string name="imito_l_7781effff5df" formatted="false">Güncelleme parçası güvenli değil.</string>
+    <string name="imito_l_863e06e25956" formatted="false">Bu istemciyi güncellemeden önce uygulamanın her iki sürümündeki oyunu da kapat.</string>
+    <string name="imito_l_447784e51a1e" formatted="false">Bu istemci zaten kullanımda. Oyunu kapat veya güncellemesinin bitmesini bekle.</string>
+    <string name="imito_l_1aafebb3422d" formatted="false">OYNA\'ya basmadan önce yarım kalan istemci güncellemesini tamamla.</string>
+    <string name="imito_l_65413b42b64a" formatted="false">Oyun istemcisi başlatma sırasında değişti.</string>
+    <string name="imito_l_eb4e965ee409" formatted="false">İstemci hazırlığı tamamlanmadı.</string>
+    <string name="imito_l_6623d0cb87d2" formatted="false">Bilinmeyen güncelleme sağlayıcısı.</string>
+    <string name="imito_l_57c79f30245c" formatted="false">Bu güncelleme biçimi uygulamanın daha yeni bir sürümünü gerektirir.</string>
+    <string name="imito_l_08e13ca0a285" formatted="false">Geçersiz güncelleme sürümü.</string>
+    <string name="imito_l_c203b6228c34" formatted="false">Beklenmeyen Epoch güncelleme kaynağı.</string>
+    <string name="imito_l_facb23c02f13" formatted="false">Beklenmeyen CoA güncelleme kaynağı.</string>
+    <string name="imito_l_1aa4a060a615" formatted="false">Beklenmeyen Epoch dosya kaynağı.</string>
+    <string name="imito_l_d3e344860f2d" formatted="false">Geçersiz güncelleme dosyası sayısı.</string>
+    <string name="imito_l_4e4f271d042b" formatted="false">Yinelenen güncelleme yolu.</string>
+    <string name="imito_l_4b5988e767b4" formatted="false">Geçersiz güncelleme boyutu.</string>
+    <string name="imito_l_a7f1fbe72f12" formatted="false">Geçersiz güncelleme URL\'si.</string>
+    <string name="imito_l_adaec2f1fcdb" formatted="false">Çok fazla güncelleme parçası var.</string>
+    <string name="imito_l_75e13bc1d52c" formatted="false">Güncelleme parçalarının düzeni geçersiz.</string>
+    <string name="imito_l_4a8bc4b9d4e1" formatted="false">Güncelleme parçaları eksik.</string>
+    <string name="imito_l_3c653b8ae99d" formatted="false">Yanlış veya boş istemci güncellemesi.</string>
+    <string name="imito_l_8bd5b5047c42" formatted="false">Geçersiz istemci güncelleme listesi.</string>
+    <string name="imito_l_6607bd3e7af4" formatted="false">Güvenilmeyen güncelleme adresi.</string>
+    <string name="imito_l_546bb69428d9" formatted="false">Güncelleme yolu güvenli değil.</string>
+    <string name="imito_l_4d8ff1caecea" formatted="false">İstemci dosya adları belirsiz.</string>
+    <string name="imito_l_975cefb46473" formatted="false">İstemcinin bağlantılı yolu güvenli değil.</string>
+    <string name="imito_l_a3a86568f895" formatted="false">Geçersiz güncelleme sağlama toplamı.</string>
+    <string name="imito_l_22250ae7e5d4" formatted="false">Oyun menüsü</string>
+    <string name="imito_l_42baa5f7a5b4" formatted="false">Eklentiler</string>
+    <string name="imito_l_fec89304c833" formatted="false">Dokunmatik arayüz</string>
+    <string name="imito_l_ff6e890f5f50" formatted="false">Pencereleri taşı</string>
+    <string name="imito_l_7c10fb0010f2" formatted="false">Eylem yuvalarını düzenle</string>
+    <string name="imito_l_e8871b70ebfa" formatted="false">Yetenekler</string>
+    <string name="imito_l_be176b0015c4" formatted="false">Harita</string>
+    <string name="imito_l_298ffc494f63" formatted="false">Lonca</string>
+    <string name="imito_l_e34fbdd935dd" formatted="false">Zindan bulucu</string>
+    <string name="imito_l_7483b7a27a41" formatted="false">Grup arama</string>
+    <string name="imito_l_1405a63e8a78" formatted="false">Karakter</string>
+    <string name="imito_l_5960a44a15a4" formatted="false">Büyü kitabı</string>
+    <string name="imito_l_9acbec706e2d" formatted="false">Görev günlüğü</string>
+    <string name="imito_l_8088c0050d02" formatted="false">Görev bağlantısı ekle</string>
+    <string name="imito_l_65fed07c6998" formatted="false">Silahları çek / kınına koy</string>
+    <string name="imito_l_77580c446273" formatted="false">Sohbet dili</string>
+    <string name="imito_l_866dcd98eca7" formatted="false">Makrolar</string>
+    <string name="imito_l_56dfcde1fcc6" formatted="false">Meslekler</string>
+    <string name="imito_l_9e6daa4df4e6" formatted="false">Savaş alanları / arenalar</string>
+    <string name="imito_l_2485b7550f91" formatted="false">Savaş alanları</string>
+    <string name="imito_l_71eeea390fa8" formatted="false">Çantalar</string>
+    <string name="imito_l_bd104d1b98d0" formatted="false">Arkadaşlar</string>
+    <string name="imito_l_7dabeb6342b3" formatted="false">Baskın</string>
+    <string name="imito_l_588d1688c4bf" formatted="false">Baskın bulucu</string>
+    <string name="imito_l_d11e6e7899fe" formatted="false">İtibar</string>
+    <string name="imito_l_3ac1a9ec4fa7" formatted="false">Para birimleri</string>
+    <string name="imito_l_74cf2bc63fe1" formatted="false">Başarımlar</string>
+    <string name="imito_l_d5d0a30b517e" formatted="false">Takvim</string>
+    <string name="imito_l_99af6606ff9d" formatted="false">Menü</string>
+    <string name="imito_l_460b3a7da007" formatted="false">Sohbet</string>
+    <string name="imito_l_3f00927a7193" formatted="false">Yaz</string>
+    <string name="imito_l_f6f4688ff23d" formatted="false">Gönder</string>
+    <string name="imito_l_04451160559e" formatted="false">Yazmak için dokun</string>
+    <string name="imito_l_3b6aba0409c6" formatted="false">Sabitleme: açık</string>
+    <string name="imito_l_826ebc1007c3" formatted="false">Sabitleme: kapalı</string>
+    <string name="imito_l_02206a295efb" formatted="false">Karakter dili</string>
+    <string name="imito_l_cde31665674a" formatted="false">Görevi sohbete ekle</string>
+    <string name="imito_l_b94639b25e14" formatted="false">Binekten in</string>
+    <string name="imito_l_b56af9edf975" formatted="false">Sinematiği atla</string>
+    <string name="imito_l_0487472135c5" formatted="false">Eşya ayrıntıları / karşılaştır</string>
+    <string name="imito_l_05dacf14ef51" formatted="false">Kullan / kuşan</string>
+    <string name="imito_l_6ecc3df6bffd" formatted="false">Taşı</string>
+    <string name="imito_l_2ec1e2815946" formatted="false">Sat</string>
+    <string name="imito_l_a0499725f37b" formatted="false">Hızlı yuvaya ata</string>
+    <string name="imito_l_ef4221ef570d" formatted="false">Büyü yuvasına ata</string>
+    <string name="imito_l_9ac0f63014cf" formatted="false">Kontrollere ata</string>
+    <string name="imito_l_d3396c176974" formatted="false">Sohbete bağlantı ekle</string>
+    <string name="imito_l_1bded57a4b12" formatted="false">Kuşanılan eşyayı taşı</string>
+    <string name="imito_l_36a06330afab" formatted="false">Mücevher yerleştir</string>
+    <string name="imito_l_c0611842c7e3" formatted="false">Kuşanılan eşya</string>
+    <string name="imito_l_abb8fd53815a" formatted="false">Seçili eşya</string>
+    <string name="imito_l_613efb765fea" formatted="false">Şu anda kuşanılan</string>
+    <string name="imito_l_451b37c93f38" formatted="false">Seçili yuvayı temizle</string>
+    <string name="imito_l_2c338eb5798a" formatted="false">İkinci büyü sırası</string>
+    <string name="imito_l_ae368bdbbfb8" formatted="false">Kaydet ve yeniden yükle</string>
+    <string name="imito_l_eef8b44e9bc7" formatted="false">Uygula ve arayüzü yenile</string>
+    <string name="imito_l_49ba63e89af6" formatted="false">Hareket</string>
+    <string name="imito_l_9ee0ca3e24d6" formatted="false">Zıpla</string>
+    <string name="imito_l_978354db0c00" formatted="false">Hedef</string>
+    <string name="imito_l_33beb414f967" formatted="false">Otomatik koşu</string>
+    <string name="imito_l_00417195b1e2" formatted="false">Küçült</string>
+    <string name="imito_l_b05e2520a37f" formatted="false">Büyüt</string>
+    <string name="imito_l_90fade6fb78e" formatted="false">Aynala</string>
+    <string name="imito_l_2e2a17849c24" formatted="false">Düzeni sıfırla</string>
+    <string name="imito_l_35b9edf8ce49" formatted="false">Düzen kopyası oluştur</string>
+    <string name="imito_l_3c9cf03b4f6d" formatted="false">Düzen kopyasını geri yükle</string>
+    <string name="imito_l_a1830ef94534" formatted="false">Düzen yuvası 1</string>
+    <string name="imito_l_ba5eff4282fe" formatted="false">Düzen yuvası 2</string>
+    <string name="imito_l_0fdad8225d9a" formatted="false">Düzen yuvası 3</string>
+    <string name="imito_l_3385542543ec" formatted="false">Düzen kopyalarını saklamak için kaydet.</string>
+    <string name="imito_l_86a79b84f0b3" formatted="false">Taşımak için sürükle. Boyutunu değiştirmek için bir kontrole dokun.</string>
+    <string name="imito_l_a6c7a84baa67" formatted="false">Bitir</string>
+    <string name="imito_l_cae7d57bc067" formatted="false">Durdur</string>
+    <string name="imito_l_3420ac0cbf90" formatted="false">WoW Imito\'ya hoş geldin</string>
+    <string name="imito_l_8eab0f09df01" formatted="false">Deneyim</string>
+    <string name="imito_l_560d13bb951c" formatted="false">Bağlan ve oyna</string>
+    <string name="imito_l_cdb0d49d4452" formatted="false">Başlatmayı tekrar dene</string>
+    <string name="imito_l_623b3f16d237" formatted="false">Bir kez giriş yapın. Giriş bilgileriniz bu cihazda güvenle saklanır; Oyna düğmesi karakter seçimini açar.</string>
+    <string name="imito_l_d09d52de75d4" formatted="false">WoW Imito – dokunmatik arayüz</string>
+    <string name="imito_l_92d9f0b7b3ba" formatted="false">4 yönlü dönüş çubuğu</string>
+    <string name="imito_l_a754adf9bab3" formatted="false">Sohbeti sabitle</string>
+    <string name="imito_l_ab675d0abfe7" formatted="false">Sabitlenmiş sohbet</string>
+    <string name="imito_l_5cbce0f88013" formatted="false">Varsayılan boyut</string>
+    <string name="imito_l_8bb1aac84839" formatted="false">Boyutunu değiştirmek için bir kontrole dokunun.</string>
+    <string name="imito_l_24bfe67c862d" formatted="false">Yürü / koş</string>
+    <string name="imito_l_7ac9a5987d0d" formatted="false">%s: |cffffd56a%s|r</string>
+    <string name="imito_l_a57b08a480b8" formatted="false">Önceki</string>
+    <string name="imito_l_64aee8c6cbd0" formatted="false">Oyuncu</string>
+    <string name="imito_l_e84b48b5ab15" formatted="false">Eşya ayrıntıları</string>
+    <string name="imito_l_e87c3e4e4316" formatted="false">Erişime izin ver</string>
+    <string name="imito_l_30cbaeca91c8" formatted="false">Bu klasörü kullan</string>
+    <string name="imito_l_330cc4388c52" formatted="false">Varsayılan sunucuyu kullan</string>
+    <string name="imito_l_d8b8392e2c54" formatted="false">Tekrar dene</string>
+    <string name="imito_l_2a6f7e3ba15d" formatted="false">Dosyayı kaydet</string>
+    <string name="imito_l_ade4b0ac61fa" formatted="false">Üye listesini ve bilgilerini görmek için bir loncaya katılın.</string>
+    <string name="imito_l_ed662ee3509a" formatted="false">İlk başarımınızı kazandığınızda başarımlar ekranı açılır.</string>
+    <string name="imito_l_bb47773a6a64" formatted="false">%s, %s. seviyede açılır.</string>
+    <string name="imito_l_3fcc798fd988" formatted="false">CPU komut çevirisi seçeneği geçersiz.</string>
+    <string name="imito_l_d862c7a8a3a7" formatted="false">Doku uyumluluğu seçeneği geçersiz.</string>
+    <string name="imito_l_5408534ad6af" formatted="false">İsteğe bağlı eklenti geçersiz.</string>
+    <string name="imito_l_8d0531f61425" formatted="false">Büyü 1</string>
+    <string name="imito_l_c0f10c231aaa" formatted="false">Büyü 2</string>
+    <string name="imito_l_c23328e40095" formatted="false">Büyü 3</string>
+    <string name="imito_l_20938e45298f" formatted="false">Büyü 4</string>
+    <string name="imito_l_5ced119e8fd0" formatted="false">Büyü 5</string>
+    <string name="imito_l_0dc1cbd0cf0c" formatted="false">Büyü 6</string>
+    <string name="imito_l_2b47ff5f9de2" formatted="false">Büyü 7</string>
+    <string name="imito_l_c87402dd5d2b" formatted="false">Büyü 8</string>
+    <string name="imito_l_7381f44c9b65" formatted="false">Büyü 9</string>
+    <string name="imito_l_f10938058d8a" formatted="false">Büyü 10</string>
+    <string name="imito_l_c51665bc6d32" formatted="false">Büyü 11</string>
+    <string name="imito_l_c5ddfeffb275" formatted="false">Eşya 1</string>
+    <string name="imito_l_0a937478f9bd" formatted="false">Eşya 2</string>
+    <string name="imito_l_aabe5e23ad25" formatted="false">Eşya 3</string>
+    <string name="imito_l_6e09cb3f01d2" formatted="false">Büyü kitabında öğrendiğin etkin bir büyüye dokun.\n\nArdından atamak için parlayan büyü yuvasına dokun. Dolu bir yuvanın atamasını da değiştirebilirsin.</string>
+    <string name="imito_l_c66b4139d6d8" formatted="false">Büyü kitabını kapat; eylem düzenleyicisi açıksa Bitti\'ye dokun. Büyü yapmak için dolu yuvaya dokun.\n\nAtamayı kaldırmak için Menü &gt; Eylem yuvalarını düzenle yolunu aç, yuvayı seç ve Seçili yuvayı temizle\'ye dokun.\n\nBüyüyü unutmamış olursun.</string>
+    <string name="imito_l_325240f00a48" formatted="false">Sayfaları değiştirmek için A / B / C\'ye dokun.\n\nBüyüler ve üç eşya yuvası birlikte değişir.</string>
+    <string name="imito_l_30d849097a66" formatted="false">İkinci büyü sırasının iki ayarını da dene: ek yuvaları gizle ve yeniden göster. Atadığın büyüler kayıtlı kalır.\n\nSonra bir veya iki sırayı görünür bırakıp Kaydet ve yeniden yükle\'ye dokun.</string>
+    <string name="imito_l_8e9d82206ef8" formatted="false">Şimdi Çantalar düğmesine dokun.\n\nEnvanteri kullanırken büyü kontrollerin kullanılabilir durumda kalır.</string>
+    <string name="imito_l_4da0895bef55" formatted="false">Eylemlerini açmak için çantadaki bir eşyaya dokun.\n\nEşya ayrıntıları / Karşılaştır, özellikleri takılı ekipmanının yanında gösterir.\nKullan / Kuşan eşyayı kullanır veya takar.\nTaşı eşyayı imlece alır. Tüccarda Sat seçeneği de vardır.</string>
+    <string name="imito_l_18f20c89aadf" formatted="false">1. Çantaları aç ve yiyecek ya da kullanılabilir bir eşyaya dokun.\n2. Hızlı yuvaya ata\'yı seç.\n3. Üç eşya yuvasından birini seç.\n\nŞimdi bir tane atamayı dene. Yiyecekler büyü yuvalarına değil, buraya yerleştirilir.</string>
+    <string name="imito_l_5222507ba9b4" formatted="false">Eşyayı kullanmak için dolu eşya yuvasına dokun.\n\nEşyayı sonraya saklamak istiyorsan Atla\'ya dokun.</string>
+    <string name="imito_l_6a5acd35c7f0" formatted="false">1. Bir makro oluştur ve kaydet.\n2. Makroyu seçip Kontrollere ata\'ya (veya Büyü yuvasına ata\'ya) dokun.\n3. Bir büyü yuvasına dokun.\n\nŞimdi dene veya makro kullanmıyorsan bu adımı atla.</string>
+    <string name="imito_l_a677594ccdcb" formatted="false">Sohbet\'e, ardından klavyeyi açmak için Yaz\'a dokun.\n\nParlayan sohbet düğmesi okunmamış özel, grup veya lonca mesajı olduğunu gösterir.</string>
+    <string name="imito_l_5a968df4b2a0" formatted="false">Bir eşyanın eylemlerini aç ve Sohbette bağlantı ver\'i seç.\n\nBu, bağlantıyı yalnızca taslağına ekler; göndermez.</string>
+    <string name="imito_l_a2f59e7ab0ef" formatted="false">Sosyal listeni görmek için Menü &gt; Arkadaşlar yolunu aç.\n\nGrup ve baskın seçeneklerine Menü\'den de ulaşabilirsin.</string>
+    <string name="imito_l_38d9ec916219" formatted="false">Ad alanına dokun ve makrona Deneme gibi kısa bir ad ver.</string>
+    <string name="imito_l_56ac7ceb07df" formatted="false">Makro için bir simgeye dokun.</string>
+    <string name="imito_l_1c2f687a8ce1" formatted="false">Makroyu oluşturmak için Tamam\'a dokun.</string>
+    <string name="imito_l_1dbdc229033a" formatted="false">Yeni\'ye dokunarak makro oluştur veya mevcut bir makro seç.</string>
+    <string name="imito_l_816197566493" formatted="false">Bu alıştırmayı atlayabilirsin.</string>
+    <string name="imito_l_a04e377eecde" formatted="false">Komut alanına dokun ve makronu gir.</string>
+    <string name="imito_l_6d9f5a7fc100" formatted="false">Denemek için /stopcasting, o anda yaptığın büyüyü iptal eden bir düğme oluşturur.</string>
+    <string name="imito_l_22ccd2905224" formatted="false">«%s» öğesine dokun.\n\nBüyü yuvasını seçmeden önce makro kaydedilir.</string>
+    <string name="imito_l_6b3997514142" formatted="false">Parlayan Sohbet düğmesine dokun.</string>
+    <string name="imito_l_ed40dc1102a2" formatted="false">Klavyeyi açmak için Yaz\'a dokun.</string>
+    <string name="imito_l_16bef83c2d87" formatted="false">Öğretici herhangi bir mesaj göndermez.</string>
+    <string name="imito_l_2b3c45d98bc5" formatted="false">İki ayarı da denedin. Bir veya iki büyü sırasını görünür bırak, ardından Kaydet ve yeniden yükle\'ye dokun. Gizli yuvalar büyülerini korur.</string>
+    <string name="imito_l_2390a2d3968f" formatted="false">Ek yuvaları gizlemek için İkinci büyü sırasını kapat.</string>
+    <string name="imito_l_45c9b4719b40" formatted="false">Ek yuvaları göstermek için İkinci büyü sırasını aç.</string>
+    <string name="imito_l_63fb8c634055" formatted="false">Gizli yuvalar atanan büyüleri korur. Kaydetmeden önce iki ayarı da dene.</string>
+    <string name="imito_l_c69eff79fa49" formatted="false">Yeni boyutu korumak için Kaydet ve yeniden yükle\'ye dokun. Rehber yükleme sonrası devam eder.</string>
+    <string name="imito_l_9356efbb93ad" formatted="false">Düğmeleri yeniden boyutlandırmak için «%s» öğesine bir kez dokun.\n\nHareket çubuğu boyutunu korur.</string>
+    <string name="imito_l_a9d579182e34" formatted="false">Yeni konumu korumak için Kaydet ve yeniden yükle\'ye dokun. Rehber yükleme sonrası devam eder.</string>
+    <string name="imito_l_e31cd67e5fc8" formatted="false">Parlayan Hareket kontrolünü rahat bir konuma sürükle.</string>
+    <string name="imito_l_b3e342ebe766" formatted="false">İlerlemen ve dinlenme bonusun burada görünür.</string>
+    <string name="imito_l_7684c0d6a0c2" formatted="false">Ayrıntıları kapatmak için XP çubuğuna tekrar dokun.</string>
+    <string name="imito_l_a6049a3be46b" formatted="false">Bunlar karakterinin özel kontrolleridir.</string>
+    <string name="imito_l_3755f17ea0e0" formatted="false">Paneli kapatmak için sınıf / evcil hayvan düğmesine tekrar dokun.</string>
+    <string name="imito_l_32ed3d742d78" formatted="false">Önce eylem düzenlemeyi bitirmek için Bitti\'ye dokun.</string>
+    <string name="imito_l_1d1b9557700f" formatted="false">Kontrolleri görmek için pencerenin X\'ine dokun.</string>
+    <string name="imito_l_275c47fd9fa7" formatted="false">Önce haritadan dönmek için Kapat\'a dokun.</string>
+    <string name="imito_l_16584052fd33" formatted="false">Tamam</string>
+    <string name="imito_l_83b12c2216ef" formatted="false">Temizle</string>
+    <string name="imito_l_31e06f7d89fe" formatted="false">sohbet</string>
+    <string name="imito_l_32b9ad6bde35" formatted="false">büyü kitabı</string>
+    <string name="imito_l_9fcb84022cc3" formatted="false">makro penceresi</string>
+    <string name="imito_l_9efc55642d5e" formatted="false">görev günlüğü</string>
+    <string name="imito_l_1b381334cb8c" formatted="false">Önce Kapat / X\'e dokunarak «%s» penceresini kapat.</string>
+    <string name="imito_l_7db9f52590a6" formatted="false">Vurgulanan «%s» öğesine dokun.</string>
+    <string name="imito_l_85ca9170c71f" formatted="false">«%s» öğesini bulmak için menüde yukarı kaydır.</string>
+    <string name="imito_l_93d7c08384fc" formatted="false">«%s» öğesini bulmak için menüde aşağı kaydır.</string>
+    <string name="imito_l_cc369add5146" formatted="false">Parlayan Menü düğmesine dokun.</string>
+    <string name="imito_l_c95a55c31288" formatted="false">Büyüyü atamak için parlayan büyü yuvasına dokun.</string>
+    <string name="imito_l_ea6e273d6b7e" formatted="false">Makroyu atamak için parlayan büyü yuvasına dokun.</string>
+    <string name="imito_l_0b4bf6a9ada7" formatted="false">Büyün seçildi. Parlayan yuvayı görmek için X\'e dokun.</string>
+    <string name="imito_l_62684009faa1" formatted="false">Makron seçildi. Parlayan yuvayı görmek için X\'e dokun.</string>
+    <string name="imito_l_026d0f237748" formatted="false">Önce sohbeti kapatmak için Kapat\'a dokun.</string>
+    <string name="imito_l_986f21cda46f" formatted="false">Menüyü kapatıp kontrollere dönmek için Menü\'ye tekrar dokun.</string>
+    <string name="imito_l_984eebfc2d3d" formatted="false">Büyüyü yapmadan seçmek için Büyü ata\'ya dokun.</string>
+    <string name="imito_l_7d50b109e9ed" formatted="false">Seçmek için öğrendiğin etkin bir büyüye dokun.</string>
+    <string name="imito_l_b24214e76c2b" formatted="false">Yuvayı boşaltmadan önce tuttuğun büyüyü bırakmak için Bitti\'ye dokun.</string>
+    <string name="imito_l_b926a303ba13" formatted="false">Büyü kitabının X\'ine dokun. Eylem düzenleyicisini açık bırak.</string>
+    <string name="imito_l_ce3651752ea2" formatted="false">Seçili yuvanın atamasını kaldırmak için Temizle\'ye dokun.</string>
+    <string name="imito_l_eef14a5c5834" formatted="false">Öğrendiğin büyü sende kalır.</string>
+    <string name="imito_l_55a3528e7ec8" formatted="false">Seçmek için dolu bir büyü yuvasına dokun.</string>
+    <string name="imito_l_41f3713a3583" formatted="false">Eylem düzenleyicisi açık olduğu için büyü yapmadan yuvayı seçersin.</string>
+    <string name="imito_l_efe278dc05f3" formatted="false">Kapat\'a dokun, ardından çantalarını aç.</string>
+    <string name="imito_l_04c28bb656aa" formatted="false">Eşya özellikleri burada görünür. Ekipmanı takılı olanla karşılaştırabilirsin.</string>
+    <string name="imito_l_0651696b980a" formatted="false">Bitirdiğinde Kapat\'a dokun.</string>
+    <string name="imito_l_649277a64275" formatted="false">Bir eşya yuvası seç. A, B ve C üç sayfandır.</string>
+    <string name="imito_l_642e4e1c9a34" formatted="false">Eşyayı taslağa eklemek için Sohbette bağlantı ver\'e dokun.</string>
+    <string name="imito_l_3953c8712997" formatted="false">Bir hızlı yuva seç. Sayfası ve yuva numarası düğmede gösterilir.</string>
+    <string name="imito_l_b6ce246015da" formatted="false">Eşya ayrıntıları / Karşılaştır\'a dokun.</string>
+    <string name="imito_l_7c7d658026b9" formatted="false">Hızlı yuvaya ata\'ya dokun.</string>
+    <string name="imito_l_a11e1e1547fd" formatted="false">Bu eşya atanamaz. İptal\'e dokun ve yiyecek ya da başka kullanılabilir bir eşya seç.</string>
+    <string name="imito_l_ae1aa0813210" formatted="false">Çantalar düğmesine dokun.</string>
+    <string name="imito_l_8a6c3af679ea" formatted="false">Eylem düzenlemeyi bitirmek için Bitti\'ye dokun, ardından Çantaları yeniden aç.</string>
+    <string name="imito_l_1c304f0cca84" formatted="false">Çantalarındaki bir eşyaya dokun.</string>
+    <string name="imito_l_e8cd7a7867f0" formatted="false">Çantalarındaki yiyeceğe, iksire veya başka kullanılabilir bir eşyaya dokun.</string>
+    <string name="imito_l_d4aa5d2811e7" formatted="false">Çantaların boşsa Atla\'ya dokun.</string>
+    <string name="imito_l_276c37294b36" formatted="false">|cffffd67bOyun çubuğunu sürükle|r ve birkaç adım yürü.\n\nDurmak için |cffb7cbd9bırak|r.</string>
+    <string name="imito_l_29637856ea9d" formatted="false">Kamerayı döndürmek için |cffffd67bdünyadaki boş bir alanda sürükle|r. Şimdi dene.\n\nKamerayı yaklaştırmak veya uzaklaştırmak için |cffffd67biki parmağını|r açıp kapat.</string>
+    <string name="imito_l_64eae0179170" formatted="false">Zıplamak için |cff9edbffmavi oka|r dokun.</string>
+    <string name="imito_l_9123d4dc1356" formatted="false">Yakındaki düşmanı seçmek için |cffff9f8fkırmızı hedefe|r veya dünyadaki bir NPC\'ye dokun.\n\nEtkileşim kurmak, görev ya da dükkân açmak için |cffffd67bNPC\'ye çift dokun|r.</string>
+    <string name="imito_l_0024009deb11" formatted="false">Oyun çubuğunu tutmadan ilerlemek için |cffffd67bOtomatik koşu|r düğmesine dokun.</string>
+    <string name="imito_l_303a556f8b64" formatted="false">Yürüyüş ve koşu arasında geçmek için |cffffd67bW / R|r düğmesine dokun.</string>
+    <string name="imito_l_85237b5c9fe4" formatted="false">Durmak için |cffffd67bOtomatik koşu|r düğmesine tekrar dokun.</string>
+    <string name="imito_l_69f2bbead057" formatted="false">Önceki hareket biçimine dönmek için |cffffd67bW / R|r düğmesine tekrar dokun.</string>
+    <string name="imito_l_a3298758e916" formatted="false">|cff7ce6a0Aferin! Sonraki adıma geçiliyor…|r</string>
+    <string name="imito_l_b69a0d5234da" formatted="false">|cffffd67bBu adımı dene veya devam etmek için Atla\'ya dokun.|r</string>
+    <string name="imito_l_3b8059b41830" formatted="false">Eğitimi sıfırla</string>
+    <string name="imito_l_2af31f69caed" formatted="false">Karakterini hareket ettir</string>
+    <string name="imito_l_19f9c9778a7d" formatted="false">Etrafına bak</string>
+    <string name="imito_l_a141a1cccae2" formatted="false">Bir hedef seç</string>
+    <string name="imito_l_1f76822bc231" formatted="false">Hareket etmeye devam et</string>
+    <string name="imito_l_aa6cc1255ae1" formatted="false">Yürü veya koş</string>
+    <string name="imito_l_ed9526404ea9" formatted="false">İlk büyünü ata</string>
+    <string name="imito_l_8b4626b78cbb" formatted="false">Yuvadan bir büyüyü kaldır</string>
+    <string name="imito_l_9770bc978215" formatted="false">Üç eylem seti</string>
+    <string name="imito_l_39d5ca2c0803" formatted="false">İkinci büyü sırasını açıp kapat</string>
+    <string name="imito_l_36bf0ec39528" formatted="false">Çantalarını aç</string>
+    <string name="imito_l_c1292308795f" formatted="false">Ekipmanı incele ve karşılaştır</string>
+    <string name="imito_l_2fb58b9e2f1a" formatted="false">Yiyecek, iksir ve diğer eşyalar</string>
+    <string name="imito_l_95af14b1c98c" formatted="false">Hızlı eşyalarını kullan</string>
+    <string name="imito_l_7bd0c547f601" formatted="false">Bir makro ata</string>
+    <string name="imito_l_2e72bb4052a6" formatted="false">Sohbeti aç ve yaz</string>
+    <string name="imito_l_fec15abd0fc2" formatted="false">Sohbete eşya bağlantısı ekle</string>
+    <string name="imito_l_419887bddcce" formatted="false">Arkadaşlar ve grup</string>
+    <string name="imito_l_bf4643db6317" formatted="false">Oyun menün</string>
+    <string name="imito_l_6f5b8a5b0c28" formatted="false">Oyun çubuğunu taşı</string>
+    <string name="imito_l_dfef4b84b55e" formatted="false">Kontrollerini yeniden boyutlandır</string>
+    <string name="imito_l_0eea96c0b828" formatted="false">Görev günlüğünü bul</string>
+    <string name="imito_l_f5987201727b" formatted="false">Görev günlüğünü kapat</string>
+    <string name="imito_l_8e15f62c684e" formatted="false">Dünya haritasını aç</string>
+    <string name="imito_l_2a25dd7fb517" formatted="false">Haritayı keşfet</string>
+    <string name="imito_l_184596c6f272" formatted="false">Sınıf ve evcil hayvan kontrolleri</string>
+    <string name="imito_l_cfba76de8442" formatted="false">Hazırsın</string>
+    <string name="imito_l_20b232c5b955" formatted="false">Yapay zekâ destekli çeviriler hata içerebilir. Yanlış ifadeleri Sorun bildir veya GitHub issue üzerinden bildir.</string>
+    <string name="imito_l_d24df298dd44" formatted="false">Şimdi Menü\'ye dokun. Daha fazlasını görmek için listeyi kaydır.\n\nBuradan eklentileri, Dokunmatik Arayüzü, büyüleri, yetenekleri, görevleri, haritayı, meslekleri ve oyun sürümündeki diğer özellikleri açabilirsin.</string>
+    <string name="imito_l_8ed48b75fe0c" formatted="false">Hareket kontrolünü rahat bir konuma sürükle ve Kaydet\'e dokun.\n\nŞimdi taşımayı dene. Kaydedilen konum yeniden başlatınca da korunur.</string>
+    <string name="imito_l_40c6e61ae680" formatted="false">Diğer ayarlar için Menü &gt; Dokunmatik Arayüzü aç.\n\nKüçült / Büyüt düğme boyutunu değiştirir. Her kontrolü ayrı ayrı sürükle veya Aynala ve Düzeni sıfırla\'yı kullan.\n\nDeğişiklikleri korumak için Kaydet\'e dokun.</string>
+    <string name="imito_l_7291c6a26cf8" formatted="false">Görev günlüğü kabul ettiğin görevleri listeler. Okumak, hedeflerini takip etmek veya bırakmak için bir görev seç.</string>
+    <string name="imito_l_0af7e426b97c" formatted="false">Dünyaya dönmek için görev günlüğündeki X\'e dokun.</string>
+    <string name="imito_l_7eb35f8d1d63" formatted="false">Oyun menüsünden dünya haritasını aç.</string>
+    <string name="imito_l_5aefc217bea9" formatted="false">Haritayı yakınlaştırıp uzaklaştırmak için iki parmağını açıp kapat, kaydırmak için sürükle.\n\nBitirdiğinde haritanın Kapat düğmesine dokun.</string>
+    <string name="imito_l_98c775d23f35" formatted="false">Sonraki seviyeye ilerlemeni görmek için XP çubuğuna dokun.</string>
+    <string name="imito_l_3df69c369a70" formatted="false">Kontrollerini açmak için sınıf / evcil hayvan düğmesine dokun.</string>
+    <string name="imito_l_0d5540d00791" formatted="false">Tek dokunuş = sol tıklama.\nÇift dokunuş = sağ tıklama.\nYakınlaştırmak için iki parmağını birbirinden uzaklaştır.\nUzaklaştırmak için birbirine yaklaştır.\n\nMenü &gt; Dokunmatik Arayüz &gt; Eğitimi başlat yolundan bu rehberi yeniden başlatabilirsin.\n\nAzeroth\'ta iyi eğlenceler!</string>
+    <string name="imito_l_1810407f5ab7" formatted="false">Hızlı eylemler</string>
+    <string name="imito_l_44f1a0c64c53" formatted="false">Odağı ayarla</string>
+    <string name="imito_l_3a41ec8fd827" formatted="false">Öğrenilmiş binek yok</string>
+    <string name="imito_l_272fe7c36d40" formatted="false">Boş karakter makrosu yuvası yok.</string>
+    <string name="imito_l_766e174b6856" formatted="false">Odak makrosu oluşturulamadı.</string>
+    <string name="wrathrt_phase_preparing" formatted="false">Oyunun hazırlanıyor</string>
+    <string name="wrathrt_phase_downloading" formatted="false">Oyun dosyaları indiriliyor</string>
+    <string name="wrathrt_phase_verifying" formatted="false">Oyun dosyaları kontrol ediliyor</string>
+    <string name="wrathrt_phase_installing" formatted="false">Kurulum tamamlanıyor</string>
+    <string name="wrathrt_phase_paused" formatted="false">İndirme duraklatıldı</string>
+    <string name="wrathrt_phase_interrupted" formatted="false">İndirme kesildi</string>
+    <string name="wrathrt_phase_error" formatted="false">Oyun indirilemiyor</string>
+    <string name="wrathrt_eta_pending" formatted="false">Kalan süre hesaplanıyor…</string>
+    <string name="wrathrt_eta_short" formatted="false">Bir dakikadan az kaldı</string>
+    <string name="wrathrt_eta_minutes" formatted="false">Yaklaşık %1$d dk kaldı</string>
+    <string name="wrathrt_eta_hours" formatted="false">Yaklaşık %1$d sa %2$d dk kaldı</string>
+    <string name="wrathrt_play" formatted="false">OYNA</string>
+    <string name="wrathrt_account" formatted="false">Oyun dosyaları</string>
+    <string name="wrathrt_continue" formatted="false">SÜRDÜR</string>
+    <string name="wrathrt_launching" formatted="false">WoW Imito açılıyor</string>
+    <string name="wrathrt_start_failed" formatted="false">Oyun başlatılamadı. Tekrar dene.</string>
+    <string name="wrathrt_graphics_prepare_failed" formatted="false">Grafik sürücüsü hazırlanamadı. Tekrar dene.</string>
+    <string name="wrathrt_touch_help" formatted="false">Oyunun giriş ekranında giriş yap. Yazmak için hesap veya şifre alanına dokun. Android Geri düğmesi klavyeyi kapatır.\n\nOyun çubuğuyla hareket et. Kamerayı döndürmek için dünyadaki boş bir alanda sürükle. Hedef seçmek için dokun, etkileşim için çift dokun. Hedef ile düşman değiştir, Zıpla ile zıpla.\n\nA / B / C eylem sayfalarını değiştirir. Öğrenilen büyüleri, meslek yeteneklerini ve makroları büyü yuvalarına ata. Yiyecek, iksir ve diğer kullanılabilir eşyaları üç hızlı eşya yuvasına koy. Atamaları çatışma dışında düzenle.\n\nOyun pencereleri ve dokunmatik ayarlar için Menü\'yü aç. Klavye için Sohbet\'i, sonra Yaz\'ı aç. Listeleri ve görev metinlerini kaydır. Menü &gt; Dokunmatik Arayüz &gt; Eğitimi başlat yolundan rehberi yeniden başlat.</string>
+    <string name="tour_official_download_body" formatted="false">Resmi kaynağından indirmek için desteklenen bir istemci seç. Uygulama önce istemcinin zaten bulunup bulunmadığını kontrol eder. İndirme arka planda sürer.</string>
+    <string name="imito_distribution_title" formatted="false">Bu uygulama hakkında</string>
+    <string name="imito_distribution_notice" formatted="false">Bu uygulama oyun dosyalarını içermez. Oyun dosyaları bölümünde mevcut bir istemciyi seçebilir, doğrudan ZIP bağlantısı kullanabilir veya desteklenen istemcileri resmi kaynaklarından indirebilirsin.\n\nÜçüncü taraf bileşenler kendi lisanslarını ve atıflarını korur.</string>
+    <string name="wow_play" formatted="false">Oyna</string>
+    <string name="wow_use_this_folder" formatted="false">Bu klasörü kullan</string>
+    <string name="wow_status_select_folder" formatted="false">Oyun dosyaları üzerinden WoW istemcini seç.</string>
+    <string name="wow_resolution" formatted="false">Oyun çözünürlüğü</string>
+    <string name="wow_save" formatted="false">Kaydet</string>
+    <string name="wow_download_note" formatted="false">Oyun dosyaları bölümünde telefondaki veya SD karttaki istemciyi seç, desteklenen bir istemciyi indir ya da doğrudan ZIP bağlantısı gir.</string>
+    <string name="wow_help_title" formatted="false">WoW Imito dokunmatik kontrolleri</string>
+    <string name="wow_close" formatted="false">Kapat</string>
+    <string name="remove" formatted="false">Kaldır</string>
+    <string name="shortcuts" formatted="false">Kısayollar</string>
+    <string name="starting_up" formatted="false">Başlatılıyor…</string>
+    <string name="keyboard" formatted="false">Klavye</string>
+    <string name="ok" formatted="false">Tamam</string>
+    <string name="cancel" formatted="false">İptal</string>
+    <string name="settings" formatted="false">Ayarlar</string>
+    <string name="enable" formatted="false">Etkinleştir</string>
+    <string name="options" formatted="false">Seçenekler</string>
+    <string name="export" formatted="false">Dışa aktar</string>
+    <string name="reset" formatted="false">Sıfırla</string>
+    <string name="language" formatted="false">Dil</string>
+    <string name="player" formatted="false">Oyuncu</string>
+</resources>

@@ -1,0 +1,7 @@
+# WoW Imito 1.5.19
+
+- WoW Forever – naprawiono błąd dotykowego paska akcji, przez który przyciski mogły przestać reagować po przełączeniu między A, B i C lub po rozpoczęciu walki.
+- Klasyczne klienty – w dwóch zgłoszonych konfiguracjach sterowników dla Adreno 710 i 730 tryb automatyczny po udanej kontroli grafiki wypróbuje dołączony sterownik Turnip. Ta próba nadal używa DXVK 1.10.3.
+- WoW Vanilla i TBC – naprawiono problem ze zgodnością Lua w diagnostyce Imito Touch UI, który uniemożliwiał wczytanie skryptu w Vanilla.
+- Zgłoszenia lepiej rozpoznają błędy chronionych akcji w WoW Forever, a dla objętych zmianą profili Adreno podają wynik testu Turnip i poziom trybu awaryjnego.
+- Na GitHubie pojawiły się odpowiedzi na pytania o instalację, logowanie i bezpieczeństwo oraz filmy o konfiguracji i obsłudze Touch UI z napisami we wszystkich 11 językach.

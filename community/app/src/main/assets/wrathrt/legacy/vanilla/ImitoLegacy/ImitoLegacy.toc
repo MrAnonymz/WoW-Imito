@@ -1,0 +1,47 @@
+## Interface: 11200
+## Title: WoW Imito Touch UI
+## Notes: Touch controls for the original World of Warcraft client.
+## Author: WoW Imito
+## Version: 0.1.0
+## SavedVariablesPerCharacter: ImitoLegacyDB
+## SavedVariables: ImitoDiagnostics, ImitoDualAtlasAttempt, ImitoDualAtlasDockRequest, ImitoSharedLayoutCopy
+## OptionalDeps: Titan
+TouchContract.lua
+Core.lua
+Display.lua
+Language.lua
+Arabic.lua
+Localization.lua
+Video.lua
+LayoutEditor.lua
+TitanMobile.lua
+Compat.lua
+NativeBars.lua
+Experience.lua
+PinnedChat.lua
+Diagnostics.lua
+Vanilla.lua
+MenuHelp.lua
+Menu.lua
+ActionEditor.lua
+NativeScroll.lua
+NPC.lua
+Mobile.lua
+ClassBars.lua
+Map.lua
+Tracker.lua
+ItemChat.lua
+Social.lua
+DualHud.lua
+DualDisplay.lua
+Inventory.lua
+ItemDelete.lua
+ItemDetails.lua
+UI.lua
+Chat.lua
+TouchTutorial.lua
+TouchTutorialSteps.lua
+TouchTutorialHints.lua
+TouchTutorialView.lua
+TouchTutorialStorage.lua
+TouchTutorialFlow.lua

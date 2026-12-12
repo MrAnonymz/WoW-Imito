@@ -1,0 +1,25 @@
+# WoW Imito 1.5.4
+
+## Grafika i wydajność
+
+- Naprawiono synchronizację klatek Vulkan i zarządzanie zasobami graficznymi, które mogły powodować zawieszenie ekranu logowania lub gry, mimo że dźwięk nadal działał.
+- Naprawiono wyświetlanie nieaktualnych tekstur po ponownym utworzeniu powierzchni renderowania.
+- Ulepszono wybór i przywracanie Vulkan na odpowiednich urządzeniach z Mali, zachowując sprawdzanie wymaganych funkcji graficznych.
+- Klasyczne klienty wybierają teraz niższą rozdzielczość początkową na urządzeniach z mniejszą ilością RAM. Dotychczasowe ustawienia grafiki pozostają bez zmian.
+- Ograniczono zbędne sprawdzanie geometrii interfejsu dotykowego i przetwarzanie czatu w tle.
+
+## Interfejs dotykowy
+
+- Dodano przycisk mapy, który można przesuwać, w takim samym rozmiarze jak przyciski toreb, menu gry i czatu.
+- Przywrócono pasek narzędzi mapy w Forever z przyciskami przybliżania, oddalania, resetowania widoku i zamykania.
+- Poprawiono dopasowanie okna talentów i innych okien gry do ekranu oraz czytelność ich zawartości.
+- Ujednolicono wygląd ikon mapy, menu gry, czatu, chowania broni i toreb.
+- Ulepszono domyślny układ sterowania, umieszczając przełącznik chodu/biegu i przycisk chowania broni przy dolnej krawędzi. Elementy pozostają wyrównane po zmianie rozdzielczości.
+- Uzupełniono brakujące tłumaczenia elementów sterowania, ustawień układu, pól zaklęć i akcji w ekwipunku we wszystkich obsługiwanych językach.
+- Naprawiono znikanie elementów sterowania po śmierci, w pobliżu zwłok postaci lub przy wejściach do instancji.
+
+## Zgłoszenia
+
+- Do eksportowanych zgłoszeń dodano dokładniejsze dane diagnostyczne dotyczące testu grafiki i uruchamiania gry.
+- Zachowano automatyczne wysyłanie zgłoszeń, gdy usługa korzysta ze starszego formatu diagnostyki.
+- Naprawiono nieaktualne dane diagnostyczne uruchamiania i błędnie przypisane ustawienia w zgłoszeniach problemów.

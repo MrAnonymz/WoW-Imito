@@ -1,0 +1,32 @@
+<resources>
+    <string name="tour_welcome">WoW Imito’ya hoş geldin</string>
+    <string name="tour_welcome_body">WoW Imito’yu kullandığın için teşekkürler! Nelerin iyi çalıştığını veya neleri geliştirebileceğimizi bize iletmek için %1$s bölümünü açıp %2$s düğmesine dokun.</string>
+    <string name="tour_replay">Başlatıcı rehberi</string>
+    <string name="tour_client">WoW istemcin</string>
+    <string name="tour_client_body">Başlık ve arka plan, seçtiğin WoW istemcisine göre değişir.</string>
+    <string name="tour_files_body">Oyun dosyaları bölümünden cihazındaki istemci klasörünü ekleyebilirsin.</string>
+    <string name="tour_switch_body">Başlatmak istediğin WoW istemcisini seçmek için Oyna düğmesinin yanındaki oka dokun.</string>
+    <string name="tour_switch_empty">Bir istemci ekledikten sonra Oyna düğmesinin yanındaki okla istemci değiştirebilirsin.</string>
+    <string name="tour_play_body">Seçtiğin istemci hazır olduğunda Oyna düğmesine dokun.</string>
+    <string name="tour_eco_body">Kare hızını sınırlamak ve cihazın ısınmasını azaltmak için Eko modunu aç.</string>
+    <string name="tour_notes_body">Yenilikleri seçtiğin dilde okumak için uygulamanın sürüm numarasına dokun.</string>
+    <string name="tour_options_body">Seçeneklerden dili, grafikleri ve kontrolleri değiştirebilir veya bu rehberi yeniden açabilirsin.</string>
+    <string name="tour_report_body">Sorun yaşarsan seçenekleri aç ve sorun bildirme düğmesine dokun. Sorundan hemen önce ne olduğunu anlat.</string>
+    <string name="tour_choose_folder">Klasör seç</string>
+    <string name="tour_zip_title">ZIP bağlantısı</string>
+    <string name="tour_download_zip">ZIP indir</string>
+    <string name="tour_files_public_body">WoW istemcisi eklemek için oyun dosyalarını açın.</string>
+    <string name="tour_copy_body">Arama istemciyi bulamazsa klasörünü buradan seçin.</string>
+    <string name="tour_link_body">ZIP dosyasının doğrudan bağlantısını buraya yapıştırın.</string>
+    <string name="tour_download_body">Uygulama ZIP dosyasını indirip WoW-Imito/Client klasörüne çıkarır.</string>
+    <string name="tour_limit_body">Daha dengeli bir kare hızı ve daha az ısınma için 40 FPS öneririz. Sınırı daha sonra seçeneklerden değiştirebilirsin.</string>
+    <string name="files_find_installed">Yüklü istemcileri bul</string>
+    <string name="files_remove_download">İndirilen dosyaları kaldır</string>
+    <string name="files_on_device">Bu cihazda</string>
+    <string name="files_from_link">Bağlantıdan ZIP indir</string>
+    <string name="tour_device_body">Oyun zaten telefonda veya SD karttaysa buradan başlayın.</string>
+    <string name="tour_find_body">Telefonda ve SD kartta WoW istemcilerini arar.</string>
+    <string name="tour_zip_source_body">İstemcinin ZIP bağlantısı varsa bu seçeneği kullanın.</string>
+    <string name="files_local_help">Arşivden çıkarılan ve içinde oyun çalıştırma dosyası ile Data klasörü bulunan klasörü kullanın. Bu klasör telefonda veya SD kartta kalabilir.</string>
+    <string name="files_access_help">WoW Imito uygulamasının oyun dosyalarını okuyup güncelleyebilmesi için dosya erişimine izin verin.</string>
+</resources>

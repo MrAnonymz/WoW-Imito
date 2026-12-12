@@ -1,0 +1,5 @@
+# WoW Imito 1.5.10
+
+- In File di gioco ora puoi scegliere se usare una cartella sul dispositivo o scaricare il client da un link a un file ZIP.
+- La ricerca dei client installati ora controlla la memoria interna e le schede SD. Puoi anche scegliere manualmente la cartella del gioco.
+- La guida evidenzia un elemento alla volta e mostra dove scegliere la cartella, incollare il link allo ZIP e avviare il download.

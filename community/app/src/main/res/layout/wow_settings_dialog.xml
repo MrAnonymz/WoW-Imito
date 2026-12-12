@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" android:layout_width="match_parent" android:layout_height="match_parent" android:orientation="vertical" android:paddingHorizontal="20dp">
+    <LinearLayout android:id="@+id/ImitoSettingsHeader" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:gravity="center_vertical" android:paddingHorizontal="20dp" android:paddingTop="6dp" android:paddingBottom="8dp">
+        <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="@string/imito_l_d0db8b5e364b" android:fontFamily="@font/wow_friz" android:textSize="24sp" android:textColor="#E7C77E" android:accessibilityHeading="true" android:layout_marginEnd="16dp"/>
+        <Button android:id="@+id/BTImitoGameCrashReport" style="@style/ImitoSettingsAction" android:layout_width="wrap_content" android:minHeight="48dp" android:layout_marginBottom="0dp" android:background="@drawable/imito_report_button" android:text="@string/imito_l_53de38dec81e"/>
+        <Button android:id="@+id/ImitoSettingsClose" style="@style/ImitoSettingsAction" android:layout_width="wrap_content" android:minHeight="48dp" android:layout_marginStart="8dp" android:layout_marginBottom="0dp" android:text="@string/imito_l_7d9eb7acb13e"/>
+    </LinearLayout>
+    <HorizontalScrollView android:layout_width="match_parent" android:layout_height="wrap_content" android:scrollbars="none" android:fillViewport="true" android:layout_marginBottom="12dp">
+        <LinearLayout android:layout_width="wrap_content" android:layout_height="wrap_content" android:orientation="horizontal">
+            <Button android:id="@+id/ImitoSettingsGameTab" style="@style/ImitoSettingsTab" android:text="@string/imito_l_5c412a262086"/>
+            <Button android:id="@+id/ImitoSettingsGraphicsTab" style="@style/ImitoSettingsTab" android:text="@string/imito_l_a874fca87cdd"/>
+            <Button android:id="@+id/ImitoSettingsKeyboardTab" style="@style/ImitoSettingsTab" android:text="@string/imito_l_2316810a5de3"/>
+            <Button android:id="@+id/ImitoSettingsControllerTab" style="@style/ImitoSettingsTab" android:text="@string/imito_l_31df66dc9f06"/>
+            <Button android:id="@+id/ImitoSettingsSupportTab" style="@style/ImitoSettingsTab" android:text="@string/imito_l_be91940b79f4"/>
+        </LinearLayout>
+    </HorizontalScrollView>
+    <ScrollView android:id="@+id/ImitoSettingsScroll" android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1" android:fillViewport="true" android:clipToPadding="false" android:paddingBottom="8dp">
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical">
+            <LinearLayout android:id="@+id/ImitoSettingsGamePage" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical">
+                <Button android:id="@+id/BTImitoLanguage" style="@style/ImitoSettingsAction" android:text="@string/imito_l_a4fe65264ef7"/>
+                <Button android:id="@+id/BTImitoLauncherGuide" style="@style/ImitoSettingsAction" android:text="@string/tour_replay"/>
+                <TextView style="@style/ImitoSettingsHint" android:text="@string/imito_l_20b232c5b955"/>
+                <TextView style="@style/ImitoSettingsHint" android:text="@string/imito_l_3400d717d1e5"/>
+                <TextView style="@style/ImitoSettingsHeading" android:text="@string/imito_l_0e32a5bbc8e6"/>
+                <Button android:id="@+id/BTImitoFindClients" style="@style/ImitoSettingsAction" android:text="@string/imito_l_8bf716b1267e"/>
+                <Button android:id="@+id/BTImitoClientUpdates" style="@style/ImitoSettingsAction" android:text="@string/imito_l_bcbabf142675"/>
+                <Button android:id="@+id/BTServerAccount" style="@style/ImitoSettingsAction" android:text="Game account" android:visibility="gone" />
+        <Button android:id="@+id/BTPublicRealm" style="@style/ImitoSettingsAction" android:text="@string/imito_l_4e1c5c5010c0"/>
+                <Switch android:id="@+id/ImitoCoa64Launch" style="@style/ImitoSettingsSwitch" android:visibility="gone"/>
+                <Button android:id="@+id/BTImitoManageAddons" style="@style/ImitoSettingsAction" android:text="@string/imito_l_416af2eda28e"/>
+                <LinearLayout android:id="@+id/ImitoForeverAccounts" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:visibility="gone">
+                    <TextView style="@style/ImitoSettingsHeading" android:text="@string/imito_l_fb1c9bb29360"/>
+                    <Button android:id="@+id/BTImitoForeverSwitchAccount" style="@style/ImitoSettingsAction" android:text="@string/imito_l_9793dc5d2828"/>
+                    <Button android:id="@+id/BTImitoForeverSignOut" style="@style/ImitoSettingsAction" android:text="@string/imito_l_169ddbe5f0a8"/>
+                    <TextView style="@style/ImitoSettingsHint" android:text="@string/imito_l_256c5c044b73"/>
+                </LinearLayout>
+                <Switch android:id="@+id/ImitoAutoFindClients" style="@style/ImitoSettingsSwitch" android:text="@string/imito_l_e8ec0d9d0dcf"/>
+                <TextView style="@style/ImitoSettingsHint" android:text="@string/imito_l_e93d39dd0728"/>
+            </LinearLayout>
+            <LinearLayout android:id="@+id/ImitoSettingsGraphicsPage" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:visibility="gone">
+                <TextView style="@style/ImitoSettingsHeading" android:text="@string/imito_l_e660f8034378"/>
+                <Button android:id="@+id/BTImitoForeverDriver" style="@style/ImitoSettingsAction" android:visibility="gone"/>
+                <Button android:id="@+id/BTImitoEcoFps" style="@style/ImitoSettingsAction" android:text="Eco limit: 40 FPS"/>
+                <TextView style="@style/ImitoSettingsHint" android:text="@string/imito_l_a2ce5fe8cf61"/>
+                <Button android:id="@+id/BTImitoResolution" style="@style/ImitoSettingsAction" android:text="@string/imito_l_8dc4d9048323"/>
+                <Switch android:id="@+id/ImitoVanillaShadows" style="@style/ImitoSettingsSwitch" android:visibility="gone"/>
+                <Button android:id="@+id/BTWrathRTDefaults" style="@style/ImitoSettingsAction" android:text="@string/imito_l_9bd3a08da26d"/>
+                <TextView style="@style/ImitoSettingsHint" android:text="@string/imito_l_ab241b19785a"/>
+                <Button android:id="@+id/BTImitoLowSpecs" style="@style/ImitoSettingsAction" android:text="@string/imito_l_774e9eb96d92"/>
+                <TextView android:id="@+id/ImitoLowSpecsHint" style="@style/ImitoSettingsHint" android:visibility="gone"/>
+                <Button android:id="@+id/BTPublicTextRendering" style="@style/ImitoSettingsAction" android:text="@string/imito_l_c098b25dd92d" android:visibility="gone"/>
+            </LinearLayout>
+            <LinearLayout android:id="@+id/ImitoSettingsKeyboardPage" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:visibility="gone">
+                <TextView style="@style/ImitoSettingsHeading" android:text="@string/imito_l_76d476223029"/>
+                <Switch android:id="@+id/ImitoAutoKeyboard" style="@style/ImitoSettingsSwitch" android:text="@string/imito_l_67218fc5aaa3"/>
+                <TextView style="@style/ImitoSettingsHint" android:text="@string/imito_l_6b7f5267b287"/>
+                <Switch android:id="@+id/ImitoAutoZoom" style="@style/ImitoSettingsSwitch" android:text="@string/imito_l_87cf4f2f7df6"/>
+                <Switch android:id="@+id/ImitoForeverVirtualCamera" style="@style/ImitoSettingsSwitch" android:visibility="gone"/>
+                <TextView style="@style/ImitoSettingsHint" android:text="@string/imito_l_f3429ca028e4"/>
+                <Button android:id="@+id/BTImitoTouchLayoutBackup" style="@style/ImitoSettingsAction" android:visibility="gone"/>
+            </LinearLayout>
+            <LinearLayout android:id="@+id/ImitoSettingsControllerPage" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:visibility="gone">
+                <TextView style="@style/ImitoSettingsHeading" android:text="@string/imito_l_214708c4e8ac"/>
+                <Switch android:id="@+id/ImitoControllerEnabled" style="@style/ImitoSettingsSwitch" android:text="@string/imito_l_f32dcaaa2919"/>
+                <TextView android:id="@+id/ImitoControllerSetupHint" style="@style/ImitoSettingsHint" android:text="@string/imito_l_a3542cd337c6"/>
+                <Button android:id="@+id/BTImitoControllerLabels" style="@style/ImitoSettingsAction" android:text="Controller labels: Automatic"/>
+                <Button android:id="@+id/BTImitoControllerModifiers" style="@style/ImitoSettingsAction" android:text="ConsolePort modifiers: LT / RT"/>
+                <TextView android:id="@+id/ImitoControllerModifierHint" style="@style/ImitoSettingsHint" android:text="@string/imito_l_cf74e573d267"/>
+                <Button android:id="@+id/BTImitoControllerGuide" style="@style/ImitoSettingsAction" android:text="@string/imito_l_72a0fd0fc5fb"/>
+                <Switch android:id="@+id/ImitoSecondScreen" style="@style/ImitoSettingsSwitch" android:text="@string/imito_l_87372789f37c"/>
+                <TextView style="@style/ImitoSettingsHint" android:text="@string/imito_l_068351b9877c"/>
+            </LinearLayout>
+            <LinearLayout android:id="@+id/ImitoSettingsSupportPage" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:visibility="gone">
+                <TextView style="@style/ImitoSettingsHeading" android:text="@string/imito_l_d67c05cd35c4"/>
+                <Button android:id="@+id/BTImitoDonate" style="@style/ImitoSettingsAction" android:text="@string/imito_l_c91ee0f2799d"/>
+                <TextView style="@style/ImitoSettingsHint" android:text="@string/imito_l_4ff547c5a3da"/>
+                <TextView style="@style/ImitoSettingsHeading" android:text="@string/imito_l_5808deaecd58"/>
+                <Switch android:id="@+id/ImitoAutoAppUpdates" style="@style/ImitoSettingsSwitch" android:text="@string/imito_l_1a41a90e05a6"/>
+                <TextView style="@style/ImitoSettingsHint" android:text="@string/imito_l_95d45cfef343"/>
+                <TextView style="@style/ImitoSettingsHeading" android:text="@string/imito_l_149678faf218"/>
+                <TextView style="@style/ImitoSettingsHint" android:text="@string/imito_l_713d1b8a259a"/>
+                <Button android:id="@+id/BTImitoDistributionDetails" style="@style/ImitoSettingsAction" android:text="@string/imito_l_4993686ed817"/>
+            </LinearLayout>
+        </LinearLayout>
+    </ScrollView>
+</LinearLayout>

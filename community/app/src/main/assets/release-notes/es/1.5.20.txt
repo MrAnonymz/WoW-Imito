@@ -1,0 +1,9 @@
+# WoW Imito 1.5.20
+
+- En la configuración afectada de Mali-G77, WoW Imito vuelve a intentar iniciar WotLK con una configuración gráfica distinta si el juego se cierra antes de mostrar el primer fotograma con Vulkan.
+- El chat fijado vuelve a mostrarse al entrar en el mundo. Puedes guardar hasta tres distribuciones táctiles y recuperarlas con otro personaje de la misma cuenta de juego.
+- El teclado físico funciona en dispositivos que también se identifican como mando. Si se interrumpe brevemente la lectura de fotogramas, tocar donde está el joystick ya no arrastra la cámara.
+- La guía de mandos para clientes clásicos ayuda a activar los complementos opcionales de ConsolePort.
+- Puedes elegir un cliente desde la carpeta de la app con acceso limitado al almacenamiento. Si se agota el tiempo de inicio de Battle.net, puedes reintentar.
+- Si Battle.net no puede abrir la página de inicio de sesión, el iniciador ofrece recargarla.
+- Los informes incluyen más detalles sobre el inicio del lanzador, el cierre del proceso del juego, las interrupciones de imagen en Forever y el tamaño de la superficie de juego en clientes clásicos.

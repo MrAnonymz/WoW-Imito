@@ -1,0 +1,72 @@
+# WoW Imito 1.5.7
+
+Bitte aktualisiere auf 1.5.7 und wiederhole die Schritte aus deinem ursprünglichen Bericht. Tritt das Problem erneut auf, sende direkt danach einen neuen Bericht aus der App und gib nach Möglichkeit die frühere Issue-Nummer an.
+
+## Grafik der klassischen Clients
+
+- WotLK startet jetzt auch auf breiten Displays, wenn der Mali-Vulkan-Treiber die Fenstergröße unterstützt. Die App hatte Fenster mit mehr als 2.048 Pixeln Breite abgewiesen.
+- Klassische Clients verwenden beim betroffenen Mali-G720-r1-Treiber eine exakte Vulkan-Texturdekodierung, um Bildblöcke auf dem Poco X7 Pro zu vermeiden. Das gilt auch für eine manuell importierte Kopie desselben Treibers.
+- Schwarze Kacheln auf dem WotLK-Anmeldebildschirm mit dem betroffenen Mali-G720-Treiber wurden behoben. Klassische Clients wählen jetzt automatisch das funktionierende Grafikprofil.
+- Bei den betroffenen Treiberversionen für Mali-G615, G1-Ultra und G720, die wiederholt beim ersten Bild ausfielen, testen klassische Clients vor dem Start die Vulkan-Ausgabe mit linearem Speicherlayout. Schlägt der Test fehl, verwenden sie OpenGL ES.
+- Verliert der mitgelieferte Vulkan-Treiber für Mali nach dem ersten Bild die Verbindung zur GPU, testen klassische Clients beim nächsten Start ein anderes Pufferlayout. Das funktioniert auch dann, wenn sich das Spiel sofort beendet.
+- Schlägt das Kopieren des ersten Bilds oder nach einer Größenänderung fehl, versucht der klassische Renderer es erneut. Zuvor konnte der Ladebildschirm trotz neuer Spielbilder stehen bleiben.
+- Klassische Vulkan-Clients behalten das letzte sichtbare Bild, wenn die erste Bildkopie fehlschlägt oder das Spielfenster während des Kopierens wechselt.
+- Schlägt das erste OpenGL-Bild fehl, behalten VirGL und Gladio das vorherige Bild bei. Das nächste gültige Bild ersetzt es, ohne das Spielfenster vorher zu leeren.
+- VirGL spart bei aufeinanderfolgenden Spielbefehlen zwei OpenGL-Kontextwechsel pro Paket und prüft weiterhin, ob die GPU frühere Aufträge abgeschlossen hat.
+- Die Auflösungsmenüs in TBC und WotLK bieten jetzt Standardgrößen wie 800 × 450 sowie Modi im Seitenverhältnis des Telefons und die volle Displayauflösung.
+- VirGL lädt jetzt alle angeforderten Seiten einer Cube-Map und alle Schichten komprimierter Texturen. Kleinere Mipmap-Stufen vertikal gespiegelter Texturen werden an der richtigen Stelle aktualisiert.
+- VirGL liest jetzt jede angeforderte Seite oder Schicht in die zugehörigen Zeilen zurück. Beim Lesen eines Texturausschnitts bleiben benachbarte Daten erhalten.
+- Unvollständige Listen von Bildschirmformaten und Präsentationsmodi beim Vulkan-Start klassischer Clients wurden korrigiert. Nach einem Verbindungsabbruch kann das Spiel die Grafik erneut initialisieren.
+- Zwei Ursachen für Hänger beim Warten auf die GPU in klassischen Vulkan-Clients wurden behoben. Systemsignale unterbrechen die Bildbestätigung nicht mehr. Bei Threadmangel bleibt der Befehl ausführbar, der die Wartephase beendet.
+- VirGL kopiert jetzt den richtigen Texturbereich, auch wenn Quell- und Zielfläche, Position oder Mipmap-Stufe verschieden sind. Speicher wird nur für die kopierten Pixel reserviert.
+- Der Ladebildschirm verdeckt die bereits gezeichnete Anmeldung nicht mehr, wenn Wine das Fenster erst später einblendet oder erkennt. VirGL und Gladio melden das erste fertige Bild auch bei einmaliger Ausgabe.
+- Ein möglicher Hänger der klassischen Clients mit OpenGL ES beim Laden eines Gebiets wurde behoben. Sichtbarkeitsabfragen liefern ihr Ergebnis jetzt im richtigen Grafikkontext an die angeforderte Pufferposition.
+- Klassische Clients starten jetzt auch, wenn ein Vulkan-1.1-Treiber die nötigen Kernfunktionen ohne die optionalen Erweiterungsnamen bereitstellt. Scheitert die Erkennung des Grafikadapters, erhält der Client den Startfehler.
+- Ein Hänger der klassischen Clients beim Warten auf einen Grafikpuffer oder einen bereits signalisierten Vulkan-Fence wurde behoben. Vulkan und Gladio antworten jetzt auch dann, wenn kein Dateideskriptor übertragen wird.
+- Beim Vulkan-Start klassischer Clients bleiben die von DXVK angeforderten Funktionen erhalten. Die Prüfung auf Transform Feedback konnte bisher bei der Geräteerstellung weitere Grafikoptionen einschalten.
+- Ein Vulkan-Speicherfehler in klassischen Clients wurde behoben, wenn mehrere Spielpuffer denselben Speicherblock nutzen. Schlägt der Export im Treiber fehl, versucht der Automatikmodus einen unterstützten Android-Import.
+- Klassische Vulkan-Clients melden nun die tatsächlich exportierbaren Synchronisationshandles. Beim Start wählen sie dadurch keinen nicht unterstützten Import und fordern beim Export den richtigen Handletyp an.
+
+## Grafik und Leistung in Forever
+
+- Falsche Farben und Transparenz bei komprimierten Texturen in Forever mit der betroffenen Mali-G925-Treiberversion wurden korrigiert.
+- Forever dekodiert Texturen auf dem betroffenen Mali-G1-Ultra-Treiber exakt, damit beim Kopieren Farben und Transparenz erhalten bleiben.
+- Forever lädt die Vulkan-Texturschicht auf PowerVR-Treibern ohne native BC-Komprimierung und registriert die Texturschicht für Adreno 829 korrekt.
+- Forever behält das Bild bei, wenn ein Fenster Bildaktualisierungen abonniert. Beim Wechsel zwischen Software- und Vulkan-Bildern bleibt das Fenster sichtbar, auch bei Teilaktualisierungen.
+- Forever kann beim Ändern der Fenstergröße das ausstehende Bild fertig anzeigen. Auch direkt ans Vulkan-Fenster gesendete Software-Bilddaten werden angezeigt. Schlägt die Übernahme des ersten Vulkan-Bilds fehl, bleibt das vorherige Bild sichtbar und das nächste kann angezeigt werden. Sind Anmelde- und Spielfenster gleich groß, wechselt die Anzeige beim ersten Bild zum vorderen Fenster.
+- Wenn Vulkan nur einen Ausschnitt aktualisiert, bleibt das übrige Fenster in Forever erhalten. Klassische Clients und Forever reservieren beim Import eines gemeinsam genutzten Grafikpuffers keinen zweiten Pixelpuffer in voller Größe mehr.
+- Meldet Android Speichermangel oder wurde die letzte Forever-Sitzung deswegen beendet, benötigen Shader-Kompilierung und Cache beim nächsten Start weniger Speicher.
+- Battle.net bleibt in Forever erreichbar, wenn Android die Prozessliste des Spiels nicht lesen kann. Wird das Spielfenster bei der Anmeldung oder einer Größenänderung ersetzt, endet die laufende Prüfung auf Spielende.
+- Forever fasst kurz aufeinanderfolgende Fensteränderungen in einer Bildaktualisierung zusammen. Beim Schließen eines Dialogs oder des alten Anmeldefensters prüft die App nicht mehr auf Spielende, solange das Spiel sichtbar bleibt.
+- Auf Geräten mit 8 GB startet Forever mit 600p, wenn keine gültige Auflösung gespeichert ist. Die vom Spieler gewählte Auflösung bleibt erhalten.
+
+## Installation, Clientdateien und Netzwerk
+
+- Klassische Clientordner lassen sich jetzt auch mit einem zurückgebliebenen Battle.net-Manifest oder Forever-Verzeichnis auswählen.
+- Ein vollständiger Classic-Client erscheint auch dann in der Bibliothek, wenn sein Ordner als Forever gespeichert war und noch ein gültiges Manifest einer unvollständigen Battle.net-Installation enthält.
+- WotLK behält die Sprache aus Config.wtf bei, wenn ihre Archive intakt sind. Bei einem unvollständigen Sprachpatch verwendet es eine andere vollständig installierte Sprache oder nennt die beschädigte Datei.
+- Nach dem WotLK-Absturz #121 durch eine unlesbare Umfragetabelle kann der Launcher eine andere installierte Sprache mit lesbarer Tabelle und demselben Realm verwenden.
+- Fehlt beim Start von OctoWoW eine Audio- oder Videobibliothek oder ist sie beschädigt, lässt sich die offizielle Reparatur direkt aus der Fehlermeldung öffnen. Das gilt auch kurz nach einer Updateprüfung.
+- Zum Erkennen klassischer Clients liest der Launcher nur die Versionsdaten. Das spart bei großen Programmdateien Speicher. Auch die Prüfung vor dem Spielstart liest die Programmdatei und die benötigten Bibliotheken in kleinen Blöcken.
+- Klassische Clients können den Grafikstart erneut versuchen, während die englische oder spanische Direct3D-Fehlermeldung noch angezeigt wird.
+- Nach einem Grafikstartfehler wartet der klassische Client mit dem nächsten Versuch, bis die Ordnersuche beendet ist. Ein Clientwechsel bricht den Versuch ab.
+- Forever lädt ein unvollständig gespeichertes Battle.net-Installationsprogramm beim nächsten Versuch erneut herunter, auch wenn die abgebrochene Datei größer als 1 MB ist. Wenn Battle.net während der Installation eine Eingabe benötigt, wird das Setup-Fenster jetzt angezeigt.
+- Nach einer unterbrochenen Battle.net-Installation wird der vollständige Launcher aus einem der beiden Installationsordner verwendet. Fehlt er, startet das offizielle Setup.
+- In Dual-Stack-Netzen meldet Forever den Windows-Anwendungen einen nutzbaren IPv4-DNS-Server, auch wenn Android zuerst einen IPv6-Server auflistet.
+- Modifizierte WotLK-Clients mit älterer Versionskennung werden jetzt auch beim Spielen, bei der Grafiktreiberauswahl und in der Add-on-Verwaltung als WotLK erkannt. Zuvor konnte der Start trotz erfolgreich geprüftem Ordner scheitern.
+- Über „WoW Forever aktualisieren“ öffnet sich Battle.net. Dort kannst du pausierte Downloads fortsetzen oder Updates abschließen. Auch „Spielen“ berücksichtigt pausierte Downloads.
+- Klassische Clients benötigen beim Prüfen und Installieren der mitgelieferten Addons weniger Speicher. Ein fremdes Addon mit demselben Ordnernamen wie ein altes Imito-Addon verhindert den Spielstart nicht mehr.
+- Klassische Clients starten mit der Touchsteuerung von Imito und MoveAnything. Weitere mitgelieferte Add-ons lassen sich unter Optionen → Add-ons aktivieren. Bisherige Auswahl und Charaktereinstellungen bleiben erhalten.
+- Beim Spielstart bleibt ein importiertes optionales Add-on mit eigener TOC-Datei erhalten, auch wenn sein Ordner wie ein mitgeliefertes Add-on heißt.
+
+## Touch- und Controllersteuerung
+
+- Ein Absturz beim Kopieren des Mauszeigerbilds wurde behoben, auch für Bilder mit Füllbytes am Zeilenende.
+- Der Joystick verschwindet nicht mehr, wenn der Hinweis zur Leiche im Dungeon eine Bewegungstaste überdeckt. Der Geist kann sich bei sichtbarem Hinweis weiterbewegen.
+- Der Joystick bleibt beim Plündern verfügbar. Antippen eines Beuteeintrags wählt den Gegenstand aus, auch wenn das Beutefenster über dem Joystick liegt.
+- Joystick, automatisches Laufen, Gehen/Laufen und Springen sind verfügbar, sobald das Spiel die Position der jeweiligen Taste meldet, auch wenn eine andere fehlt. Bleibt eine Bewegungstaste an ihrem Platz, unterbricht eine Layout-Aktualisierung das Gedrückthalten nicht mehr.
+- Die Kamera dreht sich beim Ziehen nicht mehr plötzlich, wenn ein zweiter Finger den Bildschirm berührt. Beim gemeinsamen Verschieben beider Finger bleibt der Zoom stabil.
+- Die Touchsteuerung in Wrath empfängt Kampf- und Menüstatus auch dann, wenn ein Lua-Fehler beim Aktualisieren von Abklingzeiten, Zeiger oder Anzeige auftritt.
+- In Forever kehrt die Touchsteuerung zurück, sobald ein Spielfenster ausgeblendet ist. Geschützte Fenster unterbrechen die Touchoberfläche nicht mehr.
+- Forever stellt fehlende oder unvollständige Skripte der Touch-Oberfläche beim Start wieder her. Die gespeicherte Addon-Auswahl bleibt erhalten.
+- In Vanilla, OctoWoW und TBC erkennt die Tastenbelegung des Spiels jetzt alle vier Aktionstasten des Controllers. Gespeicherte Belegungen bleiben beim erneuten Öffnen des Menüs und nach dem Neuladen der Benutzeroberfläche erhalten.

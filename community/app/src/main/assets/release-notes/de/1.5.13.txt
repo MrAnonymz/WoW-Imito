@@ -1,0 +1,10 @@
+# WoW Imito 1.5.13
+
+- Unterbrechungen der Kamera- und Zeigersteuerung beim Schließen anderer Launcher-Fenster behoben.
+- Forever: Die Touch-Steuerung stellt die Eingabe wieder her, wenn das Spiel den Tastaturfokus verliert.
+- Verschobene oder vergrößerte Touch-Schaltflächen haben jetzt Vorrang vor der darunterliegenden Questverfolgung.
+- Triumvirate: schnellere Installation und Prüfung tausender kleiner Dateien; bei unterbrochenen Downloads bleiben fertige Dateien erhalten.
+- Client-Downloads zeigen jetzt die Anzahl fertiger Dateien und wechseln nicht mehr nach jeder Datei zur Speicherplatzprüfung zurück.
+- Downloads und Updates für Triumvirate verwenden jetzt das aktuelle offizielle CDN. Die fehlende Datei QuestLogExt.dll blockiert den Abschluss nicht mehr.
+- Ein Standbild in VirGL/Gladio wurde behoben: Frühere OpenGL-Fehler führten dazu, dass gültige neue Frames verworfen wurden.
+- Berichte enthalten jetzt fehlgeschlagene Grafikprüfungen und gefilterte Battle.net-Installationsfehler, ohne Kontodaten.

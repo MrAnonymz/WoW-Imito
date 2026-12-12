@@ -1,0 +1,10 @@
+# WoW Imito 1.5.14
+
+- Hareket sırasında ganimet veya çanta penceresi kapandığında joystick'in durması düzeltildi.
+- Bineğe binince veya evcil hayvanın durumu değişince 4. çubuğun sağa kayması düzeltildi. Özel konumlar ve boyutlar korunur.
+- Adreno 710/720/732 ve Adreno 740 kullanan Samsung cihazları için Turnip uyumluluk ayarları eklendi.
+- GPU'ya özel mevcut düzeltmeler korunarak Qualcomm GPU'larda doku çözme ve Mali'de Box64 bellek eşleme ayarları düzenlendi.
+- Kesinti sonrası cızırtıyı artırabilen ses arabelleği ayarı düzeltildi; arabellek artık yüke uyum sağlayabiliyor.
+- Sorun raporları, sürekli günlük tutmadan son dokunmatik kontrol okuma hatasının ayrıntılarını korur.
+- Forever raporları artık uzun süren girişlerden sonraki hatalar da dahil son başlatıcı hatalarını ve gözlenen başlangıç aşamalarının sürelerini korur.
+- Sorun 1.5.14’te devam ederse oluşmasının hemen ardından uygulamadan yeni bir rapor gönderin ve görünen ekranı veya hatayı ekleyin.

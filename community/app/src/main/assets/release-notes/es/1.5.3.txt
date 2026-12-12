@@ -1,0 +1,20 @@
+# WoW Imito 1.5.3
+
+## Gráficos
+
+- La selección automática de gráficos ahora da prioridad a Vulkan para los clientes clásicos, incluido el controlador PanVK integrado en las GPU Mali que cumplen los requisitos. Si las comprobaciones necesarias fallan, se utiliza otra solución gráfica.
+- Se ha corregido el rechazo de paquetes válidos de controladores Vulkan durante la importación.
+- Se reutilizan los búferes de comandos gráficos para reducir las asignaciones repetidas de memoria.
+- Se ha corregido un fallo al cargar búferes gráficos después de un error de mapeo de memoria.
+- Se ha corregido un problema por el que Vanilla recurría a otra resolución y mostraba una imagen estrecha con franjas negras a los lados.
+- Se han reducido los recálculos innecesarios de la disposición de la interfaz y el renderizado repetido del mismo fotograma del juego.
+
+## Interfaz táctil
+
+- Se han mejorado las acciones Usar, Equipar y Vender en el menú táctil de objetos.
+
+## Inicio e informes de errores
+
+- Los procesos que quedan de una sesión de juego anterior ya no interrumpen un nuevo inicio.
+- Se ha mejorado la recuperación ante errores de inicio de DXVK sin interrumpir los reintentos que realiza el propio DXVK.
+- Los informes de fallos ahora identifican con mayor precisión el módulo del entorno de ejecución en el que se produjo el error.

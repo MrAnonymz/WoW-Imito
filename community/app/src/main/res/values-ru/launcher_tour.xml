@@ -1,0 +1,32 @@
+<resources>
+    <string name="tour_welcome">Добро пожаловать в WoW Imito</string>
+    <string name="tour_welcome_body">Спасибо, что пользуетесь WoW Imito! Расскажите, что работает хорошо и что можно улучшить. Для этого откройте «%1$s» и нажмите «%2$s».</string>
+    <string name="tour_replay">Обзор лаунчера</string>
+    <string name="tour_client">Ваш клиент WoW</string>
+    <string name="tour_client_body">Заголовок и фон меняются в зависимости от выбранного клиента WoW.</string>
+    <string name="tour_files_body">В разделе файлов игры можно добавить папку клиента с устройства.</string>
+    <string name="tour_switch_body">Нажмите стрелку рядом с кнопкой запуска и выберите клиент WoW.</string>
+    <string name="tour_switch_empty">Когда добавите клиент, переключаться между клиентами можно будет стрелкой рядом с кнопкой запуска.</string>
+    <string name="tour_play_body">Когда выбранный клиент будет готов, нажмите кнопку запуска.</string>
+    <string name="tour_eco_body">Экорежим ограничивает частоту кадров и уменьшает нагрев устройства.</string>
+    <string name="tour_notes_body">Нажмите номер версии приложения, чтобы прочитать список изменений на выбранном языке.</string>
+    <string name="tour_options_body">В настройках можно изменить язык, графику и управление или снова открыть этот обзор.</string>
+    <string name="tour_report_body">Если возникла ошибка, откройте настройки и нажмите «Сообщить о проблеме». Опишите, что произошло перед ошибкой.</string>
+    <string name="tour_choose_folder">Выбрать папку</string>
+    <string name="tour_zip_title">Ссылка на ZIP</string>
+    <string name="tour_download_zip">Скачать ZIP</string>
+    <string name="tour_files_public_body">Откройте файлы игры, чтобы добавить клиент WoW.</string>
+    <string name="tour_copy_body">Если поиск не нашёл клиент, выберите здесь папку с игрой.</string>
+    <string name="tour_link_body">Вставьте сюда прямую ссылку на ZIP-файл.</string>
+    <string name="tour_download_body">Приложение скачает ZIP и распакует его в WoW-Imito/Client.</string>
+    <string name="tour_limit_body">Рекомендуем 40 FPS для более ровной частоты кадров и меньшего нагрева. Позже лимит можно изменить в настройках.</string>
+    <string name="files_find_installed">Найти установленные клиенты</string>
+    <string name="files_remove_download">Удалить скачанные файлы</string>
+    <string name="files_on_device">На устройстве</string>
+    <string name="files_from_link">Скачать ZIP по ссылке</string>
+    <string name="tour_device_body">Начните здесь, если игра уже есть на телефоне или SD-карте.</string>
+    <string name="tour_find_body">Ищет клиенты WoW на телефоне и SD-карте.</string>
+    <string name="tour_zip_source_body">Выберите этот вариант, если у вас есть ссылка на ZIP-архив клиента.</string>
+    <string name="files_local_help">Используйте распакованную папку с файлом запуска игры и папкой Data. Её можно оставить на телефоне или SD-карте.</string>
+    <string name="files_access_help">Разрешите доступ к файлам, чтобы WoW Imito могло читать и обновлять файлы игры.</string>
+</resources>

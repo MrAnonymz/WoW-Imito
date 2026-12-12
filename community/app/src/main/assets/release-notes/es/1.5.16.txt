@@ -1,0 +1,6 @@
+# WoW Imito 1.5.16
+
+- Progreso de envío claro, confirmación de entrega y enlace al informe enviado.
+- Consulta tu último informe o reintenta el envío sin crear duplicados. Los fallos de conexión se reintentan mientras el lanzador permanece abierto.
+- Forever: eliminada la ruta del instalador obsoleto. El lanzador Battle.net preparado conserva las cuentas existentes y sus propias actualizaciones.
+- Eliminada la documentación no utilizada de los addons incluidos.

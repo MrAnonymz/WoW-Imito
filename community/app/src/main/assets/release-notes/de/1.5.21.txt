@@ -1,0 +1,8 @@
+# WoW Imito 1.5.21
+
+- WoW Forever bietet PanVK r10 in den Grafikeinstellungen unterstützter Geräte mit Mali-G1 Ultra an. Bei wiederholten Tests auf einem Galaxy Tab S12+ mit derselben GPU trat das Einfrieren beim Betreten der Welt nicht mehr auf. Auf dem OPPO Find X9 Pro ist die Option experimentell.
+- Auf betroffenen Moto G 5G (2024) lässt sich WotLK mit kompatibler Grafik neu starten, wenn Vulkan die Spielfläche vorbereitet, aber kein erstes Bild ausgibt.
+- WoW Forever verwendet beim Start durchgängig das erkannte Vulkan-Profil und protokolliert in Problemberichten genauer, welche Bilder nicht ausgegeben wurden.
+- Die Aktionsleiste 4 in WoW Forever bleibt an ihrem Platz, wenn ein vorübergehender Buff oder Debuff erscheint oder abläuft.
+
+Ein besonderer Dank gilt unserem neuen Unterstützer Michael Dennis. Ein guter Latte hat die Arbeit an dieser Version und ihren Korrekturen besonders angenehm gemacht.

@@ -1,0 +1,9 @@
+# WoW Imito 1.5.20
+
+- On the affected Mali-G77 configuration, WoW Imito retries WotLK with a different graphics configuration if the game exits before its first Vulkan frame.
+- Pinned chat returns when you enter the world. Save up to three Touch UI layouts and restore them on another character in the same game account.
+- Fixed physical keyboard input on devices that also advertise a controller. During a brief graphics readback interruption, the joystick area no longer turns into a camera drag.
+- The classic controller guide helps you enable the optional ConsolePort add-ons.
+- You can select a client from the app’s folder with limited storage access. Battle.net offers Retry after an initialization timeout.
+- If the Battle.net sign-in page cannot open, the launcher shows a Reload prompt.
+- Problem reports add clearer evidence about launcher startup, game process exits, gaps in Forever frames and the size of the classic game surface during play.

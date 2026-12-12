@@ -1,0 +1,7 @@
+# WoW Imito 1.5.19
+
+- WoW Forever’da A, B ve C arasında geçişte veya savaşa girerken dokunmatik eylem çubuğundaki düğmelerin yanıt vermemesine neden olabilen bir hata düzeltildi.
+- Klasik istemcilerde, bildirilen iki Adreno 710 ve 730 sürücü yapılandırmasında otomatik mod grafik denetimi başarılı olursa paketle gelen Turnip sürücüsünü deniyor. Bu denemede DXVK 1.10.3 kullanılmaya devam ediyor.
+- WoW Vanilla ve TBC’de Imito Touch UI tanılama betiğinin Vanilla’da yüklenmesini engelleyen Lua uyumluluk sorunu düzeltildi.
+- Sorun raporları WoW Forever’da korumalı eylem hatalarını daha iyi ayırt ediyor ve etkilenen Adreno profillerinde Turnip denetiminin sonucunu ve yedek moda geçiş düzeyini gösteriyor.
+- GitHub sayfasına kurulum, oturum açma ve güvenlikle ilgili sık sorulan sorular ile 11 dilin tamamında altyazılı kurulum ve Touch UI videoları eklendi.

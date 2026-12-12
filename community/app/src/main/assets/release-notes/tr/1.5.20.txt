@@ -1,0 +1,9 @@
+# WoW Imito 1.5.20
+
+- Sorundan etkilenen Mali-G77 yapılandırmasında, oyun ilk Vulkan karesini göstermeden kapanırsa WoW Imito, WotLK'yi farklı bir grafik yapılandırmasıyla yeniden başlatmayı dener.
+- Dünyaya girildiğinde sabitlenmiş sohbet yeniden görünür. En fazla üç dokunmatik düzen kaydedip aynı oyun hesabındaki başka bir karakterde geri yükleyebilirsin.
+- Kumanda olarak da algılanan cihazlarda fiziksel klavye girişi düzeltildi. Kare okuması kısa süre kesildiğinde joystick alanına dokunmak kamerayı sürüklemez.
+- Klasik istemcilerin kumanda rehberi, isteğe bağlı ConsolePort eklentilerini etkinleştirmeye yardımcı olur.
+- Sınırlı depolama erişimiyle uygulama klasöründen bir istemci seçebilirsin. Battle.net başlatma süresi dolarsa yeniden deneyebilirsin.
+- Battle.net giriş sayfası açılamazsa başlatıcı yeniden yüklemeyi önerir.
+- Sorun raporları başlatıcının açılışını, oyun işleminin kapanmasını, Forever'daki kare kesintilerini ve klasik istemcilerin oyun alanı boyutunu daha açık gösterir.

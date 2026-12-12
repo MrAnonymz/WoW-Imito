@@ -1,0 +1,10 @@
+# WoW Imito 1.5.14
+
+- Der Joystick stoppt nicht mehr, wenn sich das Beute- oder Taschenfenster während einer Bewegungsgeste schließt.
+- Aktionsleiste 4 rutscht beim Aufsitzen oder bei Änderungen am Begleiter nicht mehr nach rechts. Eigene Positionen und Größen bleiben erhalten.
+- Turnip-Kompatibilitätseinstellungen für Adreno 710/720/732 und Samsung-Geräte mit Adreno 740 hinzugefügt.
+- Texturdekodierung auf Qualcomm-GPUs und Box64-Speicherzuordnung auf Mali angepasst; bestehende GPU-spezifische Korrekturen bleiben erhalten.
+- Die Audiopuffer-Anpassung konnte Knistern nach einem Aussetzer verstärken. Der Puffer hat jetzt Spielraum für höhere Last.
+- Problemberichte behalten Details zum letzten Lesefehler der Touch-Steuerung ohne laufende Protokollierung.
+- Forever-Berichte behalten aktuelle Launcher-Fehler und die beobachteten Startphasen-Zeitpunkte, auch bei Fehlern nach einer längeren Anmeldung.
+- Besteht ein Problem in 1.5.14 weiterhin, sende direkt danach einen neuen Bericht aus der App mit dem angezeigten Bildschirm oder Fehler.

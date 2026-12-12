@@ -1,0 +1,5 @@
+# WoW Imito 1.5.10
+
+- V nabídce Soubory hry si nejdřív vybereš, jestli chceš použít složku hry v zařízení, nebo stáhnout klienta z odkazu na ZIP.
+- Tlačítko Najít nainstalované klienty teď prohledá vnitřní úložiště i SD karty. Složku hry můžeš vybrat také ručně.
+- Průvodce spouštěčem zvýrazňuje vždy jen jeden prvek. Ukáže ti výběr složky, pole pro odkaz na ZIP i tlačítko pro stažení.

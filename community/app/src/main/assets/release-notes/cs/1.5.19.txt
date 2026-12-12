@@ -1,0 +1,7 @@
+# WoW Imito 1.5.19
+
+- WoW Forever – opravili jsme chybu dotykové lišty, kvůli které mohla tlačítka přestat reagovat při přepínání mezi A, B a C nebo při vstupu do boje.
+- Klasičtí klienti – u dvou nahlášených kombinací ovladačů pro Adreno 710 a 730 nyní automatický režim po úspěšné kontrole grafiky zkusí přibalený ovladač Turnip. Tento pokus nadále používá DXVK 1.10.3.
+- WoW Vanilla a TBC – opravili jsme nekompatibilitu Lua v diagnostice Imito Touch UI, kvůli které se ve Vanilla nenačetl diagnostický skript.
+- Hlášení problémů lépe rozlišují chyby chráněných akcí ve WoW Forever a u dotčených profilů Adreno uvádějí výsledek kontroly Turnipu i úroveň náhradního režimu.
+- Na GitHubu přibyly časté dotazy k instalaci, přihlášení a zabezpečení a také videa o nastavení a dotykovém ovládání s titulky ve všech 11 jazycích.

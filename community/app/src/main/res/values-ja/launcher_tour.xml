@@ -1,0 +1,32 @@
+<resources>
+    <string name="tour_welcome">WoW Imito へようこそ</string>
+    <string name="tour_welcome_body">WoW Imito をご利用いただきありがとうございます。使いやすかった点や改善のご要望は、「%1$s」を開き、「%2$s」からお知らせください。</string>
+    <string name="tour_replay">ランチャーガイド</string>
+    <string name="tour_client">WoWクライアント</string>
+    <string name="tour_client_body">選んだWoWクライアントに合わせて、タイトルと背景が変わります。</string>
+    <string name="tour_files_body">ゲームファイルから、端末にあるクライアントのフォルダを追加できます。</string>
+    <string name="tour_switch_body">プレイボタンの横にある矢印をタップして、起動するWoWクライアントを選びます。</string>
+    <string name="tour_switch_empty">クライアントを追加すると、プレイボタンの横の矢印でクライアントを切り替えられます。</string>
+    <string name="tour_play_body">選んだクライアントの準備ができたら、プレイボタンをタップします。</string>
+    <string name="tour_eco_body">エコモードをオンにすると、フレームレートを制限して端末の発熱を抑えられます。</string>
+    <string name="tour_notes_body">アプリのバージョン番号をタップすると、選んだ言語で更新内容を読めます。</string>
+    <string name="tour_options_body">オプションでは言語、グラフィック、操作方法を変更できます。このガイドもここから開けます。</string>
+    <string name="tour_report_body">問題が起きたら、オプションで「問題を報告」をタップし、直前に何をしていたかを書いてください。</string>
+    <string name="tour_choose_folder">フォルダを選択</string>
+    <string name="tour_zip_title">ZIPのリンク</string>
+    <string name="tour_download_zip">ZIPをダウンロード</string>
+    <string name="tour_files_public_body">「ゲームファイル」を開いて WoW クライアントを追加します。</string>
+    <string name="tour_copy_body">検索で見つからない場合は、ここでゲームのフォルダを選んでください。</string>
+    <string name="tour_link_body">ZIP ファイルへの直接リンクをここに貼り付けてください。</string>
+    <string name="tour_download_body">ZIP をダウンロードし、WoW-Imito/Client に展開します。</string>
+    <string name="tour_limit_body">フレームレートを安定させ、発熱を抑えるには40 FPSがおすすめです。上限は後からオプションで変更できます。</string>
+    <string name="files_find_installed">インストール済みのクライアントを探す</string>
+    <string name="files_remove_download">ダウンロードしたファイルを削除</string>
+    <string name="files_on_device">端末内のゲームを使う</string>
+    <string name="files_from_link">リンクから ZIP をダウンロード</string>
+    <string name="tour_device_body">ゲームがすでに端末や SD カードにある場合はこちらを選びます。</string>
+    <string name="tour_find_body">端末と SD カードから WoW クライアントを探します。</string>
+    <string name="tour_zip_source_body">クライアントの ZIP ファイルへのリンクがある場合はこちらを選びます。</string>
+    <string name="files_local_help">展開済みのゲームフォルダを使います。ゲームの実行ファイルと Data フォルダが入っていれば、端末や SD カードに置いたままで使えます。</string>
+    <string name="files_access_help">WoW Imito がゲームファイルを読み取り、更新できるようにファイルへのアクセスを許可してください。</string>
+</resources>

@@ -1,0 +1,8 @@
+# WoW Imito 1.5.18
+
+- Ein VirGL-Fehler wurde behoben, durch den das Bild auf betroffenen Mali-Geräten beim Betreten der Spielwelt einfrieren konnte.
+- Die automatische Clientsuche erkennt jetzt den spanischen WoW-Vanilla-Client 1.12.2, Build 6005.
+- Die Grafikdiagnose für schwarze oder eingefrorene Bilder in WoW Forever auf betroffenen Mali-GPUs wurde verbessert.
+- Zwei nicht benötigte 32-Bit-Wine-Programme wurden aus der WoW-Forever-Laufzeit entfernt.
+- Bei erneuten Meldungen ohne Beschreibung zum selben bestätigten Absturz wird die vorhandene Meldung verwendet.
+- Berichte erfassen jetzt Startfehler, wenn die Laufzeit vor dem ersten Spielbild beendet wird.

@@ -46,6 +46,15 @@ Uruchamiaj oryginalne i zmodyfikowane klienty **World of Warcraft** na telefonac
 
 <br>
 
+<!-- community -->
+## Kod źródłowy i współpraca
+
+Chcesz poprawić joystick lub tłumaczenie? Utwórz fork, zbuduj osobny pakiet APK do testów i wyślij pull request. Wersja społecznościowa pokazuje podgląd diagnostyki na urządzeniu. Licencja ogranicza rozpowszechnianie autorskiego kodu projektu. Licencje innych autorów nadal obowiązują.
+
+**[Kod](../../community/)** · **[Budowanie](../../BUILDING.md)** · **[Współpraca](../../CONTRIBUTING.md)** · **[Licencja](../../LICENSE.md)**
+
+<br>
+
 <a name="faq"></a>
 <details>
 <summary><strong>FAQ — Pobieranie, logowanie i bezpieczeństwo</strong></summary>

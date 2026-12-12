@@ -1,0 +1,8 @@
+# WoW Imito 1.5.21
+
+- WoW Forever offers PanVK r10 under Graphics settings on supported Mali-G1 Ultra devices. It resolved the world-loading freeze in repeat tests on a matching Galaxy Tab S12+. The option is experimental on OPPO Find X9 Pro.
+- On the affected Moto G 5G (2024), WotLK can restart with compatibility graphics when Vulkan prepares the game surface but fails to deliver the first frame.
+- WoW Forever applies the detected Vulkan profile consistently during startup and includes more detail about missed frame presentations in problem reports.
+- Action Bar 4 in WoW Forever stays in place when a temporary buff or debuff appears or expires.
+
+A special thank-you to our new supporter, Michael Dennis. A good latte made working on this release and its fixes especially enjoyable.

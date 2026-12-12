@@ -1,0 +1,10 @@
+# WoW Imito 1.6.0
+
+## Kaynak koduna erişim ve katkı
+
+- Topluluk kodunu inceleyebilir, geliştirme APK’sı derleyebilir ve pull request ile değişiklik önerebilirsin. Lisans, hangi bölümleri kullanıp paylaşabileceğini açıklar. Topluluk sürümünde tanılama verileri yalnızca cihazda gösterilir.
+- WoW Forever, etkilenen grafik profiline sahip Pixel 11 Pro XL cihazında Battle.net giriş ekranını açıyor. Formu ve dokunmatik girişi doğruladık. Oyunun bu cihazda hâlâ test edilmesi gerekiyor.
+- Aynı hesaptaki karakterler için Touch UI düzenlerini dışa aktarabilir ve geri yükleyebilirsin. WotLK’de orijinal WoW arayüzünü dokunmatik hareket ve kamera kontrolleriyle de kullanabilirsin.
+- WotLK’de 4. eylem çubuğuna dokunduktan sonra kamera tekrar tepki veriyor. Oyun verilerindeki kısa kesintilerden sonra oyun çubuğu yeniden çalışıyor.
+- WotLK açılışta desteklenmeyen dikey çözünürlükleri değiştiriyor. Descension, kuruluysa CoA64 kullanabiliyor. Dosya eksikse standart istemci açılıyor.
+- Belirli Adreno ve Mali profillerinde grafik seçimi güncellendi. Sorun raporları başlatıcı gecikmelerini, grafik hatalarını ve oyunun erken kapanmasını ayırt etmeye yardımcı oluyor.

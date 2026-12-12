@@ -1,0 +1,9 @@
+# WoW Imito 1.5.22
+
+- WoW Forever ukrywa cały pasek stanu Touch UI od pierwszej klatki, usuwając kolorowe kwadraty u dołu ekranu.
+- Poradnik kontrolera dla Forever wyjaśnia obsługę wbudowanego Touch UI i pokazuje przypisania przycisków.
+- Touch UI zwalnia wejście ukrytych okien gry i przywraca je po powrocie okna. Ukryte menu i czat nie blokują już dotyku.
+- Przy odpowiednim profilu graficznym OPPO Find X9 Pro launcher pokazuje, gdzie wypróbować opcjonalny sterownik PanVK r10. Poprzedni wybór sterownika jest respektowany.
+- Gdy Battle.net przyjmie automatyczne polecenie uruchomienia, a gra się nie pojawi, aplikacja wskazuje przycisk Graj w Battle.net. Raporty rozróżniają ładowanie launchera, polecenia uruchomienia i wczesne błędy startu klasycznych klientów.
+- Klasyczne klienty pewniej wykrywają ruch myszy zewnętrznej. Jeśli w momencie zatrzymania gry było mało wolnej pamięci, launcher sugeruje zamknięcie innych aplikacji.
+- Vanilla i OctoWoW mają przełącznik cieni w Opcje → Grafika. Profil standardowy włącza cienie, a profil dla słabszych urządzeń nadal je wyłącza.

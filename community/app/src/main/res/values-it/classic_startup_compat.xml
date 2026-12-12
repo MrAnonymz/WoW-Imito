@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="classic_startup_try_compatibility">Riavvia con grafica compatibile</string>
+    <string name="classic_startup_compatibility_profile">Grafica compatibile</string>
+    <string name="imito_classic_low_memory_after_exit">Quando il gioco si è arrestato, era disponibile poca memoria. Chiudi altre app prima di riprovare.</string>
+</resources>

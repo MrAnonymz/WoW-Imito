@@ -1,0 +1,12 @@
+# WoW Imito 1.5.15
+
+- Nowe instalacje Forever otwierają przygotowany launcher Battle.net bez uruchamiania instalatora. Battle.net nadal sam zarządza aktualizacjami.
+- Ponowne wczytanie pozwala naprawić niedokończoną instalację Battle.net. Istniejące launchery, zapisane konta i zainstalowane gry zostają zachowane.
+- Przywrócono ustawienia mapowania pamięci z 1.5.13 dla klasycznych klientów z Mali + VirGL.
+- Raporty rozróżniają teraz błąd uruchomienia testu grafiki i błąd połączenia z nim, co ułatwia ustalenie przyczyny nieudanego testu sterownika.
+- Forever rozpoznaje długotrwały niedobór pamięci z poprzedniej sesji, nawet bez zgłoszenia zamknięcia przez Androida, i zmniejsza zużycie pamięci środowiska uruchomieniowego przy kolejnym uruchomieniu.
+- Tryb ECO w Forever korzysta teraz z ogranicznika klatek gry, zmniejszając zbędne obciążenie procesora podczas oczekiwania i zachowując wybrany limit FPS. Po wyłączeniu ECO przywracane są poprzednie ustawienia gry.
+- Raporty Forever zachowują teraz ostatni rozpoznany błąd uruchamiania, nawet jeśli proces natychmiast zamknie swoje wyjście.
+- Sterowanie dotykowe odzyskuje działanie dzięki sprawdzonemu alternatywnemu odczytowi, gdy Android wielokrotnie zwraca uszkodzone dane UI. Zmiana usuwa wynikające z tego znikanie joysticka, automatycznego biegu i przełącznika chód/bieg.
+- Ulepszono obsługę błędów przydzielania i przesyłania danych graficznych w VirGL oraz automatyczny wybór dla dotkniętych problemem sterowników Mali-G52.
+- Jeśli problem trwa nadal, wyślij nowy raport z 1.5.15 zaraz po jego wystąpieniu. Niskie FPS i zawieszanie na niektórych urządzeniach Mali-G52 są nadal badane.

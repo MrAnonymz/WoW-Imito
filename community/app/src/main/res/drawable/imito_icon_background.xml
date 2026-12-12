@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Continue the ice artwork all the way into the system mask and overscan. -->
+<bitmap xmlns:android="http://schemas.android.com/apk/res/android"
+    android:src="@drawable/imito_icon_adaptive" android:gravity="fill" android:filter="true"/>

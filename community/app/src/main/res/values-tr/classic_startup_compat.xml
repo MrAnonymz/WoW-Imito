@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="classic_startup_try_compatibility">Uyumlu grafiklerle yeniden başlat</string>
+    <string name="classic_startup_compatibility_profile">Uyumlu grafikler</string>
+    <string name="imito_classic_low_memory_after_exit">Oyun durduğunda cihazda az boş bellek vardı. Yeniden denemeden önce diğer uygulamaları kapatın.</string>
+</resources>

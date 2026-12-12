@@ -1,0 +1,7 @@
+# WoW Imito 1.5.19
+
+- WoW Forever – 修复了切换 A、B、C 动作栏或进入战斗时，触控按钮可能失去响应的问题。
+- 经典客户端 – 针对已报告的两种 Adreno 710 和 730 驱动组合，自动模式会在图形检测通过后尝试内置的 Turnip 驱动。本次尝试仍使用 DXVK 1.10.3。
+- WoW Vanilla 和 TBC – 修复了 Imito Touch UI 诊断中的 Lua 兼容性问题，该问题会导致 Vanilla 无法加载诊断脚本。
+- 问题报告现在能更准确地区分 WoW Forever 的受保护动作错误，并为受影响的 Adreno 配置显示 Turnip 检测结果和回退级别。
+- GitHub 页面新增安装、登录和安全常见问题，以及安装指南和 Touch UI 视频。两部视频均提供全部 11 种语言的字幕。

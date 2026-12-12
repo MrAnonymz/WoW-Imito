@@ -1,0 +1,32 @@
+# WoW Imito 1.5.17
+
+- Beim Deaktivieren oder Reaktivieren mitgelieferter Add-ons bleiben importierte und angepasste Dateien erhalten.
+- Die Prüfung auf App-Updates wird nach vorübergehenden Verbindungsproblemen wiederholt.
+- Forever prüft die erforderliche Speicherseitengröße vor dem Start und wiederholt fehlgeschlagene Startversuche bei vorübergehenden Fehlern.
+- Forever ECO verwendet nach einem Download im geöffneten Battle.net nur ein FPS-Limit im Vordergrund.
+- Der Joystick erholt sich besser, wenn Android wiederholt unlesbare Bilder liefert.
+- Ein Lua-Fehler bei der Anzeige der aktiven Haltung oder Gestalt in Forever wurde behoben.
+- Aktionsleiste 4 springt nach einem Positionsreset in MoveAnything beim Aufsitzen nicht mehr nach rechts.
+- Mausklicks ohne separates Tastenereignis von Android werden jetzt erkannt.
+- Die Bestätigung der Auflösung in Forever bleibt beim Ändern der Fenstergröße mittig über den Einstellungen.
+- Ein Ziehen der Kamera wird nicht mehr unterbrochen, wenn sich ein anderes Touch-Bedienelement verschiebt.
+- Der Start bleibt nicht mehr auf dem Ladebildschirm hängen, wenn Wine das Spielfenster nach dem ersten Bild verschiebt.
+- WoW Forever wählt bei sichtbarem Spielbild kein ausgeblendetes Fenster mehr aus.
+- Die Überwachung des neuen Battle.net-Prozesses nach dem Neuladen während eines Downloads wurde korrigiert.
+- Forever-Berichte zu Lua-Fehlern, beendeten Spielprozessen und zum Laden der Google-Anmeldung wurden verbessert.
+- Anmeldehilfe für Battle.net ergänzt, falls die Google-Seite in WoW Forever nicht lädt.
+- Der Ladebildschirm klassischer Clients schließt sich nun, wenn eine Größenänderung ein bereits gerendertes Spielbild sichtbar macht.
+- Klassische Clients warnen vor dem Start, wenn Android nur sehr wenig freien Arbeitsspeicher hat.
+- Berichte zu Leistung und sonstigen Problemen benötigen vor dem Senden eine kurze Beschreibung.
+- Berichte klassischer Clients unterscheiden Systemtreiber, mitgelieferte und importierte Grafiktreiber.
+- Das Touch-Tutorial zeigt, wie der automatische Nahkampfangriff einem Touch-Feld zugewiesen wird.
+- Berichte klassischer Clients enthalten den zuletzt gemessenen residenten Speicherbedarf des Spielprozesses.
+- Die Spielansicht klassischer Clients schrumpft nicht mehr, wenn ein Bild in ein winziges Hilfsfenster umgeleitet wird.
+- Absturzberichte klassischer Clients überspringen den normalen Neustart des Android-Prozesses beim Verlassen des Spiels.
+- VirGL verbindet die Bildquelle neu, wenn der zwischengespeicherte Framebuffer unvollständig wird.
+- Der klassische Client fragt beim Vulkan-Start erneut nach, wenn der Treiber eine unvollständige Erweiterungsliste liefert.
+- Absturzberichte des klassischen Clients unterscheiden Speicherzugriffsfehler von Fehlern bei privilegierten Anweisungen in Wine.
+- OctoWoW kann Spieldateien auch bei gleicher Größe und gleichem Änderungszeitpunkt erneut überprüfen und reparieren.
+- ConsolePort bewahrt Tastenänderungen bei inaktivem Controller und vermeidet unnötige Änderungen beim Ausloggen.
+- Absturzberichte klassischer Clients halten beim erzwungenen Prozessende den letzten gemessenen Speicherdruck und den Aktivitätsstatus des Spiels fest.
+- Version 1.5.16 lädt ein kleineres Update herunter. Ältere Versionen laden die vollständige APK herunter.

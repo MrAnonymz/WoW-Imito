@@ -1,0 +1,7 @@
+# WoW Imito 1.5.8
+
+- Kısa başlatıcı rehberi istemci eklemeyi ve değiştirmeyi, sürüm notlarını okumayı ve sorun bildirmeyi gösterir. Rehberi seçeneklerden yeniden açabilirsin.
+- Rehber ayrıca istemcinin kopyalanacağı klasörü, doğrudan ZIP bağlantısından indirmeyi ve Eko modu için önerilen 40 FPS sınırını gösterir.
+- Tüm istemcilerde otomatik koşma, yürüme ve silahı kınına koyma işlemlerinin dokunmatik simgeleri yenilendi.
+- Forever’da oyun çubuğu, oyun menüsü ve sohbet yeniden yükleniyor.
+- Vanilla ve OctoWoW’da dokunma alanları, pencere yer değiştirdiğinde simya düğmelerini izler. Miktar veya üretim düğmesine art arda dokunmak artık sol tıklama olarak algılanır.

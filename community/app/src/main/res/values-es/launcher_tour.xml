@@ -1,0 +1,32 @@
+<resources>
+    <string name="tour_welcome">Te damos la bienvenida a WoW Imito</string>
+    <string name="tour_welcome_body">¡Gracias por usar WoW Imito! Para contarnos qué funciona bien o qué podemos mejorar, abre %1$s y toca %2$s.</string>
+    <string name="tour_replay">Guía del lanzador</string>
+    <string name="tour_client">Tu cliente de WoW</string>
+    <string name="tour_client_body">El título y el fondo cambian según el cliente de WoW que elijas.</string>
+    <string name="tour_files_body">En Archivos del juego puedes añadir una carpeta de cliente de tu dispositivo.</string>
+    <string name="tour_switch_body">Toca la flecha junto a Jugar para elegir el cliente de WoW que quieres iniciar.</string>
+    <string name="tour_switch_empty">Después de añadir un cliente, usa la flecha junto a Jugar para cambiar de cliente.</string>
+    <string name="tour_play_body">Cuando el cliente seleccionado esté listo, toca Jugar.</string>
+    <string name="tour_eco_body">Activa el modo Eco para limitar los fotogramas por segundo y reducir el calentamiento.</string>
+    <string name="tour_notes_body">Toca la versión de la aplicación para leer las novedades en el idioma que has elegido.</string>
+    <string name="tour_options_body">En las opciones puedes cambiar el idioma, los gráficos y los controles o volver a abrir esta guía.</string>
+    <string name="tour_report_body">Si algo falla, abre las opciones y toca Informar de un problema. Describe qué ocurrió justo antes.</string>
+    <string name="tour_choose_folder">Elegir carpeta</string>
+    <string name="tour_zip_title">Enlace al ZIP</string>
+    <string name="tour_download_zip">Descargar ZIP</string>
+    <string name="tour_files_public_body">Abre Archivos del juego para añadir un cliente de WoW.</string>
+    <string name="tour_copy_body">Si la búsqueda no encuentra tu cliente, elige aquí su carpeta.</string>
+    <string name="tour_link_body">Pega aquí el enlace directo al archivo ZIP.</string>
+    <string name="tour_download_body">La aplicación descarga el ZIP y lo descomprime en WoW-Imito/Client.</string>
+    <string name="tour_limit_body">Recomendamos 40 FPS para jugar con mayor estabilidad y reducir el calentamiento. Puedes cambiar el límite más tarde en las opciones.</string>
+    <string name="files_find_installed">Buscar clientes instalados</string>
+    <string name="files_remove_download">Eliminar archivos descargados</string>
+    <string name="files_on_device">En este dispositivo</string>
+    <string name="files_from_link">Descargar ZIP desde un enlace</string>
+    <string name="tour_device_body">Empieza aquí si el juego ya está en el teléfono o en la tarjeta SD.</string>
+    <string name="tour_find_body">Busca clientes de WoW en el teléfono y en la tarjeta SD.</string>
+    <string name="tour_zip_source_body">Elige esta opción si tienes un enlace al ZIP del cliente.</string>
+    <string name="files_local_help">Usa la carpeta descomprimida que contiene el ejecutable del juego y la carpeta Data. Puedes dejarla en el teléfono o en la tarjeta SD.</string>
+    <string name="files_access_help">Permite el acceso a los archivos para que WoW Imito pueda leer y actualizar el juego.</string>
+</resources>

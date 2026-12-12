@@ -1,0 +1,1274 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="imito_l_d2bf59972de6" formatted="false">شريط الإجراءات %s</string>
+    <string name="imito_l_0df9565aac93" formatted="false">المطايا</string>
+    <string name="imito_l_60d40d9b2a83" formatted="false">المهام</string>
+    <string name="imito_l_89cf784f1348" formatted="false">تعيين التعويذات</string>
+    <string name="imito_l_769239f13d47" formatted="false">اختيار إجراء</string>
+    <string name="imito_l_d25d24870fbd" formatted="false">إنهاء التعيين</string>
+    <string name="imito_l_36f92e7f0555" formatted="false">خانة عنصر فارغة</string>
+    <string name="imito_l_cde36a79cedf" formatted="false">خانة تعويذة فارغة</string>
+    <string name="imito_l_9a7227031b0a" formatted="false">اسحب تعويذة أو عنصرًا أو ماكرو إلى هنا.</string>
+    <string name="imito_l_3b0cc2e6b064" formatted="false">اختر تعويذة نشطة تعلّمتها.</string>
+    <string name="imito_l_693dd5cd90b1" formatted="false">اختر قدرة مهنة نشطة تعلّمتها.</string>
+    <string name="imito_l_ba790cd0f6c0" formatted="false">اختر تعويذة أو ماكرو أو عنصرًا، ثم اضغط على خانة</string>
+    <string name="imito_l_04e2e5916562" formatted="false">اختر تعويذة أو مهنة أو ماكرو أو عنصرًا، ثم اضغط على خانة</string>
+    <string name="imito_l_e978c7a0d0f5" formatted="false">اختر عنصرًا قابلًا للاستخدام من حقائبك.</string>
+    <string name="imito_l_2e07b2222f4e" formatted="false">اضغط على الخانة التي تريد إفراغها</string>
+    <string name="imito_l_66360be80845" formatted="false">تم إفراغ الخانة. اضغط على خانة أخرى أو تم.</string>
+    <string name="imito_l_f90749316b04" formatted="false">اضغط على خانة تعويذة في المجموعة A أو B أو C.</string>
+    <string name="imito_l_4963ed18e730" formatted="false">اضغط على خانة تعويذة. استخدم A/B/C لتبديل المجموعات.</string>
+    <string name="imito_l_1099a74cbded" formatted="false">ضع الطعام والعناصر في إحدى خانات العناصر الثلاث.</string>
+    <string name="imito_l_4f78cc250802" formatted="false">عيّن الأفعال خارج القتال.</string>
+    <string name="imito_l_13f6ea79d0aa" formatted="false">عيّن العناصر خارج القتال.</string>
+    <string name="imito_l_4ddf46390c1d" formatted="false">عيّن التعويذات خارج القتال.</string>
+    <string name="imito_l_9f47b23f57a3" formatted="false">غيّر الواجهة بعد القتال.</string>
+    <string name="imito_l_f0a130069dc9" formatted="false">غيّر حجم الواجهة بعد القتال.</string>
+    <string name="imito_l_fbb8a4179a00" formatted="false">عدّل الأفعال بعد القتال.</string>
+    <string name="imito_l_1cf08d18b521" formatted="false">لا يمكن تغيير عناصر التحكم أثناء القتال.</string>
+    <string name="imito_l_94ca2408ebcd" formatted="false">اخرج من القتال قبل نقل عناصر التحكم.</string>
+    <string name="imito_l_9a6c00e588f0" formatted="false">استخدم واجهة اللمس لتعديل تخطيطها.</string>
+    <string name="imito_l_50ef49819ad4" formatted="false">اختر ماكرو أولًا.</string>
+    <string name="imito_l_0e92765ab4d4" formatted="false">اختر تعويذة أو ماكرو أولًا.</string>
+    <string name="imito_l_2a5e909db7c5" formatted="false">اختر ماكرو أو أنشئه أولًا.</string>
+    <string name="imito_l_84a2a1d1e4be" formatted="false">توفّر اللعبة أفعال المركبات.</string>
+    <string name="imito_l_363b296b8dce" formatted="false">تتاح المهن بعد القتال.</string>
+    <string name="imito_l_b36863b0e9aa" formatted="false">تتاح المهن خارج القتال.</string>
+    <string name="imito_l_ad9da7f9dc9e" formatted="false">يمكن تغيير الإضافات بعد القتال.</string>
+    <string name="imito_l_769e1beb02f0" formatted="false">يمكن تغيير الإضافات خارج القتال.</string>
+    <string name="imito_l_726184b60fc0" formatted="false">فعّل MoveAnything في الإضافات، ثم طبّق التغييرات وأعد تحميل الواجهة.</string>
+    <string name="imito_l_f812d89774a1" formatted="false">ابدأ الدليل خارج القتال مع تفعيل واجهة اللمس.</string>
+    <string name="imito_l_4dc8cb7d5c39" formatted="false">اعرض تفاصيل العنصر بعد القتال.</string>
+    <string name="imito_l_4c4e50eb637f" formatted="false">استخدم الخانات السريعة أثناء القتال. يمكنك إعداد العناصر بعد القتال.</string>
+    <string name="imito_l_c9686edd2d33" formatted="false">اختر عنصرًا قابلًا للاستخدام من حقائبك، مثل الطعام أو الجرعات.</string>
+    <string name="imito_l_2e516d87e8d8" formatted="false">هذا العنصر ليس في حقائبك.</string>
+    <string name="imito_l_9497d1c18095" formatted="false">تغيّر العنصر أو أصبح مشغولًا. اضغط عليه مجددًا.</string>
+    <string name="imito_l_af300adc86af" formatted="false">تغيّرت الحقيبة المحددة أو أصبحت مشغولة. اضغط عليها مجددًا.</string>
+    <string name="imito_l_2bcc10273e5d" formatted="false">تغيّرت خانة الحقيبة أو أصبحت مشغولة. اخترها مجددًا.</string>
+    <string name="imito_l_aabfa0c39afa" formatted="false">أغلق نوافذ العناصر الأخرى واختر العنصر مجددًا.</string>
+    <string name="imito_l_3775594916f2" formatted="false">أغلق نافذة التاجر أو البنك أو التبادل أولًا.</string>
+    <string name="imito_l_c3f7fbbd513b" formatted="false">أكمل الإجراء الحالي قبل تجهيز حقيبة.</string>
+    <string name="imito_l_10e1557642f7" formatted="false">ضع العنصر المحمول أو ألغِ العملية أولًا.</string>
+    <string name="imito_l_df791d16905b" formatted="false">ضع الشيء المحمول أو ألغِ العملية أولًا.</string>
+    <string name="imito_l_588d264d7d71" formatted="false">اضغط على خانة فارغة في المخزون أو العتاد لوضع العنصر.</string>
+    <string name="imito_l_806a741e7c8a" formatted="false">يوجد عنصر على المؤشر. ضعه في خانة حقيبة أو ألغِ العملية بالطريقة المعتادة.</string>
+    <string name="imito_l_c64cd2031ed4" formatted="false">افتح الدردشة وحاول إدراج الرابط مجددًا.</string>
+    <string name="imito_l_3de57ff244fb" formatted="false">افتح الدردشة لاختيار لغتها.</string>
+    <string name="imito_l_f07215fa20f8" formatted="false">لا توجد لغات متاحة للشخصية.</string>
+    <string name="imito_l_6126bc9ac531" formatted="false">لم تعد هذه اللغة متاحة لهذه الشخصية.</string>
+    <string name="imito_l_6a507d31eb3c" formatted="false">سجل مهامك فارغ.</string>
+    <string name="imito_l_a38fe7162143" formatted="false">لم تعد هذه المهمة في سجل مهامك.</string>
+    <string name="imito_l_a558ca503cec" formatted="false">تم حفظ اختيارات الإضافات. ستُجهّز الحزم المحددة عند الضغط على زر اللعب في المرة القادمة.</string>
+    <string name="imito_l_0c34de3120a1" formatted="false">تعذّر إكمال تحديث اختيارات الإضافات. تحقّق من صلاحية الوصول إلى التخزين وحاول مجددًا.</string>
+    <string name="imito_l_e6a252e81e2c" formatted="false">تعذّرت قراءة إعدادات إضافات هذا العميل.</string>
+    <string name="imito_l_fcbd551179fa" formatted="false">ثبّت WoW Forever قبل إدارة إضافاته.</string>
+    <string name="imito_l_1a6eaad5f98f" formatted="false">فتح مجلد الإضافات</string>
+    <string name="imito_l_5f28a4ce7d0a" formatted="false">افتح تطبيق ملفات Android يدعم موفّري التخزين، ثم اختر WoW Imito من قائمة المواقع.</string>
+    <string name="imito_l_5b4ecd0a2e29" formatted="false">اختر عميل لعبة أولًا.</string>
+    <string name="imito_l_9aceb1b4f3c5" formatted="false">يتعذّر حفظ هذا العميل. حاول مجددًا.</string>
+    <string name="imito_l_2bc7eee1f0e1" formatted="false">تعذّرت إزالة جميع الملفات. حاول مجددًا.</string>
+    <string name="imito_l_0ad6b4b3c089" formatted="false">لم يُعثر على عميل WoW كامل. أضف عميلك عبر ملفات اللعبة.</string>
+    <string name="imito_l_c6f6714af7a8" formatted="false">اكتمل البحث السريع. لم يُعثر على عميل كامل في المجلدات المفحوصة. استخدم ملفات اللعبة لاختيار مجلد يدويًا.</string>
+    <string name="imito_l_adfc64e01839" formatted="false">أعد توصيل وحدة التخزين التي تحتوي على العميل وحاول مجددًا.</string>
+    <string name="imito_l_add8ce4e51b2" formatted="false">WoW الأصلي</string>
+    <string name="imito_l_e5a8a2334e3c" formatted="false">Rebuffed: آمن</string>
+    <string name="imito_l_a0174bbdf6e4" formatted="false">Rebuffed: كامل</string>
+    <string name="imito_l_2c1a26112237" formatted="false">Android / عام</string>
+    <string name="imito_l_8f369f5b28e2" formatted="false">Odin 2 / وضع Odin</string>
+    <string name="imito_l_c17b560ee5b5" formatted="false">Odin 2 / وضع Xbox</string>
+    <string name="imito_l_907f5a1fa3c1" formatted="false">فتح Battle.net</string>
+    <string name="imito_l_524cd777b3c1" formatted="false">حذف تسجيل الدخول المحفوظ</string>
+    <string name="imito_l_fedce010cffc" formatted="false">تبديل الحساب</string>
+    <string name="imito_l_6ad8b1690df4" formatted="false">تم حذف تسجيل الدخول المحفوظ.</string>
+    <string name="imito_l_a0c61a21e471" formatted="false">سجّل الدخول إلى حسابك في اللعبة.</string>
+    <string name="imito_l_b48905ac98aa" formatted="false">تعذّر التحقق من تحديثات هذا العميل. تحقّق من اتصالك وحاول مجددًا.</string>
+    <string name="imito_l_7425ebc5f6c6" formatted="false">أكمل التحديث المتوقف لهذا العميل قبل اللعب.</string>
+    <string name="imito_l_ec4596354ef9" formatted="false">جارٍ التحقق من تحديثات %s…</string>
+    <string name="imito_l_eb2572cfe14b" formatted="false">وفّر %.2f GiB من مساحة التخزين لتثبيت هذا التحديث.</string>
+    <string name="imito_l_ab20521acd48" formatted="false">تغيّر العميل المحدد. اختره مجددًا قبل الاستئناف.</string>
+    <string name="imito_l_854cd6e1c0cd" formatted="false">أغلق اللعبة قبل التحديث.</string>
+    <string name="imito_l_7ddc00558c08" formatted="false">هذا التحديث لا يخص العميل المحدد.</string>
+    <string name="imito_l_e244da30b7af" formatted="false">مكوّن عميل اللعبة</string>
+    <string name="imito_l_db31f3e8a0e9" formatted="false">فشل التحقق من أحد ملفات التحديث. اضغط على استئناف للمحاولة مجددًا.</string>
+    <string name="imito_l_518950c1c2f0" formatted="false">فشل التحقق من أحد ملفات اللعبة. اضغط على استئناف للمحاولة مجددًا.</string>
+    <string name="imito_l_b0ea39754a1f" formatted="false">الاتصال غير متاح. اضغط على استئناف للمحاولة مجددًا.</string>
+    <string name="imito_l_1b96c1438922" formatted="false">تعذّر إنشاء اتصال تنزيل آمن. تحقّق من الشبكة وتاريخ الجهاز.</string>
+    <string name="imito_l_4793a9408071" formatted="false">فشل التنزيل. تحقّق من الاتصال ومساحة التخزين المتاحة، ثم اضغط على استئناف.</string>
+    <string name="imito_l_e4ea53a05238" formatted="false">مساحة التخزين غير كافية. وفّر %.1f GiB إضافية.</string>
+    <string name="imito_l_5a9b0328919f" formatted="false">مساحة التخزين غير كافية لهذا التحديث. يلزم %.2f GiB من المساحة الحرة.</string>
+    <string name="imito_l_c83b168a5595" formatted="false">فشل التنزيل. تحقّق من التخزين واضغط على استئناف.</string>
+    <string name="imito_l_89c69e769dea" formatted="false">توقف التنزيل. تحقّق من رابط ZIP والشبكة والتخزين، ثم اضغط على استئناف.</string>
+    <string name="imito_l_8ab10c71facc" formatted="false">اسمح بالوصول إلى جميع الملفات ضمن ملفات اللعبة للتنزيل إلى مجلد Client المشترك.</string>
+    <string name="imito_l_efdcc36cca67" formatted="false">جارٍ الاتصال بخادم ZIP…</string>
+    <string name="imito_l_6ff80f367878" formatted="false">الحجم غير معروف - جارٍ فك ضغط %s</string>
+    <string name="imito_l_b0b47d01a067" formatted="false">مواصلة اللعب</string>
+    <string name="imito_l_43133e307ebe" formatted="false">يتعذّر حفظ عنوان الخادم.</string>
+    <string name="imito_l_de3189fa62c4" formatted="false">تعذّر حفظ عنوان الخادم. حاول مجددًا.</string>
+    <string name="imito_l_a194c063d988" formatted="false">أدخل اسم مضيف الخادم أو عنوان IPv4، ويمكنك إضافة منفذ. لا تُدخل رابط موقع ويب.</string>
+    <string name="imito_l_ed46d154fb25" formatted="false">جارٍ تنزيل قائمة التحديثات…</string>
+    <string name="imito_l_3b1cc1c3837f" formatted="false">تنزيل WoW Imito</string>
+    <string name="imito_l_0a507c7fd967" formatted="false">مجلد التطبيق</string>
+    <string name="imito_l_115c6093c04d" formatted="false">اختر مجلد التطبيق أو اسمح بالوصول لاستخدام مجلد في مكان آخر.</string>
+    <string name="imito_l_646652b66b2d" formatted="false">أبقِ التطبيق الحالي مثبتًا للحفاظ على إعداداتك.</string>
+    <string name="imito_l_e5fd348318a5" formatted="false">تم حفظ تسجيل الدخول. يمكنك إعادة محاولة اللعب دون إدخاله مجددًا.</string>
+    <string name="imito_l_dbe879967daf" formatted="false">أكّد عنوان خادم هذا العميل أو أدخل عنوانًا آخر.</string>
+    <string name="imito_l_89b1110f8b42" formatted="false">اسمح لـ WoW Imito بتثبيت التحديثات في إعدادات Android.</string>
+    <string name="imito_l_d013efd5fd44" formatted="false">اسمح بالوصول إلى التخزين لاختيار مجلد عميل WoW.</string>
+    <string name="imito_l_fe074390c63e" formatted="false">اسمح بالوصول إلى التخزين للعثور على عملاء WoW في الذاكرة الداخلية وبطاقات SD.</string>
+    <string name="imito_l_558b95148833" formatted="false">يجهّز Android التحديث. سيُغلق WoW Imito عند التثبيت.</string>
+    <string name="imito_l_bacb3ae1bc2c" formatted="false">تحديث التطبيق</string>
+    <string name="imito_l_cada4215d344" formatted="false">تثبيت التحديث</string>
+    <string name="imito_l_572b4e4107ee" formatted="false">جارٍ تثبيت التحديث</string>
+    <string name="imito_l_4cafe226d70d" formatted="false">لم يُثبّت التحديث</string>
+    <string name="imito_l_71fddde4e39e" formatted="false">تعذّر فتح برنامج تثبيت Android.</string>
+    <string name="imito_l_d1e69949dec4" formatted="false">تعذّر تحديث التطبيق.</string>
+    <string name="imito_l_66a002e95245" formatted="false">التحديث الذي تم تنزيله جاهز.</string>
+    <string name="imito_l_183bc8f6b89a" formatted="false">تعذّر حفظ هذا الاختيار. حاول مجددًا.</string>
+    <string name="imito_l_e56aa8c010e6" formatted="false">العثور على عملاء WoW</string>
+    <string name="imito_l_16ebfffa6fd1" formatted="false">إكمال تحديث اللعبة</string>
+    <string name="imito_l_80f810aa591c" formatted="false">تحديث اللعبة</string>
+    <string name="imito_l_fd10f03bc8b0" formatted="false">الرسوميات الافتراضية</string>
+    <string name="imito_l_c9172607e1fd" formatted="false">أجهزة ضعيفة</string>
+    <string name="imito_l_5d7ec41c7ae7" formatted="false">لعبتك محدّثة.</string>
+    <string name="imito_l_02f088a5524a" formatted="false">بيانات دخولك محفوظة بأمان على هذا الجهاز.</string>
+    <string name="imito_l_5dce076bbd1c" formatted="false">اضغط على اللعب وسجّل الدخول داخل اللعبة بحساب هذا الخادم.</string>
+    <string name="imito_l_fea57eeab62c" formatted="false">أدخل عنوان realmlist الذي يقدّمه خادمك. سجّل الدخول داخل اللعبة.</string>
+    <string name="imito_l_40d85e69a024" formatted="false">لا توجد عملاء مكتملة متاحة. أعد توصيل وحدة التخزين أو أضف ملفات اللعبة كاملة.</string>
+    <string name="imito_l_630b0c531b73" formatted="false">يتعذّر الوصول إلى هذا المجلد. اختر مجلدًا آخر أو تحقّق من إذن التخزين.</string>
+    <string name="imito_l_82ce4350b78e" formatted="false">ساهم في استمرار تطوير WoW Imito. شكرًا لدعمك!</string>
+    <string name="imito_l_a4070906d04b" formatted="false">لا يوجد متصفح لفتح صفحة التبرع.</string>
+    <string name="imito_l_804c5b0a8ac4" formatted="false">جارٍ تجهيز التقرير…</string>
+    <string name="imito_l_43149eb23c90" formatted="false">تم حفظ العالم.</string>
+    <string name="imito_l_786d73968b8a" formatted="false">تم حفظ إعداد عرض النص لبدء اللعبة التالي.</string>
+    <string name="imito_l_d5022462391f" formatted="false">تحديث WoW Imito</string>
+    <string name="imito_l_d6d85ae7b104" formatted="false">جارٍ تجهيز العميل</string>
+    <string name="imito_l_80bc4fd9c9e2" formatted="false">جارٍ التنزيل وفك الضغط</string>
+    <string name="imito_l_dcea72088dff" formatted="false">تم إيقاف التنزيل مؤقتًا.</string>
+    <string name="imito_l_e8ea57004e45" formatted="false">انقطع التنزيل. اضغط على استئناف.</string>
+    <string name="imito_l_0c2e76b8ad2d" formatted="false">يمكنك مغادرة التطبيق أثناء التنزيل.</string>
+    <string name="imito_l_05800780acd3" formatted="false">التنزيل: حتى %.2f GiB.\nيمكنك مغادرة التطبيق أثناء التنزيل.</string>
+    <string name="imito_l_2b345aa422ba" formatted="false">إلغاء التحديث</string>
+    <string name="imito_l_c0fe938fbe15" formatted="false">إعادة محاولة الإلغاء</string>
+    <string name="imito_l_30f4798efd65" formatted="false">تقارير اللعبة</string>
+    <string name="imito_l_c4dc542b511f" formatted="false">ماذا حدث؟</string>
+    <string name="imito_l_8976ef8e973c" formatted="false">تعطّلت اللعبة</string>
+    <string name="imito_l_fe431aa6fd46" formatted="false">تجمّدت اللعبة</string>
+    <string name="imito_l_ffc85be02d55" formatted="false">إطارات منخفضة / تقطّع</string>
+    <string name="imito_l_fbc5706642d1" formatted="false">خطأ إضافة</string>
+    <string name="imito_l_f97e9da0e3b8" formatted="false">أخرى</string>
+    <string name="imito_l_5342e09f2729" formatted="false">تفعيل</string>
+    <string name="imito_l_06a77353be8d" formatted="false">اختر الخيار الأقرب. يمكنك إضافة التفاصيل قبل الإرسال.</string>
+    <string name="imito_l_0f497858236d" formatted="false">اختر عميل اللعبة أولًا.</string>
+    <string name="imito_l_4c1a34239a0b" formatted="false">عُطّلت التقارير التلقائية. تبقى التقارير المرسلة سابقًا علنية.</string>
+    <string name="imito_l_af6195ceb1b2" formatted="false">فُعّلت التقارير التلقائية لجلسات اللعب القادمة.</string>
+    <string name="imito_l_776f33873e38" formatted="false">تعذّر تصدير التقرير.</string>
+    <string name="imito_l_33c7ec8e9cdc" formatted="false">تعذّر فتح المشاركة.</string>
+    <string name="imito_l_5e91ac121db2" formatted="false">تعذّر فتح نافذة المشاركة.</string>
+    <string name="imito_l_2b9798cc9b97" formatted="false">تعذّر فتح منتقي الملفات. استخدم المشاركة بدلًا من ذلك.</string>
+    <string name="imito_l_df09236649d2" formatted="false">تعذّرت قراءة تقرير تعطل اللعبة. تحقّق من الوصول إلى مجلد العميل.</string>
+    <string name="imito_l_452cfd57086f" formatted="false">الشاشة الثانية</string>
+    <string name="imito_l_7a32d7fe4e18" formatted="false">تعذّر على Android فتح عناصر التحكم على هذا العرض. تبقى اللعبة على شاشتها الحالية.</string>
+    <string name="imito_l_eda5e1c0e3ed" formatted="false">ConsolePort غير متاح</string>
+    <string name="imito_l_fbab18e6e913" formatted="false">إضافات اختيارية</string>
+    <string name="imito_l_7973dd56f16a" formatted="false">ستُحذف الحزم غير المحددة ولن تُثبّت مجددًا. تُحفظ إعدادات شخصيتك وعناصر تحكم Imito.</string>
+    <string name="imito_l_cb58d553f633" formatted="false">إضافات Forever</string>
+    <string name="imito_l_1d57a0df1bfa" formatted="false">جارٍ فتح Battle.net…</string>
+    <string name="imito_l_76b9346fb32a" formatted="false">جارٍ تجهيز Battle.net…</string>
+    <string name="imito_l_8b3b15a590d4" formatted="false">جارٍ تحميل Battle.net…</string>
+    <string name="imito_l_77ab51bbb15c" formatted="false">جارٍ بدء WoW Forever…</string>
+    <string name="imito_l_87fb55133db8" formatted="false">إزالة إعداد Forever؟</string>
+    <string name="imito_l_96800518d7ac" formatted="false">إزالة WoW Forever؟</string>
+    <string name="imito_l_487f9c333a2f" formatted="false">إزالة الإعداد</string>
+    <string name="imito_l_8481f9fcafab" formatted="false">جارٍ إزالة WoW Forever…</string>
+    <string name="imito_l_71969b7618a1" formatted="false">تمت إزالة WoW Forever</string>
+    <string name="imito_l_ffa530f8c7ea" formatted="false">تعذّرت إزالة WoW Forever</string>
+    <string name="imito_l_e1cf4657c990" formatted="false">جارٍ حذف ملفات اللعبة المحلية.</string>
+    <string name="imito_l_05fbd71d17f3" formatted="false">تمت إزالة الملفات المحلية.</string>
+    <string name="imito_l_8c583636636e" formatted="false">حذف WoW Forever وBattle.net وإعداداتهما المحلية وبيانات الدخول المحفوظة من هذا الجهاز؟</string>
+    <string name="imito_l_499025694892" formatted="false">لن تُحذف عملاء WoW الأخرى أو الشخصيات المحفوظة على الخادم. للعب Forever مجددًا، ستحتاج إلى تنزيله وتسجيل الدخول مرة أخرى.</string>
+    <string name="imito_l_93ee778e4def" formatted="false">جارٍ التحقق من التحديث…</string>
+    <string name="imito_l_116738fcc3c6" formatted="false">جارٍ تجهيز التحديث…</string>
+    <string name="imito_l_5527a769c865" formatted="false">جارٍ تنزيل التحديث الكامل…</string>
+    <string name="imito_l_69495f20b80a" formatted="false">جارٍ تنزيل %s</string>
+    <string name="imito_l_54dde5eafd65" formatted="false">تنزيل مجددًا</string>
+    <string name="imito_l_003977f0b57d" formatted="false">تنزيل الآن</string>
+    <string name="imito_l_22499848a016" formatted="false">الرمز %s</string>
+    <string name="imito_l_50ecf3165cc0" formatted="false">تعذّر على Android تثبيت التحديث تلقائيًا.</string>
+    <string name="imito_l_6dcbd9aaf6f1" formatted="false">تعذّر على Android تثبيت التحديث.</string>
+    <string name="imito_l_a52e5ab727ce" formatted="false">يلغي Android التحديث. يمكنك إغلاق WoW Imito.</string>
+    <string name="imito_l_def574b4b7f9" formatted="false">يحتاج Android إلى مساحة داخلية فارغة أكبر لتثبيت هذا التحديث.</string>
+    <string name="imito_l_48a4f41e3f3a" formatted="false">رفض Android توقيع هذا التحديث.</string>
+    <string name="imito_l_6a7824231530" formatted="false">أبقِ التطبيق الحالي مثبتًا للحفاظ على إعداداتك. يمكنك إعادة المحاولة أو تنزيل التحديث الكامل مجددًا.</string>
+    <string name="imito_l_3838402e97d1" formatted="false">تعذّر تنزيل التحديث. تحقّق من الاتصال ومساحة التخزين، ثم أعد المحاولة.</string>
+    <string name="imito_l_c153de542d6d" formatted="false">تعذّر بدء تنزيل التطبيق.</string>
+    <string name="imito_l_1c684cb352a1" formatted="false">تعذّر التحقق من التحديث. يُرجى تنزيله مجددًا.</string>
+    <string name="imito_l_2bbce23e4ea4" formatted="false">وفّر مساحة داخلية فارغة أكبر قبل تنزيل هذا التحديث.</string>
+    <string name="imito_l_1102b7fde1a5" formatted="false">تعذّر تجهيز مساحة التخزين للتحديث.</string>
+    <string name="imito_l_eff303568ea1" formatted="false">تعذّر حفظ تقدّم التحديث.</string>
+    <string name="imito_l_780a64bc0c89" formatted="false">التحديث الذي تم تنزيله غير مكتمل أو تالف.</string>
+    <string name="imito_l_eb70999affdb" formatted="false">ملف APK هذا ليس تحديثًا موقّعًا متوافقًا مع هذا التطبيق.</string>
+    <string name="imito_l_a49879cbdb0b" formatted="false">تم تطبيق إعدادات الأجهزة محدودة الإمكانات. الدقة: %s.</string>
+    <string name="imito_l_39e0daa35498" formatted="false">تم ضبط جودة الرسومات على منخفضة، والدقة على %s.</string>
+    <string name="imito_l_70d983389e51" formatted="false">المساحة الداخلية غير كافية للتثبيت. المطلوب 2.00 GiB؛ والمتاح %.2f GiB. يمكن إبقاء ملفات اللعبة على بطاقة SD.</string>
+    <string name="imito_l_569ca49f4aaf" formatted="false">تثبيت</string>
+    <string name="imito_l_ac20a57bfde0" formatted="false">إخفاء</string>
+    <string name="imito_l_e213c161d5ce" formatted="false">السماح</string>
+    <string name="imito_l_2e99a1bc1965" formatted="false">إغلاق التطبيق</string>
+    <string name="imito_l_d8ffa5d97730" formatted="false">ملاحظات التحديث</string>
+    <string name="imito_l_9012e045c2e6" formatted="false">يتوفر إصدار جديد: %s</string>
+    <string name="imito_l_22236ec18d7b" formatted="false">مساحة التخزين غير متاحة.</string>
+    <string name="imito_l_c096fe5ed9cc" formatted="false">تم تثبيت التحديث. اضغط لفتح WoW Imito.</string>
+    <string name="imito_l_fc465aa60374" formatted="false">برنامج تشغيل الرسوميات</string>
+    <string name="imito_l_39702ddc78da" formatted="false">برنامج تشغيل الرسوميات: %1$s</string>
+    <string name="imito_l_a73528317046" formatted="false">لهذا العميل فقط. يستخدم الوضع التلقائي برنامج التشغيل الموصى به للجهاز.</string>
+    <string name="imito_l_0b392f2f25ab" formatted="false">اختر حزمة موثوقة لبرنامج تشغيل Vulkan لنظام Android ‏(.zip أو .wcp متوافقة). يُتحقق من التوافق قبل الاستخدام.</string>
+    <string name="imito_l_93df8676075d" formatted="false">استيراد برنامج تشغيل…</string>
+    <string name="imito_l_0c4763b99d8c" formatted="false">لاستخدام Turnip، اختر ملف ZIP لنظام Android مخصصًا لـ X11 أو AdrenoTools.</string>
+    <string name="imito_l_1f50a5766bc3" formatted="false">استعادة الاختيار التلقائي</string>
+    <string name="imito_l_b3e303601bb5" formatted="false">أداة اختيار الملفات غير متاحة.</string>
+    <string name="imito_l_521a68b48110" formatted="false">جارٍ التحقق من توافق برنامج التشغيل…</string>
+    <string name="imito_l_300b72c850a6" formatted="false">جارٍ تطبيق اختيار برنامج التشغيل…</string>
+    <string name="imito_l_6ce2dd83fc16" formatted="false">تعذرت إعادة تعيين برنامج تشغيل الرسوميات. يُرجى المحاولة مجددًا.</string>
+    <string name="imito_l_5601ffabc5ba" formatted="false">برنامج تشغيل مخصص</string>
+    <string name="imito_l_36fecdeaeeac" formatted="false">برامج تشغيل Vulkan المخصصة متاحة للعملاء الكلاسيكيين فقط.</string>
+    <string name="imito_l_e1e8fa9564fc" formatted="false">أغلق اللعبة أو انتظر اكتمال المهمة الحالية قبل تغيير برنامج تشغيل الرسوميات.</string>
+    <string name="imito_l_0bbee1bf5cbc" formatted="false">هذه ليست حزمة صالحة لبرنامج تشغيل Vulkan لنظام Android.</string>
+    <string name="imito_l_a58400a487b8" formatted="false">تحتوي هذه الحزمة على مكوّن لبيئة التشغيل، وليست برنامج تشغيل Vulkan متوافقًا مع Android.</string>
+    <string name="imito_l_3291bdca82d7" formatted="false">برنامج التشغيل هذا غير متوافق مع إصدار Android أو المعالج أو حجم صفحة الذاكرة في هذا الجهاز.</string>
+    <string name="imito_l_a04ba17c7e44" formatted="false">لم يجتز برنامج التشغيل اختبارات Vulkan والعرض. لم يتغير برنامج التشغيل السابق.</string>
+    <string name="imito_l_55884881f49d" formatted="false">تعذر استيراد برنامج تشغيل الرسوميات. تحقّق من إذن الوصول إلى التخزين وحاول مجددًا.</string>
+    <string name="imito_l_e665887c2ff4" formatted="false">يجب استيراد برنامج التشغيل المحدد وفحصه من جديد، أو استعادة الاختيار التلقائي.</string>
+    <string name="imito_l_1d1be9a82c23" formatted="false">العب دون تحديث</string>
+    <string name="imito_l_d0db8b5e364b" formatted="false">الخيارات</string>
+    <string name="imito_l_7d9eb7acb13e" formatted="false">إغلاق</string>
+    <string name="imito_l_19766ed6ccb2" formatted="false">إلغاء</string>
+    <string name="imito_l_565339bc4d33" formatted="false">موافق</string>
+    <string name="imito_l_11a6767d5674" formatted="false">تم</string>
+    <string name="imito_l_76900f1bfd16" formatted="false">رجوع</string>
+    <string name="imito_l_1ff57a29d7c9" formatted="false">التالي</string>
+    <string name="imito_l_28d03596d24e" formatted="false">تخطي</string>
+    <string name="imito_l_1509f561f241" formatted="false">حفظ</string>
+    <string name="imito_l_daee7606b339" formatted="false">إعادة الضبط</string>
+    <string name="imito_l_c3812fc4acb8" formatted="false">إزالة</string>
+    <string name="imito_l_e2d0a54968ea" formatted="false">حذف</string>
+    <string name="imito_l_942087cc2d41" formatted="false">إعادة المحاولة</string>
+    <string name="imito_l_436e61016e26" formatted="false">العب</string>
+    <string name="imito_l_f53a7ab988e2" formatted="false">العب</string>
+    <string name="imito_l_5c412a262086" formatted="false">اللعبة</string>
+    <string name="imito_l_a874fca87cdd" formatted="false">الرسوميات</string>
+    <string name="imito_l_2316810a5de3" formatted="false">لوحة المفاتيح</string>
+    <string name="imito_l_31df66dc9f06" formatted="false">وحدة التحكم</string>
+    <string name="imito_l_be91940b79f4" formatted="false">الدعم</string>
+    <string name="imito_l_53de38dec81e" formatted="false">الإبلاغ عن مشكلة</string>
+    <string name="imito_l_1cf163dcff91" formatted="false">ملفات اللعبة</string>
+    <string name="imito_l_1360d633b8e6" formatted="false">البحث عن نسخ اللعبة</string>
+    <string name="imito_l_8bf716b1267e" formatted="false">اختيار نسخة اللعبة</string>
+    <string name="imito_l_6fc4a3535451" formatted="false">لعبتك</string>
+    <string name="imito_l_4e1c5c5010c0" formatted="false">تحديد الخادم</string>
+    <string name="imito_l_90dab7caecf4" formatted="false">تأكيد الخادم</string>
+    <string name="imito_l_16199408c1b3" formatted="false">استخدام هذه النسخة</string>
+    <string name="imito_l_416af2eda28e" formatted="false">إدارة الإضافات</string>
+    <string name="imito_l_fb1c9bb29360" formatted="false">حسابات Battle.net</string>
+    <string name="imito_l_9793dc5d2828" formatted="false">تبديل حساب WoW</string>
+    <string name="imito_l_169ddbe5f0a8" formatted="false">تسجيل الخروج من Battle.net</string>
+    <string name="imito_l_e8ec0d9d0dcf" formatted="false">البحث تلقائيًا عن نسخ اللعبة</string>
+    <string name="imito_l_a4fe65264ef7" formatted="false">اللغة</string>
+    <string name="imito_l_7ac4ee0cbaec" formatted="false">اللغة: %1$s</string>
+    <string name="imito_l_3400d717d1e5" formatted="false">اختر لغة التطبيق وواجهة Imito Touch UI. ستبقى لغة اللعبة كما هي.</string>
+    <string name="imito_l_e660f8034378" formatted="false">الأداء والرسوميات</string>
+    <string name="imito_l_a467a96e2435" formatted="false">الوضع الاقتصادي</string>
+    <string name="imito_l_d1a54a07b127" formatted="false">الوضع الاقتصادي (%1$d FPS)</string>
+    <string name="imito_l_fd19c5ecb67b" formatted="false">حد الوضع الاقتصادي: %1$d FPS</string>
+    <string name="imito_l_9bd3a08da26d" formatted="false">استعادة إعدادات الرسوميات الافتراضية</string>
+    <string name="imito_l_774e9eb96d92" formatted="false">رسوميات للأجهزة محدودة الإمكانات</string>
+    <string name="imito_l_c098b25dd92d" formatted="false">عرض النصوص</string>
+    <string name="imito_l_d6eafe823591" formatted="false">تنزيل</string>
+    <string name="imito_l_c1c1009d3f37" formatted="false">تحديث</string>
+    <string name="imito_l_3dd175d52e10" formatted="false">تحديث %1$s</string>
+    <string name="imito_l_c91ee0f2799d" formatted="false">تبرع</string>
+    <string name="imito_l_b79cac926e0b" formatted="false">المساعدة</string>
+    <string name="imito_l_49c266baaaa7" formatted="false">بحث</string>
+    <string name="imito_l_31e392d1c037" formatted="false">تطبيق</string>
+    <string name="imito_l_73b6e48a1b55" formatted="false">لاحقًا</string>
+    <string name="imito_l_6b808f0a7fde" formatted="false">بدء الدليل التعليمي</string>
+    <string name="imito_l_bdc090ec61e3" formatted="false">إعادة تحميل</string>
+    <string name="imito_l_aea6cb62ff19" formatted="false">تحرّك بعصا التحكم. اسحب على مساحة خالية لتدوير الكاميرا. اضغط لاختيار هدف، واضغط مرتين للتفاعل. استخدم الهدف للتبديل بين الأعداء والقفز للقفز.</string>
+    <string name="imito_l_8fa33b629466" formatted="false">تبدّل A / B / C صفحات الأفعال. عيّن التعويذات المتعلّمة وقدرات المهن والماكرو إلى خانات التعويذات. ضع الطعام والجرعات والعناصر القابلة للاستخدام في خانات العناصر السريعة الثلاث. عدّل التعيينات خارج القتال.</string>
+    <string name="imito_l_70602b19059d" formatted="false">افتح القائمة لنوافذ اللعبة وإعدادات اللمس. افتح الدردشة ثم كتابة للوحة المفاتيح. اسحب القوائم ونصوص المهام القابلة للتمرير. أعد الدليل من القائمة &gt; واجهة اللمس &gt; بدء الدليل التعليمي.</string>
+    <string name="imito_l_82f3d136d4c9" formatted="false">الإعداد الأولي</string>
+    <string name="imito_l_144a6b15703d" formatted="false">**1. وصّل** وحدة التحكم بجهاز Android عبر Bluetooth أو USB.</string>
+    <string name="imito_l_8bb5a1312005" formatted="false">**2. فعّل إدخال وحدة التحكم** من الخيارات &gt; وحدة التحكم.</string>
+    <string name="imito_l_2d132e6c5e86" formatted="false">**3. افتح الإضافات (AddOns)** داخل اللعبة باستخدام /imito، أو من شاشة اختيار الشخصية. فعّل **ConsolePort** ثم أعد تحميل الواجهة.</string>
+    <string name="imito_l_65ed8aa1d6bc" formatted="false">**4. أبقِ WoW Imito Input مفعّلًا** لكي تعمل وحدة التحكم ولوحة المفاتيح معًا. في عميلَي Vanilla وTBC الأصليين، أبقِ **WoW Imito Touch UI / ImitoLegacy** مفعّلًا أيضًا؛ إذ يستخدم ConsolePort Legacy جسر الإدخال الخاص به.</string>
+    <string name="imito_l_592f46b4173c" formatted="false">اختر واجهتك</string>
+    <string name="imito_l_ce4a1e8be857" formatted="false">ConsolePort وWoW Imito Touch UI واجهتان بديلتان يمكنك الاختيار بينهما. في Vanilla وTBC، يؤدي تفعيل ConsolePort إلى إخفاء أشرطة الأفعال اللمسية. لاستعادتها، عطّل ConsolePort ثم أعد تحميل الواجهة.</string>
+    <string name="imito_l_7448b3bd6e0b" formatted="false">ConsolePort اختياري ومعطّل افتراضيًا. توصيل وحدة التحكم أو فصلها لا يغيّر اختيارك للإضافات. تبقى تعيينات التعويذات والإعدادات محفوظة عند إعادة تحميل الواجهة.</string>
+    <string name="imito_l_67e469539371" formatted="false">طابق تسميات الأزرار</string>
+    <string name="imito_l_028be5bdc829" formatted="false">ابدأ بالخيار **تلقائي** ضمن الخيارات &gt; وحدة التحكم &gt; رموز وحدة التحكم. اختر جهازك يدويًا إذا اختلفت التسميات عن أزراره. غيّر تعيينات الأفعال في قسم **Bindings** داخل ConsolePort.</string>
+    <string name="imito_l_390e9c49c9db" formatted="false">في عميلَي **Vanilla 1.12.1 / TBC 2.4.3** الأصليين، اسحب التعويذات أو العناصر أو وحدات الماكرو إلى خانات وحدة التحكم خارج القتال. اضغط مطولًا على زر التعديل لتعيين أفعال تلك الطبقة. تستخدم هذه الخانات أشرطة الأفعال الأصلية للعبة. افتح **ConsolePort** من شريط الأفعال أو اكتب **/cp** لعرض دليل العملاء القدامى.</string>
+    <string name="imito_l_a3295a42058f" formatted="false">الحركة والأفعال</string>
+    <string name="imito_l_6414f67f4dc8" formatted="false">**العصا اليسرى:** الحركة. **العصا اليمنى:** تدوير الكاميرا.</string>
+    <string name="imito_l_36b796d81bfa" formatted="false">**A / Cross:** القفز في الطبقة الأساسية.</string>
+    <string name="imito_l_17de9f6eba67" formatted="false">**LT / L2 وRT / R2:** اضغط مطولًا على أحد الزنادين أو كليهما لاختيار طبقة أفعال أخرى.</string>
+    <string name="imito_l_dd2c28308c75" formatted="false">**الأزرار الأمامية وأزرار الكتف العلوية ولوحة الاتجاهات:** تنفّذ الأفعال المعروضة في ConsolePort.</string>
+    <string name="imito_l_46e978d0c193" formatted="false">الاختصارات</string>
+    <string name="imito_l_0e43fc307a90" formatted="false">تستخدم تركيبات الأزرار أدناه أسماء أزرار Xbox.</string>
+    <string name="imito_l_c65c8fa0af71" formatted="false">**View / Share / Create:** الحقائب. **Menu / Options:** قائمة اللعبة.</string>
+    <string name="imito_l_d0f081d809da" formatted="false">**LT + LB:** العدو التالي.</string>
+    <string name="imito_l_0c901eb9c1f7" formatted="false">**LT + Menu:** الركض التلقائي. **RT + Menu:** اختيار عضو في المجموعة أو الغارة.</string>
+    <string name="imito_l_7eb5aef8df76" formatted="false">**الزنادان معًا + Menu:** الدردشة.</string>
+    <string name="imito_l_4191aa3ab6ee" formatted="false">**الزنادان معًا + A:** حلقة الأدوات. حرّك العصا اليسرى ثم اترك A لتأكيد الاختيار.</string>
+    <string name="imito_l_477b4e91d783" formatted="false">اختصارات اختيار المجموعة وحلقة الأدوات المذكورة أعلاه تخص إضافات Wrath/Forever. يستخدم **ConsolePort Legacy** هذه المواضع كخانات أفعال عادية.</string>
+    <string name="imito_l_839565de1cce" formatted="false">النوافذ والمؤشر الحر</string>
+    <string name="imito_l_99fb087f52e2" formatted="false">داخل النوافذ، تُستخدم العصا اليسرى للتنقل واليمنى لتحريك المؤشر. اضغط **R3** لتفعيل المؤشر الحر أو تعطيله.</string>
+    <string name="imito_l_d94ab1b49a8d" formatted="false">في عميلَي **Vanilla وTBC** الأصليين، تُستخدم النوافذ مباشرةً بالمؤشر: العصا اليسرى لتمرير المحتوى، واليمنى لتحريك المؤشر، وA للنقر، وB للإغلاق.</string>
+    <string name="imito_l_bfb360966d50" formatted="false">**A:** النقر أو السحب. **X:** النقر بزر الفأرة الأيمن.</string>
+    <string name="imito_l_41a3cdd78c6b" formatted="false">**B:** الرجوع. **Y:** لوحة مفاتيح Android.</string>
+    <string name="imito_l_407ab2fbfe72" formatted="false">**العصا اليسرى:** تمرير المحتوى في وضع المؤشر الحر.</string>
+    <string name="imito_l_7e302eeda64d" formatted="false">**لوحة اللمس في DualSense:** تحريك المؤشر أو تدوير الكاميرا أثناء اللعب. لا ينفّذ اللمس أو الضغط نقرةً إلا في وضع المؤشر.</string>
+    <string name="imito_l_e2d463f5b49b" formatted="false">الأحجار الكريمة والنقر مع أزرار التعديل</string>
+    <string name="imito_l_966e615284ea" formatted="false">عند استخدام ConsolePort، اضغط **R3** لتفعيل المؤشر الحر. وجّه المؤشر إلى العنصر ذي المقابس، واضغط مطولًا على **LT / L2 (Shift)** ثم اضغط **X / Square (النقر الأيمن)**. اترك X قبل LT. إذا غيّرت أزرار تعديل ConsolePort إلى LB/LT أو LB/RB، فاضغط مطولًا على **LB / L1** بدلًا من ذلك.</string>
+    <string name="imito_l_928cd2deef10" formatted="false">من دون ConsolePort، افتح الحقائب أو اضغط **View / Share / Create** لإظهار المؤشر، ثم اضغط مطولًا على **LT / L2** واضغط **X / Square**. يبقى LT مخصّصًا للقفز أثناء اللعب.</string>
+    <string name="imito_l_7c1dd70ac0c2" formatted="false">في واجهة اللمس، اضغط على العنصر واختر **ترصيع الجواهر**. للمعدات المرتداة، اضغط على خانة المعدّات ثم **ترصيع الجواهر**. في نافذة المقابس، التقط حجرًا من حقيبتك وضعه في مقبس، ثم أكّد باستخدام زر اللعبة.</string>
+    <string name="imito_l_456f1a6556f0" formatted="false">Odin 2</string>
+    <string name="imito_l_5815a9a5a159" formatted="false">وضعا Odin وXbox الأصليان في البرنامج الثابت مدعومان. يمكن استخدام أوضاع الزناد Analog وDigital وBoth.</string>
+    <string name="imito_l_1819b22eaa23" formatted="false">تختلف حروف الأزرار الأمامية في وضع Xbox. اختر تسميات **Odin 2** المطابقة إذا لم يتعرّف الخيار تلقائي على وضع البرنامج الثابت. يتبع M1/M2 تعيينات البرنامج الثابت.</string>
+    <string name="imito_l_f1eb07da85fe" formatted="false">Razer Kishi V2 لأجهزة Android</string>
+    <string name="imito_l_49f36aa3fa1b" formatted="false">وصّل مباشرةً عبر USB-C. تستخدم ABXY وL1/R1 وL2/R2 وL3/R3 الإدخال الأصلي لنظام Android.</string>
+    <string name="imito_l_23d3abe94208" formatted="false">Nexus اختياري لإعادة تعيين M1/M2. أبقِ **Virtual Controller mode معطّلًا** عند استخدام WoW Imito. قد يحجز Android زري Nexus/Share لنفسه. اختر تسميات Kishi يدويًا عند الحاجة.</string>
+    <string name="imito_l_0679a6387e38" formatted="false">وحدات تحكم Android الأخرى</string>
+    <string name="imito_l_53fb9ebf62d4" formatted="false">تستخدم Xbox وDualShock وDualSense وBackbone وGameSir و8BitDo وغيرها من وحدات تحكم Android HID أزرارًا ومحاور قياسية.</string>
+    <string name="imito_l_8d2e3090a05b" formatted="false">استخدم وضع **Android/HID** أو وضع **X-input** متوافقًا. عطّل تعيينات لمس الشاشة وطبقات الفأرة الافتراضية. إذا أُعيد تعيين الأزرار أو كانت وحدة PlayStation من جهة خارجية، فاختر التسميات يدويًا.</string>
+    <string name="imito_l_6876ab2ee6bd" formatted="false">تعتمد وظائف Guide/Home والأزرار الخلفية الإضافية والاهتزاز على ما يتيحه Android.</string>
+    <string name="imito_l_831d0f72d242" formatted="false">البدء</string>
+    <string name="imito_l_d452583a74d0" formatted="false">الأزرار</string>
+    <string name="imito_l_3171372fdc35" formatted="false">نصائح الأجهزة</string>
+    <string name="imito_l_55490a4bf3a8" formatted="false">أعلى</string>
+    <string name="imito_l_b86d11af7918" formatted="false">أسفل</string>
+    <string name="imito_l_58eb9032e3bb" formatted="false">يسار</string>
+    <string name="imito_l_dcc839a4015c" formatted="false">عرض</string>
+    <string name="imito_l_29887a5ff984" formatted="false">مشاركة</string>
+    <string name="imito_l_a0252691b5dc" formatted="false">مثلث</string>
+    <string name="imito_l_b93d3bcecff5" formatted="false">دائرة</string>
+    <string name="imito_l_1fc0e7076bb4" formatted="false">علامة الضرب</string>
+    <string name="imito_l_c11092bc0861" formatted="false">مربع</string>
+    <string name="imito_l_546d3268c8ee" formatted="false">دردشة وحدة التحكم</string>
+    <string name="imito_l_8fe421efa183" formatted="false">طبقة وحدة التحكم %s، الفعل %s</string>
+    <string name="imito_l_9ed054976959" formatted="false">التعويذة %s - %s</string>
+    <string name="imito_l_0b6182b74aad" formatted="false">العنصر %s - %s</string>
+    <string name="imito_l_4f3a9bd00397" formatted="false">الفئة</string>
+    <string name="imito_l_8f0d1b30eba5" formatted="false">المرافق</string>
+    <string name="imito_l_4cd548f3cc29" formatted="false">هجوم</string>
+    <string name="imito_l_641d1ef657bd" formatted="false">متابعة</string>
+    <string name="imito_l_08fd1de4b04d" formatted="false">بقاء</string>
+    <string name="imito_l_4ad0cc8ec008" formatted="false">عدواني</string>
+    <string name="imito_l_892ad8f258bc" formatted="false">دفاعي</string>
+    <string name="imito_l_78c04330e989" formatted="false">سلبي</string>
+    <string name="imito_l_18e556f7feed" formatted="false">التحكم</string>
+    <string name="imito_l_c218e58cb1ce" formatted="false">الطواطم</string>
+    <string name="imito_l_a62394ba4acc" formatted="false">المركبة</string>
+    <string name="imito_l_d274b1bb8a2c" formatted="false">أدخل عنوان خادم WoW 3.3.5a. للخوادم الأخرى، سجّل الدخول من داخل اللعبة باستخدام حساب ذلك الخادم. بعض الخوادم تتطلب ملفات عميل خاصة بها.</string>
+    <string name="imito_l_0b6d7bd99a2a" formatted="false">ملاحظات الإصدار لهذه النسخة المثبّتة غير متاحة.</string>
+    <string name="imito_l_9150c834ed48" formatted="false">هل تريد إزالة Battle.net وبيانات تسجيل الدخول المحفوظة والرابط إلى مجلد Forever المحدد؟</string>
+    <string name="imito_l_fc153324ae23" formatted="false">ستُحفظ الملفات على وحدة التخزين الخارجية. لن تُحذف عملاء WoW الأخرى أو الشخصيات المحفوظة على الخادم.</string>
+    <string name="imito_l_879e1cfd8125" formatted="false">Battle.net · مساحة تخزين التطبيق</string>
+    <string name="imito_l_572246d71fae" formatted="false">يتطلب ذاكرة RAM فعلية بسعة 8 GB على الأقل</string>
+    <string name="imito_l_bf451c748837" formatted="false">مساحة تخزين التطبيق / العميل</string>
+    <string name="imito_l_8701c297a21e" formatted="false">التخزين الداخلي</string>
+    <string name="imito_l_c95521535ba8" formatted="false">إزالة WoW Forever وBattle.net</string>
+    <string name="imito_l_2eee42306797" formatted="false">عنوان خادم اللعبة</string>
+    <string name="imito_l_98025033a226" formatted="false">أدوات التحكم باللمس في WoW Imito</string>
+    <string name="imito_l_c40c747ee79e" formatted="false">واجهة اللعب</string>
+    <string name="imito_l_5a3452eb50bc" formatted="false">الشاشات</string>
+    <string name="imito_l_27445f6ab61d" formatted="false">الأهداف</string>
+    <string name="imito_l_2fb10776286d" formatted="false">لوحة اللمس</string>
+    <string name="imito_l_acfc5be785a9" formatted="false">قطع الاتصال</string>
+    <string name="imito_l_707407ae3291" formatted="false">الشاشة %d (%d x %d)</string>
+    <string name="imito_l_fe52b4369bb1" formatted="false">شغّل اللعبة وهذه الشاشة الثانية متصلة لعرض واجهة اللعب هنا في الوقت الفعلي.</string>
+    <string name="imito_l_da3389d0d60e" formatted="false">أيسر / سحب</string>
+    <string name="imito_l_883361d5d682" formatted="false">يمين</string>
+    <string name="imito_l_c2721de778cf" formatted="false">تمرير لأعلى</string>
+    <string name="imito_l_707065cc7879" formatted="false">تمرير لأسفل</string>
+    <string name="imito_l_85bc0f95858d" formatted="false">نفسي</string>
+    <string name="imito_l_46cf87dab082" formatted="false">عضو المجموعة 1</string>
+    <string name="imito_l_6db2585f102c" formatted="false">عضو المجموعة 2</string>
+    <string name="imito_l_1c092aadb8cf" formatted="false">عضو المجموعة 3</string>
+    <string name="imito_l_ad126a0cad17" formatted="false">عضو المجموعة 4</string>
+    <string name="imito_l_fe0548e48566" formatted="false">العدو التالي</string>
+    <string name="imito_l_149d7223044a" formatted="false">العدو السابق</string>
+    <string name="imito_l_e33073da0611" formatted="false">إلغاء تحديد الهدف</string>
+    <string name="imito_l_2e544a292f69" formatted="false">Shift</string>
+    <string name="imito_l_e2ee2909fe27" formatted="false">Ctrl</string>
+    <string name="imito_l_c91da2e0203b" formatted="false">Alt</string>
+    <string name="imito_l_b5d4045c3f46" formatted="false">ABC</string>
+    <string name="imito_l_9491fc41c391" formatted="false">الرموز</string>
+    <string name="imito_l_52f878edb34f" formatted="false">Esc</string>
+    <string name="imito_l_90ddf1963abb" formatted="false">Tab</string>
+    <string name="imito_l_20eac5aae274" formatted="false">مسافة</string>
+    <string name="imito_l_292fffe328d0" formatted="false">حذف السابق</string>
+    <string name="imito_l_dc8659db6d41" formatted="false">إدخال</string>
+    <string name="imito_l_b3e322d06a9b" formatted="false">لوحة اللمس على الشاشة الثانية: المس لتنفيذ نقرة، وحرّك إصبعين للتمرير</string>
+    <string name="imito_l_1376aac6cb6b" formatted="false">حرّك المؤشر · مرّر بإصبعين</string>
+    <string name="imito_l_ebf7f0651073" formatted="false">واجهة اللعب في الوقت الفعلي. انقر للتفاعل، واسحب لأعلى أو لأسفل للتمرير.</string>
+    <string name="imito_l_f421edbd1a55" formatted="false">اختر شاشة ثانية. اسحب الزر لتغيير موضعه.</string>
+    <string name="imito_l_068351b9877c" formatted="false">اعرض الخريطة المصغّرة والدردشة وتتبع المهام في الوقت الفعلي على شاشة ثانية منفصلة. تتوفر أيضًا أدوات اختيار أعضاء المجموعة ولوحة اللمس ولوحة المفاتيح. معطّل افتراضيًا؛ صِل الشاشة الثانية قبل تشغيل اللعبة.</string>
+    <string name="imito_l_5b0624aadf07" formatted="false">استخدام %1$s؟</string>
+    <string name="imito_l_bee2ce95d8a6" formatted="false">سيتم حفظ اختيارك. يمكنك تغييره من الإعدادات.</string>
+    <string name="imito_l_ed5a760c30e5" formatted="false">اختيار حساب آخر</string>
+    <string name="imito_l_ed317470e83f" formatted="false">تم العثور على ملفات اللعبة</string>
+    <string name="imito_l_0dd1a307d174" formatted="false">مجلد Forever المحدد غير متاح. أعد توصيل وحدة التخزين وحاول مرة أخرى.</string>
+    <string name="imito_l_457983ef75e7" formatted="false">أزل إعداد Forever المحلي قبل اختيار تثبيت آخر. ستُحفظ الملفات الموجودة على وحدة التخزين الخارجية.</string>
+    <string name="imito_l_c926def94290" formatted="false">اختر مجلد اللعبة داخل التخزين الداخلي أو بطاقة SD، وليس المجلد الجذر لوحدة التخزين.</string>
+    <string name="imito_l_72b5c36aefa6" formatted="false">تعذّر ربط مجلد Forever المحدد. لم تُغيَّر ملفات اللعبة الموجودة فيه.</string>
+    <string name="imito_l_dc12fbf3c797" formatted="false">موقع التخزين المحدد لـ Forever غير صالح.</string>
+    <string name="imito_l_08f214b4b556" formatted="false">اختر مجلد لعبة خارج Android/data وAndroid/obb.</string>
+    <string name="imito_l_07a7189d9456" formatted="false">نُقل مجلد Forever أو أصبح يشير إلى موقع آخر. حدده من جديد.</string>
+    <string name="imito_l_4742a63f02ed" formatted="false">مجلد Forever المحدد للقراءة فقط. اسمح بالوصول إلى التخزين كي يتمكن Battle.net من تحديثه.</string>
+    <string name="imito_l_54ff02ee50c9" formatted="false">رابط تثبيت Forever لا يطابق هذا الاختيار.</string>
+    <string name="imito_l_42269551ba9a" formatted="false">لن يتم استبدال تثبيت Forever الموجود.</string>
+    <string name="imito_l_1edda1e06d88" formatted="false">لن يتم استبدال تثبيت Forever الموجود. أزل إعداده المحلي أولًا إذا أردت استخدام مجلد آخر.</string>
+    <string name="imito_l_8ec36d1db722" formatted="false">موقع التخزين المحفوظ لـ Forever غير صالح.</string>
+    <string name="imito_l_b06c61c7e5e9" formatted="false">مسار Forever المحدد طويل جدًا أو غير صالح.</string>
+    <string name="imito_l_ffb679d01c12" formatted="false">مسار Forever في مساحة التخزين الخاصة بالتطبيق غير صالح.</string>
+    <string name="imito_l_fa6546b41875" formatted="false">اختر مجلد Forever الأصلي، وليس رابطًا إليه.</string>
+    <string name="imito_l_66d5f10f615f" formatted="false">اختر مجلد World of Warcraft الذي يحتوي على .build.info وData.</string>
+    <string name="imito_l_fb711a860faf" formatted="false">لا يحتوي هذا المجلد على بيانات WoW Forever يمكن التعرّف عليها. اختر مجلد World of Warcraft الذي يحتوي على .build.info وData.</string>
+    <string name="imito_l_1a03a2e8f1fb" formatted="false">مجلد Data الخاص بـ Forever مفقود. اختر المجلد الذي يحتوي على التثبيت الكامل.</string>
+    <string name="imito_l_aebcf05a182f" formatted="false">هل تريد إزالة Battle.net وتسجيل الدخول المحفوظ والرابط إلى مجلد Forever المحدد؟\n\nستُحفظ الملفات الموجودة على وحدة التخزين الخارجية. لن تُحذف نسخ WoW الأخرى أو الشخصيات المحفوظة على الخادم.</string>
+    <string name="imito_l_8edc21470aee" formatted="false">جارٍ إزالة الإعداد المحلي للتطبيق. ستُحفظ الملفات الموجودة على وحدة التخزين الخارجية.</string>
+    <string name="imito_l_4bd060897b8a" formatted="false">أُزيل الإعداد المحلي للتطبيق. تم الاحتفاظ بالملفات الموجودة على وحدة التخزين الخارجية.</string>
+    <string name="imito_l_5bfe440e4997" formatted="false">Battle.net · مجلد اللعبة المحدد</string>
+    <string name="imito_l_7a5f03b5e3a3" formatted="false">هل تريد استخدام مجلد Forever الموجود دون نسخه؟ سيتولى Battle.net تسجيل الدخول والتحقق والتحديثات. ستبقى الملفات على وحدة التخزين الخارجية محفوظة عند إزالة الإعداد المحلي للتطبيق.</string>
+    <string name="imito_l_b8f224bcd6e6" formatted="false">يجب أن يُكمل Battle.net تنزيل نسخة Windows ARM64 أو يصلحها قبل أن تتمكن من اللعب.</string>
+    <string name="imito_l_ef70eb205c81" formatted="false">إذا طلب Battle.net تحديد مكان تثبيت اللعبة، اختر العثور على اللعبة وحدد:</string>
+    <string name="imito_l_eabfcc6e5bf3" formatted="false">هل تريد استخدام مجلد Forever الموجود؟</string>
+    <string name="imito_l_901c4981e278" formatted="false">استخدام المجلد</string>
+    <string name="imito_l_1432897a6136" formatted="false">الإرث</string>
+    <string name="imito_l_9f9feade761d" formatted="false">المقتنيات</string>
+    <string name="imito_l_76f5ad6722c4" formatted="false">السكن</string>
+    <string name="imito_l_e74475faca85" formatted="false">دليل المغامرات</string>
+    <string name="imito_l_d00aae6b7fbf" formatted="false">المتجر</string>
+    <string name="imito_l_fac71e1cd51d" formatted="false">افتح لوحة تقدم الإرث.</string>
+    <string name="imito_l_588696e50a4d" formatted="false">افتح سجل مقتنياتك.</string>
+    <string name="imito_l_6097ea6ff412" formatted="false">افتح لوحة السكن.</string>
+    <string name="imito_l_c169692a8b9a" formatted="false">افتح دليل المغامرات في اللعبة.</string>
+    <string name="imito_l_a06c7e3bda8c" formatted="false">افتح متجر اللعبة.</string>
+    <string name="imito_l_848671b553e6" formatted="false">برنامج تشغيل الرسومات الافتراضي</string>
+    <string name="imito_l_2dffcd68b4b7" formatted="false">PanVK r10 (تجريبي)</string>
+    <string name="imito_l_38ab4bfec727" formatted="false">لم يتوفر PanVK r10. جارٍ التشغيل باستخدام برنامج تشغيل الرسومات الافتراضي.</string>
+    <string name="imito_l_311d026477f7" formatted="false">أحد خطوط المشغّل المرفقة مفقود.</string>
+    <string name="imito_l_70b5a0be864f" formatted="false">إحدى مكتبات Windows المطلوبة مفقودة.</string>
+    <string name="imito_l_734efe184ab8" formatted="false">إحدى مكتبات Windows المطلوبة مفقودة: %s</string>
+    <string name="imito_l_b87502a9650b" formatted="false">لا يمكن استخدام جذر وحدة التخزين كمجلد لتثبيت اللعبة.</string>
+    <string name="imito_l_2db501afceaa" formatted="false">Battle.net / WoW Forever قيد التشغيل. انقر للعودة.</string>
+    <string name="imito_l_5eaad4ad58bd" formatted="false">لم يُغلق Battle.net في الوقت المحدد. تُرك التنزيل قيد التشغيل.</string>
+    <string name="imito_l_8210b9f26f7b" formatted="false">أعاد تنزيل Battle.net رمز HTTP %s.</string>
+    <string name="imito_l_8c3b42209b6b" formatted="false">انتهت مهلة تهيئة بيئة Battle.net. يُرجى إعادة المحاولة.</string>
+    <string name="imito_l_8f45ed3f4cfe" formatted="false">لا يزال تثبيت Battle.net جاريًا. انتظر اكتمال الإعداد أولًا.</string>
+    <string name="imito_l_b5f6766cdab8" formatted="false">انقطعت إعادة تحميل Battle.net.</string>
+    <string name="imito_l_7570574d705e" formatted="false">تجاوزت البيانات الوصفية للبنية الحجم المسموح به.</string>
+    <string name="imito_l_66b5c6aec9b6" formatted="false">تعذّر ضبط إعدادات الرسوم في Forever.</string>
+    <string name="imito_l_fdf0b8db7ad6" formatted="false">تعذّر إنشاء مجلد إضافات Forever.</string>
+    <string name="imito_l_dbdfad81300a" formatted="false">تعذّر إنشاء مجلد Forever.</string>
+    <string name="imito_l_f20e292053b4" formatted="false">تعذّر تجهيز إعدادات Eco.</string>
+    <string name="imito_l_8c816061cc51" formatted="false">تعذّر تجهيز إضافة Forever.</string>
+    <string name="imito_l_9bcffd2af2e0" formatted="false">تعذّر تجهيز محرك أقراص Forever.</string>
+    <string name="imito_l_986276168ea4" formatted="false">تعذّر تجهيز إعدادات الإضافات.</string>
+    <string name="imito_l_46ee6c472e7e" formatted="false">تعذّر تجهيز بيئة Windows الخاصة بـ Forever.</string>
+    <string name="imito_l_2cc3f784d437" formatted="false">تعذّر تجهيز بيئة تشغيل Forever.</string>
+    <string name="imito_l_eb8255603fda" formatted="false">تعذّرت قراءة مجلد لعبة Forever.</string>
+    <string name="imito_l_7814e1d314f3" formatted="false">تعذّرت استعادة إعدادات عرض اللعبة.</string>
+    <string name="imito_l_77f4b72c046a" formatted="false">تعذّر تحديث محاكي Forever.</string>
+    <string name="imito_l_06bd33e994b7" formatted="false">أغلق WoW Forever قبل إعادة تحميل Battle.net.</string>
+    <string name="imito_l_79310fd77f50" formatted="false">أُلغي التنزيل.</string>
+    <string name="imito_l_a2712bdba6a1" formatted="false">تحتاج بيانات Battle.net الحالية إلى الاستعادة؛ ولن تُستبدل.</string>
+    <string name="imito_l_c641b5f7f578" formatted="false">يحتاج تعيين محرك أقراص Forever الحالي إلى المراجعة.</string>
+    <string name="imito_l_52831638d522" formatted="false">ملف إضافة Forever أكبر من اللازم.</string>
+    <string name="imito_l_af890e20ed46" formatted="false">يشير مجلد إضافات Forever إلى موقع خارج اللعبة.</string>
+    <string name="imito_l_eacdcb956568" formatted="false">حزمة إضافات Forever أكبر من اللازم.</string>
+    <string name="imito_l_c6dbdf39f866" formatted="false">تشير إعدادات عرض Forever إلى موقع خارج مجلد اللعبة.</string>
+    <string name="imito_l_71fbe07b55c8" formatted="false">يحتاج Forever إلى مجلد منفصل خارج مجلدات عملاء اللعبة الحاليين.</string>
+    <string name="imito_l_34f7c4f796d7" formatted="false">تتطلب بيئة التشغيل هذه ملفًا تنفيذيًا كاملًا لإصدار Forever لنظام Windows ARM64.</string>
+    <string name="imito_l_11c666916238" formatted="false">تشير إعدادات Forever إلى موقع خارج مجلد اللعبة.</string>
+    <string name="imito_l_f790a095f871" formatted="false">إعدادات البنية النشطة لـ Forever مفقودة. أصلحها من Battle.net.</string>
+    <string name="imito_l_b316b1c14a69" formatted="false">مجلد لعبة Forever أو مجلد بيانات CASC مفقود. تابع الإعداد في Battle.net.</string>
+    <string name="imito_l_792b7a53bc9d" formatted="false">في Battle.net، اختر حساب WoW والمنطقة من أعلى زر Play، مثل WoW1 (EU) أو WoW2 (EU). ثم اضغط Play. سيتذكر Battle.net اختيارك.</string>
+    <string name="imito_l_5b6bbb7d1a91" formatted="false">تنزيل Battle.net غير مكتمل.</string>
+    <string name="imito_l_f9a9b1e61222" formatted="false">حزمة إضافات Forever غير مكتملة.</string>
+    <string name="imito_l_293bf4f37f92" formatted="false">برنامج تثبيت Battle.net غير صالح.</string>
+    <string name="imito_l_00edc42d8ec2" formatted="false">سجل استعادة Eco غير صالح.</string>
+    <string name="imito_l_537ba306189a" formatted="false">قيمة استعادة Eco غير صالحة.</string>
+    <string name="imito_l_209c2254213e" formatted="false">ملف إعدادات Eco غير صالح.</string>
+    <string name="imito_l_09fdad313443" formatted="false">إدخال إضافة Forever غير صالح.</string>
+    <string name="imito_l_e679b1b1a1ac" formatted="false">ملف بيان بيئة تشغيل Forever غير صالح.</string>
+    <string name="imito_l_85d8c4907d60" formatted="false">حزمة التحكم باللمس في Forever غير صالحة.</string>
+    <string name="imito_l_246d5992ceb8" formatted="false">إعادة توجيه برنامج التثبيت الرسمي غير صالحة.</string>
+    <string name="imito_l_de4158a2d28d" formatted="false">معلومات إصدار محاكي Forever مفقودة.</string>
+    <string name="imito_l_72aeee4f62c6" formatted="false">مكتبة توافق الخامات الخاصة بـ Forever مفقودة.</string>
+    <string name="imito_l_181c4fb69e5c" formatted="false">جسر المسارات الخاص بـ Imito Wine مفقود.</string>
+    <string name="imito_l_3e92a76085df" formatted="false">إحدى التبعيات المطلوبة لمكوّن العرض الأصلي مفقودة.</string>
+    <string name="imito_l_fe459f388a7d" formatted="false">ملف .build.info مفقود أو أكبر من اللازم.</string>
+    <string name="imito_l_1c5d47890a12" formatted="false">عُثر على أسماء متعددة لملفات تنفيذية من نوع ARM64.</string>
+    <string name="imito_l_f00629e38f99" formatted="false">لم يُحدَّد مجلد Forever.</string>
+    <string name="imito_l_898280fda13e" formatted="false">لم يُحدَّد موقع تثبيت Forever.</string>
+    <string name="imito_l_fc3efe0408f9" formatted="false">افتح قائمة الملف الشخصي في Battle.net واختر Log Out. يمكنك بعد ذلك تسجيل الدخول بحساب Battle.net آخر.</string>
+    <string name="imito_l_cdf67b157120" formatted="false">البيانات الوصفية لبيئة التشغيل أكبر من اللازم.</string>
+    <string name="imito_l_b072cca84b2a" formatted="false">توقفت الجلسة.</string>
+    <string name="imito_l_12201e202cc9" formatted="false">انقر على حقل نصي، ثم على لوحة المفاتيح</string>
+    <string name="imito_l_9ebe5cc99877" formatted="false">ملف Forever التنفيذي مفقود أو غير مكتمل.</string>
+    <string name="imito_l_48ce675eaacb" formatted="false">مجلد تثبيت Forever غير متاح.</string>
+    <string name="imito_l_70a7a7d9be3c" formatted="false">لم يُتحقق بعد من توافق بيئة تكامل Forever مع حجم صفحات الذاكرة في هذا الجهاز.</string>
+    <string name="imito_l_f3b9502d853b" formatted="false">توقفت بيئة تشغيل Forever (الرمز %s).</string>
+    <string name="imito_l_4c56ee4d6c5a" formatted="false">عميل Forever لنظام Windows ARM64 غير مثبّت.</string>
+    <string name="imito_l_6fcbf250beb1" formatted="false">تعذّر بدء بيئة التشغيل.</string>
+    <string name="imito_l_b40a965e6250" formatted="false">يحتوي هذا المجلد بالفعل على عميل WoW آخر.</string>
+    <string name="imito_l_60d340640215" formatted="false">حجم برنامج التثبيت الرسمي غير متوقع.</string>
+    <string name="imito_l_389afa37c694" formatted="false">مسار إضافة Eco الخاصة بـ Forever غير آمن.</string>
+    <string name="imito_l_185377c8479d" formatted="false">مسار إعدادات Eco الخاصة بـ Forever غير آمن.</string>
+    <string name="imito_l_58e1b240edb7" formatted="false">أغلق WoW Forever وBattle.net قبل المتابعة.</string>
+    <string name="imito_l_cedcd2100047" formatted="false">موقع تخزين Forever غير صالح.</string>
+    <string name="imito_l_9c2b5646ecab" formatted="false">جرّب حالتي صف التعويذات الثاني: أخفِ الخانات الإضافية ثم أظهرها مجددًا. تبقى التعويذات المعيّنة محفوظة.\n\nثم اترك صفًا أو صفّين ظاهرين واضغط على حفظ.</string>
+    <string name="imito_l_8dc01606d345" formatted="false">جرّبت الإعدادين. اترك صفًا أو صفّين ظاهرين، ثم اضغط على حفظ. تحتفظ الخانات المخفية بتعويذاتها.</string>
+    <string name="imito_l_2ebcead72386" formatted="false">اضغط على حفظ للاحتفاظ بالحجم الجديد. سيستمر الدليل بعد الحفظ.</string>
+    <string name="imito_l_a3b3bc2cbc24" formatted="false">اضغط على حفظ للاحتفاظ بالموضع الجديد. سيستمر الدليل بعد الحفظ.</string>
+    <string name="imito_l_019918c12e2f" formatted="false">أدنى تفاصيل بدقة %1$s. يحتفظ بإعداد الوضع الاقتصادي.</string>
+    <string name="imito_l_99df812186bf" formatted="false">سأرشدك إلى عناصر التحكم باللمس خطوة بخطوة.\n\nجرّب الحركة وتعيين التعويذات والعناصر واستخدام الدردشة وترتيب واجهتك.\n\nابدأ الآن أو عُد عبر القائمة &gt; واجهة اللمس.</string>
+    <string name="imito_l_ebbcdb405812" formatted="false">اضغط مطولًا على أحد الزنادين أو كليهما لاستخدام أربع طبقات للأفعال. اسحب التعويذات أو العناصر أو الماكرو إلى الخانات خارج القتال. تشترك الخانات مع أشرطة الأفعال الأصلية للعبة.</string>
+    <string name="imito_l_20c58981f89a" formatted="false">A / Cross: قفز. View / Share: حقائب. Menu / Options: قائمة اللعبة. LT + LB: هدف. LT + Menu: جري تلقائي. الزنادان + Menu: دردشة. تستخدم تخطيطات المعدّلات المخصصة أزرار الكتف المختارة في التطبيق.</string>
+    <string name="imito_l_094974a2c4e1" formatted="false">داخل النوافذ: العصا اليمنى تحرّك المؤشر، واليسرى تمرّر، وA ينقر، وX ينقر باليمين، وB يغلق، وY يفتح لوحة المفاتيح. يبدّل R3 المؤشر.</string>
+    <string name="imito_l_3389facac97e" formatted="false">عطّل ConsolePort في الإضافات وأعد التحميل للعودة إلى واجهة اللمس.</string>
+    <string name="imito_l_7b47361aad19" formatted="false">أساسية</string>
+    <string name="imito_l_8ba8e47c7b5c" formatted="false">يتطلب WoW Forever ذاكرة RAM فعلية بسعة 8 GB على الأقل. لا تُحتسب توسعة RAM. تبقى عملاء WoW الأخرى متاحة.</string>
+    <string name="imito_l_3ade4f6125a0" formatted="false">تعذّر التحقق من RAM الجهاز. يتطلب WoW Forever ذاكرة فعلية بسعة 8 GB على الأقل. تبقى العملاء الأخرى متاحة.</string>
+    <string name="imito_l_f239d1b5d52a" formatted="false">افتح WoW Imito في ملفات Android لنسخ مجلدات إضافاتك أو تعديلها أو حذفها. أغلق اللعبة وBattle.net قبل التعديل، واستخدم إضافات مخصّصة لهذا العميل.</string>
+    <string name="imito_l_b4112cb1da24" formatted="false">يدير التطبيق إضافات التحكم في WoW Imito. لا تُشارك ملفات الحساب وتسجيل الدخول.</string>
+    <string name="imito_l_8bc19e816e08" formatted="false">يستخدم WoW الأصلي عرض النص الكلاسيكي. يوفّر Rebuffed عرضه المحسّن في الوضع الآمن أو الكامل.</string>
+    <string name="imito_l_5ab9af533934" formatted="false">يُطبّق عند بدء اللعبة التالي. لا تغيّر الرسوميات الافتراضية ووضع الأجهزة الضعيفة هذا الاختيار.</string>
+    <string name="imito_l_d4f83c3dcd40" formatted="false">يقلّل مقياس عرض 3D ونشاط الخلفية. تبقى واجهة HD واضحة. تعود إعدادات الرسوميات بعد اللعب.</string>
+    <string name="imito_l_b95d5422795a" formatted="false">اختر عضو مجموعة أو هدفًا. متاح داخل العالم عندما لا يكون حقل نص نشطًا.</string>
+    <string name="imito_l_652bcc3a4784" formatted="false">العنصر</string>
+    <string name="imito_l_f957656cfd9e" formatted="false">استبدال الحقيبة</string>
+    <string name="imito_l_c69334032dc1" formatted="false">مشغول</string>
+    <string name="imito_l_c6c094bc0054" formatted="false">فارغ</string>
+    <string name="imito_l_134cc91467a9" formatted="false">تجهيز الحقيبة...</string>
+    <string name="imito_l_56c5f41dafd0" formatted="false">تجهيز الحقيبة</string>
+    <string name="imito_l_885fd3041d12" formatted="false">تجهيز</string>
+    <string name="imito_l_c36d819e7bc6" formatted="false">استخدام</string>
+    <string name="imito_l_a2d2f83783ab" formatted="false">استخدام / قراءة</string>
+    <string name="imito_l_9fa53e792497" formatted="false">تعيين إلى خانة سريعة...</string>
+    <string name="imito_l_07733a243d18" formatted="false">خانة الحقيبة %s — %s</string>
+    <string name="imito_l_d07d9cce9fd8" formatted="false">%s — الخانة السريعة %s</string>
+    <string name="imito_l_569611d44eb2" formatted="false">اختر خانة للحقيبة. سيُطلب التأكيد عند استبدال حقيبة موجودة.</string>
+    <string name="imito_l_1b1e27cbb1b0" formatted="false">اختر خانة عنصر من المجموعة A أو B أو C.</string>
+    <string name="imito_l_412d27af9f32" formatted="false">هل تريد استبدال %s بـ %s؟</string>
+    <string name="imito_l_550212dba407" formatted="false">هذا العنصر قيد الاستخدام. حاول مجددًا.</string>
+    <string name="imito_l_a6c0c294816f" formatted="false">أكمل الإجراء الحالي قبل نقل عنصر آخر.</string>
+    <string name="imito_l_8afd6733ccd5" formatted="false">أكمل التبادل أو أغلق البنك أولًا.</string>
+    <string name="imito_l_cccd0ab05492" formatted="false">افتح تبويب الشراء لدى التاجر لبيع العناصر.</string>
+    <string name="imito_l_b1fa10f7693c" formatted="false">أغلق نافذة التاجر لاستخدام هذا العنصر، أو اختر البيع.</string>
+    <string name="imito_l_6e51ce7ce97f" formatted="false">تتطلب هذه النافذة %s. %s</string>
+    <string name="imito_l_89d6d533bbe1" formatted="false">تحقق من ملفات AddOns الخاصة بالعميل.</string>
+    <string name="imito_l_9af909291a3f" formatted="false">تُفتح المواهب عند المستوى 10.</string>
+    <string name="imito_l_d4633398b372" formatted="false">هذه النافذة غير متاحة في هذا العميل.</string>
+    <string name="imito_l_b9d69a0ef576" formatted="false">تحقق من الملفات</string>
+    <string name="imito_l_41c96e64b3f4" formatted="false">تم التحقق من ملفات اللعبة.</string>
+    <string name="imito_l_402618139e2f" formatted="false">مساعدة تسجيل الدخول</string>
+    <string name="imito_l_932fe96eaf6f" formatted="false">إذا لم تُحمَّل صفحة تسجيل الدخول إلى Google، فاضغط على إعادة التحميل. ثم سجّل الدخول بالبريد الإلكتروني وكلمة مرور حساب Battle.net الحالي. إذا احتجت إلى كلمة مرور، فاستخدم استرداد حساب Battle.net في المتصفح.</string>
+    <string name="imito_l_71c61fac3dfd" formatted="false">أين تباطأت اللعبة وماذا كنت تفعل حينها؟</string>
+    <string name="imito_l_83775ed8713f" formatted="false">ما المشكلة وماذا فعلت قبل حدوثها مباشرة؟</string>
+    <string name="imito_l_619d55589e2e" formatted="false">أضف وصفًا موجزًا قبل الإرسال.</string>
+    <string name="imito_l_12fceb49a96c" formatted="false">ذاكرة منخفضة</string>
+    <string name="imito_l_a330c2786496" formatted="false">ابدأ على أي حال</string>
+    <string name="imito_l_3b1a4a0a8e5a" formatted="false">الذاكرة المتاحة لنظام Android قليلة جدًا. أغلق التطبيقات الأخرى واضغط على العب مرة أخرى، أو جرّب تشغيل اللعبة على أي حال.</string>
+    <string name="imito_l_bd5b50c9b55e" formatted="false">يتطلب صفحات ذاكرة بحجم 4 كيلوبايت</string>
+    <string name="imito_l_f1519806a901" formatted="false">يتطلب WoW Forever نظام Android بصفحات ذاكرة بحجم 4 كيلوبايت. يظل بإمكانك استخدام عملاء WoW الآخرين.</string>
+    <string name="imito_l_ca9adbf1c6a4" formatted="false">اضغط على |cffffd67bحقل الأوامر|r وأدخل الماكرو.\n\nجرّب |cffffd67b/startattack [harm,nodead]|r لبدء هجوم اشتباك تلقائي على عدوك الحالي عند الضغط على الخانة.</string>
+    <string name="imito_l_7a32bb5ffdcb" formatted="false">**3. اختر ConsolePort** من **إضافات اختيارية**، ثم اضغط على **تطبيق** وبعدها **العب** لتثبيته. في شاشة اختيار الشخصية، افتح **الإضافات** وفعّل ConsolePort.</string>
+    <string name="imito_l_508e44e58573" formatted="false">أُغلقت اللعبة. اضغط على العب مرة أخرى أو اختر الإبلاغ عن مشكلة.</string>
+    <string name="imito_l_bf9b6c433668" formatted="false">أعد تحميل Battle.net وانتظر فتح نافذته. إذا بقيت هذه الشاشة مفتوحة، فأغلقها واختر الإبلاغ عن مشكلة من الشاشة الرئيسية.</string>
+    <string name="imito_l_c29b6f60677d" formatted="false">واجهة WoW مع الحركة باللمس</string>
+    <string name="imito_l_8e701e2e6557" formatted="false">نسخة احتياطية لتخطيطات Touch UI</string>
+    <string name="imito_l_bb8406b7cbba" formatted="false">تصدير التخطيطات</string>
+    <string name="imito_l_bb0d4c9b8125" formatted="false">استيراد التخطيطات</string>
+    <string name="imito_l_eb6dd3164d5f" formatted="false">لم يتم العثور على تخطيطات للشخصيات. ادخل اللعبة أولًا بعد تفعيل Touch UI.</string>
+    <string name="imito_l_adbdf6966a3d" formatted="false">تم حفظ النسخة الاحتياطية لتخطيطات Touch UI.</string>
+    <string name="imito_l_97bade378973" formatted="false">هذه التخطيطات مطبقة بالفعل أو لم يتم العثور على شخصيات مطابقة.</string>
+    <string name="imito_l_482632b553be" formatted="false">الشخصيات المطابقة: %1$d. تم التخطي: %2$d. يحل الاستيراد محل تخطيطات هذه الشخصيات ونُسخ التخطيطات المحفوظة في الحساب.</string>
+    <string name="imito_l_355c013becc7" formatted="false">تمت استعادة تخطيطات Touch UI.</string>
+    <string name="imito_l_c45185e1f3c3" formatted="false">تعذّر فتح النسخة الاحتياطية للتخطيطات. أغلق اللعبة وتحقق من الملف المحدد.</string>
+    <string name="imito_l_27a2c106c338" formatted="false">تعذّر إكمال استعادة عملية استيراد تخطيطات Touch UI المتوقفة. تم الاحتفاظ بالملفات التي عُدّلت محليًا.</string>
+    <string name="imito_l_9480cc58cc83" formatted="false">منطقة الكاميرا (اسحب للتدوير)</string>
+    <string name="imito_l_d550abb6bdba" formatted="false">استخدام CoA64 ‏(Box64)</string>
+    <string name="imito_l_233504921d33" formatted="false">تعذّرت قراءة ملفات عميل CoA64. أوقف هذا الخيار لاستخدام Ascension.exe.</string>
+    <string name="imito_l_30ab8ec9f106" formatted="false">يتطلب CoA64 نسخة 64 بت صالحة من %1$s. أوقف هذا الخيار لاستخدام Ascension.exe.</string>
+    <string name="imito_l_3a9694f38fde" formatted="false">تنزيل Turnip لمعالج Adreno 850</string>
+    <string name="imito_l_72bbd63dad52" formatted="false">تغيّر ملف تخطيط بعد توقف الاستيراد. افتح النسخة الاحتياطية لتخطيطات Touch UI في الخيارات للاحتفاظ بتخطيطاتك الحالية.</string>
+    <string name="imito_l_4dacd1520d11" formatted="false">عُدّلت بعض ملفات التخطيط بعد توقف الاستيراد. تمت استعادة الملفات الأخرى. هل تريد الاحتفاظ بالتعديلات وإكمال الاستعادة؟</string>
+    <string name="imito_l_932f4beb5cde" formatted="false">الاحتفاظ بالتخطيطات الحالية</string>
+    <string name="imito_l_bf3833bcea08" formatted="false">تم الاحتفاظ بتخطيطاتك الحالية. يمكنك تشغيل اللعبة الآن.</string>
+    <string name="imito_l_d1271223201b" formatted="false">توقف استيراد التخطيطات لهذا العميل. افتح النسخة الاحتياطية لتخطيطات Touch UI في الخيارات لإكمال الاستعادة.</string>
+    <string name="imito_l_4c68c488f059" formatted="false">الاحتفاظ بالملفات وإلغاء القفل</string>
+    <string name="imito_l_deabc032d0b3" formatted="false">افتح إصدار التطبيق الذي بدأ الاستيراد لاستعادة التخطيطات. إذا كانت بياناته غير متاحة، يمكنك الاحتفاظ بالملفات كما هي وإلغاء قفل العميل. ربما تغيّرت بعض التخطيطات بالفعل. يُلغي فتح القفل الاستعادة التلقائية.</string>
+    <string name="imito_l_81c0df1bbada" formatted="false">تم إلغاء الاستعادة التلقائية والإبقاء على الملفات الحالية.</string>
+    <string name="imito_l_513b692c691e" formatted="false">تعذّرت قراءة مجلد العميل.</string>
+    <string name="imito_l_194fbbb42fda" formatted="false">مكوّن غير معروف في قائمة تحديث Rebuffed.</string>
+    <string name="imito_l_a909e4a91b83" formatted="false">حذف العنصر...</string>
+    <string name="imito_l_a163ad6edb08" formatted="false">المس خانة في الحقيبة لنقل العنصر أو تبديله بعنصر آخر، أو خانة تجهيز لارتدائه.</string>
+    <string name="imito_l_74e59b12c243" formatted="false">إزالة نقش...</string>
+    <string name="imito_l_6c925412a650" formatted="false">اختر نقشًا مُثبتًا في مجموعة المواهب النشطة.</string>
+    <string name="imito_l_70d7fac94c14" formatted="false">أكمل الإجراء الحالي قبل إزالة أي نقش.</string>
+    <string name="imito_l_03c628c9e56f" formatted="false">المس النقش الذي تريد إزالته.</string>
+    <string name="imito_l_94c6a899b2b2" formatted="false">جارٍ تجهيز اللعبة</string>
+    <string name="imito_l_b97afc0fe07c" formatted="false">جارٍ تنزيل ملفات اللعبة</string>
+    <string name="imito_l_42738ac2bf50" formatted="false">جارٍ فحص ملفات اللعبة</string>
+    <string name="imito_l_af7a40748182" formatted="false">جارٍ إكمال الإعداد</string>
+    <string name="imito_l_10c1282fcb73" formatted="false">التنزيل متوقف مؤقتًا</string>
+    <string name="imito_l_7e3ecb6ac9bf" formatted="false">انقطع التنزيل</string>
+    <string name="imito_l_f510fae70e6f" formatted="false">تعذّر تنزيل اللعبة</string>
+    <string name="imito_l_edc8c1345d15" formatted="false">جارٍ تقدير الوقت المتبقي…</string>
+    <string name="imito_l_ac41be3cb896" formatted="false">أقل من دقيقة متبقية</string>
+    <string name="imito_l_498331f88a85" formatted="false">متبقٍ نحو %1$d دقيقة</string>
+    <string name="imito_l_412146d452e9" formatted="false">متبقٍ نحو %1$d ساعة و%2$d دقيقة</string>
+    <string name="imito_l_69c770fea1a0" formatted="false">جارٍ فتح WoW Imito</string>
+    <string name="imito_l_a248a7ddc93c" formatted="false">تعذّر بدء اللعبة. حاول مجددًا.</string>
+    <string name="imito_l_308f3237ca9e" formatted="false">تعذّر تجهيز برنامج تشغيل الرسوميات. حاول مجددًا.</string>
+    <string name="imito_l_147cb2830419" formatted="false">حول التطبيق</string>
+    <string name="imito_l_7e8340cc171e" formatted="false">الإصدار العام</string>
+    <string name="imito_l_9be2a7db268d" formatted="false">سجّل الدخول في شاشة دخول اللعبة. اضغط على حقل الحساب أو كلمة المرور للكتابة. يغلق زر الرجوع في Android لوحة المفاتيح.</string>
+    <string name="imito_l_fa1865b0218b" formatted="false">استخدم عميل WoW الخاص بك. لا يتضمن التطبيق ملفات اللعبة أو رابط تنزيل افتراضيًا. اختر ملفات اللعبة لتحديد عميل أو تنزيل ملف ZIP الخاص بك. اضبط الخادم من الإعدادات &gt; تحديد العالم. سجّل الدخول في اللعبة أو عبر نافذة الدخول إذا طلبها العميل المختار.</string>
+    <string name="imito_l_2bbb1d28d1e8" formatted="false">تحتفظ مكوّنات الأطراف الثالثة بتراخيصها وحقوق نسبها الخاصة.</string>
+    <string name="imito_l_982e779d5dcb" formatted="false">إعادة ضبط الرسوميات إلى منخفضة والدقة إلى %s؟</string>
+    <string name="imito_l_f93ac17bc505" formatted="false">استخدام دقة %s وأدنى رسوميات، دون عشب أو تأثيرات دم أو أرقام قتال عائمة؟ قد تتداخل لوحات الأسماء.</string>
+    <string name="imito_l_729dd71e2189" formatted="false">يحتفظ الوضع الاقتصادي بإعداده الحالي. تعيد الافتراضيات الرسوميات المنخفضة العادية و%s.</string>
+    <string name="imito_l_f6d17cbe5d41" formatted="false">يفتقد العميل المُنزّل ملف Wow.exe. تتطلب الخوادم المخصصة الملف التنفيذي القياسي لـ WoW 3.3.5a.</string>
+    <string name="imito_l_8c36da84a48c" formatted="false">جارٍ البحث عن عملاء WoW…</string>
+    <string name="imito_l_ea8bc193a8e5" formatted="false">جارٍ فحص العميل…</string>
+    <string name="imito_l_7ffb66c2766a" formatted="false">جارٍ إعداد أدوات التحكم باللمس…</string>
+    <string name="imito_l_94dff302d974" formatted="false">جارٍ تطبيق إعدادات اللعبة والعرض…</string>
+    <string name="imito_l_88bf641d83e4" formatted="false">جارٍ إعداد أدوات التحكم في The Burning Crusade…</string>
+    <string name="imito_l_37568ba63b81" formatted="false">جارٍ إعداد أدوات التحكم باللمس في WoW…</string>
+    <string name="imito_l_0213409fdfe8" formatted="false">جارٍ إعداد الإضافات %1$s/%2$s - %3$s</string>
+    <string name="imito_l_7600f7445bea" formatted="false">جارٍ فحص الرسوميات…</string>
+    <string name="imito_l_c003672e7f3b" formatted="false">جارٍ بدء Battle.net…</string>
+    <string name="imito_l_c643721ca83c" formatted="false">جارٍ تثبيت Battle.net…</string>
+    <string name="imito_l_01b1f49aaa21" formatted="false">جارٍ إعادة تحميل Battle.net · التنزيل مستمر…</string>
+    <string name="imito_l_8b00b3201a3c" formatted="false">جارٍ الإغلاق…</string>
+    <string name="imito_l_57e88608dc68" formatted="false">WoW Forever · جارٍ إكمال التثبيت…</string>
+    <string name="imito_l_11c09ed5b7ff" formatted="false">تحديث WoW Forever يتطلب انتباهك%1$s</string>
+    <string name="imito_l_99749bccb72f" formatted="false">WoW Forever · التنزيل متوقف مؤقتًا%1$s</string>
+    <string name="imito_l_32f0ebd45001" formatted="false">جارٍ تنزيل WoW Forever%1$s · %2$s MB/s</string>
+    <string name="imito_l_faaaab27960e" formatted="false">سجّل الدخول · تنزيل اللعبة مستمر%1$s · %2$s MB/s</string>
+    <string name="imito_l_c9c67e9698f2" formatted="false">جارٍ تحميل Battle.net · التنزيل مستمر%1$s · %2$s MB/s</string>
+    <string name="imito_l_83be0a10175b" formatted="false">WoW Forever · مثبّت</string>
+    <string name="imito_l_21fbdfd1607a" formatted="false">سجّل الدخول إلى Battle.net</string>
+    <string name="imito_l_f4f8e9189e43" formatted="false">Battle.net · جارٍ فحص WoW Forever</string>
+    <string name="imito_l_7b3ffd811a38" formatted="false">تحميل Battle.net يستغرق وقتًا أطول من المتوقع</string>
+    <string name="imito_l_8a5e7b77422b" formatted="false">WoW Forever · جارٍ إصلاح ملفات اللعبة%1$s</string>
+    <string name="imito_l_107df413b8f5" formatted="false">WoW Forever · جارٍ فحص ملفات اللعبة%1$s</string>
+    <string name="imito_l_1df618e6bd38" formatted="false">WoW Forever · جارٍ إعداد التنزيل%1$s</string>
+    <string name="imito_l_d99ba2b9c664" formatted="false">WoW Forever · جارٍ التهيئة%1$s</string>
+    <string name="imito_l_31b12e032eb7" formatted="false">WoW Forever · جارٍ الإعداد%1$s</string>
+    <string name="imito_l_8a577424a298" formatted="false">WoW Forever · جارٍ التنزيل%1$s</string>
+    <string name="imito_l_fcb38bf98605" formatted="false">WoW Forever · جارٍ التثبيت%1$s</string>
+    <string name="imito_l_8022afff014d" formatted="false">WoW Forever · مكتمل%1$s</string>
+    <string name="imito_l_bb802808fc59" formatted="false">WoW Forever · قيد الانتظار%1$s</string>
+    <string name="imito_l_b8905b3b83a1" formatted="false">WoW Forever · متوقف مؤقتًا%1$s</string>
+    <string name="imito_l_3700ad782610" formatted="false">WoW Forever · جارٍ الفحص%1$s</string>
+    <string name="imito_l_f1d74822c589" formatted="false">WoW Forever · جارٍ التحقق%1$s</string>
+    <string name="imito_l_075f90bb8c80" formatted="false">قائمة الملف الشخصي &gt; Log Out</string>
+    <string name="imito_l_975e19546afb" formatted="false">اختر حساب WoW فوق زر Play</string>
+    <string name="imito_l_2c2be10244aa" formatted="false">WoW Forever · يتطلب ذاكرة RAM بسعة 8 GB</string>
+    <string name="imito_l_ae379f3bbbcc" formatted="false">تشغيل اللعبة يستغرق وقتًا أطول من المعتاد.</string>
+    <string name="imito_l_90e5b0ba5ca8" formatted="false">يمكنك مواصلة الانتظار أو إلغاء التشغيل واستخدام الإبلاغ عن مشكلة في الإعدادات.</string>
+    <string name="imito_l_b9ad2e4e8954" formatted="false">مواصلة الانتظار</string>
+    <string name="imito_l_bac12ce8d833" formatted="false">إلغاء التشغيل</string>
+    <string name="imito_l_7514e4fa65ff" formatted="false">ما زلنا بانتظار اللعبة. يمكنك إلغاء التشغيل في أي وقت.</string>
+    <string name="imito_l_f8b932fc23a0" formatted="false">جارٍ إلغاء التشغيل…</string>
+    <string name="imito_l_bbb7b7a9d1cb" formatted="false">جارٍ تشغيل اللعبة</string>
+    <string name="imito_l_3f75e7e6587a" formatted="false">بانتظار أول إطار من اللعبة</string>
+    <string name="imito_l_b3aed5a829c4" formatted="false">تم استلام إطار اللعبة</string>
+    <string name="imito_l_f673b7302083" formatted="false">جارٍ إعداد بيئة تشغيل اللعبة</string>
+    <string name="imito_l_fd30e8ef4268" formatted="false">الوقت المنقضي %1$s ث - جارٍ فحص محتوى الأرشيف ومساحة التخزين المتاحة.</string>
+    <string name="imito_l_ab80b355aa3b" formatted="false">الحجم الإجمالي بعد فك الضغط غير معروف؛ تم التحقق من توفر 20 GiB من مساحة التخزين. تم فك ضغط %.2f GiB.</string>
+    <string name="imito_l_8c844e9abc31" formatted="false">الحالي: |cffffffff%s|r\nبعد إعادة التحميل: |cffffd100%s|r</string>
+    <string name="imito_l_ccfc53fcbd49" formatted="false">الإضافات</string>
+    <string name="imito_l_162fa2b2f650" formatted="false">لغة الدردشة: %s</string>
+    <string name="imito_l_df106af3711c" formatted="false">حجم الواجهة: %s</string>
+    <string name="imito_l_15a2c420aec7" formatted="false">تعذّر تحميل واجهة وحدة التحكم: %s</string>
+    <string name="imito_l_7a7ad3cc857d" formatted="false">تعذّر تحميل واجهة اللمس: %s</string>
+    <string name="imito_l_f5e874c584b4" formatted="false">ميزة %s غير متاحة بعد.</string>
+    <string name="imito_l_ed7b37714a43" formatted="false">تم حفظ الخادم: %s</string>
+    <string name="imito_l_0b545a58df53" formatted="false">الإعدادات أو تسجيل الخروج أو إغلاق اللعبة.</string>
+    <string name="imito_l_e68e60c40e50" formatted="false">فعّل الإضافات ثم طبّق التغييرات وأعد التحميل.</string>
+    <string name="imito_l_11ce2cb082ac" formatted="false">غيّر حجم عناصر التحكم أو انقلها أو اعكسها. ابدأ الدليل.</string>
+    <string name="imito_l_c749db997adb" formatted="false">غيّر مواضع نوافذ اللعبة الأخرى.</string>
+    <string name="imito_l_6c9a46006b2d" formatted="false">استبدل التعويذات ووحدات الماكرو المعيّنة أو أزلها.</string>
+    <string name="imito_l_f11730f9ab10" formatted="false">اختر المواهب لتطوير شخصيتك.</string>
+    <string name="imito_l_2e3c9c794619" formatted="false">اعثر على موقعك. استخدم إصبعين للتكبير والتصغير.</string>
+    <string name="imito_l_66c6e5e4de6b" formatted="false">اعرض أعضاء النقابة ومعلوماتها.</string>
+    <string name="imito_l_63fde864d592" formatted="false">ابحث عن مجموعة لدخول زنزانة.</string>
+    <string name="imito_l_67446e8e3799" formatted="false">ابحث عن لاعبين لمغامرات جماعية.</string>
+    <string name="imito_l_f11c6ce85120" formatted="false">اعرض العتاد المجهّز والسمات والإحصاءات.</string>
+    <string name="imito_l_20c7e8bb5c48" formatted="false">تصفّح التعويذات المتعلّمة وعيّنها إلى الخانات.</string>
+    <string name="imito_l_cbd8a6b6b1b1" formatted="false">اقرأ المهام المقبولة أو تتبّعها أو تخلَّ عنها.</string>
+    <string name="imito_l_78226fdb7c1d" formatted="false">أدرج مهمة في مسودة الدردشة.</string>
+    <string name="imito_l_c39190362b10" formatted="false">اسحب أسلحتك المجهّزة أو أغمِدها.</string>
+    <string name="imito_l_438108ebc114" formatted="false">اختر لغة تعرفها شخصيتك.</string>
+    <string name="imito_l_88109a5d1067" formatted="false">أنشئ اختصارات وعيّنها إلى خانات التعويذات.</string>
+    <string name="imito_l_e6accdfb9087" formatted="false">افتح مهارات الصناعة والجمع والمهن.</string>
+    <string name="imito_l_1c05cd99b1a4" formatted="false">اعرض خيارات PvP والفِرق وقوائم الانتظار.</string>
+    <string name="imito_l_83b9f8d81aa7" formatted="false">اعرض خيارات PvP وقوائم انتظار ساحات القتال.</string>
+    <string name="imito_l_f36ed9b20823" formatted="false">استخدم عناصرك أو جهّزها أو قارنها أو شارك روابطها.</string>
+    <string name="imito_l_403d3fd18777" formatted="false">اعرض الأصدقاء وأرسل رسائل خاصة وادعُ اللاعبين.</string>
+    <string name="imito_l_e66fc62abac5" formatted="false">أدِر مجموعة الغارة وأعضاءها.</string>
+    <string name="imito_l_940956b7671c" formatted="false">تصفّح مجموعات الغارات وانضم إليها.</string>
+    <string name="imito_l_72cf8a223765" formatted="false">تحقّق من سمعتك لدى كل فصيل.</string>
+    <string name="imito_l_c44657f458e0" formatted="false">اعرض الرموز والعملات التي تمتلكها.</string>
+    <string name="imito_l_e2fc002b9c08" formatted="false">تصفّح الإنجازات المكتملة والأهداف.</string>
+    <string name="imito_l_80f6a428040e" formatted="false">اعرض الفعاليات المجدولة وأدِرها.</string>
+    <string name="imito_l_84f5cb314abd" formatted="false">افتح خيارات المساعدة والدعم في اللعبة.</string>
+    <string name="imito_l_15981304f884" formatted="false">تنزيل عميل اللعبة</string>
+    <string name="imito_l_58d0c9958ff9" formatted="false">جارٍ فحص الهاتف وبطاقة SD قبل التنزيل.</string>
+    <string name="imito_l_e56e9359c64e" formatted="false">عميل موجود</string>
+    <string name="imito_l_0449b57682a5" formatted="false">استخدام العميل الموجود</string>
+    <string name="imito_l_024bf14c217a" formatted="false">استخدم العميل الموجود. سيجري تنزيل التحديثات اللازمة فقط.</string>
+    <string name="imito_l_3d1c138df7a5" formatted="false">هل تريد استئناف تنزيل العميل؟ ستُحفظ الملفات المكتملة.</string>
+    <string name="imito_l_64df08a90959" formatted="false">لم يُعثر على عميل مطابق. إذا كنت قد نسخته بالفعل، فاختر مجلده. نزّل فقط إذا كنت تحتاج إلى نسخة جديدة.</string>
+    <string name="imito_l_15bb395509aa" formatted="false">تنزيل عميل جديد</string>
+    <string name="imito_l_b90c5ba4ca4a" formatted="false">يستمر التنزيل في الخلفية. يمكنك تصغير التطبيق.</string>
+    <string name="imito_l_c10a5961a856" formatted="false">جارٍ فحص قائمة التنزيل الرسمية...</string>
+    <string name="imito_l_0971e75f4a7b" formatted="false">هذا المجلد موجود بالفعل. اختر العميل الموجود من ملفات اللعبة.</string>
+    <string name="imito_l_07919ae1187b" formatted="false">عُثر على عميل موجود. اختره من ملفات اللعبة؛ لم تُنزّل نسخة جديدة.</string>
+    <string name="imito_l_7eb409f77298" formatted="false">يحتاج هذا التنزيل إلى %.2f GiB من المساحة الحرة، بما فيها مساحة التثبيت.</string>
+    <string name="imito_l_c47510a5f451" formatted="false">توقف التنزيل. تحقّق من الاتصال والتخزين، ثم اضغط على استئناف.</string>
+    <string name="imito_l_8c8bee8d134d" formatted="false">اسمح أولًا بالوصول إلى التخزين من ملفات اللعبة.</string>
+    <string name="imito_l_14b983a06fad" formatted="false">أغلق اللعبة قبل التنزيل.</string>
+    <string name="imito_l_984efa46504a" formatted="false">جارٍ تنزيل ملفات العميل</string>
+    <string name="imito_l_b7d842f44e91" formatted="false">جارٍ فحص الملفات والمساحة المتاحة...</string>
+    <string name="imito_l_9597f24dcea2" formatted="false">اختيار مجلد اللعبة</string>
+    <string name="imito_l_a69c4dece144" formatted="false">التخزين</string>
+    <string name="imito_l_15ab574345cf" formatted="false">التنزيل جارٍ</string>
+    <string name="imito_l_fcae5c55df71" formatted="false">هل تريد إزالة العميل المُنزّل؟</string>
+    <string name="imito_l_c34b658fa93a" formatted="false">الوصول إلى مجلد اللعبة</string>
+    <string name="imito_l_3664e8f0165e" formatted="false">فتح إعدادات Android</string>
+    <string name="imito_l_cb46643d1aaf" formatted="false">جارٍ فحص العميل</string>
+    <string name="imito_l_0a28a3a23c57" formatted="false">جارٍ التعرّف على عميل WoW...</string>
+    <string name="imito_l_2dcca4b2e59e" formatted="false">هل تريد إزالة التنزيلات المسجلة للتطبيق من %1$s؟ ستبقى الملفات التي نسختها أو عدّلتها والإعدادات المحفوظة. لن تتأثر المجلدات الأخرى.</string>
+    <string name="imito_l_46a44e9c53e7" formatted="false">أدخل رابط HTTP أو HTTPS مباشرًا لملف ZIP.</string>
+    <string name="imito_l_4aecd73e6535" formatted="false">أدخل رابط HTTP أو HTTPS مباشرًا لملف ZIP دون اسم مستخدم أو كلمة مرور.</string>
+    <string name="imito_l_d09332037631" formatted="false">أوقف التنزيل مؤقتًا قبل إزالة ملفاته.</string>
+    <string name="imito_l_f6be2f7de252" formatted="false">هذا المجلد غير متاح. اختر مجلدًا خارج Android/data وAndroid/obb.</string>
+    <string name="imito_l_aa5f3da24b36" formatted="false">اختر عميلًا مدعومًا من ملفات اللعبة.</string>
+    <string name="imito_l_16f118f06cdf" formatted="false">لم يكتمل تنزيل العميل.</string>
+    <string name="imito_l_7be3a2cdc610" formatted="false">بطاقة SD / تخزين خارجي (%1$s)</string>
+    <string name="imito_l_0da695fedde1" formatted="false">مجلد التنزيل غير صالح.</string>
+    <string name="imito_l_133f51112bb9" formatted="false">تعذّر قراءة مجلد التنزيل.</string>
+    <string name="imito_l_8fd5a2039e9e" formatted="false">من «ملفات اللعبة»، اختر عميلاً موجوداً على الهاتف أو بطاقة SD، أو نزّل عميلاً مدعوماً، أو أدخل رابط ZIP مباشراً.</string>
+    <string name="imito_l_fb821ba8ef5f" formatted="false">تستمر التنزيلات في الخلفية. يُستخدم العميل الموجود دون إنشاء نسخة أخرى. عندما يصبح جاهزاً، اختر «العب». حدّد الخادم من «الإعدادات &gt; تعيين الخادم» وسجّل الدخول داخل اللعبة.</string>
+    <string name="imito_l_5f2d704d6e96" formatted="false">لا يتضمن التطبيق ملفات اللعبة. تتيح لك «ملفات اللعبة» اختيار عميل موجود، أو استخدام رابط ZIP مباشر، أو تنزيل العملاء المدعومين من مصادرهم الرسمية.</string>
+    <string name="imito_l_6b6d379dd1e8" formatted="false">اختر عميلاً مدعوماً لتنزيله من مصدره الرسمي. يتحقق التطبيق أولاً من وجود نسخة لديك. يستمر التنزيل في الخلفية.</string>
+    <string name="imito_l_f8d132d3846d" formatted="false">جدول الأقسام غير مكتمل</string>
+    <string name="imito_l_038e8d29b954" formatted="false">بيانات القسم غير مكتملة</string>
+    <string name="imito_l_cb824fd9b04e" formatted="false">يؤدي إلغاء تحديد إضافة مرفقة إلى تعطيلها مع الاحتفاظ بملفاتها.</string>
+    <string name="imito_l_9b0e3602cbfc" formatted="false">تعذّر إنشاء مجلد الإعدادات.</string>
+    <string name="imito_l_00b4162d32dc" formatted="false">تعذّر تعطيل أدوات القياس التجريبية.</string>
+    <string name="imito_l_e5e5eb669861" formatted="false">تعذّر تثبيت أدوات التحكم باللمس: %s</string>
+    <string name="imito_l_32b4a551a029" formatted="false">تعذّرت قراءة إعدادات اللعبة.</string>
+    <string name="imito_l_7add09dd2e36" formatted="false">تعذّرت قراءة إعدادات اللعبة أو تجهيزها. تحقق من صلاحية الوصول إلى التخزين وحاول مجددًا.</string>
+    <string name="imito_l_330ffbadfc99" formatted="false">تعذّرت قراءة إعدادات اللعبة أو كتابتها.</string>
+    <string name="imito_l_90e60c101e76" formatted="false">تعذّرت قراءة إعداد خادم اللعبة أو كتابته.</string>
+    <string name="imito_l_47db6434bb7f" formatted="false">تعذّرت قراءة إعداد خادم اللعبة.</string>
+    <string name="imito_l_018933e538df" formatted="false">تعذّر تعطيل أدوات القياس التجريبية بأمان.</string>
+    <string name="imito_l_3a2004b241dc" formatted="false">تعذّر حفظ حالة التجهيز بأمان.</string>
+    <string name="imito_l_0bf169cb852d" formatted="false">تعذّر حفظ عنوان الخادم بأمان.</string>
+    <string name="imito_l_7dc5eedfa4b6" formatted="false">تعذّر حفظ إعدادات انتظام توقيت الإطارات.</string>
+    <string name="imito_l_8794a6bd2150" formatted="false">تعذّر حفظ إعدادات اللعبة. تحقق من صلاحية الوصول إلى التخزين والمساحة المتاحة.</string>
+    <string name="imito_l_a0083ebe273c" formatted="false">تعذّر حفظ حالة إعادة ضبط الرسوم.</string>
+    <string name="imito_l_f0bf532cacee" formatted="false">تعذّر حفظ حالة التجهيز. تحقق من صلاحية الوصول إلى التخزين والمساحة المتاحة.</string>
+    <string name="imito_l_50e52386ac11" formatted="false">تعذّر حفظ الموافقة المطلوبة على اتفاقية ترخيص المستخدم النهائي وشروط الاستخدام.</string>
+    <string name="imito_l_4324c3281342" formatted="false">تعذّر تخزين عنوان الخادم.</string>
+    <string name="imito_l_fc564bd22801" formatted="false">تعذّرت قراءة ملف العميل.</string>
+    <string name="imito_l_e24a5a3da72b" formatted="false">تعذّر حفظ جلسة التثبيت.</string>
+    <string name="imito_l_22298438bb4a" formatted="false">أرشيف Rebuffed غير مكتمل: %s. أكمل نسخ العميل بالكامل.</string>
+    <string name="imito_l_90caf0045fc0" formatted="false">ملف بيان محتوى Rebuffed غير صالح.</string>
+    <string name="imito_l_dd73a1d98d54" formatted="false">ملف بيان محتوى Rebuffed غير صالح. حدّث العميل بالكامل على الكمبيوتر أولًا.</string>
+    <string name="imito_l_572074f67ff3" formatted="false">اسم الأرشيف في ملف بيان محتوى Rebuffed غير صالح.</string>
+    <string name="imito_l_c2fedea0afb7" formatted="false">أرشيف اللعبة غير صالح: %s</string>
+    <string name="imito_l_7e91f000ef54" formatted="false">إعداد اللعبة غير صالح.</string>
+    <string name="imito_l_fd7b0fcf0b49" formatted="false">أحد مكوّنات العميل مفقود أو غير مكتمل: %s</string>
+    <string name="imito_l_467337d26506" formatted="false">بيانات اللعبة مفقودة أو غير مكتملة: %s</string>
+    <string name="imito_l_2116450033f6" formatted="false">إحدى مكتبات العميل المطلوبة مفقودة أو غير صالحة: %s. استعدها من نسخة كاملة من عميل اللعبة نفسه قبل اللعب.</string>
+    <string name="imito_l_7515729b9efc" formatted="false">لم يُعثر على عميل WoW كامل. اختر المجلد الذي يحتوي على ملف اللعبة التنفيذي ومجلد Data.</string>
+    <string name="imito_l_73ef2f551d86" formatted="false">اختر المجلد الذي يحتوي على Wow.exe أو Ascension.exe ومجلد Data.</string>
+    <string name="imito_l_c0ca11fbb83a" formatted="false">ملفات اللغة مفقودة من مجلد Data.</string>
+    <string name="imito_l_5aa93faf4984" formatted="false">أرشيفات اللغة مفقودة من عميل TBC.</string>
+    <string name="imito_l_eaea0c4fcf9c" formatted="false">مجلد Data الخاص بالعميل مفقود. انسخ ملفات اللعبة كاملةً أو أعد توصيل وحدة التخزين الموجودة عليها.</string>
+    <string name="imito_l_9b30472d575f" formatted="false">مجلد اللغة داخل Data الخاص بالعميل مفقود.</string>
+    <string name="imito_l_4cd33d05b72d" formatted="false">اللعبة التي تم تنزيلها ليست جاهزة.</string>
+    <string name="imito_l_d32f791c69d1" formatted="false">يحتوي ملف اللعبة التنفيذي على جدول استيراد غير صالح. استعد العميل بالكامل.</string>
+    <string name="imito_l_57820d435891" formatted="false">يجب أن يكون مجلد اللعبة قابلًا للقراءة والكتابة.</string>
+    <string name="imito_l_e9d3159aa51f" formatted="false">يجب أن يكون مجلد اللعبة قابلًا للقراءة والكتابة. تحقق من صلاحية الوصول إلى التخزين.</string>
+    <string name="imito_l_fa4e5a5bedd2" formatted="false">خيار عرض النص هذا غير متاح لهذا العميل.</string>
+    <string name="imito_l_feca541b73af" formatted="false">ملف تنفيذي للعبة غير معروف</string>
+    <string name="imito_l_f38cbde6065e" formatted="false">ملف rebuffed.dll غير معروف. استخدم عميل Frostmourne Rebuffed الكامل.</string>
+    <string name="imito_l_5a83d6394546" formatted="false">مسار الإعدادات غير آمن.</string>
+    <string name="imito_l_a3e9a3fd985b" formatted="false">المسار المؤقت غير آمن.</string>
+    <string name="imito_l_59ea515ddf7c" formatted="false">ترويسة أرشيف Rebuffed غير مدعومة: %s</string>
+    <string name="imito_l_8b8177f77c64" formatted="false">انقطع التحديث.</string>
+    <string name="imito_l_ebc884bf370e" formatted="false">تغيّر حجم التحديث.</string>
+    <string name="imito_l_5876b1b0f581" formatted="false">استخدم عميل WoW أصليًا: 1.12.1 / 1.12.2 أو 2.4.3 أو 3.3.5a.</string>
+    <string name="imito_l_92c86d29390c" formatted="false">يلزم وجود Wow.exe (أو Ascension.exe لـ CoA) ومجلد Data كامل.</string>
+    <string name="imito_l_052daa868046" formatted="false">تغيّرت جلسة التثبيت.</string>
+    <string name="imito_l_3e54dc6b1f8b" formatted="false">تغيّر مجموع التحقق من التحديث.</string>
+    <string name="imito_l_3d4805519f6c" formatted="false">مكوّن العميل بمعمارية %s بت غير صالح: %s</string>
+    <string name="imito_l_37f35da92ebc" formatted="false">ستُنشر بيانات التشخيص وملاحظتك علنًا على GitHub. لا تُدرج كلمات مرور أو بيانات شخصية.</string>
+    <string name="imito_l_a223cdf9b960" formatted="false">تفعيل التقارير التلقائية؟</string>
+    <string name="imito_l_d3531ffede85" formatted="false">ستُرسل الأعطال الجديدة عند العودة إلى المشغّل.</string>
+    <string name="imito_l_ff487b469c71" formatted="false">سيُحفظ تقريرك ويُرسل عندما تصبح خدمة التقارير جاهزة.</string>
+    <string name="imito_l_ff7be98a112b" formatted="false">اختر المشكلة وأضف ملاحظة قبل الإرسال.</string>
+    <string name="imito_l_034c0bf4c77d" formatted="false">اختر ما إذا كانت الأعطال الجديدة ستُبلّغ عند العودة إلى المشغّل.</string>
+    <string name="imito_l_7aa98c0a1681" formatted="false">احفظ ملف تشخيص أو شاركه عبر Android.</string>
+    <string name="imito_l_c35b7c980353" formatted="false">أبلغ عن مشكلة أو أدِر تقارير التشخيص.</string>
+    <string name="imito_l_57cb2dba0fd7" formatted="false">التقارير التلقائية: مفعّلة</string>
+    <string name="imito_l_5e7bf14c0fcf" formatted="false">التقارير التلقائية: معطّلة</string>
+    <string name="imito_l_06a8400d6479" formatted="false">تصدير ملف التقرير</string>
+    <string name="imito_l_556d19d720a5" formatted="false">تصدير التقرير</string>
+    <string name="imito_l_7b059e7887ca" formatted="false">تقرير اللعبة</string>
+    <string name="imito_l_ef23cb3f9029" formatted="false">ماذا حدث؟ (اختياري)</string>
+    <string name="imito_l_15415b4e785e" formatted="false">حفظ للإرسال</string>
+    <string name="imito_l_3664895579f0" formatted="false">تصدير</string>
+    <string name="imito_l_ea7e47778b32" formatted="false">فتح التقرير</string>
+    <string name="imito_l_2ef6d23987a5" formatted="false">أُرسل التقرير إلى المطوّر.</string>
+    <string name="imito_l_f8f8d286e29f" formatted="false">تم الاستلام. بانتظار تأكيد GitHub.</string>
+    <string name="imito_l_c66c0afeda38" formatted="false">فشل الإرسال. يمكنك تصدير التقرير بدلًا من ذلك.</string>
+    <string name="imito_l_22f6099fce36" formatted="false">انتهت صلاحية التقرير. أنشئ تقريرًا جديدًا.</string>
+    <string name="imito_l_17f5b2380e22" formatted="false">أُلغي الإرسال التلقائي.</string>
+    <string name="imito_l_1569d39b1e1c" formatted="false">تم الحفظ. بانتظار تحديث خدمة التقارير.</string>
+    <string name="imito_l_7a147dd2f369" formatted="false">تم الحفظ. يُستأنف الإرسال في المشغّل.</string>
+    <string name="imito_l_175546b1ab11" formatted="false">حُفظ التقرير. ستُعاد محاولة الإرسال عند العودة إلى المشغّل.</string>
+    <string name="imito_l_e7ee7d336c89" formatted="false">تعذّر تجهيز التقرير. حاول مجددًا.</string>
+    <string name="imito_l_bad785f83037" formatted="false">تعذّر حفظ التقرير. حاول مجددًا.</string>
+    <string name="imito_l_f0ef4a99c182" formatted="false">لا يوجد متصفح متاح.</string>
+    <string name="imito_l_13c648a52f83" formatted="false">احفظ ملف التشخيص على جهازك أو اختر تطبيقًا لمشاركته.</string>
+    <string name="imito_l_74a883a037bc" formatted="false">الإعدادات</string>
+    <string name="imito_l_bfd402b2f6f3" formatted="false">تسجيل الدخول</string>
+    <string name="imito_l_bbd173ef813f" formatted="false">خادم اللعبة</string>
+    <string name="imito_l_045d9ab45d0b" formatted="false">حساب اللعبة</string>
+    <string name="imito_l_8dc4d9048323" formatted="false">دقة اللعبة</string>
+    <string name="imito_l_02b14109907d" formatted="false">تُطبّق على هذا العميل عند التشغيل التالي. الدقة الأعلى تتطلب أداءً أكبر.</string>
+    <string name="imito_l_2c0b6a3fc4f8" formatted="false">تم حفظ الدقة %1$s للتشغيل التالي.</string>
+    <string name="imito_l_0e32a5bbc8e6" formatted="false">العملاء والعوالم</string>
+    <string name="imito_l_bcbabf142675" formatted="false">تحديث العميل المحدد</string>
+    <string name="imito_l_256c5c044b73" formatted="false">اختر حسابًا أو سجّل الخروج في المشغّل الرسمي. ستنتظر اللعبة حتى تنتهي من الاختيار.</string>
+    <string name="imito_l_e93d39dd0728" formatted="false">البحث عند فتح المشغّل. عند تعطيله، استخدم زر البحث للعثور على العملاء.</string>
+    <string name="imito_l_a2ce5fe8cf61" formatted="false">اختر 30 أو 40 أو 50 أو 60 إطارًا في الثانية. يُطبّق الحد عند تفعيل الوضع الاقتصادي في المشغّل.</string>
+    <string name="imito_l_ab241b19785a" formatted="false">رسوميات منخفضة ودقة افتراضية. يلزم التأكيد قبل التطبيق.</string>
+    <string name="imito_l_cb77934aae52" formatted="false">أدنى تفاصيل بدقة 640 x 360. يحتفظ بإعداد الوضع الاقتصادي.</string>
+    <string name="imito_l_76d476223029" formatted="false">الكتابة داخل اللعبة</string>
+    <string name="imito_l_67218fc5aaa3" formatted="false">لوحة مفاتيح تلقائية على الشاشة</string>
+    <string name="imito_l_6b7f5267b287" formatted="false">يفتح لوحة المفاتيح عند الضغط على حقل نص في اللعبة. عطّله إذا كنت تفضّل لوحة مفاتيح فعلية.</string>
+    <string name="imito_l_87cf4f2f7df6" formatted="false">تكبير النص تلقائيًا</string>
+    <string name="imito_l_f3429ca028e4" formatted="false">يكبّر حقل النص النشط أثناء فتح لوحة المفاتيح على الشاشة.</string>
+    <string name="imito_l_214708c4e8ac" formatted="false">اللعب بوحدة تحكم</string>
+    <string name="imito_l_f32dcaaa2919" formatted="false">وحدة تحكم Bluetooth / USB</string>
+    <string name="imito_l_a3542cd337c6" formatted="false">استخدم وحدة تحكم متصلة بنظام Android. اختر ConsolePort من قائمة إضافات اللعبة لإظهار واجهة وحدة التحكم.</string>
+    <string name="imito_l_8d36a6a8bab4" formatted="false">رموز وحدة التحكم: %1$s</string>
+    <string name="imito_l_94a7cbc8de13" formatted="false">رموز وحدة التحكم</string>
+    <string name="imito_l_d461a493a375" formatted="false">تلقائي</string>
+    <string name="imito_l_15009806447d" formatted="false">مفاتيح التعديل في ConsolePort: %1$s</string>
+    <string name="imito_l_2ded4105603d" formatted="false">طبقات الأفعال في ConsolePort</string>
+    <string name="imito_l_cf74e573d267" formatted="false">اختر زري كتف للتبديل بين طبقات ConsolePort. يحتفظ الزران الآخران بخانات أفعالهما. يُطبّق عند تشغيل اللعبة في المرة القادمة.</string>
+    <string name="imito_l_72a0fd0fc5fb" formatted="false">دليل وحدة التحكم</string>
+    <string name="imito_l_87372789f37c" formatted="false">التحكم على الشاشة الثانية</string>
+    <string name="imito_l_31c4d4ed7321" formatted="false">اختر شاشة ثانية عند بدء اللعبة. اختيار أعضاء المجموعة ولوحة اللمس ولوحة المفاتيح تتحكم في جلسة اللعبة نفسها. معطّل افتراضيًا؛ يُطبّق عند التشغيل التالي.</string>
+    <string name="imito_l_d67c05cd35c4" formatted="false">دعم المشروع</string>
+    <string name="imito_l_4ff547c5a3da" formatted="false">ادعم التطوير عبر Stripe أو Buy Me a Coffee.</string>
+    <string name="imito_l_5808deaecd58" formatted="false">تحديثات التطبيق</string>
+    <string name="imito_l_1a41a90e05a6" formatted="false">تحديث WoW Imito تلقائيًا</string>
+    <string name="imito_l_95d45cfef343" formatted="false">ينزّل الإصدارات الجديدة ويثبّتها من المشغّل. قد يستخدم Wi-Fi أو بيانات الهاتف. قد يطلب Android إذنًا أو تأكيدًا للتثبيت.</string>
+    <string name="imito_l_149678faf218" formatted="false">المساعدة ومعلومات التطبيق</string>
+    <string name="imito_l_713d1b8a259a" formatted="false">استخدم زر الإبلاغ عن مشكلة أعلى النافذة لمراجعة تقرير العميل المحدد.</string>
+    <string name="imito_l_4993686ed817" formatted="false">حول WoW Imito</string>
+    <string name="imito_l_aa98147ac67a" formatted="false">جارٍ البدء…</string>
+    <string name="imito_l_3288a5a29ff9" formatted="false">جارٍ فحص الجهاز…</string>
+    <string name="imito_l_8bcaee3c780f" formatted="false">جارٍ البحث عن تحديثات…</string>
+    <string name="imito_l_6146e390d0ee" formatted="false">جارٍ فحص ملفات اللعبة…</string>
+    <string name="imito_l_2a0c5055806a" formatted="false">جارٍ تحديث ملفات اللعبة…</string>
+    <string name="imito_l_1b01b7043c34" formatted="false">بانتظار الاتصال…</string>
+    <string name="imito_l_5f04ae9ed6a8" formatted="false">جارٍ الاتصال…</string>
+    <string name="imito_l_c0c677726434" formatted="false">جارٍ تجهيز ملفات اللعبة…</string>
+    <string name="imito_l_d93fcfd4f361" formatted="false">جارٍ تجهيز الإضافات…</string>
+    <string name="imito_l_c67ac0bce9e1" formatted="false">جارٍ إعادة ضبط الرسوميات…</string>
+    <string name="imito_l_610fbac4586e" formatted="false">تم إيقاف التحديث مؤقتًا.</string>
+    <string name="imito_l_e3a051c43f3e" formatted="false">أكمل التحديث قبل اللعب.</string>
+    <string name="imito_l_858e4ba7a29f" formatted="false">إيقاف مؤقت</string>
+    <string name="imito_l_d640c7421da0" formatted="false">استئناف</string>
+    <string name="imito_l_0747c96a23db" formatted="false">استئناف</string>
+    <string name="imito_l_a59981d65720" formatted="false">حد الإطارات للوضع الاقتصادي</string>
+    <string name="imito_l_c65d9ff6580d" formatted="false">اختر عميل WoW من ملفات اللعبة.</string>
+    <string name="imito_l_6b04c114eb0c" formatted="false">اختيار عميل اللعبة</string>
+    <string name="imito_l_caece0c6a771" formatted="false">اختيار التخزين</string>
+    <string name="imito_l_281d05fc8b8d" formatted="false">العميل غير متاح</string>
+    <string name="imito_l_898cb8edbee4" formatted="false">التحديثات التلقائية غير متاحة لهذا العميل.</string>
+    <string name="imito_l_864cca2e47bb" formatted="false">أغلق WoW Forever وBattle.net أولًا، ثم افتح هذا الخيار مجددًا.</string>
+    <string name="imito_l_675ab5ba732f" formatted="false">مجلد التحديث غير آمن.</string>
+    <string name="imito_l_bf7362c95f4f" formatted="false">أكمل تحديث العميل السابق أولًا.</string>
+    <string name="imito_l_63cff62d941b" formatted="false">مجموع التحقق من التحديث غير مطابق. استأنف لتنزيل الملف مجددًا.</string>
+    <string name="imito_l_3f055f952ccc" formatted="false">لا يوجد سجل لكتل البيانات لدى هذا الموفّر.</string>
+    <string name="imito_l_ac70f5d8294e" formatted="false">مجموع التحقق من جزء التحديث غير مطابق. استأنف للمحاولة مجددًا.</string>
+    <string name="imito_l_5b7154f62576" formatted="false">نطاق بايتات التحديث غير صحيح.</string>
+    <string name="imito_l_d3e738b5ec91" formatted="false">خادم التحديث غير متاح مؤقتًا.</string>
+    <string name="imito_l_a7e3d5031416" formatted="false">أعاد خادم التحديث استجابة HTTP %s.</string>
+    <string name="imito_l_be8b98fbd9b8" formatted="false">ترميز بيانات التحديث غير متوقع.</string>
+    <string name="imito_l_3b752d5be503" formatted="false">حجم استجابة التحديث غير صحيح.</string>
+    <string name="imito_l_760aabd58f4c" formatted="false">تتجاوز بيانات التحديث الحجم المتوقع.</string>
+    <string name="imito_l_798b23f80b89" formatted="false">توقف نقل التحديث.</string>
+    <string name="imito_l_57e5a4cc1ff5" formatted="false">قائمة التحديث أكبر من المسموح.</string>
+    <string name="imito_l_aef60f6ef7b9" formatted="false">توقف نقل قائمة التحديث.</string>
+    <string name="imito_l_b175639dd548" formatted="false">فشل التحقق من التحديث (HTTP %s).</string>
+    <string name="imito_l_b80f4156d9fe" formatted="false">مجموع التحقق من التحديث غير مطابق. استأنف للمحاولة مجددًا.</string>
+    <string name="imito_l_f105f1f7a7d8" formatted="false">إعادة توجيه التحديث غير صالحة.</string>
+    <string name="imito_l_6ad2fe4088e2" formatted="false">عدد عمليات إعادة توجيه التحديث كبير جدًا.</string>
+    <string name="imito_l_0cdd7b48207e" formatted="false">تغيّر ملف العميل أثناء التحقق.</string>
+    <string name="imito_l_6852b5176778" formatted="false">نطاق التحقق من التحديث غير صالح.</string>
+    <string name="imito_l_d75b4e01cdb5" formatted="false">لم يوفّر خادم التحديث نطاق التحقق المطلوب.</string>
+    <string name="imito_l_ba0013b71b27" formatted="false">توقف التحقق من التحديث.</string>
+    <string name="imito_l_74a1c573825c" formatted="false">نطاق التحقق من التحديث كبير جدًا.</string>
+    <string name="imito_l_08284805de7b" formatted="false">يتعذّر إنشاء مجلد التحديث.</string>
+    <string name="imito_l_4feb98e343c7" formatted="false">حالة التحديث غير صالحة.</string>
+    <string name="imito_l_31db69aefe06" formatted="false">حالة التحديث غير آمنة.</string>
+    <string name="imito_l_356688fbc394" formatted="false">قائمة تحديث Rebuffed غير مدعومة.</string>
+    <string name="imito_l_5623bc67b088" formatted="false">مكوّن Rebuffed غير صالح.</string>
+    <string name="imito_l_33c0b3d7374d" formatted="false">قائمة أرشيفات Rebuffed غير صالحة.</string>
+    <string name="imito_l_34a522752911" formatted="false">اسم أرشيف Rebuffed غير صالح.</string>
+    <string name="imito_l_d8b2bcd4afad" formatted="false">قناة Rebuffed مكررة.</string>
+    <string name="imito_l_0fe2667178af" formatted="false">قناة تحديث العميل غير متاحة.</string>
+    <string name="imito_l_f30291cbc1fc" formatted="false">إدخال تحديث Rebuffed غير صالح.</string>
+    <string name="imito_l_c8596e71b8d2" formatted="false">مجموع التحقق من تحديث Rebuffed غير صالح.</string>
+    <string name="imito_l_6ced0fd61dfb" formatted="false">حجم تحديث Rebuffed غير صالح.</string>
+    <string name="imito_l_80ac5917b7d8" formatted="false">مكوّن تحديث Rebuffed غير مدعوم.</string>
+    <string name="imito_l_508a277c6f6f" formatted="false">يتضمن التحديث إدخال أرشيف محجوزًا.</string>
+    <string name="imito_l_6986005fd79f" formatted="false">حجم قائمة التحديث غير صالح.</string>
+    <string name="imito_l_11e99e19e53e" formatted="false">إدخال الأرشيف مكرر.</string>
+    <string name="imito_l_107b35238439" formatted="false">تتجاوز قائمة التحديث الحد الأقصى لحجم العميل.</string>
+    <string name="imito_l_4f30d8fe2b75" formatted="false">قائمة تحديث Rebuffed غير مكتملة.</string>
+    <string name="imito_l_1c37713ad441" formatted="false">نشر الخادم تحديثًا آخر. حاول مجددًا.</string>
+    <string name="imito_l_dc26786c5eaf" formatted="false">أحد أرشيفات اللعبة المطلوبة مفقود. أضف عميلًا كاملًا أولًا.</string>
+    <string name="imito_l_4ccdeb7d6818" formatted="false">أكمل التحديث السابق أولًا.</string>
+    <string name="imito_l_2faf44a2edfa" formatted="false">يوجد بالفعل أرشيف مؤقت غير متوقع.</string>
+    <string name="imito_l_f9b0e20c0fab" formatted="false">فشل التحقق من أرشيف العميل. استأنف للمحاولة مجددًا.</string>
+    <string name="imito_l_aa7c2312eb9c" formatted="false">يتوفر تحديث آخر. استأنف لإكمال التحديث.</string>
+    <string name="imito_l_1b8be9b801d1" formatted="false">تغيّر أرشيف العميل أثناء التحديث.</string>
+    <string name="imito_l_7781effff5df" formatted="false">جزء التحديث غير آمن.</string>
+    <string name="imito_l_863e06e25956" formatted="false">أغلق اللعبة في إصدارَي التطبيق قبل تحديث هذا العميل.</string>
+    <string name="imito_l_447784e51a1e" formatted="false">هذا العميل قيد الاستخدام بالفعل. أغلق اللعبة أو انتظر اكتمال تحديثه.</string>
+    <string name="imito_l_1aafebb3422d" formatted="false">أكمل تحديث العميل المتوقف قبل الضغط على زر اللعب.</string>
+    <string name="imito_l_65413b42b64a" formatted="false">تغيّر عميل اللعبة أثناء التشغيل.</string>
+    <string name="imito_l_eb4e965ee409" formatted="false">لم يكتمل تجهيز العميل.</string>
+    <string name="imito_l_6623d0cb87d2" formatted="false">موفّر التحديث غير معروف.</string>
+    <string name="imito_l_57c79f30245c" formatted="false">تنسيق التحديث هذا يتطلب إصدارًا أحدث من التطبيق.</string>
+    <string name="imito_l_08e13ca0a285" formatted="false">إصدار التحديث غير صالح.</string>
+    <string name="imito_l_c203b6228c34" formatted="false">مصدر تحديث Epoch غير متوقع.</string>
+    <string name="imito_l_facb23c02f13" formatted="false">مصدر تحديث CoA غير متوقع.</string>
+    <string name="imito_l_1aa4a060a615" formatted="false">مصدر ملف Epoch غير متوقع.</string>
+    <string name="imito_l_d3e344860f2d" formatted="false">عدد ملفات التحديث غير صالح.</string>
+    <string name="imito_l_4e4f271d042b" formatted="false">مسار التحديث مكرر.</string>
+    <string name="imito_l_4b5988e767b4" formatted="false">حجم التحديث غير صالح.</string>
+    <string name="imito_l_a7f1fbe72f12" formatted="false">رابط URL للتحديث غير صالح.</string>
+    <string name="imito_l_adaec2f1fcdb" formatted="false">عدد أجزاء التحديث كبير جدًا.</string>
+    <string name="imito_l_75e13bc1d52c" formatted="false">ترتيب أجزاء التحديث غير صالح.</string>
+    <string name="imito_l_4a8bc4b9d4e1" formatted="false">أجزاء التحديث غير مكتملة.</string>
+    <string name="imito_l_3c653b8ae99d" formatted="false">تحديث العميل غير صحيح أو فارغ.</string>
+    <string name="imito_l_8bd5b5047c42" formatted="false">قائمة تحديث العميل غير صالحة.</string>
+    <string name="imito_l_6607bd3e7af4" formatted="false">عنوان التحديث غير موثوق.</string>
+    <string name="imito_l_546bb69428d9" formatted="false">مسار التحديث غير آمن.</string>
+    <string name="imito_l_4d8ff1caecea" formatted="false">أسماء ملفات العميل ملتبسة.</string>
+    <string name="imito_l_975cefb46473" formatted="false">مسار العميل المرتبط غير آمن.</string>
+    <string name="imito_l_a3a86568f895" formatted="false">مجموع التحقق من التحديث غير صالح.</string>
+    <string name="imito_l_22250ae7e5d4" formatted="false">قائمة اللعبة</string>
+    <string name="imito_l_42baa5f7a5b4" formatted="false">الإضافات</string>
+    <string name="imito_l_fec89304c833" formatted="false">واجهة اللمس</string>
+    <string name="imito_l_ff6e890f5f50" formatted="false">تحريك النوافذ</string>
+    <string name="imito_l_7c10fb0010f2" formatted="false">تعديل خانات الأفعال</string>
+    <string name="imito_l_e8871b70ebfa" formatted="false">المواهب</string>
+    <string name="imito_l_be176b0015c4" formatted="false">الخريطة</string>
+    <string name="imito_l_298ffc494f63" formatted="false">النقابة</string>
+    <string name="imito_l_e34fbdd935dd" formatted="false">البحث عن الزنزانات</string>
+    <string name="imito_l_7483b7a27a41" formatted="false">البحث عن مجموعة</string>
+    <string name="imito_l_1405a63e8a78" formatted="false">الشخصية</string>
+    <string name="imito_l_5960a44a15a4" formatted="false">كتاب التعويذات</string>
+    <string name="imito_l_9acbec706e2d" formatted="false">سجل المهام</string>
+    <string name="imito_l_8088c0050d02" formatted="false">إدراج رابط المهمة</string>
+    <string name="imito_l_65fed07c6998" formatted="false">سحب الأسلحة / إغمادها</string>
+    <string name="imito_l_77580c446273" formatted="false">لغة الدردشة</string>
+    <string name="imito_l_866dcd98eca7" formatted="false">وحدات الماكرو</string>
+    <string name="imito_l_56dfcde1fcc6" formatted="false">المهن</string>
+    <string name="imito_l_9e6daa4df4e6" formatted="false">ساحات القتال / الحلبات</string>
+    <string name="imito_l_2485b7550f91" formatted="false">ساحات القتال</string>
+    <string name="imito_l_71eeea390fa8" formatted="false">الحقائب</string>
+    <string name="imito_l_bd104d1b98d0" formatted="false">الأصدقاء</string>
+    <string name="imito_l_7dabeb6342b3" formatted="false">الغارة</string>
+    <string name="imito_l_588d1688c4bf" formatted="false">البحث عن الغارات</string>
+    <string name="imito_l_d11e6e7899fe" formatted="false">السمعة</string>
+    <string name="imito_l_3ac1a9ec4fa7" formatted="false">العملات</string>
+    <string name="imito_l_74cf2bc63fe1" formatted="false">الإنجازات</string>
+    <string name="imito_l_d5d0a30b517e" formatted="false">التقويم</string>
+    <string name="imito_l_99af6606ff9d" formatted="false">القائمة</string>
+    <string name="imito_l_460b3a7da007" formatted="false">الدردشة</string>
+    <string name="imito_l_3f00927a7193" formatted="false">كتابة</string>
+    <string name="imito_l_f6f4688ff23d" formatted="false">إرسال</string>
+    <string name="imito_l_04451160559e" formatted="false">اضغط للكتابة</string>
+    <string name="imito_l_3b6aba0409c6" formatted="false">التثبيت: مفعّل</string>
+    <string name="imito_l_826ebc1007c3" formatted="false">التثبيت: معطّل</string>
+    <string name="imito_l_02206a295efb" formatted="false">لغة الشخصية</string>
+    <string name="imito_l_cde31665674a" formatted="false">إدراج رابط المهمة في الدردشة</string>
+    <string name="imito_l_b94639b25e14" formatted="false">النزول عن المطية</string>
+    <string name="imito_l_b56af9edf975" formatted="false">تخطي المقطع السينمائي</string>
+    <string name="imito_l_0487472135c5" formatted="false">تفاصيل العنصر / المقارنة</string>
+    <string name="imito_l_05dacf14ef51" formatted="false">استخدام / تجهيز</string>
+    <string name="imito_l_6ecc3df6bffd" formatted="false">نقل</string>
+    <string name="imito_l_2ec1e2815946" formatted="false">بيع</string>
+    <string name="imito_l_a0499725f37b" formatted="false">تعيين إلى خانة سريعة</string>
+    <string name="imito_l_ef4221ef570d" formatted="false">تعيين إلى خانة تعويذة</string>
+    <string name="imito_l_9ac0f63014cf" formatted="false">تعيين إلى عناصر التحكم</string>
+    <string name="imito_l_d3396c176974" formatted="false">إدراج رابط في الدردشة</string>
+    <string name="imito_l_1bded57a4b12" formatted="false">نقل العنصر المجهّز</string>
+    <string name="imito_l_36a06330afab" formatted="false">ترصيع الجواهر</string>
+    <string name="imito_l_c0611842c7e3" formatted="false">العنصر المجهّز</string>
+    <string name="imito_l_abb8fd53815a" formatted="false">العنصر المحدد</string>
+    <string name="imito_l_613efb765fea" formatted="false">المجهّز حاليًا</string>
+    <string name="imito_l_451b37c93f38" formatted="false">إفراغ الخانة المحددة</string>
+    <string name="imito_l_2c338eb5798a" formatted="false">الصف الثاني للتعويذات</string>
+    <string name="imito_l_ae368bdbbfb8" formatted="false">حفظ وإعادة تحميل</string>
+    <string name="imito_l_eef8b44e9bc7" formatted="false">تطبيق وإعادة تحميل الواجهة</string>
+    <string name="imito_l_49ba63e89af6" formatted="false">الحركة</string>
+    <string name="imito_l_9ee0ca3e24d6" formatted="false">القفز</string>
+    <string name="imito_l_978354db0c00" formatted="false">الهدف</string>
+    <string name="imito_l_33beb414f967" formatted="false">الجري التلقائي</string>
+    <string name="imito_l_00417195b1e2" formatted="false">تصغير</string>
+    <string name="imito_l_b05e2520a37f" formatted="false">تكبير</string>
+    <string name="imito_l_90fade6fb78e" formatted="false">عكس</string>
+    <string name="imito_l_2e2a17849c24" formatted="false">إعادة ضبط التخطيط</string>
+    <string name="imito_l_35b9edf8ce49" formatted="false">إنشاء نسخة من التخطيط</string>
+    <string name="imito_l_3c9cf03b4f6d" formatted="false">استعادة نسخة التخطيط</string>
+    <string name="imito_l_a1830ef94534" formatted="false">خانة التخطيط ١</string>
+    <string name="imito_l_ba5eff4282fe" formatted="false">خانة التخطيط ٢</string>
+    <string name="imito_l_0fdad8225d9a" formatted="false">خانة التخطيط ٣</string>
+    <string name="imito_l_3385542543ec" formatted="false">اضغط على حفظ للاحتفاظ بنسخ التخطيط.</string>
+    <string name="imito_l_86a79b84f0b3" formatted="false">اسحب للتحريك. اضغط على عنصر تحكم لتغيير حجمه.</string>
+    <string name="imito_l_a6c7a84baa67" formatted="false">إنهاء</string>
+    <string name="imito_l_cae7d57bc067" formatted="false">إيقاف</string>
+    <string name="imito_l_3420ac0cbf90" formatted="false">مرحبًا بك في WoW Imito</string>
+    <string name="imito_l_8eab0f09df01" formatted="false">الخبرة</string>
+    <string name="imito_l_560d13bb951c" formatted="false">الاتصال واللعب</string>
+    <string name="imito_l_cdb0d49d4452" formatted="false">إعادة محاولة تشغيل اللعبة</string>
+    <string name="imito_l_623b3f16d237" formatted="false">سجّل الدخول مرة واحدة. تُحفظ بيانات الدخول بأمان على هذا الجهاز، ويفتح زر اللعب شاشة اختيار الشخصيات.</string>
+    <string name="imito_l_d09d52de75d4" formatted="false">WoW Imito — واجهة اللمس</string>
+    <string name="imito_l_92d9f0b7b3ba" formatted="false">عصا تحكم للدوران في 4 اتجاهات</string>
+    <string name="imito_l_a754adf9bab3" formatted="false">تثبيت الدردشة</string>
+    <string name="imito_l_ab675d0abfe7" formatted="false">الدردشة المثبّتة</string>
+    <string name="imito_l_5cbce0f88013" formatted="false">الحجم الافتراضي</string>
+    <string name="imito_l_8bb1aac84839" formatted="false">اضغط على عنصر تحكم لتغيير حجمه.</string>
+    <string name="imito_l_24bfe67c862d" formatted="false">المشي / الركض</string>
+    <string name="imito_l_7ac9a5987d0d" formatted="false">%s: |cffffd56a%s|r</string>
+    <string name="imito_l_a57b08a480b8" formatted="false">السابق</string>
+    <string name="imito_l_64aee8c6cbd0" formatted="false">اللاعب</string>
+    <string name="imito_l_e84b48b5ab15" formatted="false">تفاصيل العنصر</string>
+    <string name="imito_l_e87c3e4e4316" formatted="false">السماح بالوصول</string>
+    <string name="imito_l_30cbaeca91c8" formatted="false">استخدام هذا المجلد</string>
+    <string name="imito_l_330cc4388c52" formatted="false">استخدام الخادم الافتراضي</string>
+    <string name="imito_l_d8b8392e2c54" formatted="false">المحاولة مجددًا</string>
+    <string name="imito_l_2a6f7e3ba15d" formatted="false">حفظ الملف</string>
+    <string name="imito_l_ade4b0ac61fa" formatted="false">انضم إلى نقابة لعرض قائمة أعضائها ومعلوماتها.</string>
+    <string name="imito_l_ed662ee3509a" formatted="false">تُفتح لوحة الإنجازات بعد حصولك على أول إنجاز.</string>
+    <string name="imito_l_bb47773a6a64" formatted="false">تُفتح ميزة %s عند المستوى %s.</string>
+    <string name="imito_l_3fcc798fd988" formatted="false">خيار ترجمة تعليمات المعالج غير صالح.</string>
+    <string name="imito_l_d862c7a8a3a7" formatted="false">خيار توافق القوام غير صالح.</string>
+    <string name="imito_l_5408534ad6af" formatted="false">الإضافة الاختيارية غير صالحة.</string>
+    <string name="imito_l_8d0531f61425" formatted="false">التعويذة 1</string>
+    <string name="imito_l_c0f10c231aaa" formatted="false">التعويذة 2</string>
+    <string name="imito_l_c23328e40095" formatted="false">التعويذة 3</string>
+    <string name="imito_l_20938e45298f" formatted="false">التعويذة 4</string>
+    <string name="imito_l_5ced119e8fd0" formatted="false">التعويذة 5</string>
+    <string name="imito_l_0dc1cbd0cf0c" formatted="false">التعويذة 6</string>
+    <string name="imito_l_2b47ff5f9de2" formatted="false">التعويذة 7</string>
+    <string name="imito_l_c87402dd5d2b" formatted="false">التعويذة 8</string>
+    <string name="imito_l_7381f44c9b65" formatted="false">التعويذة 9</string>
+    <string name="imito_l_f10938058d8a" formatted="false">التعويذة 10</string>
+    <string name="imito_l_c51665bc6d32" formatted="false">التعويذة 11</string>
+    <string name="imito_l_c5ddfeffb275" formatted="false">العنصر 1</string>
+    <string name="imito_l_0a937478f9bd" formatted="false">العنصر 2</string>
+    <string name="imito_l_aabe5e23ad25" formatted="false">العنصر 3</string>
+    <string name="imito_l_6e09cb3f01d2" formatted="false">اضغط على تعويذة نشطة تعلّمتها في كتاب التعويذات.\n\nثم اضغط على خانة التعويذة المضيئة لتعيينها. يمكنك أيضًا استبدال تعيين خانة مشغولة.</string>
+    <string name="imito_l_c66b4139d6d8" formatted="false">أغلق كتاب التعويذات واضغط على تم إذا كان محرّر الأفعال مفتوحًا. اضغط على خانة مشغولة لإلقاء التعويذة.\n\nلإزالة التعيين: القائمة &gt; تعديل خانات الأفعال، اختر الخانة، ثم امسح المحدد.\n\nتبقى التعويذة معك.</string>
+    <string name="imito_l_325240f00a48" formatted="false">اضغط على A / B / C لتبديل الصفحات.\n\nتتبدّل التعويذات وخانات العناصر الثلاث معًا.</string>
+    <string name="imito_l_30d849097a66" formatted="false">جرّب حالتي صف التعويذات الثاني: أخفِ الخانات الإضافية ثم أظهرها مجددًا. تبقى التعويذات المعيّنة محفوظة.\n\nثم اترك صفًا أو صفّين ظاهرين واضغط على حفظ وإعادة تحميل.</string>
+    <string name="imito_l_8e9d82206ef8" formatted="false">اضغط الآن على زر الحقائب.\n\nتبقى عناصر تحكم التعويذات متاحة أثناء استخدام المخزون.</string>
+    <string name="imito_l_4da0895bef55" formatted="false">اضغط على عنصر في الحقيبة لفتح إجراءاته.\n\nتعرض تفاصيل العنصر / مقارنة إحصاءاته بجانب عتادك المجهّز.\nيستخدم استخدام / تجهيز العنصر أو يجهّزه.\nيلتقطه نقل. وعند التاجر يتاح البيع أيضًا.</string>
+    <string name="imito_l_18f20c89aadf" formatted="false">1. افتح الحقائب واضغط على طعام أو عنصر قابل للاستخدام.\n2. اختر تعيين إلى خانة سريعة.\n3. اختر إحدى خانات العناصر الثلاث.\n\nجرّب تعيين عنصر الآن. يوضع الطعام هنا، وليس في خانات التعويذات.</string>
+    <string name="imito_l_5222507ba9b4" formatted="false">اضغط على خانة عنصر مشغولة لاستخدامه.\n\nاضغط على تخطّي إذا أردت الاحتفاظ بالعنصر لوقت لاحق.</string>
+    <string name="imito_l_6a5acd35c7f0" formatted="false">1. أنشئ ماكرو واحفظه.\n2. حدده واضغط على تعيين إلى عناصر التحكم أو تعيين إلى خانة تعويذة.\n3. اضغط على خانة تعويذة.\n\nجرّب الآن، أو تخطَّ الخطوة إذا كنت لا تستخدم الماكرو.</string>
+    <string name="imito_l_a677594ccdcb" formatted="false">اضغط على الدردشة ثم كتابة لفتح لوحة المفاتيح.\n\nيعني توهّج زر الدردشة وجود رسالة خاصة أو جماعية أو من النقابة لم تُقرأ.</string>
+    <string name="imito_l_5a968df4b2a0" formatted="false">افتح إجراءات عنصر واختر ربط في الدردشة.\n\nيُضاف الرابط إلى المسودة فقط، ولا تُرسل الرسالة.</string>
+    <string name="imito_l_a2f59e7ab0ef" formatted="false">افتح القائمة ثم الأصدقاء لعرض القائمة الاجتماعية.\n\nتتوفر خيارات المجموعة والغارة أيضًا من القائمة.</string>
+    <string name="imito_l_38d9ec916219" formatted="false">اضغط على حقل الاسم وأعطِ الماكرو اسمًا قصيرًا، مثل تدريب.</string>
+    <string name="imito_l_56ac7ceb07df" formatted="false">اضغط على أيقونة للماكرو.</string>
+    <string name="imito_l_1c2f687a8ce1" formatted="false">اضغط على موافق لإنشاء الماكرو.</string>
+    <string name="imito_l_1dbdc229033a" formatted="false">اضغط على جديد لإنشاء ماكرو، أو اختر ماكرو موجودًا.</string>
+    <string name="imito_l_816197566493" formatted="false">يمكنك تخطّي هذا التدريب.</string>
+    <string name="imito_l_a04e377eecde" formatted="false">اضغط على حقل الأوامر وأدخل الماكرو.</string>
+    <string name="imito_l_6d9f5a7fc100" formatted="false">للتدريب، ينشئ /stopcasting زرًا يلغي إلقاء تعويذتك الحالية.</string>
+    <string name="imito_l_22ccd2905224" formatted="false">اضغط على «%s».\n\nيُحفظ الماكرو قبل اختيار خانة التعويذة.</string>
+    <string name="imito_l_6b3997514142" formatted="false">اضغط على زر الدردشة المضيء.</string>
+    <string name="imito_l_ed40dc1102a2" formatted="false">اضغط على كتابة لفتح لوحة المفاتيح.</string>
+    <string name="imito_l_16bef83c2d87" formatted="false">لا يرسل الدليل أي رسالة.</string>
+    <string name="imito_l_2b3c45d98bc5" formatted="false">جرّبت الإعدادين. اترك صفًا أو صفّين ظاهرين، ثم اضغط على حفظ وإعادة تحميل. تحتفظ الخانات المخفية بتعويذاتها.</string>
+    <string name="imito_l_2390a2d3968f" formatted="false">عطّل صف التعويذات الثاني لإخفاء الخانات الإضافية.</string>
+    <string name="imito_l_45c9b4719b40" formatted="false">فعّل صف التعويذات الثاني لإظهار الخانات الإضافية.</string>
+    <string name="imito_l_63fb8c634055" formatted="false">تحتفظ الخانات المخفية بتعويذاتها المعيّنة. جرّب الإعدادين قبل الحفظ.</string>
+    <string name="imito_l_c69eff79fa49" formatted="false">اضغط على حفظ وإعادة تحميل للاحتفاظ بالحجم الجديد. سيستمر الدليل بعد إعادة التحميل.</string>
+    <string name="imito_l_9356efbb93ad" formatted="false">اضغط مرة واحدة على «%s» لتغيير حجم الأزرار.\n\nتحتفظ عصا الحركة بحجمها.</string>
+    <string name="imito_l_a9d579182e34" formatted="false">اضغط على حفظ وإعادة تحميل للاحتفاظ بالموضع الجديد. سيستمر الدليل بعد إعادة التحميل.</string>
+    <string name="imito_l_e31cd67e5fc8" formatted="false">اسحب عنصر الحركة المضيء إلى موضع مريح.</string>
+    <string name="imito_l_b3e342ebe766" formatted="false">يظهر تقدمك ومكافأة الراحة هنا.</string>
+    <string name="imito_l_7684c0d6a0c2" formatted="false">اضغط على شريط الخبرة مجددًا لإغلاق التفاصيل.</string>
+    <string name="imito_l_a6049a3be46b" formatted="false">هذه عناصر التحكم الخاصة بشخصيتك.</string>
+    <string name="imito_l_3755f17ea0e0" formatted="false">اضغط على زر الفئة / الحيوان الأليف مجددًا لإغلاق اللوحة.</string>
+    <string name="imito_l_32ed3d742d78" formatted="false">اضغط على تم لإنهاء تعديل الأفعال أولًا.</string>
+    <string name="imito_l_1d1b9557700f" formatted="false">اضغط على X في النافذة لإظهار عناصر التحكم.</string>
+    <string name="imito_l_275c47fd9fa7" formatted="false">اضغط على إغلاق للعودة من الخريطة أولًا.</string>
+    <string name="imito_l_16584052fd33" formatted="false">موافق</string>
+    <string name="imito_l_83b12c2216ef" formatted="false">مسح</string>
+    <string name="imito_l_31e06f7d89fe" formatted="false">الدردشة</string>
+    <string name="imito_l_32b9ad6bde35" formatted="false">كتاب التعويذات</string>
+    <string name="imito_l_9fcb84022cc3" formatted="false">نافذة الماكرو</string>
+    <string name="imito_l_9efc55642d5e" formatted="false">سجل المهام</string>
+    <string name="imito_l_1b381334cb8c" formatted="false">اضغط على إغلاق / X لإغلاق «%s» أولًا.</string>
+    <string name="imito_l_7db9f52590a6" formatted="false">اضغط على الخيار المميز «%s».</string>
+    <string name="imito_l_85ca9170c71f" formatted="false">اسحب للأعلى داخل القائمة للعثور على «%s».</string>
+    <string name="imito_l_93d7c08384fc" formatted="false">اسحب للأسفل داخل القائمة للعثور على «%s».</string>
+    <string name="imito_l_cc369add5146" formatted="false">اضغط على زر القائمة المضيء.</string>
+    <string name="imito_l_c95a55c31288" formatted="false">اضغط على خانة التعويذة المضيئة لتعيين تعويذتك.</string>
+    <string name="imito_l_ea6e273d6b7e" formatted="false">اضغط على خانة التعويذة المضيئة لتعيين الماكرو.</string>
+    <string name="imito_l_0b4bf6a9ada7" formatted="false">تم تحديد تعويذتك. اضغط على X لإظهار الخانة المضيئة.</string>
+    <string name="imito_l_62684009faa1" formatted="false">تم تحديد الماكرو. اضغط على X لإظهار الخانة المضيئة.</string>
+    <string name="imito_l_026d0f237748" formatted="false">اضغط على إغلاق لإغلاق الدردشة أولًا.</string>
+    <string name="imito_l_986f21cda46f" formatted="false">اضغط على القائمة مجددًا لإغلاقها والعودة إلى عناصر التحكم.</string>
+    <string name="imito_l_984eebfc2d3d" formatted="false">اضغط على تعيين التعويذات لاختيار تعويذة دون إلقائها.</string>
+    <string name="imito_l_7d50b109e9ed" formatted="false">اضغط على تعويذة نشطة تعلّمتها لتحديدها.</string>
+    <string name="imito_l_b24214e76c2b" formatted="false">اضغط على تم لإلغاء التعويذة المحمولة قبل إفراغ خانة.</string>
+    <string name="imito_l_b926a303ba13" formatted="false">اضغط على X في كتاب التعويذات. اترك محرّر الأفعال مفتوحًا.</string>
+    <string name="imito_l_ce3651752ea2" formatted="false">اضغط على مسح لإزالة تعيين الخانة المحددة.</string>
+    <string name="imito_l_eef14a5c5834" formatted="false">تبقى التعويذة التي تعلّمتها معك.</string>
+    <string name="imito_l_55a3528e7ec8" formatted="false">اضغط على خانة تعويذة مشغولة لتحديدها.</string>
+    <string name="imito_l_41f3713a3583" formatted="false">محرّر الأفعال مفتوح، لذا تُحدّد الخانة دون إلقاء التعويذة.</string>
+    <string name="imito_l_efe278dc05f3" formatted="false">اضغط على إغلاق، ثم افتح حقائبك.</string>
+    <string name="imito_l_04c28bb656aa" formatted="false">تظهر إحصاءات العنصر هنا. يمكنك مقارنة العتاد بما ترتديه.</string>
+    <string name="imito_l_0651696b980a" formatted="false">اضغط على إغلاق عند الانتهاء.</string>
+    <string name="imito_l_649277a64275" formatted="false">اختر خانة عنصر. A وB وC هي صفحاتك الثلاث.</string>
+    <string name="imito_l_642e4e1c9a34" formatted="false">اضغط على ربط في الدردشة لإضافة العنصر إلى المسودة.</string>
+    <string name="imito_l_3953c8712997" formatted="false">اختر خانة سريعة. يظهر رقم الصفحة والخانة على الزر.</string>
+    <string name="imito_l_b6ce246015da" formatted="false">اضغط على تفاصيل العنصر / مقارنة.</string>
+    <string name="imito_l_7c7d658026b9" formatted="false">اضغط على تعيين إلى خانة سريعة.</string>
+    <string name="imito_l_a11e1e1547fd" formatted="false">لا يمكن تعيين هذا العنصر. اضغط على إلغاء واختر طعامًا أو عنصرًا آخر قابلًا للاستخدام.</string>
+    <string name="imito_l_ae1aa0813210" formatted="false">اضغط على زر الحقائب.</string>
+    <string name="imito_l_8a6c3af679ea" formatted="false">اضغط على تم للخروج من تعديل الأفعال، ثم أعد فتح الحقائب.</string>
+    <string name="imito_l_1c304f0cca84" formatted="false">اضغط على عنصر في حقائبك.</string>
+    <string name="imito_l_e8cd7a7867f0" formatted="false">اضغط على طعام أو جرعة أو عنصر آخر قابل للاستخدام في حقائبك.</string>
+    <string name="imito_l_d4aa5d2811e7" formatted="false">إذا كانت حقائبك فارغة، اضغط على تخطّي.</string>
+    <string name="imito_l_276c37294b36" formatted="false">|cffffd67bاسحب عصا التحكم|r وامشِ بضع خطوات.\n\n|cffb7cbd9أفلتها|r لتتوقف.</string>
+    <string name="imito_l_29637856ea9d" formatted="false">|cffffd67bاسحب على مساحة خالية من عالم اللعبة|r لتدوير الكاميرا. جرّب الآن.\n\nباعد بين |cffffd67bإصبعين|r أو ضمّهما لتقريب الكاميرا أو إبعادها.</string>
+    <string name="imito_l_64eae0179170" formatted="false">اضغط على |cff9edbffالسهم الأزرق|r للقفز.</string>
+    <string name="imito_l_9123d4dc1356" formatted="false">اضغط على |cffff9f8fعلامة التصويب الحمراء|r لتحديد عدو قريب، أو اضغط على شخصية NPC في العالم.\n\n|cffffd67bاضغط مرتين على NPC|r للتفاعل معها أو فتح مهمتها أو متجرها.</string>
+    <string name="imito_l_0024009deb11" formatted="false">اضغط على |cffffd67bالجري التلقائي|r لمواصلة الحركة دون الإمساك بعصا التحكم.</string>
+    <string name="imito_l_303a556f8b64" formatted="false">اضغط على |cffffd67bW / R|r للتبديل بين المشي والجري.</string>
+    <string name="imito_l_85237b5c9fe4" formatted="false">اضغط على |cffffd67bالجري التلقائي|r مرة أخرى للتوقف.</string>
+    <string name="imito_l_69f2bbead057" formatted="false">اضغط على |cffffd67bW / R|r مجددًا للعودة إلى نمط الحركة السابق.</string>
+    <string name="imito_l_a3298758e916" formatted="false">|cff7ce6a0أحسنت! ننتقل إلى الخطوة التالية…|r</string>
+    <string name="imito_l_b69a0d5234da" formatted="false">|cffffd67bجرّب هذه الخطوة، أو اضغط على تخطي للمتابعة.|r</string>
+    <string name="imito_l_3b8059b41830" formatted="false">إعادة بدء الشرح</string>
+    <string name="imito_l_2af31f69caed" formatted="false">حرّك شخصيتك</string>
+    <string name="imito_l_19f9c9778a7d" formatted="false">انظر حولك</string>
+    <string name="imito_l_a141a1cccae2" formatted="false">اختر هدفًا</string>
+    <string name="imito_l_1f76822bc231" formatted="false">واصل الحركة</string>
+    <string name="imito_l_aa6cc1255ae1" formatted="false">المشي أو الجري</string>
+    <string name="imito_l_ed9526404ea9" formatted="false">عيّن تعويذتك الأولى</string>
+    <string name="imito_l_8b4626b78cbb" formatted="false">أزل تعويذة من الخانة</string>
+    <string name="imito_l_9770bc978215" formatted="false">ثلاث مجموعات من الأفعال</string>
+    <string name="imito_l_39d5ca2c0803" formatted="false">فعّل صف التعويذات الثاني وعطّله</string>
+    <string name="imito_l_36bf0ec39528" formatted="false">افتح حقائبك</string>
+    <string name="imito_l_c1292308795f" formatted="false">افحص العتاد وقارنه</string>
+    <string name="imito_l_2fb58b9e2f1a" formatted="false">الطعام والجرعات والعناصر الأخرى</string>
+    <string name="imito_l_95af14b1c98c" formatted="false">استخدم العناصر السريعة</string>
+    <string name="imito_l_7bd0c547f601" formatted="false">عيّن ماكرو</string>
+    <string name="imito_l_2e72bb4052a6" formatted="false">افتح الدردشة واكتب</string>
+    <string name="imito_l_fec15abd0fc2" formatted="false">أدرج رابط عنصر في الدردشة</string>
+    <string name="imito_l_419887bddcce" formatted="false">الأصدقاء والمجموعة</string>
+    <string name="imito_l_bf4643db6317" formatted="false">قائمة لعبتك</string>
+    <string name="imito_l_6f5b8a5b0c28" formatted="false">حرّك عصا التحكم</string>
+    <string name="imito_l_dfef4b84b55e" formatted="false">غيّر حجم عناصر التحكم</string>
+    <string name="imito_l_0eea96c0b828" formatted="false">اعثر على سجل المهام</string>
+    <string name="imito_l_f5987201727b" formatted="false">أغلق سجل المهام</string>
+    <string name="imito_l_8e15f62c684e" formatted="false">افتح خريطة العالم</string>
+    <string name="imito_l_2a25dd7fb517" formatted="false">استكشف الخريطة</string>
+    <string name="imito_l_184596c6f272" formatted="false">عناصر تحكم الفئة والرفيق</string>
+    <string name="imito_l_cfba76de8442" formatted="false">أنت جاهز</string>
+    <string name="imito_l_20b232c5b955" formatted="false">قد تتضمن الترجمات بمساعدة الذكاء الاصطناعي أخطاء. أبلغ عن الصياغة غير الصحيحة عبر الإبلاغ عن مشكلة أو بفتح issue على GitHub.</string>
+    <string name="imito_l_d24df298dd44" formatted="false">اضغط على القائمة الآن، واسحب القائمة لرؤية المزيد.\n\nيمكنك هنا فتح الإضافات وواجهة اللمس والتعويذات والمواهب والمهام والخريطة والمهن والميزات الأخرى في إصدار لعبتك.</string>
+    <string name="imito_l_8ed48b75fe0c" formatted="false">اسحب عنصر الحركة إلى موضع مريح، ثم اضغط على حفظ.\n\nجرّب نقله الآن. يبقى الموضع المحفوظ بعد إعادة التشغيل.</string>
+    <string name="imito_l_40c6e61ae680" formatted="false">افتح القائمة &gt; واجهة اللمس لضبط البقية.\n\nيغيّر تصغير / تكبير حجم الأزرار. اسحب كل عنصر على حدة، أو استخدم عكس وإعادة ضبط التخطيط.\n\nاضغط على حفظ للاحتفاظ بالتغييرات.</string>
+    <string name="imito_l_7291c6a26cf8" formatted="false">يعرض سجل المهام المهام المقبولة. اختر مهمة لقراءتها أو تتبّع أهدافها أو التخلي عنها.</string>
+    <string name="imito_l_0af7e426b97c" formatted="false">اضغط على X في سجل المهام للعودة إلى العالم.</string>
+    <string name="imito_l_7eb35f8d1d63" formatted="false">افتح خريطة العالم من قائمة اللعبة.</string>
+    <string name="imito_l_5aefc217bea9" formatted="false">استخدم إصبعين للتكبير والتصغير، واسحب لتحريك الخريطة.\n\nعند الانتهاء، اضغط على زر إغلاق في الخريطة.</string>
+    <string name="imito_l_98c775d23f35" formatted="false">اضغط على شريط الخبرة لرؤية تقدمك نحو المستوى التالي.</string>
+    <string name="imito_l_3df69c369a70" formatted="false">اضغط على زر الفئة / الحيوان الأليف لفتح عناصر التحكم الخاصة به.</string>
+    <string name="imito_l_0d5540d00791" formatted="false">ضغطة واحدة = نقرة يسار.\nضغطة مزدوجة = نقرة يمين.\nباعد بين إصبعين للتقريب.\nقرّبهما من بعضهما للإبعاد.\n\nأعد تشغيل هذا الدليل من القائمة &gt; واجهة اللمس &gt; بدء الدليل التعليمي.\n\nاستمتع بأزيروث!</string>
+    <string name="imito_l_1810407f5ab7" formatted="false">إجراءات سريعة</string>
+    <string name="imito_l_44f1a0c64c53" formatted="false">عيّن هدف التركيز</string>
+    <string name="imito_l_3a41ec8fd827" formatted="false">لا توجد مطايا متعلّمة</string>
+    <string name="imito_l_272fe7c36d40" formatted="false">لا توجد خانات شاغرة لماكرو الشخصية.</string>
+    <string name="imito_l_766e174b6856" formatted="false">تعذّر إنشاء ماكرو التركيز.</string>
+    <string name="wrathrt_phase_preparing" formatted="false">جارٍ تجهيز اللعبة</string>
+    <string name="wrathrt_phase_downloading" formatted="false">جارٍ تنزيل ملفات اللعبة</string>
+    <string name="wrathrt_phase_verifying" formatted="false">جارٍ فحص ملفات اللعبة</string>
+    <string name="wrathrt_phase_installing" formatted="false">جارٍ إكمال الإعداد</string>
+    <string name="wrathrt_phase_paused" formatted="false">التنزيل متوقف مؤقتًا</string>
+    <string name="wrathrt_phase_interrupted" formatted="false">انقطع التنزيل</string>
+    <string name="wrathrt_phase_error" formatted="false">تعذّر تنزيل اللعبة</string>
+    <string name="wrathrt_eta_pending" formatted="false">جارٍ تقدير الوقت المتبقي…</string>
+    <string name="wrathrt_eta_short" formatted="false">أقل من دقيقة متبقية</string>
+    <string name="wrathrt_eta_minutes" formatted="false">متبقٍ نحو %1$d دقيقة</string>
+    <string name="wrathrt_eta_hours" formatted="false">متبقٍ نحو %1$d ساعة و%2$d دقيقة</string>
+    <string name="wrathrt_play" formatted="false">العب</string>
+    <string name="wrathrt_account" formatted="false">ملفات اللعبة</string>
+    <string name="wrathrt_continue" formatted="false">استئناف</string>
+    <string name="wrathrt_launching" formatted="false">جارٍ فتح WoW Imito</string>
+    <string name="wrathrt_start_failed" formatted="false">تعذّر بدء اللعبة. حاول مجددًا.</string>
+    <string name="wrathrt_graphics_prepare_failed" formatted="false">تعذّر تجهيز برنامج تشغيل الرسوميات. حاول مجددًا.</string>
+    <string name="wrathrt_touch_help" formatted="false">سجّل الدخول في شاشة دخول اللعبة. اضغط على حقل الحساب أو كلمة المرور للكتابة. يغلق زر الرجوع في Android لوحة المفاتيح.\n\nتحرّك بعصا التحكم. اسحب على مساحة خالية لتدوير الكاميرا. اضغط لاختيار هدف، واضغط مرتين للتفاعل. استخدم الهدف للتبديل بين الأعداء والقفز للقفز.\n\nتبدّل A / B / C صفحات الأفعال. عيّن التعويذات المتعلّمة وقدرات المهن والماكرو إلى خانات التعويذات. ضع الطعام والجرعات والعناصر القابلة للاستخدام في خانات العناصر السريعة الثلاث. عدّل التعيينات خارج القتال.\n\nافتح القائمة لنوافذ اللعبة وإعدادات اللمس. افتح الدردشة ثم كتابة للوحة المفاتيح. اسحب القوائم ونصوص المهام القابلة للتمرير. أعد الدليل من القائمة &gt; واجهة اللمس &gt; بدء الدليل التعليمي.</string>
+    <string name="tour_official_download_body" formatted="false">اختر عميلاً مدعوماً لتنزيله من مصدره الرسمي. يتحقق التطبيق أولاً من وجود نسخة لديك. يستمر التنزيل في الخلفية.</string>
+    <string name="imito_distribution_title" formatted="false">حول التطبيق</string>
+    <string name="imito_distribution_notice" formatted="false">لا يتضمن التطبيق ملفات اللعبة. تتيح لك «ملفات اللعبة» اختيار عميل موجود، أو استخدام رابط ZIP مباشر، أو تنزيل العملاء المدعومين من مصادرهم الرسمية.\n\nتحتفظ مكوّنات الأطراف الثالثة بتراخيصها وحقوق نسبها الخاصة.</string>
+    <string name="wow_play" formatted="false">العب</string>
+    <string name="wow_use_this_folder" formatted="false">استخدام هذا المجلد</string>
+    <string name="wow_status_select_folder" formatted="false">اختر عميل WoW من ملفات اللعبة.</string>
+    <string name="wow_resolution" formatted="false">دقة اللعبة</string>
+    <string name="wow_save" formatted="false">حفظ</string>
+    <string name="wow_download_note" formatted="false">من «ملفات اللعبة»، اختر عميلاً موجوداً على الهاتف أو بطاقة SD، أو نزّل عميلاً مدعوماً، أو أدخل رابط ZIP مباشراً.</string>
+    <string name="wow_help_title" formatted="false">أدوات التحكم باللمس في WoW Imito</string>
+    <string name="wow_close" formatted="false">إغلاق</string>
+    <string name="remove" formatted="false">إزالة</string>
+    <string name="shortcuts" formatted="false">الاختصارات</string>
+    <string name="starting_up" formatted="false">جارٍ البدء…</string>
+    <string name="keyboard" formatted="false">لوحة المفاتيح</string>
+    <string name="ok" formatted="false">موافق</string>
+    <string name="cancel" formatted="false">إلغاء</string>
+    <string name="settings" formatted="false">الإعدادات</string>
+    <string name="enable" formatted="false">تفعيل</string>
+    <string name="options" formatted="false">الخيارات</string>
+    <string name="export" formatted="false">تصدير</string>
+    <string name="reset" formatted="false">إعادة الضبط</string>
+    <string name="language" formatted="false">اللغة</string>
+    <string name="player" formatted="false">اللاعب</string>
+</resources>

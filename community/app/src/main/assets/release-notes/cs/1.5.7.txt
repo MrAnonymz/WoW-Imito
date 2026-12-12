@@ -1,0 +1,72 @@
+# WoW Imito 1.5.7
+
+Aktualizujte aplikaci na verzi 1.5.7 a zopakujte postup z původního hlášení. Pokud problém přetrvává, hned poté odešlete nové hlášení přímo z aplikace a připojte číslo původního hlášení, pokud ho znáte.
+
+## Grafika klasických klientů
+
+- Opraveno spouštění WotLK na širokých displejích, kde aplikace odmítala okna širší než 2 048 pixelů, přestože je ovladač Vulkan pro Mali podporoval.
+- Klasičtí klienti při použití dotčeného ovladače Mali-G720 r1 dekódují textury Vulkan přesně, aby se na Poco X7 Pro nezobrazovaly chybné bloky. Oprava platí i pro ručně importovanou kopii stejného ovladače.
+- Opraveny černé čtverce na přihlašovací obrazovce WotLK s dotčeným ovladačem Mali-G720. Klasické klienty nyní automaticky vyberou funkční grafický profil.
+- Na verzích ovladačů Mali-G615, G1-Ultra a G720, které opakovaně selhávaly při zobrazení prvního snímku, nyní původní klienti při spuštění otestují zobrazení přes Vulkan s lineárním rozložením. Pokud test selže, použijí OpenGL ES.
+- Pokud přibalený ovladač Vulkan pro Mali po prvním snímku ztratí spojení s GPU, klasické klienty při dalším spuštění vyzkouší jiné rozložení vyrovnávacích pamětí, i když se hra ihned ukončí.
+- Klasický klient zopakuje kopírování, pokud selže první snímek nebo změna velikosti. Dříve mohla zůstat zobrazena načítací obrazovka, i když hra už posílala platné snímky.
+- Klasičtí klienti s Vulkanem ponechají poslední zobrazený snímek, pokud první kopírování obrazu selže nebo se během něj změní herní okno.
+- Když první snímek OpenGL selže, VirGL i Gladio nyní ponechají předchozí obraz. Nahradí jej další platný snímek bez vyprázdnění herního okna.
+- VirGL už u po sobě jdoucích dávek herních příkazů dvakrát nepřepíná kontext OpenGL. Nadále ověřuje dokončení předchozí práce na GPU.
+- Nabídka rozlišení přímo v TBC a WotLK nově obsahuje standardní velikosti, například 800 × 450, spolu s režimy přizpůsobenými poměru stran telefonu a plným rozlišením displeje.
+- VirGL nyní nahrává všechny požadované stěny krychlových map i vrstvy komprimovaných textur. Menší úrovně mipmap u svisle převrácených textur se aktualizují na správném místě.
+- VirGL nyní zpětně načítá každou požadovanou stěnu či vrstvu do jejích vlastních řádků. Při čtení části textury zůstanou okolní data zachována.
+- Opraveny neúplné seznamy formátů obrazovky a režimů prezentace při spuštění klasických klientů přes Vulkan. Po přerušení spojení může hra inicializaci grafiky zopakovat.
+- Opraveny dvě příčiny zamrznutí klasických klientů při čekání na GPU ve Vulkanu. Systémový signál už nezpůsobí ztrátu oznámení o snímku a nedostatek vláken nezablokuje příkaz potřebný k dokončení čekání.
+- Opraveno kopírování nesprávných částí textur ve VirGL při různých stěnách, posunech nebo úrovních zmenšení. Paměť se nyní vyhradí pouze pro kopírované pixely.
+- Obrazovka načítání už nezakrývá vykreslené přihlášení, když Wine okno zobrazí nebo rozpozná později. VirGL a Gladio rozpoznají první dokončený snímek, i když jej hra vykreslí pouze jednou.
+- Opravili jsme možné zamrznutí klasických klientů s OpenGL ES při načítání jiné oblasti. Výsledky dotazů na viditelnost se teď čtou ve správném kontextu a na správném místě v paměti.
+- Opravili jsme spuštění klasických klientů na ovladačích, které poskytují potřebné funkce ve Vulkanu 1.1 bez názvů volitelných rozšíření. Pokud se nepodaří zjistit grafický adaptér, klient dostane chybu spuštění.
+- Opraveno zamrzání klasických klientů při čekání na grafickou vyrovnávací paměť nebo již dokončenou synchronizaci ve Vulkanu. Vulkan a Gladio nyní odpoví i bez předání deskriptoru souboru.
+- Klasické klienty nyní při spuštění Vulkanu zachovají funkce požadované DXVK. Kontrola podpory transform feedback dříve mohla při vytváření zařízení zapnout i jiné grafické funkce.
+- Opravená chyba paměti Vulkanu v klasických klientech, když několik herních bufferů sdílí jednu alokaci. Pokud ovladač paměť nedokáže exportovat, automatický režim zkusí podporovaný způsob importu v Androidu.
+- Vulkan v klasických klientech nyní správně hlásí podporované typy sdílených synchronizačních objektů. Při spuštění už nevybere nepodporovaný import ani nevyžádá chybný typ při exportu.
+
+## Grafika a výkon ve Forever
+
+- Opravili jsme chybné barvy a průhlednost komprimovaných textur ve Forever na dotčené verzi ovladače Mali-G925.
+- Forever na dotčeném ovladači Mali-G1-Ultra používá přesné dekódování, aby si textury při kopírování zachovaly barvy a průhlednost.
+- Forever nyní načítá vrstvu pro textury Vulkan na ovladačích PowerVR bez nativní komprese BC a správně registruje vrstvu pro Adreno 829.
+- Forever zachová obraz, když se okno přihlásí k odběru snímků. Při střídání softwarových snímků a snímků Vulkan už okno nezčerná ani neztratí část obrazu.
+- Forever při změně velikosti herního okna dokončí zobrazení čekajícího snímku a zobrazí i obrazová data poslaná přímo do okna Vulkanu. Když se první snímek Vulkanu nepodaří načíst, zůstane zobrazený předchozí obraz a hra může vykreslit další snímek. Pokud má přihlášení a hra stejně velká okna, po prvním snímku se zobrazí okno v popředí.
+- Když Vulkan aktualizuje jen část okna, Forever zachová zbytek obrazu. Klasičtí klienti i Forever při importu sdíleného grafického bufferu už nevyhrazují další buffer o velikosti celého obrazu.
+- Když Android hlásí nedostatek paměti nebo kvůli němu ukončil předchozí relaci Forever, při dalším spuštění se omezí paměť pro kompilaci shaderů a mezipaměť.
+- Battle.net ve Forever zůstane dostupný, i když Android nemůže přečíst seznam procesů hry. Nahrazení herního okna při přihlášení nebo změně velikosti nyní zruší čekající kontrolu ukončení.
+- Forever sloučí rychle následující změny oken do jedné aktualizace obrazu. Zavření dialogu nebo předchozího přihlašovacího okna už při zobrazené hře nespustí kontrolu ukončení.
+- Na zařízeních s 8 GB paměti se Forever spustí v 600p, pokud není uložené platné rozlišení. Volbu hráče zachová.
+
+## Instalace, soubory klientů a síť
+
+- Složku klasického klienta lze vybrat i tehdy, když v ní zůstal nepoužívaný manifest Battle.net nebo adresář Forever.
+- Dokončený klasický klient se zobrazí v knihovně i tehdy, pokud byla jeho složka uložená jako Forever a zůstal v ní platný manifest nedokončené instalace Battle.net.
+- WotLK zachová jazyk z Config.wtf, pokud jsou jeho archivy v pořádku. Při neúplné jazykové záplatě použije jiný kompletní nainstalovaný jazyk nebo označí poškozený soubor.
+- Po pádu WotLK s chybou #121 kvůli nečitelné tabulce dotazníku může spouštěč použít jiný nainstalovaný jazyk, který tabulku obsahuje a připojuje se ke stejnému serveru.
+- Pokud při spuštění OctoWoW chybí zvuková nebo obrazová knihovna nebo je poškozená, můžete otevřít oficiální opravu přímo z chybové zprávy, i když kontrola aktualizací právě proběhla.
+- Při rozpoznávání klasických klientů čte spouštěč jen údaje o verzi, takže i u velkých souborů potřebuje méně paměti. Také při kontrole před spuštěním se spustitelný soubor a potřebné knihovny čtou po malých blocích.
+- U klasických klientů se může grafika spustit znovu už při zobrazení anglické nebo španělské chyby akcelerace Direct3D.
+- Po chybě grafiky klasický klient počká na dokončení hledání složek a pak se spustí znovu. Změna klienta opakování zruší.
+- Pokud je stažený instalační program Battle.net neúplný, Forever ho při dalším pokusu stáhne znovu, i když má soubor přes 1 MB. Když Battle.net během instalace čeká na vstup, aplikace nyní zobrazí okno instalátoru.
+- Po přerušení instalace Battle.net se použije úplný spouštěč z jedné z obou složek, případně se znovu spustí oficiální instalace.
+- V sítích s IPv4 i IPv6 nyní Forever předá aplikacím pro Windows platný IPv4 DNS server, i když Android uvádí jako první IPv6 server.
+- U upravených klientů WotLK se starším podpisem verze nyní spuštění, výběr ovladače i správa doplňků správně rozpoznají WotLK. Dříve mohla složka projít kontrolou, ale hra se pak nespustila.
+- Aktualizace WoW Forever otevře Battle.net, kde můžete obnovit pozastavené stahování nebo dokončit aktualizaci. Aplikace respektuje pozastavení i po stisknutí Hrát.
+- Klasické klienty při ověřování a instalaci přibalených addonů spotřebují méně paměti. Cizí addon se stejným názvem složky jako starý addon Imito už nebrání spuštění hry.
+- Klasičtí klienti při prvním spuštění načtou dotykové ovládání Imito a MoveAnything. Další přibalené doplňky lze zapnout v Možnosti → Doplňky. Dřívější výběr i nastavení postav zůstanou zachovány.
+- Při spuštění hry se zachová importovaný volitelný doplněk s vlastním popisem, i když má složku se stejným názvem jako přibalený doplněk.
+
+## Dotykové ovládání a gamepady
+
+- Opravili jsme pád při kopírování obrázku kurzoru, včetně obrázků s výplní na konci řádků.
+- Opraveno mizení joysticku, když oznámení o těle v dungeonu překrývalo tlačítko pohybu. Duch se může pohybovat i při zobrazeném oznámení.
+- Joystick zůstává při sbírání kořisti dostupný. Klepnutím na řádek kořisti vyberete předmět, i když se okno otevře přes joystick.
+- Joystick, automatický běh, přepínání chůze a běhu i skok fungují, jakmile hra ohlásí polohu příslušného tlačítka, i když jiné chybí. Aktualizace rozložení už nepřeruší stisk pohybového tlačítka, které zůstalo na místě.
+- Kamera už při tažení prudce neodskočí, když položíte na displej druhý prst. Při posunu obou prstů stejným směrem zůstává přiblížení stejné.
+- Dotykové ovládání ve Wrath dál dostává stav boje a nabídky, i když aktualizace doby obnovení, kurzoru nebo rozhraní skončí chybou Lua.
+- Dotykové ovládání ve Forever se vrátí, jakmile herní okno zprůhlední. Chráněná okna už nenarušují dotykové rozhraní.
+- Forever při spuštění obnoví chybějící nebo neúplné skripty dotykového rozhraní a zachová uložený výběr doplňků.
+- Ve Vanilla, OctoWoW a TBC lze v původním nastavení kláves přiřadit všechna čtyři čelní tlačítka ovladače. Uložené přiřazení zůstane zachováno po otevření nabídky i po opětovném načtení rozhraní.

@@ -1,0 +1,20 @@
+# WoW Imito 1.5.3
+
+## Grafik
+
+- Die automatische Grafikauswahl bevorzugt jetzt Vulkan für klassische Clients, einschließlich des mitgelieferten PanVK-Treibers auf geeigneten Mali-GPUs. Schlagen die erforderlichen Prüfungen fehl, wird eine andere Grafiklösung verwendet.
+- Ein Fehler wurde behoben, durch den gültige Vulkan-Treiberpakete beim Import abgelehnt wurden.
+- Grafikbefehlspuffer werden wiederverwendet, um wiederholte Speicherzuweisungen zu reduzieren.
+- Ein Absturz beim Hochladen von Grafikpuffern nach einer fehlgeschlagenen Speicherabbildung wurde behoben.
+- Ein Fehler wurde behoben, durch den Vanilla auf eine Auflösung mit schmalem Bild und schwarzen Seitenrändern zurückfiel.
+- Unnötige Neuberechnungen des Oberflächenlayouts und wiederholtes Zeichnen desselben Spielbildes reduziert.
+
+## Touch-Oberfläche
+
+- Die Aktionen „Benutzen“, „Ausrüsten“ und „Verkaufen“ im Touch-Menü für Gegenstände wurden verbessert.
+
+## Spielstart und Fehlerberichte
+
+- Verbliebene Prozesse einer vorherigen Spielsitzung unterbrechen einen neuen Spielstart nicht mehr.
+- Die Fehlerbehandlung beim DXVK-Start wurde verbessert, ohne die eigenen Wiederholungsversuche von DXVK zu unterbrechen.
+- Absturzberichte benennen das fehlerhafte Laufzeitmodul jetzt genauer.

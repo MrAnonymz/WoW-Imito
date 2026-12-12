@@ -1,0 +1,6 @@
+# WoW Imito 1.5.16
+
+- Anlaşılır gönderim durumu, teslim onayı ve gönderilen rapora bağlantı.
+- Son raporunuzu kontrol edin veya kopya oluşturmadan gönderimi yeniden deneyin. Bağlantı hatalarında başlatıcı açıkken otomatik olarak yeniden denenir.
+- Forever: eski kurulum yolu kaldırıldı. Hazır Battle.net başlatıcısı mevcut hesapları ve kendi güncellemelerini korur.
+- Kullanılmayan paketlenmiş eklenti belgeleri kaldırıldı.

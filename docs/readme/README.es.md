@@ -46,6 +46,15 @@ Ejecuta clientes originales y modificados de **World of Warcraft** en móviles, 
 
 <br>
 
+<!-- community -->
+## Código fuente y contribuciones
+
+¿Quieres corregir el joystick o mejorar una traducción? Crea un fork, compila un APK de desarrollo independiente y envía una pull request. La versión de la comunidad muestra una vista previa del diagnóstico en tu dispositivo. La licencia limita la redistribución del código original del proyecto. Se mantienen las licencias de terceros.
+
+**[Código](../../community/)** · **[Compilación](../../BUILDING.md)** · **[Contribuir](../../CONTRIBUTING.md)** · **[Licencia](../../LICENSE.md)**
+
+<br>
+
 <a name="faq"></a>
 <details>
 <summary><strong>FAQ — Descarga, inicio de sesión y seguridad</strong></summary>

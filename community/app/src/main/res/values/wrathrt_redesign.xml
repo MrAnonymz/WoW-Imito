@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="wrathrt_icon_background">#020A15</color>
+    <color name="imito_wordmark_gold">#EDD7A8</color>
+    <color name="imito_progress_text">#FFF5E5</color>
+    <color name="imito_progress_gold">#FFE2A3</color>
+    <string name="imito_wordmark_helmet">Lich King helmet</string>
+    <string name="wrathrt_wordmark">WoW Imito</string>
+    <string name="wrathrt_tagline">VANILLA · TBC · WOTLK</string>
+    <string name="imito_scene_wotlk">Wrath of the Lich King</string>
+    <string name="imito_scene_tbc">The Burning Crusade</string>
+    <string name="imito_scene_vanilla">World of Warcraft · Vanilla</string>
+    <string name="wrathrt_phase_preparing">Preparing your game</string>
+    <string name="wrathrt_phase_downloading">Downloading game files</string>
+    <string name="wrathrt_phase_verifying">Checking game files</string>
+    <string name="wrathrt_phase_installing">Finishing setup</string>
+    <string name="wrathrt_phase_paused">Download paused</string>
+    <string name="wrathrt_phase_interrupted">Download interrupted</string>
+    <string name="wrathrt_phase_error">Unable to download the game</string>
+    <string name="wrathrt_eta_pending">Estimating time remaining…</string>
+    <string name="wrathrt_eta_short">Less than a minute remaining</string>
+    <string name="wrathrt_eta_minutes">About %1$d min remaining</string>
+    <string name="wrathrt_eta_hours">About %1$d h %2$d min remaining</string>
+    <string name="wrathrt_play">PLAY</string>
+    <string name="wrathrt_account">Game files</string>
+    <string name="wrathrt_continue">RESUME</string>
+    <string name="wrathrt_launching">Opening WoW Imito</string>
+    <string name="wrathrt_start_failed">Unable to start the game. Please try again.</string>
+    <string name="wrathrt_graphics_prepare_failed">Unable to prepare the graphics driver. Please try again.</string>
+    <string name="wrathrt_touch_help">Sign in on the game login screen. Tap the account or password field to type. Android Back closes the keyboard.\n\nMove with the joystick. Drag an empty part of the world to turn the camera. Tap to target; double-tap to interact. Use Target to cycle enemies and Jump to jump.\n\nA / B / C switches action pages. Assign learned spells, profession abilities and macros to spell slots. Put food, potions and other usable items in the three quick item slots. Edit assignments outside combat.\n\nOpen Menu for game windows and Touch UI settings. Open Chat, then Write for the keyboard. Swipe scrollable lists and quest text. Restart the walkthrough from Menu &gt; Touch UI &gt; Show tutorial.</string>
+</resources>

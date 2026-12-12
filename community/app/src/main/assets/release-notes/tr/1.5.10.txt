@@ -1,0 +1,5 @@
+# WoW Imito 1.5.10
+
+- Oyun dosyalarını açtığınızda cihazdaki bir oyun klasörünü kullanmayı veya istemciyi bir ZIP bağlantısından indirmeyi seçebilirsiniz.
+- Yüklü istemcileri bulma seçeneği artık dahili depolamayı ve SD kartları tarıyor. Oyun klasörünü elle de seçebilirsiniz.
+- Başlatıcı rehberi her adımda tek bir öğeyi vurgular. Klasörün nereden seçileceğini, ZIP bağlantısının nereye yapıştırılacağını ve indirmenin nasıl başlatılacağını gösterir.
