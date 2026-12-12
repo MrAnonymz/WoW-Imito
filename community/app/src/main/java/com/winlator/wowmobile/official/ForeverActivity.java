@@ -493,6 +493,15 @@ public final class ForeverActivity extends AppCompatActivity {
             });
         });
         server.windowManager.addOnWindowModificationListener(new com.winlator.xserver.WindowManager.OnWindowModificationListener() {
+            @Override public void onMapWindow(com.winlator.xserver.Window window) {
+                keepLauncherDialogOnScreen(window);
+            }
+            @Override public void onUpdateWindowGeometry(com.winlator.xserver.Window window, boolean resized) {
+                keepLauncherDialogOnScreen(window);
+            }
+            @Override public void onModifyWindowProperty(com.winlator.xserver.Window window, com.winlator.xserver.Property property) {
+                keepLauncherDialogOnScreen(window);
+            }
             @Override public void onUnmapWindow(com.winlator.xserver.Window window) {
                 // WindowManager removes children immediately after this event.
                 // Capture ancestry while its tree still exists; the Android
@@ -519,16 +528,19 @@ public final class ForeverActivity extends AppCompatActivity {
         });
         display.getRenderer().setApplicationViewport(window -> {
             String name = window.getClassName().toLowerCase(java.util.Locale.ROOT);
-            return isLauncherWindow(window) || isGameWindow(window) && (window.isSurface() || isGameClass(name));
+            if (isGameWindow(window)) return window.isSurface() || isGameClass(name);
+            return isTopLevelLauncherWindow(window);
         }, window -> {
             boolean newWindow = launcherWindow != window;
             launcherWindow = window;
             boolean game = isGameWindow(window);
+            boolean dialog = !game && (window.getType() == com.winlator.xserver.Window.Type.DIALOG
+                    || window.getTransientFor() > 0 || (window.getRootX() == 0 && window.getRootY() == 0 && window.getWidth() < 1000));
             if (game) selectedGameWindow = window;
             if (nativePresentTrace != null)
                 nativePresentTrace.select(game ? window : null, android.os.SystemClock.elapsedRealtime());
             WrathRTRenderArea area = ForeverWindowLayout.content(window.getRootX(), window.getRootY(),
-                    window.getWidth(), window.getHeight(), game);
+                    window.getWidth(), window.getHeight(), game || dialog);
             runOnUiThread(() -> {
                 if (session.isStopping()) return;
                 boolean changed = !area.sameBounds(windowArea) || game != gameViewport;
@@ -558,13 +570,45 @@ public final class ForeverActivity extends AppCompatActivity {
                 gameTouch.setRenderArea(area);
             }
         },
-                java.util.Comparator.comparingInt((com.winlator.xserver.Window window) -> {
-                    // Wine's top-level frame includes window borders. Only the
-                    // presented client surface has the exact addon/input geometry.
-                    if (isGameWindow(window)) return window.isSurface() ? 3 : 2;
-                    // A modal setup dialog takes input before its larger owner.
-                    return window.getTransientFor() > 0 && isLauncherWindow(window) ? 1 : 0;
-                }).thenComparingInt(window -> window.getWidth() * window.getHeight()));
+                (a, b) -> {
+                    int pa = isGameWindow(a) ? (a.isSurface() ? 3 : 2) : 0;
+                    int pb = isGameWindow(b) ? (b.isSurface() ? 3 : 2) : 0;
+                    if (pa != pb) return Integer.compare(pa, pb);
+                    // Game surfaces prefer the largest surface; top-level launcher windows/dialogs
+                    // follow X11 Z-order (returning 0 lets GLRenderer pick the topmost mapped window).
+                    if (pa > 0) return Integer.compare(a.getWidth() * a.getHeight(), b.getWidth() * b.getHeight());
+                    return 0;
+                });
+    }
+
+    private boolean isTopLevelLauncherWindow(com.winlator.xserver.Window window) {
+        if (server == null || window == null || isGameWindow(window) || window.isDesktopWindow()) return false;
+        com.winlator.xserver.Window parent = window.getParent();
+        if (parent != server.windowManager.rootWindow && (parent == null || !parent.isDesktopWindow())) return false;
+        return isLauncherWindow(window) || window.getType() == com.winlator.xserver.Window.Type.DIALOG;
+    }
+
+    private void keepLauncherDialogOnScreen(com.winlator.xserver.Window window) {
+        if (gameViewport || server == null || window == null || !window.attributes.isMapped()) return;
+        if (window.getWidth() < 240 || window.getHeight() < 160 || !isTopLevelLauncherWindow(window)) return;
+        com.winlator.xserver.Window parent = window.getParent();
+        int sw = server.screenInfo.width, sh = server.screenInfo.height;
+        int w = window.getWidth(), h = window.getHeight();
+        int x = window.getX(), y = window.getY();
+        if (x >= 0 && y >= 0 && x + w <= sw && y + h <= sh) return;
+        short nx = (short) Math.max(0, Math.min(Math.max(0, sw - w), (sw - w) / 2));
+        short ny = (short) Math.max(0, Math.min(Math.max(0, sh - h), (sh - h) / 2));
+        if (nx == x && ny == y) return;
+        window.setX(nx);
+        window.setY(ny);
+        boolean overrideRedirect = window.attributes.isOverrideRedirect();
+        com.winlator.xserver.Window prev = window.previousSibling();
+        window.sendEvent(com.winlator.xserver.events.Event.STRUCTURE_NOTIFY,
+                new com.winlator.xserver.events.ConfigureNotify(window, window, prev, nx, ny,
+                        window.getWidth(), window.getHeight(), window.getBorderWidth(), overrideRedirect));
+        parent.sendEvent(com.winlator.xserver.events.Event.SUBSTRUCTURE_NOTIFY,
+                new com.winlator.xserver.events.ConfigureNotify(parent, window, prev, nx, ny,
+                        window.getWidth(), window.getHeight(), window.getBorderWidth(), overrideRedirect));
     }
 
     private boolean isLauncherWindow(com.winlator.xserver.Window window) {
