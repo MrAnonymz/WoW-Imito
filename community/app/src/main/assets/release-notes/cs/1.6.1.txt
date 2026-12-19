@@ -4,3 +4,5 @@
 - Touch UI přidává porovnání předmětů, náhled talentů pro CoA a volbu pro sledování úkolů. Při nečitelných prvních snímcích znovu ověří signál joysticku.
 - Opraveno stahování Triumvirate, ovládání myší po otevření chatu a výběr rozlišení. Automatické hledání je kratší. Ruční hledání nadále prochází i hlubší složky.
 - Box64 může po řádném ukončení hry znovu použít přeložený kód. Hlášení obsahují více údajů o zamrznutí a nečekaném ukončení.
+- Klasičtí klienti s DXVK 1.10.3 při změně rozlišení řeší nesoulad velikosti herního okna a vykreslovací plochy. Forever rozlišuje čekající instalaci od aktivního stahování a nabídne pomoc, pokud se přihlášení přes Google zasekne.
+- Forever nyní používá 32bitové knihovny srvsvc.dll a atlthunk.dll z balíčku WineHQ. Microsoft Defender při sestavení aplikace označil původní soubory za podezřelé.

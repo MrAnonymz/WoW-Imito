@@ -36,11 +36,19 @@ def safe(name):
     return name
 
 
+RETIRED_ATL = "libwrathrt_rt_4d1c21f140834f78b46961af547254c2142a2e1c834230067fc3e3cf9c573285.so"
+ATL = "libwrathrt_rt_6115886d7cd1d14abdd0d5adc32140e77e616ead195e6d8f325cb668015cd00d.so"
+RETIRED_SERVICE = "libwrathrt_rt_185da3205b203dfb0ac4797a52354356c671aa0aea8f5e375d3e55679a8eebc4.so"
+SERVICE = "libwrathrt_rt_53bfc682dcdaa5d4e100366ca9485d3da28612156b9e64617b552961ceeef3a9.so"
+
+
 def destination(name, resources, libs):
     if name in resources:
         return "res/" + safe(resources[name])
     if name.startswith("lib/arm64-v8a/"):
         lib = name.split("/")[-1]
+        if lib in (RETIRED_SERVICE, RETIRED_ATL):
+            raise ValueError("This APK contains a retired Wine DLL")
         if lib in libs or re.fullmatch(r"libwrathrt_rt_[0-9a-f]{64}\.so", lib):
             return "jniLibs/arm64-v8a/" + lib
     if not name.startswith("assets/"):
@@ -63,7 +71,7 @@ def import_runtime(apk):
         raise SystemExit("app/runtime already exists. Move it out before importing again.")
     with apk.open("rb") as source:
         if digest(source) != lock["sha256"]:
-            raise SystemExit("Expected the exact full WoW Imito 1.6.0 APK. SHA-256 mismatch.")
+            raise SystemExit("Expected the exact full WoW Imito 1.6.1 APK. SHA-256 mismatch.")
         with tempfile.TemporaryDirectory(dir=APP, prefix=".import-") as work, zipfile.ZipFile(source) as z:
             folder = Path(work) / "runtime"
             used = set()
@@ -91,6 +99,8 @@ def import_runtime(apk):
                         dst.write(native)
             if len(used) != lock["runtimeFiles"]:
                 raise ValueError("Incomplete import")
+            if any("jnilibs/arm64-v8a/" + lib not in used for lib in (SERVICE, ATL)):
+                raise ValueError("Missing updated Wine DLL")
             relocate.archives(folder, renamed)
             identity = lock["sha256"] + ":" + relocate.TARGET_ID + ":1"
             (folder / "identity").write_text(identity, encoding="ascii")
@@ -144,7 +154,7 @@ def refresh():
 
 if __name__ == "__main__":
     if len(sys.argv) > 2:
-        raise SystemExit("Usage: python tools/prepare_runtime.py [full-1.6.0.apk]")
+        raise SystemExit("Usage: python tools/prepare_runtime.py [full-1.6.1.apk]")
     if len(sys.argv) == 2:
         import_runtime(Path(sys.argv[1]))
     refresh()

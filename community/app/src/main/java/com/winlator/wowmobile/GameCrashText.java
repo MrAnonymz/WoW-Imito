@@ -12,7 +12,10 @@ public final class GameCrashText {
     private static final Pattern ERROR = Pattern.compile("ERROR\\s*#(\\d+)(?:\\s*\\((0x[0-9a-fA-F]+)\\))?", Pattern.CASE_INSENSITIVE);
     private static final Pattern ERROR_HEADER = Pattern.compile("\\s*ERROR\\s*#(\\d{1,6})(?:\\s*\\(0x[0-9a-f]{1,8}\\))?(?:\\s+Fatal (?:Condition|Exception)!?)?\\s*", Pattern.CASE_INSENSITIVE);
     private static final Pattern STORM_PREFIX = Pattern.compile("\\[[0-9]{1,5}] err=[0-9]{1,10} text=");
-    private static final Pattern ASSET_TYPE = Pattern.compile("\\.(mpq|dbc|m2|wmo|adt|blp|skin)[\"']?\\.?$");
+    private static final String ASSET_TYPES = "mpq|dbc|m2|wmo|adt|blp|skin|wdt";
+    private static final Pattern ASSET_TYPE = Pattern.compile("\\.(" + ASSET_TYPES + ")[\"']?\\.?$");
+    static final Pattern CLIENT_DATA_FACT = Pattern.compile("Client data failure: (?:archive-decompress|"
+            + "(?:archive-open|archive-read|asset-read)(?: \\((?:" + ASSET_TYPES + ")\\))?)");
     private static final Pattern EXCEPTION = Pattern.compile("Exception:\\s*(0x[0-9a-fA-F]+)\\s*\\(([A-Z_0-9 ]+)\\)(?:\\s*at\\s*([0-9a-fA-F:]+))?");
     private static final Pattern BUILD = Pattern.compile("(?:build|WoWBuild:)\\s*(\\d{4,7})", Pattern.CASE_INSENSITIVE);
     private static final Pattern MEMORY = Pattern.compile("The instruction at \"(0x[0-9a-fA-F]{8,16})\" referenced memory at \"(0x[0-9a-fA-F]{8,16})\"\\.");
@@ -24,7 +27,16 @@ public final class GameCrashText {
     private static final Pattern REGISTERS=Pattern.compile("^\\s*(?:"+REG+"\\s*=\\s*(?:[0-9a-fA-F]{8}|[0-9a-fA-F]{4})\\s*)+$");
     private static final Pattern REGISTER=Pattern.compile("("+REG+")\\s*=\\s*([0-9a-fA-F]{8}|[0-9a-fA-F]{4})");
     private static final Pattern ADDON_FUNCTION = Pattern.compile("^\\s*Current Addon function:\\s*(?:[^\\r\\n:]{1,160}:)?([A-Za-z_][A-Za-z_0-9]{0,80})\\s*$");
-    private static final Pattern STACK = Pattern.compile("^\\s*((?:0x)?[0-9a-fA-F]{8,16})\\s+((?:0x)?[0-9a-fA-F]{8,16})\\s+.*?([A-Za-z0-9_+.-]+\\.(?:exe|dll|drv))(?=\\s|$|[+()])", Pattern.CASE_INSENSITIVE);
+    private static final Pattern STACK = Pattern.compile("\\s*((?:0x)?[0-9a-f]{8,16})\\s+((?:0x)?[0-9a-f]{8,16})\\s+"
+            + "(?:[0-9a-f]{1,8}:[0-9a-f]{1,16}\\s+)?(.+)", Pattern.CASE_INSENSITIVE);
+    // A module is the whole final path component, optionally followed by a
+    // symbol displacement or annotation. Never search the directory for names.
+    private static final Pattern STACK_MODULE = Pattern.compile("(?:(?:[a-z]:)?[\\\\/](?:[^:\"<>|?*\\p{Cntrl}]*[\\\\/])?)?"
+            + "([a-z0-9_+.-]{1,80}\\.(?:exe|dll|drv))(?:\\s*\\+(?:0x)?[0-9a-f]{1,16})?"
+            + "(?:\\s*\\([^()\\\\/\\p{Cntrl}]*\\))?\\s*", Pattern.CASE_INSENSITIVE);
+    private static final Pattern STACK_SECTION = Pattern.compile("Stack Trace \\((?:Manual|Using DBGHELP\\.DLL)\\)");
+    private static final Pattern STACK_THREAD = Pattern.compile("--- Thread ID: [0-9]{1,10}( \\[Current Thread\\])? ---");
+    private static final int FRAME_LIMIT = 32;
     // WoW writes this table AFTER its memory dumps. Read only complete table
     // records, never the intervening memory or PDB paths. Base/size permit
     // resolving a relocated DLL address to the correct module-relative offset.
@@ -67,9 +79,12 @@ public final class GameCrashText {
 
     public static String summarize(String text) {
         Set<String> facts = new LinkedHashSet<>();
+        Set<String> fatalFrames = new LinkedHashSet<>();
         Set<Long> instructionAddresses = new HashSet<>();
         int frames = 0;
         boolean archiveFailureContext = false;
+        boolean inStackSection = false;
+        boolean currentFatalThread = false;
         for (String line : text.split("\\r?\\n")) {
             if (facts.size() >= 96) break;
             String lower = line.toLowerCase(Locale.ROOT);
@@ -78,7 +93,19 @@ public final class GameCrashText {
             if (collectArchiveFailure(lower.trim(), archiveFailureContext, facts)) continue;
             if (lower.contains("memory dump") || lower.contains("stack dump")) break;
             Matcher header = ERROR_HEADER.matcher(line);
-            if (header.matches()) archiveFailureContext = header.group(1).equals("134");
+            if (header.matches()) {
+                archiveFailureContext = header.group(1).equals("134");
+                inStackSection = currentFatalThread = false;
+            } else if (archiveFailureContext) {
+                String heading = line.trim();
+                if (STACK_SECTION.matcher(heading).matches()) {
+                    inStackSection = true;
+                    currentFatalThread = false;
+                } else if (inStackSection) {
+                    Matcher thread = STACK_THREAD.matcher(heading);
+                    if (thread.matches()) currentFatalThread = thread.group(1) != null;
+                }
+            }
             Matcher m = ERROR.matcher(line);
             if (m.find()) facts.add("Error #" + m.group(1) + (m.group(2) == null ? "" : " (" + m.group(2) + ")"));
             m = EXCEPTION.matcher(line);
@@ -109,10 +136,28 @@ public final class GameCrashText {
             for (String flag : new String[]{"out of memory", "not enough memory", "stack overflow"})
                 if (lower.contains(flag)) facts.add("Failure hint: " + flag);
             m = STACK.matcher(line);
-            if (frames < 32 && m.find()) {
-                facts.add("Frame: " + m.group(1) + " " + m.group(2) + " " + m.group(3));
-                frames++;
+            if ((frames < FRAME_LIMIT || currentFatalThread && fatalFrames.size() < FRAME_LIMIT) && m.matches()) {
+                Matcher module = STACK_MODULE.matcher(m.group(3));
+                if (!module.matches()) continue;
+                String frame = "Frame: " + m.group(1) + " " + m.group(2) + " " + module.group(1);
+                if (currentFatalThread && fatalFrames.size() < FRAME_LIMIT) fatalFrames.add(frame);
+                if (frames < FRAME_LIMIT) {
+                    facts.add(frame);
+                    frames++;
+                }
             }
+        }
+        // A fatal error can originate on a worker listed after several waiting
+        // threads. Keep the report's marked current thread within the same cap.
+        if (!fatalFrames.isEmpty()) {
+            for (Iterator<String> iterator = facts.iterator(); iterator.hasNext();) {
+                String fact = iterator.next();
+                if (fact.startsWith("Frame: ")) {
+                    if (fatalFrames.size() < FRAME_LIMIT) fatalFrames.add(fact);
+                    iterator.remove();
+                }
+            }
+            facts.addAll(fatalFrames);
         }
         Set<String> used=new HashSet<>();
         for(String fact:facts)if(fact.startsWith("Frame: "))used.add(fact.substring(fact.lastIndexOf(' ')+1).toLowerCase(Locale.ROOT));
@@ -136,6 +181,9 @@ public final class GameCrashText {
         } else if (line.startsWith("failed to read file ")) {
             kind = "asset-read";
             argument = line.substring("failed to read file ".length());
+        } else if (line.startsWith("cmap::safeopen() failed ") || line.startsWith("cmap::loadwdt() failed ")) {
+            kind = "asset-read";
+            argument = line.substring(line.indexOf(" failed ") + " failed ".length());
         } else {
             Matcher storm = STORM_PREFIX.matcher(line);
             if (!storm.lookingAt()) return false;

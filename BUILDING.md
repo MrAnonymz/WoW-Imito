@@ -14,7 +14,7 @@ python community/tools/check.py
 
 ## 2. Import the runtime locally
 
-Save the **full** `WoW-Imito-Public.apk` from [release 1.6.0](https://github.com/MrAnonymz/WoW-Imito/releases/tag/v1.6.0) outside the checkout. A delta or another version will fail the SHA-256 check. The release must be available to you first.
+Save the **full** `WoW-Imito-Public.apk` from [release 1.6.1](https://github.com/MrAnonymz/WoW-Imito/releases/tag/v1.6.1) outside the checkout. A delta or another version will fail the SHA-256 check. The release must be available to you first. Version 1.6.1 replaces two 32-bit Wine libraries used by Forever. Import a fresh runtime for this version and run a clean build after switching from 1.6.0.
 
 From the repository root, run these commands in a Python virtual environment. Replace the example path with your download location. The importer uses zstandard to update the Android data paths in the compressed runtime.
 

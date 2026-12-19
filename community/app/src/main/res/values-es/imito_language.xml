@@ -622,6 +622,13 @@
     <string name="imito_l_acaa955495a1" formatted="false">Instalar otros complementos</string>
     <string name="imito_l_993b5b2c8ad1" formatted="false">Cierra el juego. Descomprime un complemento compatible con tu versión en la carpeta Interface/AddOns de ese cliente. Comprueba que la ruta sea Interface/AddOns/MyAddon/MyAddon.toc sin otra carpeta intermedia. Reinicia el juego y actívalo en AddOns en la selección de personaje.</string>
     <string name="imito_l_7f1ca1302bb4" formatted="false">Para Forever, exporta la carpeta World of Warcraft completa al almacenamiento compartido, incluidos .build.info, Data y _forever_. Selecciona aquí esa carpeta. Puede que Battle.net tenga que reparar o actualizar el juego.</string>
+    <string name="imito_l_1d8df6271637" formatted="false">Battle.net se cerró antes de abrir el juego. Toca Recargar.</string>
+    <string name="imito_l_7baca8d84b54" formatted="false">WoW Forever se cerró antes de abrir la ventana. Prueba a tocar Jugar en Battle.net.</string>
+    <string name="imito_l_7f609ac0257a" formatted="false">¿Reiniciar esta sesión de WoW Forever?</string>
+    <string name="imito_l_271d633993dc" formatted="false">No se pudo iniciar WoW Forever automáticamente. Prueba a tocar Jugar en Battle.net.</string>
+    <string name="imito_l_cc90cc22d991" formatted="false">No se ve la ventana de WoW Forever. Puedes volver a intentarlo.</string>
+    <string name="imito_l_ce6f8bd5d025" formatted="false">WoW Forever no se cerró por completo. Vuelve al lanzador antes de intentarlo de nuevo.</string>
+    <string name="imito_l_fe2fc54531e4" formatted="false">En Battle.net, elige Instalar o comprueba tu acceso a WoW Forever.</string>
     <string name="imito_l_94c6a899b2b2" formatted="false">Preparando tu juego</string>
     <string name="imito_l_b97afc0fe07c" formatted="false">Descargando archivos del juego</string>
     <string name="imito_l_42738ac2bf50" formatted="false">Comprobando archivos del juego</string>

@@ -622,6 +622,13 @@
     <string name="imito_l_acaa955495a1" formatted="false">Diğer eklentileri yükle</string>
     <string name="imito_l_993b5b2c8ad1" formatted="false">Oyunu kapat. İstemci sürümüne uygun eklentiyi o istemcinin Interface/AddOns klasörüne çıkar. Dosya yolunun araya başka bir klasör girmeden Interface/AddOns/MyAddon/MyAddon.toc olduğunu kontrol et. Oyunu yeniden başlat ve karakter ekranındaki AddOns bölümünden eklentiyi etkinleştir.</string>
     <string name="imito_l_7f1ca1302bb4" formatted="false">Forever için .build.info, Data ve _forever_ dahil tüm World of Warcraft klasörünü ortak depolamaya aktar ve burada seç. Battle.net oyunu onarmak veya güncellemek isteyebilir.</string>
+    <string name="imito_l_1d8df6271637" formatted="false">Battle.net oyun açılmadan kapandı. Yeniden Yükle’ye dokun.</string>
+    <string name="imito_l_7baca8d84b54" formatted="false">WoW Forever penceresi açılmadan kapandı. Battle.net’te Oyna’ya dokunmayı dene.</string>
+    <string name="imito_l_7f609ac0257a" formatted="false">Bu WoW Forever oturumu yeniden başlatılsın mı?</string>
+    <string name="imito_l_271d633993dc" formatted="false">WoW Forever otomatik başlatılamadı. Battle.net’te Oyna’ya dokunmayı dene.</string>
+    <string name="imito_l_cc90cc22d991" formatted="false">WoW Forever oyun penceresi görünmüyor. Tekrar deneyebilirsin.</string>
+    <string name="imito_l_ce6f8bd5d025" formatted="false">WoW Forever tamamen kapanmadı. Tekrar denemeden önce başlatıcıya dön.</string>
+    <string name="imito_l_fe2fc54531e4" formatted="false">Battle.net’te Yükle’yi seç veya WoW Forever erişimini kontrol et.</string>
     <string name="imito_l_94c6a899b2b2" formatted="false">Oyunun hazırlanıyor</string>
     <string name="imito_l_b97afc0fe07c" formatted="false">Oyun dosyaları indiriliyor</string>
     <string name="imito_l_42738ac2bf50" formatted="false">Oyun dosyaları kontrol ediliyor</string>

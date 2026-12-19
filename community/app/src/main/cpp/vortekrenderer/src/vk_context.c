@@ -16,7 +16,8 @@ static void loadJMethods(JMethods* jmethods) {
     jclass cls = (*env)->GetObjectClass(env, jmethods->obj);
     jmethods->getWindowWidth = (*env)->GetMethodID(env, cls, "getWindowWidth", "(I)I");
     jmethods->getWindowHeight = (*env)->GetMethodID(env, cls, "getWindowHeight", "(I)I");
-    jmethods->attachWindowHardwareBuffer = (*env)->GetMethodID(env, cls, "attachWindowHardwareBuffer", "(IIJ)Z");
+    jmethods->prepareSwapchainWindow = (*env)->GetMethodID(env, cls, "prepareSwapchainWindow", "(III)Ljava/lang/Object;");
+    jmethods->attachWindowHardwareBuffer = (*env)->GetMethodID(env, cls, "attachWindowHardwareBuffer", "(IIJLjava/lang/Object;)I");
     jmethods->releaseWindowHardwareBuffer = (*env)->GetMethodID(env, cls, "releaseWindowHardwareBuffer", "(J)V");
     jmethods->updateWindowContent = (*env)->GetMethodID(env, cls, "updateWindowContent", "(IJ)I");
     jmethods->awaitWindowContent = (*env)->GetMethodID(env, cls, "awaitWindowContent", "(JZ)I");
@@ -131,6 +132,7 @@ VkContext* createVkContext(JNIEnv* env, jobject obj, int clientFd, jobject optio
     context->clientFd = clientFd;
     context->vkMaxVersion = getJFieldByName(env, options, "vkMaxVersion", "I").i;
     context->maxDeviceMemory = getJFieldByName(env, options, "maxDeviceMemory", "S").s;
+    context->respectNativeMemoryBudget = getJFieldByName(env, options, "respectNativeMemoryBudget", "Z").z;
     context->imageCacheSize = getJFieldByName(env, options, "imageCacheSize", "S").s;
     context->resourceMemoryType = getJFieldByName(env, options, "resourceMemoryType", "B").b;
     context->linearDmaPresentation = getJFieldByName(env, options, "linearDmaPresentation", "Z").z;

@@ -2176,22 +2176,23 @@ void vt_handle_vkCreateSwapchainKHR(VkContext* context) {
     reportSwapchainStartup(&context->jmethods, SWAPCHAIN_REQUEST, VK_SUCCESS,
             createInfo.imageFormat, createInfo.imageExtent, windowId);
 
-    VkResult result = VK_SUCCESS;
-    VkExtent2D windowSize;
-    getWindowExtent(&context->jmethods, windowId, &windowSize);
-
+    VkResult result = VK_ERROR_INITIALIZATION_FAILED;
     XWindowSwapchain* swapchain = NULL;
-    if (createInfo.imageExtent.width == windowSize.width && createInfo.imageExtent.height == windowSize.height) {
-        PresentationDevice* tracked=presentationDevice(context->presentationDevices,device);
-        if(tracked && tracked->graphicsFamily!=UINT32_MAX)
+    PresentationDevice* tracked = presentationDevice(context->presentationDevices, device);
+    if (tracked && tracked->graphicsFamily != UINT32_MAX) {
+        JMethods* methods = &context->jmethods;
+        JNIEnv* env = methods->env;
+        jobject window = (*env)->CallObjectMethod(env, methods->obj, methods->prepareSwapchainWindow,
+                (jint)windowId, (jint)createInfo.imageExtent.width, (jint)createInfo.imageExtent.height);
+        if ((*env)->ExceptionCheck(env)) (*env)->ExceptionClear(env);
+        else if (window)
             swapchain = XWindowSwapchain_create(tracked->physical, device, tracked->graphicsFamily,
-                &createInfo, &context->jmethods, windowId, context->linearDmaPresentation);
-        if (!swapchain) result = VK_ERROR_INITIALIZATION_FAILED;
-    }
-    else {
-        result = VK_ERROR_SURFACE_LOST_KHR;
-        reportSwapchainStartup(&context->jmethods, SWAPCHAIN_EXTENT, result,
-                createInfo.imageFormat, createInfo.imageExtent, windowId);
+                    &createInfo, methods, windowId, context->linearDmaPresentation, window, &result);
+        else {
+            result = VK_ERROR_SURFACE_LOST_KHR;
+            reportSwapchainStartup(methods, SWAPCHAIN_EXTENT, result, createInfo.imageFormat, createInfo.imageExtent, windowId);
+        }
+        if (window) (*env)->DeleteLocalRef(env, window);
     }
 
     VT_SERIALIZE_CMD(VkSwapchainKHR, (VkSwapchainKHR)swapchain);

@@ -32,7 +32,7 @@ public final class ForeverRuntime {
     private final boolean separateLauncherGraphics;
     private String gameDriverManifest;
     private volatile boolean gameDriverPending;
-    private ForeverProgress.Reader isolatedReader;
+    private ForeverProgress.Reader launcherReader;
     private final long[] panvkR10;
     private final String panvkR10Identity;
     private File panvkGuardResult;
@@ -58,6 +58,10 @@ public final class ForeverRuntime {
     private volatile Process activeLauncher;
     private volatile long launcherStarted;
     private volatile boolean gameVisible;
+    private volatile boolean activityResumed;
+    private volatile boolean launcherPlayable;
+    private volatile boolean appPlayInFlight;
+    private final Object playInputLock = new Object();
     private volatile String launcherSurface = "no-viewport";
     private volatile boolean gameWasVisible;
     private final ForeverGameExitWatch gameExitWatch = new ForeverGameExitWatch();
@@ -80,13 +84,37 @@ public final class ForeverRuntime {
     }
 
     void setLauncherSurface(String surface) { launcherSurface = surface; }
+    void setActivityResumed(boolean resumed) { activityResumed = resumed; }
+    void requireManualPlay() { manualAccountChoice.set(true); }
+    boolean appPlayInFlight() { return appPlayInFlight; }
+    boolean launcherInteraction() {
+        synchronized (playInputLock) {
+            if (appPlayInFlight) return false;
+            if (launcherPlayable) requireManualPlay();
+            return true;
+        }
+    }
+
+    private boolean claimAppPlayInput() {
+        synchronized (playInputLock) {
+            if (manualAccountChoice.get()) return false;
+            appPlayInFlight = true;
+            return true;
+        }
+    }
 
     public void setGameVisible(boolean visible) {
-        gameVisible = visible;
+        setGameVisible(visible, visible);
+    }
+
+    void setGameVisible(boolean visible, boolean presented) {
         if (visible) {
-            gameWasVisible = true;
+            // Mapping a wrapper allows input but cannot turn a failed Play
+            // into a successful launch followed by an ordinary game exit.
+            if (presented) gameWasVisible = true;
             gameExitWatch.windowMapped();
         }
+        gameVisible = visible;
     }
 
     public void gameWindowUnmapped() {
@@ -188,11 +216,16 @@ public final class ForeverRuntime {
         } catch (org.json.JSONException error) { throw new IOException("Invalid Forever runtime manifest.", error); }
         mkdir(root);
         String id = manifest.optString("id");
+        if (id.isEmpty()) throw new IOException("Missing Forever runtime ID.");
         File ready = new File(root, ".runtime-id");
-        if (!ready.isFile() || !id.equals(new String(Files.readAllBytes(ready.toPath()), StandardCharsets.UTF_8))) {
+        String previousId = ready.isFile() ? new String(Files.readAllBytes(ready.toPath()), StandardCharsets.UTF_8) : "";
+        // Only the srvsvc and atlthunk references changed in v7. Refresh them by digest
+        // without extracting the runtime over an existing custom Wine library.
+        boolean serviceUpgrade = "forever-p10-ge34-imito-6-winehq-patch".equals(previousId)
+                && "forever-p10-ge34-imito-7-winehq-services".equals(id);
+        if (!id.equals(previousId) && !serviceUpgrade) {
             if (!TarCompressorUtils.extract(TarCompressorUtils.Type.ZSTD, context, ASSET + "runtime.tzst", root))
                 throw new IOException("Cannot prepare the Forever runtime.");
-            atomicText(ready, id);
         }
         // The prefix archive is applied once. Later APK/runtime upgrades retain Battle.net's
         // own login, installed games, registry and user settings.
@@ -216,6 +249,7 @@ public final class ForeverRuntime {
             atomicText(fexReady, fexVersion);
         }
         NativeRuntime.refreshForever(context);
+        if (!id.equals(previousId)) atomicText(ready, id);
         {
             // The Android ARM64EC runtime requires its matching patched pair.
             // Refresh links after an APK update without replacing launcher/user data.
@@ -509,7 +543,6 @@ public final class ForeverRuntime {
         final ForeverLaunchRequest play = new ForeverLaunchRequest(accountAction.automaticPlay());
         Thread health = new Thread(() -> {
             String previous = "";
-            ForeverProgress.Reader defaultReader = new ForeverProgress.Reader(prefix, diagnosticStart);
             ForeverDownloadProgress.Reader downloadReader = new ForeverDownloadProgress.Reader(prefix);
             long lastBytes = android.net.TrafficStats.getUidRxBytes(android.os.Process.myUid());
             long lastTime = android.os.SystemClock.elapsedRealtime(), lastData = -1, lastLog = 0;
@@ -530,19 +563,38 @@ public final class ForeverRuntime {
                     long currentLauncherStart;
                     ForeverProgress.Reader reader;
                     synchronized (this) {
-                        if (separateLauncherGraphics && reloadingLauncher) continue;
+                        if (reloadingLauncher) continue;
                         currentLauncherStart = launcherStarted;
-                        reader = separateLauncherGraphics ? isolatedReader : defaultReader;
+                        reader = launcherReader;
                     }
                     boolean checkingExit = gameExitWatch.needsCheck(now);
                     Boolean running = checkingExit || !gameVisible ? readGameProcess() : null;
-                    boolean gameWithoutWindow = play.gameWithoutViewport(running, gameVisible, now);
+                    ForeverLaunchRequest.GameStart gameStart =
+                            play.observeGame(running, gameVisible, gameWasVisible, activityResumed, now);
+                    if (gameVisible || gameStart == ForeverLaunchRequest.GameStart.EXITED || play.unanswered(now))
+                        appPlayInFlight = false;
                     boolean gameEnded = checkingExit && gameExitWatch.sample(now, running);
                     if (gameEnded) {
                         // Agent.exe can outlive WoW and keep wineserver -w blocked.
                         android.util.Log.i("ImitoForever", "game-exit-confirmed");
                         exited.accept(null);
                         return;
+                    }
+                    boolean launcherAlive = activeLauncher.isAlive();
+                    // Battle.net can close its UI after Play while Agent remains
+                    // in the same Wine prefix. Keep Reload available if no game starts.
+                    if (!launcherAlive && !gameWasVisible && !Boolean.TRUE.equals(running)
+                            && gameStart != ForeverLaunchRequest.GameStart.WAITING && !play.awaitingGame(now)) {
+                        if (reloadingLauncher || currentLauncherStart != launcherStarted) continue;
+                        launcherPlayable = false;
+                        play.requireManualPlay();
+                        if (running == null)
+                            progress.accept(new ProgressUpdate("WoW Forever has no visible game window. You can retry.",
+                                    false, false, false, false, false, false, "", "", true));
+                        else
+                            progress.accept(new ProgressUpdate("Battle.net stopped before the game opened. Tap Reload.",
+                                    false, true, false, false));
+                        continue;
                     }
                     boolean inGame = gameVisible || Boolean.TRUE.equals(running);
                     ForeverProgress startup = null;
@@ -584,9 +636,17 @@ public final class ForeverRuntime {
                             accountChoice.rememberManualPlay(finalSelection);
                     }
                     // Launcher log and directory polling has no value during play.
-                    if (gameVisible) { restoreLauncherCodecs(); play.gameSeen(); continue; }
-                    if (Boolean.TRUE.equals(running) || gameWithoutWindow) {
-                        play.gameSeen();
+                    if (gameVisible) { restoreLauncherCodecs(); continue; }
+                    if (gameStart == ForeverLaunchRequest.GameStart.WAITING || gameStart == ForeverLaunchRequest.GameStart.LATE
+                            || gameStart == ForeverLaunchRequest.GameStart.UNKNOWN) {
+                        boolean gameWithoutWindow = gameStart != ForeverLaunchRequest.GameStart.WAITING;
+                        if (reloadingLauncher || currentLauncherStart != launcherStarted) continue;
+                        String message = gameStart == ForeverLaunchRequest.GameStart.LATE
+                                ? "WoW Forever is running, but no game window has appeared."
+                                : gameWithoutWindow ? "WoW Forever has no visible game window. You can retry."
+                                : "Starting WoW Forever...";
+                        progress.accept(new ProgressUpdate(message, false, false, !gameWithoutWindow, false,
+                                false, false, "", "", gameWithoutWindow));
                         try { restoreLauncherCodecs(); }
                         catch (IOException error) { android.util.Log.w("ImitoForever", "launcher-audio-restore-unavailable"); }
                         String state = gameWithoutWindow ? "play-unanswered" : play.dispatched() ? "play-dispatched" : "playable";
@@ -600,10 +660,6 @@ public final class ForeverRuntime {
                             previousLauncherSurface = surface;
                             lastLog = now;
                         }
-                        progress.accept(new ProgressUpdate(gameWithoutWindow
-                                ? "WoW Forever is running, but no game window has appeared." : "Starting WoW Forever...",
-                                false, false, !gameWithoutWindow, gameWithoutWindow, false, false,
-                                "", "", gameWithoutWindow));
                         continue;
                     }
                     long bytes = android.net.TrafficStats.getUidRxBytes(android.os.Process.myUid());
@@ -612,7 +668,8 @@ public final class ForeverRuntime {
                     long data = ForeverProgress.dataBytes(prefix);
                     ForeverProgress state = startup != null ? startup : reader.poll(now, currentLauncherStart);
                     launcherStage = state.loginForm ? "login" : state.signedIn ? "signed_in" : "loading";
-                    if (separateLauncherGraphics && (reloadingLauncher || currentLauncherStart != launcherStarted)) continue;
+                    if (reloadingLauncher || currentLauncherStart != launcherStarted) continue;
+                    launcherPlayable = launcherAlive && ForeverLaunchRequest.canRequest(state);
                     accountChoice.observe(state, now);
                     // Choosing another account is a manual launcher visit. Do not
                     // intercept its dropdown change with auto-Play, even if it
@@ -630,7 +687,7 @@ public final class ForeverRuntime {
                     ForeverDownloadProgress download = downloadReader.poll(now);
                     if (download != null) play.setDownloadPaused(download.paused && !download.complete);
                     File officialLauncher = null;
-                    if (!reloadingLauncher && play.readyForDispatch(state, now)) {
+                    if (launcherAlive && activityResumed && Boolean.FALSE.equals(running) && play.readyForDispatch(state, now)) {
                         if (!externalReadyForPlay) externalReadyForPlay = externalArm64Ready();
                         if (externalReadyForPlay) officialLauncher = ForeverInstallation.installedLauncher(prefix);
                     }
@@ -672,6 +729,9 @@ public final class ForeverRuntime {
                                     state.loginForm ? "Sign in \u00b7 Game download active" : "Battle.net loading \u00b7 Download active", percent, rate / 1000000);
                     else if (state.ready() && ((download != null && download.complete) || (agent != null && agent.complete))) message = "WoW Forever \u00b7 Installed";
                     else if (state.loginForm) message = "Sign in to Battle.net";
+                    else if (state.awaitingInstall(data, download != null ||
+                            (agent != null && agent.hasInstallProgressSince(diagnosticStart))))
+                        message = "In Battle.net, choose Install or check your WoW Forever access.";
                     // The launcher initializes an Install operation before the
                     // first sign-in. It is not evidence of a game download.
                     else if (state.signedIn && (state.operation.equals("Install") || state.operation.equals("Update") || state.operation.equals("Repair")))
@@ -685,9 +745,12 @@ public final class ForeverRuntime {
                         message = accountAction.readyHint();
                     boolean dispatchFailed = play.dispatchFailed();
                     boolean unanswered = play.unanswered(now);
-                    if ((dispatchFailed || unanswered) && ForeverLaunchRequest.canRequest(state))
+                    if (gameStart == ForeverLaunchRequest.GameStart.EXITED)
+                        message = "WoW Forever closed before its window opened. Try Play in Battle.net.";
+                    else if ((dispatchFailed || unanswered) && ForeverLaunchRequest.canRequest(state))
                         message = "Could not start WoW Forever automatically. Try Play in Battle.net.";
                     String offeredAccount = accountAction == ForeverAccountAction.PLAY && !manualAccountChoice.get() &&
+                            gameStart != ForeverLaunchRequest.GameStart.EXITED &&
                             !launching && !play.dispatched() && !dispatchFailed
                             ? accountChoice.offer(now) : "";
                     progress.accept(new ProgressUpdate(message, state.loginForm || state.signedIn, slow, launching,
@@ -698,7 +761,7 @@ public final class ForeverRuntime {
                     installationWasReady = state.ready();
                     String launchState;
                     if (reloadingLauncher) launchState = "reloading";
-                    else if (unanswered) launchState = "play-unanswered";
+                    else if (unanswered || gameStart == ForeverLaunchRequest.GameStart.EXITED) launchState = "play-unanswered";
                     else if (dispatchFailed) launchState = "play-dispatch-failed";
                     else if (play.dispatched()) launchState = "play-dispatched";
                     else if (slow) launchState = "login-retry-available";
@@ -753,17 +816,27 @@ public final class ForeverRuntime {
     }
 
     private synchronized boolean dispatchPlay(File launcher, BooleanSupplier cancelled, long started) throws IOException {
-        if (stopped || reloadingLauncher || started != launcherStarted || gameDriverPending ||
-                cancelled.getAsBoolean() || gameVisible || manualAccountChoice.get())
+        if (stopped || reloadingLauncher || started != launcherStarted || gameDriverPending || !activityResumed ||
+                cancelled.getAsBoolean() || gameVisible || manualAccountChoice.get() || !activeLauncher.isAlive())
             return false;
         Boolean running = readGameProcess();
-        if (Boolean.TRUE.equals(running)) return false;
+        if (!Boolean.FALSE.equals(running)) return false;
         restoreLauncherCodecs();
-        if (Boolean.FALSE.equals(running)) prepareGameSettings(nativeEcoLimitPrepared);
-        if (cancelled.getAsBoolean() || gameVisible || manualAccountChoice.get() || Boolean.TRUE.equals(readGameProcess()))
-            return false;
-        exec(new File(wineRoot, "bin/wine"), windowsPath(launcher), ForeverLaunchRequest.COMMAND);
-        return true;
+        prepareGameSettings(nativeEcoLimitPrepared);
+        if (!Boolean.FALSE.equals(readGameProcess())) return false;
+        // Claim the launcher before the final cancellation check. A native tap
+        // that won the race has already set manualAccountChoice.
+        if (!claimAppPlayInput()) return false;
+        boolean sent = false;
+        try {
+            if (cancelled.getAsBoolean() || gameVisible || manualAccountChoice.get() || !activityResumed
+                    || !activeLauncher.isAlive()) return false;
+            exec(new File(wineRoot, "bin/wine"), windowsPath(launcher), ForeverLaunchRequest.COMMAND);
+            sent = true;
+            return true;
+        } finally {
+            if (!sent) appPlayInFlight = false;
+        }
     }
 
     /** Read metadata and PE headers only; Blizzard's own repair verifies game content. */
@@ -875,7 +948,7 @@ public final class ForeverRuntime {
     }
 
     private synchronized boolean claimLauncherExit(Process observed) {
-        if (stopped || reloadingLauncher || observed != activeLauncher) return false;
+        if (stopped || reloadingLauncher || observed != activeLauncher || !gameWasVisible || gameVisible) return false;
         launcherExitClaimed = true;
         return true;
     }
@@ -885,17 +958,24 @@ public final class ForeverRuntime {
         synchronized (this) {
             if (stopped || reloadingLauncher || launcherExitClaimed) return;
             reloadingLauncher = true;
+            launcherPlayable = false;
         }
         try {
             if (gameIsRunning()) throw new IOException("Close WoW Forever before reloading Battle.net.");
             File installed = ForeverInstallation.installedLauncher(prefix);
             boolean fresh = installed == null;
-            Process close = exec(new File(wineRoot, "bin/wine"), "C:\\windows\\system32\\taskkill.exe", "/F", "/IM",
-                    fresh ? "Battle.net-Setup.exe" : "Battle.net.exe");
-            if (!ForeverLauncherWait.stopForReload(close, null, 15000, 3000) ||
-                    (close.exitValue() != 0 && activeLauncher != null && activeLauncher.isAlive()))
-                throw new IOException("Battle.net did not close in time. The download has been left running.");
+            Process previous = activeLauncher;
+            if (previous != null && (previous.isAlive() || "visible".equals(launcherSurface)
+                    || "viewable-covered".equals(launcherSurface))) {
+                Process close = exec(new File(wineRoot, "bin/wine"), "C:\\windows\\system32\\taskkill.exe", "/F", "/IM",
+                        fresh ? "Battle.net-Setup.exe" : "Battle.net.exe");
+                if (!ForeverLauncherWait.stopForReload(close, null, 15000, 3000) ||
+                        (close.exitValue() != 0 && previous.isAlive()) ||
+                        !previous.waitFor(3, TimeUnit.SECONDS))
+                    throw new IOException("Battle.net did not close in time. The download has been left running.");
+            }
             if (stopped) return;
+            if (gameIsRunning()) throw new IOException("Close WoW Forever before reloading Battle.net.");
             if (fresh) {
                 installed = ForeverInstallation.installedLauncher(prefix);
                 if (installed == null) installed = prepareBundledLauncher(() -> stopped);
@@ -905,8 +985,9 @@ public final class ForeverRuntime {
             if (!launcherInitialized) prepareLauncherSettings(fresh);
             launcherCodecs.prepare();
             launcherCodecsSuspended = true;
-            Process replacement = startLauncherProcess(installed);
-            activeLauncher = replacement;
+            startupError = null;
+            activeLauncher = startLauncherProcess(installed);
+            appPlayInFlight = false;
         } catch (InterruptedException error) {
             Thread.currentThread().interrupt(); throw new IOException("Battle.net reload interrupted.");
         } finally { reloadingLauncher = false; }
@@ -1038,8 +1119,10 @@ public final class ForeverRuntime {
     }
 
     private synchronized Process startLauncherProcess(File executable) throws IOException {
+        if (stopped) throw new IOException("Battle.net reload interrupted.");
+        try { launcherReader = ForeverProgress.Reader.beforeLaunch(prefix, launcherStarted); }
+        catch (IOException unavailable) { launcherReader = new ForeverProgress.Reader(prefix, System.currentTimeMillis()); }
         if (separateLauncherGraphics) {
-            isolatedReader = ForeverProgress.Reader.beforeLaunch(prefix, launcherStarted);
             // Battle.net passes its environment to newly started game processes.
             // Leave this private path absent until the current login page is ready.
             Files.deleteIfExists(launcherDriverFile().toPath());
@@ -1140,10 +1223,11 @@ public final class ForeverRuntime {
         reader.setDaemon(true); reader.start();
     }
 
-    public void stop() {
+    boolean stop(boolean verifyForRetry) {
         List<Process> owned;
+        boolean closed = false;
         synchronized (this) {
-            if (stopped) return;
+            if (stopped) return false;
             try { restoreLauncherCodecs(); }
             catch (IOException error) { android.util.Log.w("ImitoForever", "launcher-audio-restore-unavailable"); }
             String closeOutcome="no-running-game";
@@ -1180,6 +1264,11 @@ public final class ForeverRuntime {
             try {
                 Process shutdown = exec(new File(wineRoot, "bin/wineserver"), "-k");
                 if (!shutdown.waitFor(8, TimeUnit.SECONDS)) shutdown.destroyForcibly();
+                if (verifyForRetry) {
+                    Process wait = exec(new File(wineRoot, "bin/wineserver"), "-w");
+                    try { closed = wait.waitFor(5, TimeUnit.SECONDS) && wait.exitValue() == 0; }
+                    finally { if (wait.isAlive()) wait.destroyForcibly(); }
+                }
             } catch (IOException ignored) { }
             catch (InterruptedException error) { Thread.currentThread().interrupt(); }
             stopped = true; owned = new ArrayList<>(children); children.clear();
@@ -1190,6 +1279,7 @@ public final class ForeverRuntime {
         catch (IOException ignored) { }
         try { if (ecoSettings != null) ecoSettings.restore(); }
         catch (IOException error) { android.util.Log.w("ImitoForever", "eco-settings-restore-pending"); }
+        return closed;
     }
 
     private synchronized void restoreLauncherCodecs() throws IOException {

@@ -166,28 +166,38 @@ int getSurfaceMinImageCount() {
 }
 
 XWindowSwapchain* XWindowSwapchain_create(VkPhysicalDevice physical,VkDevice device,uint32_t graphicsQueueIndex,
-        VkSwapchainCreateInfoKHR* swapchainInfo,JMethods* jmethods,int windowId,bool linearDma) {
+        VkSwapchainCreateInfoKHR* swapchainInfo,JMethods* jmethods,int windowId,bool linearDma,jobject windowSnapshot,VkResult* result) {
+    *result = VK_ERROR_INITIALIZATION_FAILED;
     if(!swapchainInfo->minImageCount || swapchainInfo->minImageCount>8 || swapchainInfo->imageArrayLayers!=1 ||
             (swapchainInfo->flags&VK_SWAPCHAIN_CREATE_PROTECTED_BIT_KHR))return NULL;
-    XWindowSwapchain* swapchain=calloc(1,sizeof(*swapchain));if(!swapchain)return NULL;
+    XWindowSwapchain* swapchain=calloc(1,sizeof(*swapchain));
+    if (!swapchain) { *result = VK_ERROR_OUT_OF_HOST_MEMORY; return NULL; }
     swapchain->sharedBuffer.fd=-1;swapchain->device=device;swapchain->windowId=windowId;
     swapchain->imageCount=swapchainInfo->minImageCount;swapchain->imageFormat=swapchainInfo->imageFormat;
     swapchain->imageUsage=swapchainInfo->imageUsage;swapchain->imageExtent=swapchainInfo->imageExtent;
     swapchain->jmethods=jmethods;swapchain->graphicsFamily=graphicsQueueIndex;
     swapchain->images=calloc(swapchain->imageCount,sizeof(*swapchain->images));
-    if(!swapchain->images)goto error;
-    for(int i=0;i<swapchain->imageCount;i++)
-        if(createPrivateImage(physical,device,swapchain,swapchainInfo,&swapchain->images[i])!=VK_SUCCESS)goto error;
-    if(createSharedImage(physical,swapchain,linearDma)!=VK_SUCCESS)goto error;
+    if (!swapchain->images) { *result = VK_ERROR_OUT_OF_HOST_MEMORY; goto error; }
+    for (int i=0;i<swapchain->imageCount;i++) {
+        *result = createPrivateImage(physical,device,swapchain,swapchainInfo,&swapchain->images[i]);
+        if (*result != VK_SUCCESS) goto error;
+    }
+    *result = createSharedImage(physical,swapchain,linearDma);
+    if (*result != VK_SUCCESS) goto error;
     JNIEnv* env=jmethods->env;
-    swapchain->javaAttached=(*env)->CallBooleanMethod(env,jmethods->obj,jmethods->attachWindowHardwareBuffer,
-        windowId,(int)swapchain->imageFormat,(jlong)(uintptr_t)swapchain->sharedBuffer.buffer);
-    if((*env)->ExceptionCheck(env)) {(*env)->ExceptionClear(env);swapchain->javaAttached=false;}
+    *result = (*env)->CallIntMethod(env,jmethods->obj,jmethods->attachWindowHardwareBuffer,
+        windowId,(int)swapchain->imageFormat,(jlong)(uintptr_t)swapchain->sharedBuffer.buffer,windowSnapshot);
+    if ((*env)->ExceptionCheck(env)) { (*env)->ExceptionClear(env); *result = VK_ERROR_INITIALIZATION_FAILED; }
+    swapchain->javaAttached = *result == VK_SUCCESS;
     if(!swapchain->javaAttached)goto error;
     vulkanWrapper.vkGetDeviceQueue(device,graphicsQueueIndex,0,&swapchain->queue);
     reportSwapchainStartup(jmethods,SWAPCHAIN_READY,VK_SUCCESS,swapchain->imageFormat,swapchain->imageExtent,windowId);
     return swapchain;
 error:
+    // Imported backing can return Vulkan errors outside the WSI create contract.
+    if (*result != VK_ERROR_OUT_OF_HOST_MEMORY && *result != VK_ERROR_OUT_OF_DEVICE_MEMORY &&
+            *result != VK_ERROR_DEVICE_LOST && *result != VK_ERROR_SURFACE_LOST_KHR)
+        *result = VK_ERROR_INITIALIZATION_FAILED;
     XWindowSwapchain_destroy(device,swapchain);return NULL;
 }
 

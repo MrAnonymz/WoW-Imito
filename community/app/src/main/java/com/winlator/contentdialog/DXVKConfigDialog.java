@@ -70,7 +70,8 @@ public class DXVKConfigDialog extends ContentDialog {
         });
     }
 
-    public static boolean setEnvVars(Context context, KeyValueSet config, EnvVars envVars, int compilerThreads) {
+    public static boolean setEnvVars(Context context, KeyValueSet config, EnvVars envVars, int compilerThreads,
+                                     boolean reclaimUnusedPipelines) {
         if (config.get("version").contains("async")) envVars.put("DXVK_ASYNC", "1");
         envVars.put("DXVK_STATE_CACHE_PATH", RootFS.getDosUserCachePath());
         envVars.put("DXVK_LOG_LEVEL", "none");
@@ -79,7 +80,7 @@ public class DXVKConfigDialog extends ContentDialog {
         File dxvkConfigFile = new File(rootDir, RootFS.USER_CONFIG_PATH+"/dxvk.conf");
 
         String generated = "dxvk.numCompilerThreads = "+compilerThreads+"\n"+
-                getDXVKConfigContent(config);
+                getDXVKConfigContent(config, reclaimUnusedPipelines);
         String content = com.winlator.wowmobile.BenchmarkSupport.dxvkConfig(context, generated);
         byte[] existing=FileUtils.read(dxvkConfigFile);
         if ((existing!=null && content.equals(new String(existing,java.nio.charset.StandardCharsets.UTF_8))) ||
@@ -90,8 +91,13 @@ public class DXVKConfigDialog extends ContentDialog {
         return false;
     }
 
-    private static String getDXVKConfigContent(KeyValueSet config) {
+    private static String getDXVKConfigContent(KeyValueSet config, boolean reclaimUnusedPipelines) {
         String content = "";
+
+        // The bundled 2.4.1 can release unused graphics pipeline libraries.
+        // The bundled 1.10.3 does not implement this option.
+        if (reclaimUnusedPipelines && "2.4.1".equals(config.get("version")))
+            content += "dxvk.trackPipelineLifetime = True\n";
 
         String maxDeviceMemory = config.get("maxDeviceMemory");
         if (!maxDeviceMemory.isEmpty() && !maxDeviceMemory.equals("0")) {

@@ -15,6 +15,11 @@ public final class ForeverAgentProgress {
     private ForeverAgentProgress(double fraction, long total, long remaining, boolean complete, long modified) {
         this.fraction = fraction; totalBytes = total; remainingBytes = remaining; this.complete = complete; this.modified = modified;
     }
+    /** Product metadata can exist before a download or survive a prior install. */
+    boolean hasInstallProgressSince(long start) {
+        return modified >= start && fraction > 0;
+    }
+
     public static ForeverAgentProgress read(File prefix) {
         File file = new File(prefix, "drive_c/ProgramData/Battle.net/Agent/product.db");
         long modified = file.lastModified();

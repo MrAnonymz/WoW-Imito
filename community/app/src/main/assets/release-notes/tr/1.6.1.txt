@@ -4,3 +4,5 @@
 - Touch UI artık eşyaları karşılaştırıyor. CoA için yetenek önizlemesi ve görev takibi için bir seçenek eklendi. İlk kareler okunamazsa joystick sinyali yeniden denetleniyor.
 - Triumvirate indirmeleri, sohbet açıldıktan sonra fare kullanımı ve çözünürlük seçimi düzeltildi. Otomatik arama kısaldı. Elle arama derin klasörleri de denetlemeye devam ediyor.
 - Oyun normal kapatıldığında Box64 çevrilmiş kodu yeniden kullanabilir. Raporlara donma ve beklenmeyen kapanmalarla ilgili ayrıntılar eklendi.
+- DXVK 1.10.3 kullanan klasik istemciler, çözünürlük değiştiğinde oyun penceresiyle çizim alanı arasındaki boyut farkını giderir. Forever, bekleyen kurulum ile etkin indirmeyi ayırt eder ve Google giriş sayfası takılırsa yardım sunar.
+- Forever artık WineHQ paketindeki 32 bit srvsvc.dll ve atlthunk.dll kitaplıklarını kullanıyor. Microsoft Defender paketleme sırasında önceki dosyalar için uyarı verdi.

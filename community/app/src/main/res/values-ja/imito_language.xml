@@ -622,6 +622,13 @@
     <string name="imito_l_acaa955495a1" formatted="false">他のアドオンを導入</string>
     <string name="imito_l_993b5b2c8ad1" formatted="false">ゲームを終了し、クライアントのバージョンに合うアドオンをそのクライアントの Interface/AddOns に展開します。余分なフォルダーを挟まず、Interface/AddOns/MyAddon/MyAddon.toc になるようにします。ゲームを再起動し、キャラクター選択画面の AddOns から有効にします。</string>
     <string name="imito_l_7f1ca1302bb4" formatted="false">Forever の場合、.build.info、Data、_forever_ を含む World of Warcraft フォルダー全体を共有ストレージに書き出し、ここで選択します。Battle.net で修復や更新が必要な場合があります。</string>
+    <string name="imito_l_1d8df6271637" formatted="false">ゲームの起動前に Battle.net が終了しました。「再読み込み」をタップしてください。</string>
+    <string name="imito_l_7baca8d84b54" formatted="false">ウィンドウが開く前に WoW Forever が終了しました。Battle.net の「プレイ」をお試しください。</string>
+    <string name="imito_l_7f609ac0257a" formatted="false">この WoW Forever セッションを再起動しますか？</string>
+    <string name="imito_l_271d633993dc" formatted="false">WoW Forever を自動起動できませんでした。Battle.net の「プレイ」をお試しください。</string>
+    <string name="imito_l_cc90cc22d991" formatted="false">WoW Forever のゲーム画面が表示されていません。再試行できます。</string>
+    <string name="imito_l_ce6f8bd5d025" formatted="false">WoW Forever が完全に終了していません。ランチャーに戻ってから再試行してください。</string>
+    <string name="imito_l_fe2fc54531e4" formatted="false">Battle.net で「インストール」を選ぶか、WoW Forever の利用権を確認してください。</string>
     <string name="imito_l_94c6a899b2b2" formatted="false">ゲームを準備中</string>
     <string name="imito_l_b97afc0fe07c" formatted="false">ゲームファイルをダウンロード中</string>
     <string name="imito_l_42738ac2bf50" formatted="false">ゲームファイルを確認中</string>

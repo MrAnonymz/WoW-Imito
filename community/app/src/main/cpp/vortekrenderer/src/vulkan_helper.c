@@ -294,6 +294,7 @@ void injectExtensions2(VkContext* context, VkExtensionProperties** extensions, u
 void checkDeviceMemoryProperties(VkContext* context, VkPhysicalDeviceMemoryProperties* memoryProperties, void* pNext) {
     VkDeviceSize maxHeapSize = (VkDeviceSize)context->maxDeviceMemory << 20;
     if (maxHeapSize == 0) maxHeapSize = deviceMemoryInfo.maxAllocationSize;
+    VkDeviceSize physicalHeapSize = memoryProperties->memoryHeapCount > 0 ? memoryProperties->memoryHeaps[0].size : 0;
 
     for (int i = 0; i < memoryProperties->memoryHeapCount; i++) {
         memoryProperties->memoryHeaps[i].size = MIN(memoryProperties->memoryHeaps[i].size, maxHeapSize);
@@ -301,8 +302,24 @@ void checkDeviceMemoryProperties(VkContext* context, VkPhysicalDeviceMemoryPrope
 
     VkPhysicalDeviceMemoryBudgetPropertiesEXT* memoryBudgetProperties = findNextVkStructure(pNext, VK_STRUCTURE_TYPE_PHYSICAL_DEVICE_MEMORY_BUDGET_PROPERTIES_EXT);
     if (memoryBudgetProperties) {
-        memoryBudgetProperties->heapUsage[0] = context->totalAllocationSize;
-        memoryBudgetProperties->heapBudget[0] = maxHeapSize > 0 ? maxHeapSize : deviceMemoryInfo.maxAllocationSize;
+        VkDeviceSize budget = maxHeapSize;
+        VkDeviceSize usage = context->totalAllocationSize;
+        VkDeviceSize nativeBudget = memoryBudgetProperties->heapBudget[0];
+        VkDeviceSize nativeUsage = memoryBudgetProperties->heapUsage[0];
+        // A live driver budget can fall below the configured allocation limit
+        // under pressure. Let the guest react while keeping its hard cap intact.
+        if (context->respectNativeMemoryBudget && nativeBudget > 0 && nativeBudget <= physicalHeapSize) {
+            budget = MIN(budget, nativeBudget);
+            if (nativeUsage <= physicalHeapSize) {
+                // Both limits apply. A larger physical budget may already be
+                // exhausted by the driver. Never subtract past zero or count
+                // allocations tracked on both sides twice.
+                VkDeviceSize freeBytes = nativeBudget > nativeUsage ? nativeBudget - nativeUsage : 0;
+                if (freeBytes < budget && budget - freeBytes > usage) usage = budget - freeBytes;
+            }
+        }
+        memoryBudgetProperties->heapUsage[0] = usage;
+        memoryBudgetProperties->heapBudget[0] = budget;
     }
 }
 

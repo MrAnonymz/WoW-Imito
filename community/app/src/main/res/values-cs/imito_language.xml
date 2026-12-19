@@ -622,6 +622,13 @@
     <string name="imito_l_acaa955495a1" formatted="false">Instalace dalších doplňků</string>
     <string name="imito_l_993b5b2c8ad1" formatted="false">Ukonči hru. Doplněk pro svou verzi hry rozbal do složky Interface/AddOns daného klienta. Zkontroluj cestu Interface/AddOns/MyAddon/MyAddon.toc bez složky navíc. Spusť hru a povol doplněk přes AddOns na obrazovce výběru postavy.</string>
     <string name="imito_l_7f1ca1302bb4" formatted="false">Pro Forever exportuj celou složku World of Warcraft včetně .build.info, Data a _forever_ do sdíleného úložiště. Zde ji vyber. Battle.net může vyžadovat opravu nebo aktualizaci hry.</string>
+    <string name="imito_l_1d8df6271637" formatted="false">Battle.net se ukončil před spuštěním hry. Klepni na Znovu načíst.</string>
+    <string name="imito_l_7baca8d84b54" formatted="false">WoW Forever se ukončil před otevřením okna. Zkus v Battle.net klepnout na Hrát.</string>
+    <string name="imito_l_7f609ac0257a" formatted="false">Restartovat tuto relaci WoW Forever?</string>
+    <string name="imito_l_271d633993dc" formatted="false">WoW Forever se nepodařilo spustit automaticky. Zkus v Battle.net klepnout na Hrát.</string>
+    <string name="imito_l_cc90cc22d991" formatted="false">Okno WoW Forever není vidět. Můžeš to zkusit znovu.</string>
+    <string name="imito_l_ce6f8bd5d025" formatted="false">WoW Forever se zcela neukončil. Před dalším pokusem se vrať do spouštěče.</string>
+    <string name="imito_l_fe2fc54531e4" formatted="false">V Battle.net zvol Instalovat nebo ověř svůj přístup k WoW Forever.</string>
     <string name="imito_l_94c6a899b2b2" formatted="false">Příprava hry</string>
     <string name="imito_l_b97afc0fe07c" formatted="false">Stahování herních souborů</string>
     <string name="imito_l_42738ac2bf50" formatted="false">Kontrola herních souborů</string>

@@ -57,7 +57,8 @@ public class XServerView extends GLSurfaceView {
     @Override public void queueEvent(Runnable task) {
         if (nativeFrames == null) { super.queueEvent(task); return; }
         nativeFrames.add(task, false);
-        if (vortekFrameEvents) super.queueEvent(this::applyVortekFrameEvent);
+        if (vortekFrameEvents && nativeFrames.claimFrameEvent(System.nanoTime()))
+            super.queueEvent(this::applyVortekFrameEvent);
         requestRender();
     }
 
@@ -66,21 +67,31 @@ public class XServerView extends GLSurfaceView {
         // Keep that established GL event path unchanged.
         if (nativeFrames == null) { super.queueEvent(task); requestRender(); return; }
         nativeFrames.add(task, true);
-        if (vortekFrameEvents) super.queueEvent(this::applyVortekFrameEvent);
+        if (vortekFrameEvents && nativeFrames.claimFrameEvent(System.nanoTime()))
+            super.queueEvent(this::applyVortekFrameEvent);
         requestRender();
     }
 
     private void applyVortekFrameEvent() {
         // GLSurfaceView may execute events even while paused or before its EGL
         // surface exists. Keep their FIFO order, but defer GL calls in that case.
-        if (presentationPaused || EGL14.EGL_NO_CONTEXT.equals(EGL14.eglGetCurrentContext()) ||
-                EGL14.EGL_NO_SURFACE.equals(EGL14.eglGetCurrentSurface(EGL14.EGL_DRAW))) return;
-        nativeFrames.beforeDraw();
-        requestRender();
+        boolean consumed = false;
+        try {
+            if (presentationPaused || EGL14.EGL_NO_CONTEXT.equals(EGL14.eglGetCurrentContext()) ||
+                    EGL14.EGL_NO_SURFACE.equals(EGL14.eglGetCurrentSurface(EGL14.EGL_DRAW))) return;
+            if (nativeFrames.hasPending()) {
+                nativeFrames.beforeDraw();
+                consumed = true;
+            }
+            requestRender();
+        } finally {
+            nativeFrames.finishFrameEvent(consumed, System.nanoTime());
+        }
     }
 
     public void beforeNativeFrameDraw() {
         if (nativeFrames == null) return;
+        if (vortekFrameEvents) nativeFrames.beginComposition();
         nativeFrames.beforeDraw();
         if (nativeFrames.hasPending()) requestRender();
     }

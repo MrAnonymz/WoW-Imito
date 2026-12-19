@@ -1,6 +1,7 @@
 package com.winlator.xserver;
 
 import android.util.SparseArray;
+import android.util.Log;
 
 import com.winlator.core.Bitmask;
 import com.winlator.xconnector.XInputStream;
@@ -210,23 +211,91 @@ public class WindowManager extends XResourceManager {
             Drawable oldContent = window.getContent();
             drawableManager.removeDrawable(oldContent.id);
             Drawable newContent = drawableManager.createDrawable(oldContent.id, width, height, oldContent.visual);
-            newContent.copyTextureSourceFrom(oldContent);
-            newContent.setOffscreenStorage(oldContent.isOffscreenStorage());
-            newContent.setOnDrawListener(() -> triggerOnUpdateWindowContent(window));
+            prepareGeometryDrawable(window, oldContent, newContent);
             window.setContent(newContent);
         }
 
         if (resized || window.getX() != x || window.getY() != y) {
-            window.setX(x);
-            window.setY(y);
-            window.setWidth(width);
-            window.setHeight(height);
+            setWindowGeometry(window, x, y, width, height);
             triggerOnUpdateWindowGeometry(window, resized);
         }
 
         if (resized && window.isInputOutput() && window.attributes.isMapped()) {
             window.sendEvent(new Expose(window));
         }
+    }
+
+    private void prepareGeometryDrawable(Window window, Drawable previous, Drawable replacement) {
+        replacement.copyTextureSourceFrom(previous);
+        replacement.setOffscreenStorage(previous.isOffscreenStorage());
+        replacement.setOnDrawListener(() -> triggerOnUpdateWindowContent(window));
+    }
+
+    private void setWindowGeometry(Window window, short x, short y, short width, short height) {
+        window.setX(x);
+        window.setY(y);
+        window.setWidth(width);
+        window.setHeight(height);
+    }
+
+    /** Caller holds the window and drawable manager locks. */
+    public boolean canResizePresentedRenderChild(Window window, Window parent, Drawable previous,
+                                                 long revision, int width, int height) {
+        return parent != null && parent != rootWindow && getWindow(parent.id) == parent
+                && getWindow(window.id) == window && window.getParent() == parent
+                && window.getContent() == previous && window.getGeometryRevision() == revision
+                && window.isInputOutput() && window.getMapState() == Window.MapState.VIEWABLE
+                && window.attributes.isViewable() && window.getX() == 0
+                && window.getY() == 0 && window.getBorderWidth() == 0
+                && window.getWidth() == previous.width && window.getHeight() == previous.height
+                && width >= ScreenInfo.MIN_WIDTH && height >= ScreenInfo.MIN_HEIGHT
+                && width <= rootWindow.getWidth() && height <= rootWindow.getHeight()
+                && 4L * width * height <= Integer.MAX_VALUE
+                && width == parent.getWidth() && height == parent.getHeight()
+                && !window.hasEventListenerFor(Event.RESIZE_REDIRECT)
+                && (!parent.hasEventListenerFor(Event.SUBSTRUCTURE_REDIRECT) || window.attributes.isOverrideRedirect());
+    }
+
+    /** Commit only after the presentation buffer and replacement Drawable exist. */
+    public boolean commitPresentedRenderChildResize(Window window, Window parent, Drawable previous,
+                                                    long revision, Drawable replacement) {
+        short width = replacement.width, height = replacement.height;
+        if (!canResizePresentedRenderChild(window, parent, previous, revision, width, height)) return false;
+        prepareGeometryDrawable(window, previous, replacement);
+        if (!drawableManager.replaceDrawable(previous, replacement)) return false;
+        window.setContent(replacement);
+        setWindowGeometry(window, window.getX(), window.getY(), width, height);
+        return true;
+    }
+
+    /** The new backing is already attached. Listener failures cannot undo the resize. */
+    public void notifyPresentedRenderChildResize(Window window, Window parent, Drawable previous) {
+        short x = window.getX(), y = window.getY(), width = window.getWidth(), height = window.getHeight();
+        short border = window.getBorderWidth();
+        boolean overrideRedirect = window.attributes.isOverrideRedirect();
+        Window sibling = window.previousSibling();
+        notifyResizeStep("Retiring old drawable", () -> drawableManager.retireReplacedDrawable(previous));
+        notifyResizeStep("Reporting new window geometry", () -> triggerOnUpdateWindowGeometry(window, true));
+        notifyResizeStep("Sending Expose", () -> window.sendEvent(new Expose(window)));
+        notifyResizeStep("Sending child ConfigureNotify", () -> window.sendEvent(Event.STRUCTURE_NOTIFY,
+                new ConfigureNotify(window, window, sibling, x, y, width, height, border, overrideRedirect)));
+        notifyResizeStep("Sending parent ConfigureNotify", () -> parent.sendEvent(Event.SUBSTRUCTURE_NOTIFY,
+                new ConfigureNotify(parent, window, sibling, x, y, width, height, border, overrideRedirect)));
+    }
+
+    private static void notifyResizeStep(String operation, Runnable send) {
+        try {
+            send.run();
+        } catch (RuntimeException | Error failure) {
+            Log.e("VortekResize", operation, failure);
+        }
+    }
+
+    private void notifyConfigure(Window window, Window parent, short x, short y, short width, short height,
+                                 short border, boolean overrideRedirect) {
+        Window previousSibling = window.previousSibling();
+        window.sendEvent(Event.STRUCTURE_NOTIFY, new ConfigureNotify(window, window, previousSibling, x, y, width, height, border, overrideRedirect));
+        parent.sendEvent(Event.SUBSTRUCTURE_NOTIFY, new ConfigureNotify(parent, window, previousSibling, x, y, width, height, border, overrideRedirect));
     }
 
     private void changeWindowZOrder(Window.StackMode stackMode, Window window, Window sibling) {
@@ -288,9 +357,7 @@ public class WindowManager extends XResourceManager {
             window.setBorderWidth(borderWidth);
             if (stackMode != null) changeWindowZOrder(stackMode, window, sibling);
 
-            Window previousSibling = window.previousSibling();
-            window.sendEvent(Event.STRUCTURE_NOTIFY, new ConfigureNotify(window, window, previousSibling, x, y, width, height, borderWidth, overrideRedirect));
-            parent.sendEvent(Event.SUBSTRUCTURE_NOTIFY, new ConfigureNotify(parent, window, previousSibling, x, y, width, height, borderWidth, overrideRedirect));
+            notifyConfigure(window, parent, x, y, width, height, borderWidth, overrideRedirect);
         }
         else parent.sendEvent(Event.SUBSTRUCTURE_REDIRECT, new ConfigureRequest(parent, window, window.previousSibling(), x, y, width, height, borderWidth, stackMode, valueMask));
     }

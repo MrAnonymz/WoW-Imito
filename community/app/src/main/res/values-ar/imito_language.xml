@@ -622,6 +622,13 @@
     <string name="imito_l_acaa955495a1" formatted="false">تثبيت إضافات أخرى</string>
     <string name="imito_l_993b5b2c8ad1" formatted="false">أغلق اللعبة. فك ضغط إضافة متوافقة مع إصدار اللعبة داخل مجلد Interface/AddOns في عميل اللعبة. تأكد من أن المسار هو Interface/AddOns/MyAddon/MyAddon.toc من دون مجلد إضافي. أعد تشغيل اللعبة وفعّل الإضافة من AddOns في شاشة اختيار الشخصية.</string>
     <string name="imito_l_7f1ca1302bb4" formatted="false">لاستخدام Forever، صدّر مجلد World of Warcraft كاملًا مع .build.info وData و_forever_ إلى مساحة التخزين المشتركة. اختر المجلد هنا. قد يحتاج Battle.net إلى إصلاح اللعبة أو تحديثها.</string>
+    <string name="imito_l_1d8df6271637" formatted="false">أُغلق Battle.net قبل بدء اللعبة. اضغط على إعادة التحميل.</string>
+    <string name="imito_l_7baca8d84b54" formatted="false">أُغلق WoW Forever قبل ظهور النافذة. جرّب الضغط على «العب» في Battle.net.</string>
+    <string name="imito_l_7f609ac0257a" formatted="false">هل تريد إعادة تشغيل جلسة WoW Forever هذه؟</string>
+    <string name="imito_l_271d633993dc" formatted="false">تعذّر بدء WoW Forever تلقائيًا. جرّب الضغط على «العب» في Battle.net.</string>
+    <string name="imito_l_cc90cc22d991" formatted="false">نافذة لعبة WoW Forever غير ظاهرة. يمكنك إعادة المحاولة.</string>
+    <string name="imito_l_ce6f8bd5d025" formatted="false">لم يُغلق WoW Forever بالكامل. عُد إلى المشغّل قبل إعادة المحاولة.</string>
+    <string name="imito_l_fe2fc54531e4" formatted="false">اختر «تثبيت» في Battle.net أو تحقّق من إمكانية وصولك إلى WoW Forever.</string>
     <string name="imito_l_94c6a899b2b2" formatted="false">جارٍ تجهيز اللعبة</string>
     <string name="imito_l_b97afc0fe07c" formatted="false">جارٍ تنزيل ملفات اللعبة</string>
     <string name="imito_l_42738ac2bf50" formatted="false">جارٍ فحص ملفات اللعبة</string>

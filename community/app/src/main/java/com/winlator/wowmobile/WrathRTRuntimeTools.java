@@ -30,6 +30,12 @@ public final class WrathRTRuntimeTools {
     }
     /** Upgrade only our former patch DLL; never re-extract the player's prefix. */
     public static void upgradeForeverPatchLibrary(File root, File nativeDirectory) throws IOException {
+        upgradeForeverWineLibrary(root, nativeDirectory, "atlthunk.dll",
+                "4d1c21f140834f78b46961af547254c2142a2e1c834230067fc3e3cf9c573285",
+                "6115886d7cd1d14abdd0d5adc32140e77e616ead195e6d8f325cb668015cd00d");
+        upgradeForeverWineLibrary(root, nativeDirectory, "srvsvc.dll",
+                "185da3205b203dfb0ac4797a52354356c671aa0aea8f5e375d3e55679a8eebc4",
+                "53bfc682dcdaa5d4e100366ca9485d3da28612156b9e64617b552961ceeef3a9");
         upgradeManagedLibrary(root,nativeDirectory,
                 "759808bd4f52ef49139cc975de22ae6933ed941e851742856b1f6e1bf5123455",
                 "8f5746010c93ea17a4ad823f3fa00279794996fa4d61cfd9f2464fcd840d04ff",
@@ -40,6 +46,76 @@ public final class WrathRTRuntimeTools {
                 "968193369e4aa6b2f0b5fced8bbabeb7138780d33cfeea7e94f28c88b32797bd",
                 new String[]{"home/xuser/.wine/drive_c/Program Files (x86)/Common Files/System/OLE DB/msdasql.dll"});
     }
+
+    private static synchronized void upgradeForeverWineLibrary(File root, File nativeDirectory,
+            String library, String oldHash, String newHash) throws IOException {
+        Path base = root.toPath().toRealPath();
+        Path replacement = new File(nativeDirectory, "libwrathrt_rt_" + newHash + ".so").toPath().toAbsolutePath().normalize();
+        if (!Files.isRegularFile(replacement, LinkOption.NOFOLLOW_LINKS) || !matchesDigest(replacement, newHash))
+            throw new IOException("Invalid packaged Wine service library");
+
+        for (String relative : new String[]{"opt/proton-10.0-34-arm64ec/lib/wine/i386-windows/" + library,
+                "home/xuser/.wine/drive_c/windows/syswow64/" + library}) {
+            Path target = base.resolve(relative);
+            Path parent = target.getParent();
+            if (!Files.isDirectory(parent)) continue;
+            Path physicalParent = parent.toRealPath();
+            if (!physicalParent.equals(parent)) {
+                // An external redirect is rejected by NativeRuntimeIndex. Never
+                // write through an internal one or allow a retired DLL there.
+                if (physicalParent.startsWith(base)) rejectRetiredLibrary(target, oldHash);
+                continue;
+            }
+
+            if (Files.isSymbolicLink(target)) {
+                Path link = Files.readSymbolicLink(target);
+                boolean live = Files.exists(target);
+                if (live && Files.isSameFile(target, replacement)) continue;
+                // Resolve live paths before considering a managed APK slot.
+                // Normalizing ".." before resolving a symlink can change its target.
+                Path destination = live ? target.toRealPath() : link;
+                if (!link.isAbsolute() || !link.equals(link.normalize()) ||
+                        !managedNativeParent(destination.getParent(), replacement.getParent()) ||
+                        !managedNativeParent(link.getParent(), replacement.getParent())) {
+                    rejectRetiredLibrary(target, oldHash);
+                    continue;
+                }
+                if (!isRetiredLink(target, oldHash) && !isRetiredLink(target, newHash)) {
+                    rejectRetiredLibrary(target, oldHash);
+                    continue;
+                }
+            } else if (!Files.notExists(target, LinkOption.NOFOLLOW_LINKS)
+                    && (!Files.isRegularFile(target, LinkOption.NOFOLLOW_LINKS) || !matchesDigest(target, oldHash))) continue;
+            installManagedLibraryLink(target, replacement);
+        }
+    }
+
+    private static void rejectRetiredLibrary(Path path, String oldHash) throws IOException {
+        if (Files.isRegularFile(path) && matchesDigest(path, oldHash))
+            throw new IOException("Retired Wine library in custom path: " + path.getFileName());
+    }
+
+    private static boolean managedNativeParent(Path previous, Path current) {
+        if (previous == null) return false;
+        if (previous.equals(current)) return true;
+        String oldSlot = androidPackageSlot(previous), currentSlot = androidPackageSlot(current);
+        if (oldSlot == null || currentSlot == null || !previous.getFileName().equals(current.getFileName())) return false;
+        int separator = currentSlot.indexOf('-');
+        if (separator <= 0) return false;
+        String packageName = currentSlot.substring(0, separator);
+        return packageName.matches("[A-Za-z][A-Za-z0-9_]*(\\.[A-Za-z][A-Za-z0-9_]*)+")
+                && oldSlot.startsWith(packageName + "-") && oldSlot.length() > separator + 1;
+    }
+
+    private static String androidPackageSlot(Path path) {
+        int count = path.getNameCount();
+        if (path.getRoot() == null || (count != 5 && count != 6)
+                || !path.getName(0).toString().equals("data") || !path.getName(1).toString().equals("app")
+                || !path.getName(count - 2).toString().equals("lib")
+                || (count == 6 && !path.getName(2).toString().startsWith("~~"))) return null;
+        return path.getName(count - 3).toString();
+    }
+
     private static void upgradeManagedLibrary(File root,File nativeDirectory,String oldHash,String newHash,String[] paths) throws IOException {
         Path base=root.toPath().toRealPath();
         File replacement=new File(nativeDirectory,"libwrathrt_rt_"+newHash+".so");
@@ -59,14 +135,21 @@ public final class WrathRTRuntimeTools {
                 }catch(java.security.NoSuchAlgorithmException impossible){throw new IOException(impossible);}
             }
             if(!managed)continue;
-            Path pending=Files.createTempFile(target.getParent(),".imito-patch-",".link");
-            try{
-                Files.delete(pending);
-                Files.createSymbolicLink(pending,replacement.toPath().toAbsolutePath());
-                Files.move(pending,target,StandardCopyOption.REPLACE_EXISTING,StandardCopyOption.ATOMIC_MOVE);
-            }finally{Files.deleteIfExists(pending);}
+            installManagedLibraryLink(target, replacement.toPath().toAbsolutePath());
         }
     }
+
+    private static void installManagedLibraryLink(Path target, Path replacement) throws IOException {
+        Path pending = Files.createTempFile(target.getParent(), ".imito-patch-", ".link");
+        try {
+            Files.delete(pending);
+            Files.createSymbolicLink(pending, replacement);
+            Files.move(pending, target, StandardCopyOption.REPLACE_EXISTING, StandardCopyOption.ATOMIC_MOVE);
+        } finally {
+            Files.deleteIfExists(pending);
+        }
+    }
+
     private static void pruneManagedTool(File root, String sourcePath, String prefixPath, String digest) throws IOException {
         Path base = root.toPath().toRealPath();
         Path source = base.resolve(sourcePath);
@@ -93,10 +176,14 @@ public final class WrathRTRuntimeTools {
         if (name == null || !name.toString().equals("libwrathrt_rt_" + digest + ".so") &&
                 !name.toString().equals("libwrathrt_rt_" + digest + ".so")) return false;
         if (Files.notExists(link)) return true;
-        if (!Files.isRegularFile(link) || Files.size(link) > 1048576) return false;
+        return Files.isRegularFile(link) && matchesDigest(link, digest);
+    }
+
+    private static boolean matchesDigest(Path path, String digest) throws IOException {
+        if (Files.size(path) > 1048576) return false;
         try {
             MessageDigest hash = MessageDigest.getInstance("SHA-256");
-            try (InputStream input = Files.newInputStream(link)) {
+            try (InputStream input = Files.newInputStream(path)) {
                 byte[] buffer = new byte[8192];
                 int count, total = 0;
                 while ((count = input.read(buffer)) != -1) {

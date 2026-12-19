@@ -4,3 +4,5 @@
 - Touch UI incorpora comparación de objetos, vista previa de talentos para CoA y una opción para el seguimiento de misiones. Si los primeros fotogramas son ilegibles, vuelve a comprobar la señal del joystick.
 - Corregimos la descarga de Triumvirate, el uso del ratón tras abrir el chat y la selección de resolución. La búsqueda automática es más breve. La manual sigue revisando las carpetas más profundas.
 - Box64 puede reutilizar el código traducido después de salir del juego normalmente. Los informes incluyen más detalles sobre bloqueos y cierres inesperados.
+- Los clientes clásicos con DXVK 1.10.3 corrigen la diferencia de tamaño entre la ventana del juego y la superficie de renderizado al cambiar la resolución. Forever distingue una instalación pendiente de una descarga activa y ofrece ayuda si se bloquea el inicio de sesión con Google.
+- Forever ahora usa las bibliotecas de 32 bits srvsvc.dll y atlthunk.dll de WineHQ. Microsoft Defender alertó sobre los archivos anteriores al empaquetar la aplicación.

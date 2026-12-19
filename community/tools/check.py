@@ -36,6 +36,14 @@ def check_git():
 
 
 def check_sources():
+    for lib, valid in ((runtime.RETIRED_SERVICE, False), (runtime.SERVICE, True),
+                       (runtime.RETIRED_ATL, False), (runtime.ATL, True)):
+        try:
+            path = runtime.destination("lib/arm64-v8a/" + lib, {}, [])
+        except ValueError:
+            require(not valid, "Rejected the current Wine service DLL")
+        else:
+            require(valid and path == "jniLibs/arm64-v8a/" + lib, "Unsafe Wine service import")
     relocation = runtime.relocate
     pattern = b"/data/data/pub.wowimito/files/rootfs/lib"
     expected = b"/data/data/dev.wowimito/files/rootfs/lib"

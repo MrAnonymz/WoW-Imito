@@ -12,6 +12,7 @@ typedef struct VkContext {
     int clientFd;
     int vkMaxVersion;
     short maxDeviceMemory;
+    bool respectNativeMemoryBudget;
     short imageCacheSize;
     ResourceMemoryType resourceMemoryType;
     ArrayList* exposedDeviceExtensions;

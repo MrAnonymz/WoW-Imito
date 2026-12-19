@@ -50,7 +50,12 @@ final class ForeverLauncherWait {
                 failure = error;
             }
             while (stillCurrent(observed, launcher, reloading, stopped)) {
-                if (!claimExit.test(observed)) continue;
+                if (!claimExit.test(observed)) {
+                    // A spent launcher can be held for an explicit reload before
+                    // the first game window appears. Avoid spinning on that exit.
+                    Thread.sleep(100);
+                    continue;
+                }
                 if (failure != null) throw failure;
                 return status;
             }

@@ -20,7 +20,8 @@ public final class ForeverProgress {
     public String operation = "", stage = "", errorCode = "";
     public double progress = -1;
     public boolean mainWindowReady;
-    private long loginUrlMissingAt = -1;
+    private long loginFailureAt = -1;
+    private long loginPageStartedAt = -1;
     // Only a one-way identity digest stays in memory. It is never included in reports.
     private String selectedAccountHash = "";
     private String selectedAccountLabel = "";
@@ -57,16 +58,25 @@ public final class ForeverProgress {
             mainWindowReady = false; selectedAccountHash = ""; selectedAccountLabel = "";
         }
         String category = ForeverLauncherDiagnostics.category(line);
-        if ("login-url-missing".equals(category) && !signedIn && !loginForm && loginUrlMissingAt < 0)
-            loginUrlMissingAt = now;
+        if ("login-url-missing".equals(category) && !signedIn && !loginForm && loginFailureAt < 0)
+            loginFailureAt = now;
         else if ("page-loading".equals(category) || "web-login-complete".equals(category) ||
                 signedIn || category != null && category.startsWith("page-loaded=200,state="))
-            loginUrlMissingAt = -1;
-        if ("page-loading".equals(category)) { loadingPage = true; loginForm = false; }
+            loginFailureAt = -1;
+        if ("page-loading".equals(category)) {
+            if (!loadingPage) loginPageStartedAt = now;
+            loadingPage = true;
+            loginForm = false;
+        }
         if (category != null && category.startsWith("page-loaded=200,state=")) {
             loadingPage = false;
+            loginPageStartedAt = -1;
             loginForm = category.endsWith("state=Login") || category.endsWith("state=LoginCredential") || category.endsWith("state=Challenge");
         }
+        if (!signedIn && !loginForm && loginFailureAt < 0 && category != null &&
+                (category.startsWith("browser-error=") || category.startsWith("page-loaded=4")
+                        || category.startsWith("page-loaded=5") || category.equals("browser-state=Error")))
+            loginFailureAt = now;
         Matcher install = INSTALL.matcher(line);
         if (install.find()) {
             Matcher fields = FIELD.matcher(install.group(1));
@@ -93,10 +103,17 @@ public final class ForeverProgress {
     }
 
     boolean loginPageStalled(long now, long launcherStarted) {
-        return !signedIn && !loginForm && loginUrlMissingAt >= launcherStarted && now - loginUrlMissingAt >= 15000;
+        return !signedIn && !loginForm && (loginFailureAt >= launcherStarted && now - loginFailureAt >= 15000
+                || loadingPage && loginPageStartedAt >= launcherStarted && now - loginPageStartedAt >= 45000);
     }
 
     public boolean ready() { return signedIn && !failed && operation.equals("UpToDate") && playable; }
+
+    // Battle.net can advertise Install before the user has started a download.
+    boolean awaitingInstall(long gameDataBytes, boolean hasDownloadInfo) {
+        return signedIn && !loginForm && !failed && !playable && operation.equals("Install")
+                && stage.isEmpty() && progress <= 0 && gameDataBytes == 0 && !hasDownloadInfo;
+    }
 
     public String operationLabel() {
         if (operation.equals("Repair")) {
@@ -162,7 +179,8 @@ public final class ForeverProgress {
         public synchronized ForeverProgress poll(long now, long launcherStarted) throws IOException {
             if (recoveryLauncherStarted != launcherStarted) {
                 previousLauncherLog = current;
-                state.loginUrlMissingAt = -1;
+                state.loginFailureAt = -1;
+                state.loginPageStartedAt = -1;
                 recoveryLauncherStarted = launcherStarted;
             }
             File latest = findMainLog(prefix, since);

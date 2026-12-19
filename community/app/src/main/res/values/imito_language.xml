@@ -622,6 +622,13 @@
     <string name="imito_l_acaa955495a1" formatted="false">Install other add-ons</string>
     <string name="imito_l_993b5b2c8ad1" formatted="false">Exit the game. Unzip an add-on for your client version into that client\'s Interface/AddOns folder. Check for Interface/AddOns/MyAddon/MyAddon.toc without an extra folder. Restart the game and enable it under AddOns on the character screen.</string>
     <string name="imito_l_7f1ca1302bb4" formatted="false">For Forever, export the whole World of Warcraft folder to shared storage, including .build.info, Data and _forever_. Choose that folder here. Battle.net may need to repair or update it.</string>
+    <string name="imito_l_1d8df6271637" formatted="false">Battle.net stopped before the game opened. Tap Reload.</string>
+    <string name="imito_l_7baca8d84b54" formatted="false">WoW Forever closed before its window opened. Try Play in Battle.net.</string>
+    <string name="imito_l_7f609ac0257a" formatted="false">Restart this WoW Forever session?</string>
+    <string name="imito_l_271d633993dc" formatted="false">Could not start WoW Forever automatically. Try Play in Battle.net.</string>
+    <string name="imito_l_cc90cc22d991" formatted="false">WoW Forever has no visible game window. You can retry.</string>
+    <string name="imito_l_ce6f8bd5d025" formatted="false">WoW Forever did not close completely. Return to the launcher before trying again.</string>
+    <string name="imito_l_fe2fc54531e4" formatted="false">In Battle.net, choose Install or check your WoW Forever access.</string>
     <string name="imito_l_94c6a899b2b2" formatted="false">Preparing your game</string>
     <string name="imito_l_b97afc0fe07c" formatted="false">Downloading game files</string>
     <string name="imito_l_42738ac2bf50" formatted="false">Checking game files</string>
