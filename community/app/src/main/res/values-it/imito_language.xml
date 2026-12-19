@@ -618,6 +618,10 @@
     <string name="imito_l_6c925412a650" formatted="false">Scegli un glifo inserito nel gruppo di talenti attivo.</string>
     <string name="imito_l_70d7fac94c14" formatted="false">Completa l\'azione in corso prima di rimuovere un glifo.</string>
     <string name="imito_l_03c628c9e56f" formatted="false">Tocca il glifo che vuoi rimuovere.</string>
+    <string name="imito_l_0ec7708c072e" formatted="false">WoW Forever è in esecuzione, ma la finestra di gioco non è ancora comparsa.</string>
+    <string name="imito_l_acaa955495a1" formatted="false">Installa altri add-on</string>
+    <string name="imito_l_993b5b2c8ad1" formatted="false">Chiudi il gioco. Estrai un add-on compatibile con la tua versione in Interface/AddOns del client. Controlla che il percorso sia Interface/AddOns/MyAddon/MyAddon.toc senza cartelle extra. Riavvia il gioco e attivalo in AddOns nella selezione del personaggio.</string>
+    <string name="imito_l_7f1ca1302bb4" formatted="false">Per Forever, esporta l\'intera cartella World of Warcraft con .build.info, Data e _forever_ nella memoria condivisa. Selezionala qui. Battle.net potrebbe dover riparare o aggiornare il gioco.</string>
     <string name="imito_l_94c6a899b2b2" formatted="false">Preparazione del gioco</string>
     <string name="imito_l_b97afc0fe07c" formatted="false">Download dei file di gioco</string>
     <string name="imito_l_42738ac2bf50" formatted="false">Verifica dei file di gioco</string>
@@ -985,6 +989,19 @@
     <string name="imito_l_4d8ff1caecea" formatted="false">Nomi dei file del client ambigui.</string>
     <string name="imito_l_975cefb46473" formatted="false">Percorso del client con collegamento non sicuro.</string>
     <string name="imito_l_a3a86568f895" formatted="false">Checksum dell\'aggiornamento non valido.</string>
+    <string name="imito_l_132d774dd979" formatted="false">Ricompensa della missione</string>
+    <string name="imito_l_3de44497f0de" formatted="false">Prendi questa ricompensa</string>
+    <string name="imito_l_ffba74cf3b46" formatted="false">Equipaggia: %s</string>
+    <string name="imito_l_5ae29ade56e1" formatted="false">Attualmente equipaggiato: %s</string>
+    <string name="imito_l_b04bd4bf3023" formatted="false">Anello 1</string>
+    <string name="imito_l_248b97e202da" formatted="false">Anello 2</string>
+    <string name="imito_l_c563bae91eb0" formatted="false">Monile 1</string>
+    <string name="imito_l_4595f2acfdf9" formatted="false">Monile 2</string>
+    <string name="imito_l_bd73f463f89f" formatted="false">Mano primaria</string>
+    <string name="imito_l_5d154d9c57d0" formatted="false">Mano secondaria</string>
+    <string name="imito_l_ce78afd0e6a2" formatted="false">Impara</string>
+    <string name="imito_l_dd8d8d2a56ba" formatted="false">Disimpara</string>
+    <string name="imito_l_1413996f10de" formatted="false">Elenco missioni solo lettura</string>
     <string name="imito_l_22250ae7e5d4" formatted="false">Menu di gioco</string>
     <string name="imito_l_42baa5f7a5b4" formatted="false">Add-on</string>
     <string name="imito_l_fec89304c833" formatted="false">Interfaccia touch</string>

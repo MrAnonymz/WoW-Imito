@@ -4,6 +4,7 @@ import static com.winlator.wowmobile.touch.WrathRTTouchContract.*;
 
 /** Pure Java decoder. Nine cells encode RGB bits rather than fragile exact colour bytes. */
 public final class WrathRTStatusDecoder {
+    static final int BAD_SIGNATURE = 3;
     private int lastHeartbeat = -1, observations;
     private long heartbeatAt;
     private int touchScalePercent=100, actionBank=1;
@@ -111,7 +112,7 @@ public final class WrathRTStatusDecoder {
             }
         }
         for (int i=0; i<BASE_CELLS; i++) if (cells[i]<0) return reset(2);
-        if (cells[0] != MAGIC_FIRST || cells[1] != MAGIC_SECOND || cells[2] < MODE_NATIVE_MOVEMENT || cells[2] > MODE_LEGACY_BINDING) return reset(3);
+        if (cells[0] != MAGIC_FIRST || cells[1] != MAGIC_SECOND || cells[2] < MODE_NATIVE_MOVEMENT || cells[2] > MODE_LEGACY_BINDING) return reset(BAD_SIGNATURE);
         int checksum = BASE_CHECKSUM;
         for (int i = 2; i <= 7; i++) checksum ^= cells[i];
         if (checksum != cells[8]) return reset(4);

@@ -106,18 +106,37 @@ function F.CreateFrame(kind, name, parent, template, ...)
     return frame
 end
 
+local function addonCharacter(character)
+    if character ~= nil then return character end
+    return (UnitGUID and UnitGUID("player")) or UnitName("player")
+end
+
 function F.GetAddOnInfo(addon)
     if C_AddOns.DoesAddOnExist and not C_AddOns.DoesAddOnExist(addon) then return end
     local name, title, notes, loadable, reason, security = C_AddOns.GetAddOnInfo(addon)
     if not name then return end
-    local enabled = C_AddOns.GetAddOnEnableState(name, UnitName("player")) > 0
+    local state = C_AddOns.GetAddOnEnableState(name, addonCharacter())
+    local enabled
+    if state ~= nil then
+        enabled = state > 0
+    else
+        enabled = loadable == true and reason ~= "DISABLED"
+    end
     return name, title, notes, enabled, loadable, reason, security
 end
 F.GetNumAddOns = C_AddOns.GetNumAddOns
 F.IsAddOnLoaded = C_AddOns.IsAddOnLoaded
 F.LoadAddOn = C_AddOns.LoadAddOn
-F.EnableAddOn = C_AddOns.EnableAddOn
-F.DisableAddOn = C_AddOns.DisableAddOn
+function F.EnableAddOn(name, character)
+    local result = C_AddOns.EnableAddOn(name, addonCharacter(character))
+    if C_AddOns.SaveAddOns then C_AddOns.SaveAddOns() end
+    return result
+end
+function F.DisableAddOn(name, character)
+    local result = C_AddOns.DisableAddOn(name, addonCharacter(character))
+    if C_AddOns.SaveAddOns then C_AddOns.SaveAddOns() end
+    return result
+end
 
 function F.GetContainerItemInfo(bag, slot)
     local item = C_Container.GetContainerItemInfo(bag, slot)

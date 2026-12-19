@@ -97,7 +97,7 @@ public final class ForeverRuntime {
     public static final class ProgressUpdate {
         public final String text;
         public final boolean formReady, stalled;
-        public final boolean gameStarting, showLauncherWindow, loginPageStalled;
+        public final boolean gameStarting, showLauncherWindow, loginPageStalled, gameWithoutWindow;
         public final boolean showLoginHelp;
         public final String accountHash, accountLabel;
         ProgressUpdate(String text, boolean formReady, boolean stalled) {
@@ -108,10 +108,17 @@ public final class ForeverRuntime {
         }
         ProgressUpdate(String text, boolean formReady, boolean stalled, boolean gameStarting, boolean allowLauncherWindow,
                 boolean showLoginHelp, boolean loginPageStalled, String accountHash, String accountLabel) {
+            this(text, formReady, stalled, gameStarting, allowLauncherWindow, showLoginHelp, loginPageStalled,
+                    accountHash, accountLabel, false);
+        }
+        ProgressUpdate(String text, boolean formReady, boolean stalled, boolean gameStarting, boolean allowLauncherWindow,
+                boolean showLoginHelp, boolean loginPageStalled, String accountHash, String accountLabel,
+                boolean gameWithoutWindow) {
             this.text = text; this.formReady = formReady; this.stalled = stalled;
             this.gameStarting = gameStarting;
             this.showLauncherWindow = !loginPageStalled && (formReady || stalled || allowLauncherWindow);
             this.loginPageStalled = loginPageStalled;
+            this.gameWithoutWindow = gameWithoutWindow;
             this.showLoginHelp = showLoginHelp;
             this.accountHash = accountHash; this.accountLabel = accountLabel;
         }
@@ -509,6 +516,7 @@ public final class ForeverRuntime {
             boolean installationWasReady = false;
             boolean loginRecoveryOffered = false;
             String previousLaunchState = "", previousLauncherSurface = "";
+            String launcherStage = "loading";
             boolean externalReadyForPlay = !externalInstallation;
             boolean selectionRecorded = false;
             String confirmedForLaunch = "";
@@ -528,6 +536,7 @@ public final class ForeverRuntime {
                     }
                     boolean checkingExit = gameExitWatch.needsCheck(now);
                     Boolean running = checkingExit || !gameVisible ? readGameProcess() : null;
+                    boolean gameWithoutWindow = play.gameWithoutViewport(running, gameVisible, now);
                     boolean gameEnded = checkingExit && gameExitWatch.sample(now, running);
                     if (gameEnded) {
                         // Agent.exe can outlive WoW and keep wineserver -w blocked.
@@ -576,10 +585,25 @@ public final class ForeverRuntime {
                     }
                     // Launcher log and directory polling has no value during play.
                     if (gameVisible) { restoreLauncherCodecs(); play.gameSeen(); continue; }
-                    if (Boolean.TRUE.equals(running)) {
-                        restoreLauncherCodecs();
+                    if (Boolean.TRUE.equals(running) || gameWithoutWindow) {
                         play.gameSeen();
-                        progress.accept(new ProgressUpdate("Starting WoW Forever...", false, false, true, false));
+                        try { restoreLauncherCodecs(); }
+                        catch (IOException error) { android.util.Log.w("ImitoForever", "launcher-audio-restore-unavailable"); }
+                        String state = gameWithoutWindow ? "play-unanswered" : play.dispatched() ? "play-dispatched" : "playable";
+                        String surface = launcherSurface;
+                        if (!state.equals(previousLaunchState) || !surface.equals(previousLauncherSurface) || now - lastLog >= 15000) {
+                            ForeverReports.launcher(context, reportGeneration, launcherStage, activeLauncher.isAlive(), true,
+                                    ForeverLauncherDiagnostics.snapshot(prefix, diagnosticStart), state, surface);
+                            if (gameWithoutWindow && !"play-unanswered".equals(previousLaunchState))
+                                android.util.Log.w("ImitoForever", "game-process-without-viewport");
+                            previousLaunchState = state;
+                            previousLauncherSurface = surface;
+                            lastLog = now;
+                        }
+                        progress.accept(new ProgressUpdate(gameWithoutWindow
+                                ? "WoW Forever is running, but no game window has appeared." : "Starting WoW Forever...",
+                                false, false, !gameWithoutWindow, gameWithoutWindow, false, false,
+                                "", "", gameWithoutWindow));
                         continue;
                     }
                     long bytes = android.net.TrafficStats.getUidRxBytes(android.os.Process.myUid());
@@ -587,6 +611,7 @@ public final class ForeverRuntime {
                     double rate = received * 1000.0 / Math.max(1, now - lastTime);
                     long data = ForeverProgress.dataBytes(prefix);
                     ForeverProgress state = startup != null ? startup : reader.poll(now, currentLauncherStart);
+                    launcherStage = state.loginForm ? "login" : state.signedIn ? "signed_in" : "loading";
                     if (separateLauncherGraphics && (reloadingLauncher || currentLauncherStart != launcherStarted)) continue;
                     accountChoice.observe(state, now);
                     // Choosing another account is a manual launcher visit. Do not
@@ -667,7 +692,7 @@ public final class ForeverRuntime {
                             ? accountChoice.offer(now) : "";
                     progress.accept(new ProgressUpdate(message, state.loginForm || state.signedIn, slow, launching,
                             fresh || state.loadingPage || (unanswered && !reloadingLauncher),
-                            !state.signedIn && (state.loginForm || slow), loginPageStalled,
+                            !state.signedIn && (state.loginForm || state.loadingPage || fresh || slow), loginPageStalled,
                             offeredAccount, offeredAccount.isEmpty() ? "" : accountChoice.label()));
                     if (state.ready() && !installationWasReady) inspectCompletedInstallation(officialLauncher == null);
                     installationWasReady = state.ready();
@@ -694,7 +719,7 @@ public final class ForeverRuntime {
                             healthState = ForeverLauncherDiagnostics.withSetupRetry(healthState, previousSetupTimeout);
                         if (loginRecoveryOffered) healthState = ForeverLauncherDiagnostics.withLoginRecovery(healthState);
                         ForeverReports.launcher(context,reportGeneration,
-                                state.loginForm?"login":state.signedIn?"signed_in":"loading",
+                                launcherStage,
                                 activeLauncher.isAlive(),true,healthState,launchState,surface);
                         if (!healthState.equals(previous)) android.util.Log.w("ImitoForever", healthState);
                         android.util.Log.w("ImitoForever", download == null ? "live-progress=unavailable" : download.summary());

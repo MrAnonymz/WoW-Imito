@@ -400,6 +400,7 @@ public class XServerDisplayActivity extends AppCompatActivity {
                 classicGraphicsLog = new com.winlator.wowmobile.ClassicGraphicsStartupLog(new File(leasedClient));
             com.winlator.wowmobile.WrathRTGraphicsRecovery.begin(this,customVulkanDriver!=null,leasedClient);
             startupEvidenceGeneration = com.winlator.wowmobile.GameRuntimeEvidence.generation();
+            com.winlator.wowmobile.GameRuntimeEvidence.enableClassicWineFaults(startupEvidenceGeneration);
             com.winlator.wowmobile.WrathRTRuntimeFailure.watchGameExecutable(gameExecutable);
             int fpsLimit = com.winlator.wowmobile.FramePacingPolicy.checkedLimit(getIntent().getIntExtra("wrathrt_fps_limit", com.winlator.wowmobile.FramePacingPolicy.DEFAULT_FPS));
             if ("dxvk".equals(dxwrapper) && dxwrapperConfig != null) {
@@ -679,7 +680,10 @@ public class XServerDisplayActivity extends AppCompatActivity {
         if (startupProgress != null) startupProgress.advance(
                 com.winlator.wowmobile.StartupProgress.GAME_CONTENT_SEEN, android.os.SystemClock.elapsedRealtime());
         finishStartupNotice();
-        if (wrathrtSession) com.winlator.wowmobile.WrathRTGraphicsRecovery.presented(this);
+        if (wrathrtSession) {
+            com.winlator.wowmobile.GameSessionRecord.classicPresented();
+            com.winlator.wowmobile.WrathRTGraphicsRecovery.presented(this);
+        }
         if (wrathrtSession) android.util.Log.i("WrathRTStartup", "stage=game_window_content elapsedMs=" +
                 (android.os.SystemClock.elapsedRealtime() - wrathrtStartupStartedAtMs));
         runOnUiThread(() -> {
@@ -1245,6 +1249,11 @@ public class XServerDisplayActivity extends AppCompatActivity {
             if (startupActivityResumed) secondScreen.resume();
             touchpadView.setControllerCapturedPointer(event -> wrathrtTouchView.onControllerPointer(event, true),
                     () -> wrathrtTouchView.onControllerCaptureLost());
+            // Chat focuses the IME editor. Android sends captured mouse deltas to
+            // that view until focus changes again, even after the keyboard closes.
+            wrathrtTouchView.setOnCapturedPointerListener((view, event) ->
+                    (event.isFromSource(InputDevice.SOURCE_MOUSE_RELATIVE) || event.isFromSource(InputDevice.SOURCE_MOUSE))
+                            && touchpadView.onCapturedPointer(view, event));
             wrathrtTouchView.setControllerCursorListener(renderer::setControllerCursorVisible);
             renderer.setWrathRTViewportListener(area -> {
                 if (!runtimeSession.isStopping() && !isFinishing() && !isDestroyed() && wrathrtTouchView != null) {

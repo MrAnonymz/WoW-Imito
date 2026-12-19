@@ -37,6 +37,10 @@ public final class WrathRTBridgeDiagnostics {
         WrathRTBridgeDiagnostics d = active;
         return d == null ? null : d.snapshot(now);
     }
+    public static long lastFrameUptime() {
+        WrathRTBridgeDiagnostics d = active;
+        return d == null ? 0 : d.lastFrameAt;
+    }
     public long[] snapshot(long now) {
         long[] values = {1, frames, age(now,lastFrameAt), frameGapMax, requests, ready,
             pollFailed, timeouts, geometryReject, framebufferReject, syncReads, decodeCount,

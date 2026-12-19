@@ -1,0 +1,6 @@
+# WoW Imito 1.6.1
+
+- Forever umí použít exportovanou složku hry. Spouštěč rozpozná překrývající se okna hry a upozorní, pokud se žádné okno neobjeví.
+- Touch UI přidává porovnání předmětů, náhled talentů pro CoA a volbu pro sledování úkolů. Při nečitelných prvních snímcích znovu ověří signál joysticku.
+- Opraveno stahování Triumvirate, ovládání myší po otevření chatu a výběr rozlišení. Automatické hledání je kratší. Ruční hledání nadále prochází i hlubší složky.
+- Box64 může po řádném ukončení hry znovu použít přeložený kód. Hlášení obsahují více údajů o zamrznutí a nečekaném ukončení.

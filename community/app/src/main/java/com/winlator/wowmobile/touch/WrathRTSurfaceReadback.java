@@ -15,6 +15,8 @@ import java.nio.ByteBuffer;
  */
 public final class WrathRTSurfaceReadback implements WrathRTReadback {
     private static final long CORRUPT_ROW_WINDOW_MS = 30_000;
+    private static final int PROBE_ROWS = 3;
+    private static final int STARTUP_BAD_SIGNATURE_LIMIT = 3;
     private final SurfaceView source;
     private final Runnable wakeRenderer;
     private final HandlerThread thread = new HandlerThread("WrathRTStatus");
@@ -23,7 +25,8 @@ public final class WrathRTSurfaceReadback implements WrathRTReadback {
     private volatile Ticket current;
     private volatile boolean closed;
     private int failures, surfaceHeight;
-    private int probeRemaining;
+    private int probeRemaining, badStartupSignatures;
+    private boolean probeRequiresWorld;
     private long retryAfter, olderCorruptRowAt = -1, lastCorruptRowAt = -1;
     private boolean worldSeen, verifiedGl, lastReadSurface, lastReadProbe;
     // Worker-owned storage. At most one PixelCopy may write it, including after
@@ -60,7 +63,7 @@ public final class WrathRTSurfaceReadback implements WrathRTReadback {
     }
     public boolean enabled(){return !closed && (failures<3 || fallback.enabled());}
     public void contextCreated(){
-        current=null;failures=0;probeRemaining=0;retryAfter=0;
+        current=null;failures=0;probeRemaining=0;probeRequiresWorld=false;retryAfter=0;
         clearCorruptRows();
         worldSeen=false;verifiedGl=false;lastReadSurface=false;lastReadProbe=false;
         fallback.contextCreated();
@@ -71,20 +74,34 @@ public final class WrathRTSurfaceReadback implements WrathRTReadback {
         // Confirm the alternative against the same decoder; never invent a
         // heartbeat, reuse stale input, or weaken the two-heartbeat/CRC gates.
         boolean intact=reason==0 || reason==7;
-        if (intact) {
+        if (intact && !probeRequiresWorld) {
             worldSeen = world;
             if (!world) clearCorruptRows();
         }
         if(lastReadProbe){
-            if(intact){verifiedGl=true;probeRemaining=0;clearCorruptRows();}
+            if (probeRequiresWorld ? reason==0 && world : intact) {
+                worldSeen=world;verifiedGl=true;probeRemaining=0;probeRequiresWorld=false;clearCorruptRows();
+            }
             else if(--probeRemaining<=0)endProbe();
-        } else if (lastReadSurface && !intact && reason != 9 && worldSeen) {
+        } else if (lastReadSurface && !intact && reason != 9) {
             long now = SystemClock.uptimeMillis();
             if (now < retryAfter || !fallback.enabled()) return;
+            if (!worldSeen) {
+                // A broken Surface path may never have shown the first world
+                // heartbeat. Limit the probe during login and keep it only if
+                // the normal decoder confirms the world from fresh GL rows.
+                badStartupSignatures = reason == WrathRTStatusDecoder.BAD_SIGNATURE ? badStartupSignatures + 1 : 0;
+                if (badStartupSignatures >= STARTUP_BAD_SIGNATURE_LIMIT) {
+                    probeRemaining=PROBE_ROWS;
+                    probeRequiresWorld=true;
+                    clearCorruptRows();
+                }
+                return;
+            }
             // #384 can lose a row every few seconds with healthy rows between
             // losses. Test the competing transport without accepting stale input.
             if (olderCorruptRowAt >= 0 && now - olderCorruptRowAt < CORRUPT_ROW_WINDOW_MS) {
-                probeRemaining = 3;
+                probeRemaining = PROBE_ROWS;
                 clearCorruptRows();
             } else {
                 olderCorruptRowAt = lastCorruptRowAt;
@@ -94,9 +111,11 @@ public final class WrathRTSurfaceReadback implements WrathRTReadback {
     }
     private void clearCorruptRows() {
         olderCorruptRowAt = lastCorruptRowAt = -1;
+        badStartupSignatures = 0;
     }
     private void endProbe(){
         probeRemaining=0;
+        probeRequiresWorld=false;
         clearCorruptRows();
         // Loading/logout may legitimately contain no strip. Probe briefly,
         // then keep the inexpensive Surface path until another bounded retry.
@@ -108,7 +127,12 @@ public final class WrathRTSurfaceReadback implements WrathRTReadback {
         if(probeRemaining>0 && !fallback.enabled())endProbe();
         if(failures>=3 || verifiedGl || probeRemaining>0){
             lastReadProbe=probeRemaining>0;
-            return fallback.request(x,y,width);
+            boolean queued = fallback.request(x,y,width);
+            if (queued || !probeRequiresWorld) return queued;
+            // A startup probe is optional. If PBO setup fails, leave login on
+            // Surface copy without adding a synchronous GL read.
+            endProbe();
+            lastReadProbe=false;
         }
         // GLES row coordinates start at the bottom; PixelCopy starts at the top.
         Ticket ticket=new Ticket(x,surfaceHeight-y-1,width);

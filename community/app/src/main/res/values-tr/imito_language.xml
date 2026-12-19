@@ -618,6 +618,10 @@
     <string name="imito_l_6c925412a650" formatted="false">Etkin yetenek diziliminde takılı bir glif seç.</string>
     <string name="imito_l_70d7fac94c14" formatted="false">Bir glifi kaldırmadan önce mevcut işlemi tamamla.</string>
     <string name="imito_l_03c628c9e56f" formatted="false">Kaldırmak istediğin glife dokun.</string>
+    <string name="imito_l_0ec7708c072e" formatted="false">WoW Forever çalışıyor ancak oyun penceresi henüz açılmadı.</string>
+    <string name="imito_l_acaa955495a1" formatted="false">Diğer eklentileri yükle</string>
+    <string name="imito_l_993b5b2c8ad1" formatted="false">Oyunu kapat. İstemci sürümüne uygun eklentiyi o istemcinin Interface/AddOns klasörüne çıkar. Dosya yolunun araya başka bir klasör girmeden Interface/AddOns/MyAddon/MyAddon.toc olduğunu kontrol et. Oyunu yeniden başlat ve karakter ekranındaki AddOns bölümünden eklentiyi etkinleştir.</string>
+    <string name="imito_l_7f1ca1302bb4" formatted="false">Forever için .build.info, Data ve _forever_ dahil tüm World of Warcraft klasörünü ortak depolamaya aktar ve burada seç. Battle.net oyunu onarmak veya güncellemek isteyebilir.</string>
     <string name="imito_l_94c6a899b2b2" formatted="false">Oyunun hazırlanıyor</string>
     <string name="imito_l_b97afc0fe07c" formatted="false">Oyun dosyaları indiriliyor</string>
     <string name="imito_l_42738ac2bf50" formatted="false">Oyun dosyaları kontrol ediliyor</string>
@@ -985,6 +989,19 @@
     <string name="imito_l_4d8ff1caecea" formatted="false">İstemci dosya adları belirsiz.</string>
     <string name="imito_l_975cefb46473" formatted="false">İstemcinin bağlantılı yolu güvenli değil.</string>
     <string name="imito_l_a3a86568f895" formatted="false">Geçersiz güncelleme sağlama toplamı.</string>
+    <string name="imito_l_132d774dd979" formatted="false">Görev ödülü</string>
+    <string name="imito_l_3de44497f0de" formatted="false">Bu ödülü al</string>
+    <string name="imito_l_ffba74cf3b46" formatted="false">Kuşan: %s</string>
+    <string name="imito_l_5ae29ade56e1" formatted="false">Şu anda kuşanılan: %s</string>
+    <string name="imito_l_b04bd4bf3023" formatted="false">Yüzük 1</string>
+    <string name="imito_l_248b97e202da" formatted="false">Yüzük 2</string>
+    <string name="imito_l_c563bae91eb0" formatted="false">Biblo 1</string>
+    <string name="imito_l_4595f2acfdf9" formatted="false">Biblo 2</string>
+    <string name="imito_l_bd73f463f89f" formatted="false">Ana el</string>
+    <string name="imito_l_5d154d9c57d0" formatted="false">Yan el</string>
+    <string name="imito_l_ce78afd0e6a2" formatted="false">Öğren</string>
+    <string name="imito_l_dd8d8d2a56ba" formatted="false">Unut</string>
+    <string name="imito_l_1413996f10de" formatted="false">Görev listesi yalnızca görüntüleme</string>
     <string name="imito_l_22250ae7e5d4" formatted="false">Oyun menüsü</string>
     <string name="imito_l_42baa5f7a5b4" formatted="false">Eklentiler</string>
     <string name="imito_l_fec89304c833" formatted="false">Dokunmatik arayüz</string>

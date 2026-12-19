@@ -5,9 +5,10 @@ import com.winlator.xserver.Window;
 /** Counts native Present work queued for the selected game window while in the foreground. */
 public final class NativePresentTrace {
     public static final class Snapshot {
-        public final long[] window, signals;
+        public final long[] window, signals, prior;
 
-        private Snapshot(long[] window, long[] signals) {
+        private Snapshot(long[] window, long[] signals, long[] prior) {
+            this.prior = prior;
             this.window = window;
             this.signals = signals;
         }
@@ -26,6 +27,9 @@ public final class NativePresentTrace {
     private Window selected;
     private boolean resumed;
     private Interval active, latest;
+    // A replacement or resume can leave a zero-frame interval in the final report.
+    // Keep counters only, never a reference to the old window or its contents.
+    private long[] lastWithFrames;
     private long selectionChanges, selectedQueuedTotal, otherQueuedTotal;
     private long selectedStartedTotal, selectedCopiedTotal, selectedSkippedTotal;
     private long noSelectionQueued, idleUnsubscribed, completeUnsubscribed;
@@ -45,7 +49,15 @@ public final class NativePresentTrace {
     }
 
     private void beginInterval(long now) {
-        if (active != null) active.endedAt = now;
+        if (active != null) {
+            active.endedAt = now;
+            if (active.queued > 0) {
+                int reason = !resumed ? 1 : selected == null ? 2 : 3;
+                long finished = active.copied + active.skipped;
+                lastWithFrames = new long[]{1, reason, active.queued, active.started,
+                        active.copied, active.skipped, finished == 0 ? -1 : age(now, active.lastFinished)};
+            }
+        }
         active = resumed && selected != null ? new Interval(now) : null;
         if (active != null) latest = active;
     }
@@ -91,7 +103,9 @@ public final class NativePresentTrace {
     }
 
     public synchronized Snapshot capture(long now) {
-        return new Snapshot(snapshot(now), signals());
+        long[] prior = latest != null && latest.queued == 0 && lastWithFrames != null
+                ? lastWithFrames.clone() : null;
+        return new Snapshot(snapshot(now), signals(), prior);
     }
 
     public synchronized long[] snapshot(long now) {

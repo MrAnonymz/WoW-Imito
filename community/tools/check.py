@@ -88,8 +88,18 @@ def check_preview():
                        check=True)
 
 
+def check_discovery():
+    tests = ("ClientDiscoveryTest", "ForeverDiscoveryTest")
+    with tempfile.TemporaryDirectory() as classes:
+        subprocess.run(["javac", "-encoding", "UTF-8", "-sourcepath", str(JAVA), "-d", classes,
+                        *(str(ROOT / "tests" / (name + ".java")) for name in tests)], check=True)
+        for name in tests:
+            subprocess.run(["java", "-cp", classes, "com.winlator.wowmobile." + name, classes], check=True)
+
+
 if __name__ == "__main__":
     check_git()
     check_sources()
     check_preview()
+    check_discovery()
     print("PASS: file checks, import boundaries, addon packaging and diagnostic preview.")

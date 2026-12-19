@@ -52,6 +52,26 @@ public final class ForeverInstallation {
         return modern;
     }
 
+    /** Resolve explicit picker choices only. Never search another app's sandbox or change files. */
+    public static File manualFolder(File folder, File classicExecutable) throws IOException {
+        if (folder == null || java.nio.file.Files.isSymbolicLink(folder.toPath())) return null;
+        File candidate=folder;
+        if (!looksLike(folder)) {
+            if (classicExecutable.isFile()) return null;
+            if ("Data".equalsIgnoreCase(folder.getName())) {
+                candidate=folder.getParentFile();
+                if (candidate == null || !looksLike(candidate)) return null;
+            } else {
+                candidate=new File(folder,"World of Warcraft");
+                if (!looksLike(candidate)) return null;
+            }
+        }
+        if (java.nio.file.Files.isSymbolicLink(candidate.toPath())) return null;
+        File classic = folder.equals(candidate) ? classicExecutable :
+                com.winlator.wowmobile.PublicClientValidator.executable(candidate);
+        return forSelection(candidate,classic)==null ? null : candidate;
+    }
+
     /** Recognize official data without claiming that an ARM64 download is complete. */
     public static ForeverInstallation inspectExisting(File selected) throws IOException {
         if(selected==null)throw new IOException("Choose the World of Warcraft folder containing .build.info and Data.");

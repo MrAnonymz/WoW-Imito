@@ -311,9 +311,11 @@ public class GuestProgramLauncherComponent extends EnvironmentComponent {
 
         if (wrathrtLaunch) com.winlator.wowmobile.BenchmarkSupport.environment(environment.getContext(), envVars);
         if (wrathrtLaunch) android.util.Log.i("WrathRTStartup", "stage=guest_exec elapsedRealtimeMs=" + android.os.SystemClock.elapsedRealtime());
+        String game = launcher + guestExecutable;
         sequence = new com.winlator.wowmobile.WrathRTGuestSequence(
                 (command, done) -> {
-                    int launched = ProcessHelper.exec(command, envVars, rootDir, done::accept);
+                    EnvVars processEnv = box64GameEnvironment(envVars, wrathrtLaunch && command.equals(game));
+                    int launched = ProcessHelper.exec(command, processEnv, rootDir, done::accept);
                     if (launched > 0 && runtimeStartedCallback != null) runtimeStartedCallback.run();
                     return launched;
                 },
@@ -325,9 +327,18 @@ public class GuestProgramLauncherComponent extends EnvironmentComponent {
             }
             if (terminationCallback != null) terminationCallback.call(status);
         });
-        sequence.start(preparationExecutable == null ? null : launcher + preparationExecutable,
-                launcher + guestExecutable);
+        sequence.start(preparationExecutable == null ? null : launcher + preparationExecutable, game);
         trackPid(sequence.pid());
+    }
+
+    private static EnvVars box64GameEnvironment(EnvVars environment, boolean game) {
+        if (!game) return environment;
+        // The bundled Box64 writes new translations on its clean exit and bounds its own cache.
+        EnvVars result = new EnvVars();
+        result.putAll(environment);
+        if (!result.has("BOX64_DYNACACHE")) result.put("BOX64_DYNACACHE", "1");
+        if (!result.has("BOX64_DYNACACHE_LIMIT")) result.put("BOX64_DYNACACHE_LIMIT", "512");
+        return result;
     }
 
     private void extractBox64File() {

@@ -618,6 +618,10 @@
     <string name="imito_l_6c925412a650" formatted="false">Wybierz używany glif w aktywnym zestawie talentów.</string>
     <string name="imito_l_70d7fac94c14" formatted="false">Dokończ bieżącą czynność przed usunięciem glifu.</string>
     <string name="imito_l_03c628c9e56f" formatted="false">Stuknij glif, który chcesz usunąć.</string>
+    <string name="imito_l_0ec7708c072e" formatted="false">WoW Forever działa, ale okno gry jeszcze się nie pojawiło.</string>
+    <string name="imito_l_acaa955495a1" formatted="false">Instalacja innych dodatków</string>
+    <string name="imito_l_993b5b2c8ad1" formatted="false">Zamknij grę. Rozpakuj dodatek zgodny z wersją klienta do jego folderu Interface/AddOns. Sprawdź ścieżkę Interface/AddOns/MyAddon/MyAddon.toc bez dodatkowego podfolderu. Uruchom grę i włącz dodatek w AddOns na ekranie wyboru postaci.</string>
+    <string name="imito_l_7f1ca1302bb4" formatted="false">W przypadku Forever wyeksportuj cały folder World of Warcraft wraz z .build.info, Data i _forever_ do pamięci współdzielonej. Wybierz go tutaj. Battle.net może wymagać naprawy lub aktualizacji gry.</string>
     <string name="imito_l_94c6a899b2b2" formatted="false">Przygotowywanie gry</string>
     <string name="imito_l_b97afc0fe07c" formatted="false">Pobieranie plików gry</string>
     <string name="imito_l_42738ac2bf50" formatted="false">Sprawdzanie plików gry</string>
@@ -985,6 +989,19 @@
     <string name="imito_l_4d8ff1caecea" formatted="false">Niejednoznaczne nazwy plików klienta.</string>
     <string name="imito_l_975cefb46473" formatted="false">Niebezpieczna ścieżka klienta zawierająca dowiązanie.</string>
     <string name="imito_l_a3a86568f895" formatted="false">Nieprawidłowa suma kontrolna aktualizacji.</string>
+    <string name="imito_l_132d774dd979" formatted="false">Nagroda za zadanie</string>
+    <string name="imito_l_3de44497f0de" formatted="false">Weź tę nagrodę</string>
+    <string name="imito_l_ffba74cf3b46" formatted="false">Załóż: %s</string>
+    <string name="imito_l_5ae29ade56e1" formatted="false">Obecnie założone: %s</string>
+    <string name="imito_l_b04bd4bf3023" formatted="false">Pierścień 1</string>
+    <string name="imito_l_248b97e202da" formatted="false">Pierścień 2</string>
+    <string name="imito_l_c563bae91eb0" formatted="false">Błyskotka 1</string>
+    <string name="imito_l_4595f2acfdf9" formatted="false">Błyskotka 2</string>
+    <string name="imito_l_bd73f463f89f" formatted="false">Główna ręka</string>
+    <string name="imito_l_5d154d9c57d0" formatted="false">Druga ręka</string>
+    <string name="imito_l_ce78afd0e6a2" formatted="false">Naucz</string>
+    <string name="imito_l_dd8d8d2a56ba" formatted="false">Oducz</string>
+    <string name="imito_l_1413996f10de" formatted="false">Lista zadań tylko do odczytu</string>
     <string name="imito_l_22250ae7e5d4" formatted="false">Menu gry</string>
     <string name="imito_l_42baa5f7a5b4" formatted="false">Dodatki</string>
     <string name="imito_l_fec89304c833" formatted="false">Interfejs dotykowy</string>

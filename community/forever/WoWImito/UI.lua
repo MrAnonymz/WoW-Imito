@@ -207,7 +207,11 @@ local MENU = {
         ToggleFriendsFrame(3)
     end },
     { "Talents", "Interface\\Icons\\Ability_Marksmanship", function()
-        levelPanel(SHOW_TALENT_LEVEL, "Talents", ToggleTalentFrame)
+        -- Run the client's own talent key binding: custom clients (CoA) open their
+        -- talent window there, while their ToggleTalentFrame only opens pet talents.
+        levelPanel(SHOW_TALENT_LEVEL, "Talents", function()
+            if RunBinding then RunBinding("TOGGLETALENTS") else ToggleTalentFrame() end
+        end)
     end },
     { "Achievements", "Interface\\Icons\\Achievement_General", function()
         if not CanShowAchievementUI() or not HasCompletedAnyAchievement() then
@@ -783,6 +787,14 @@ function UI:ClipTrackerButtons()
     local left, right = self.tracker:GetLeft(), self.tracker:GetRight()
     if not top or not bottom or not left or not right then return end
     local viewportScale = self.tracker:GetEffectiveScale()
+    -- Display only (option): quest lines, POI numbers and the header ignore taps;
+    -- quest item buttons, quest popup cards and the collapse button stay tappable.
+    local function keeps(frame)
+        if frame == WatchFrameCollapseExpandButton then return true end
+        local name = frame.GetName and frame:GetName()
+        return type(name) == "string" and (string.find(name, "^WatchFrameItem%d+$") or
+            string.find(name, "^WatchFrameAutoQuestPopUp%d+$")) and true or false
+    end
     local function clip(frame)
         if not frame or blocked(frame) or not frame:IsShown() then return end
         local ft, fb, fl, fr = frame:GetTop(), frame:GetBottom(), frame:GetLeft(), frame:GetRight()
@@ -793,7 +805,8 @@ function UI:ClipTrackerButtons()
         -- Stock QuestPOI buttons have scale0.9, unlike their viewport parent.
         local ratio = viewportScale / frameScale
         local ct, cb, cl, cr = top * ratio, bottom * ratio, left * ratio, right * ratio
-        local intersects = self.trackerActive and ft > cb and fb < ct and fr > cl and fl < cr
+        local intersects = (self.trackerActive or (self.trackerShown and keeps(frame))) and
+            ft > cb and fb < ct and fr > cl and fl < cr
         frame:EnableMouse(intersects and true or false)
         if intersects then
             frame:SetHitRectInsets(max(0, cl - fl), max(0, fr - cr), max(0, ft - ct), max(0, cb - fb))
@@ -817,12 +830,16 @@ function UI:UpdateTracker(force)
     if not WatchFrame or self.layingOutTracker then return end
     self:FitTrackerPopups()
     local hasContent = WatchFrameHeader and WatchFrameHeader:IsShown()
-    self.trackerActive = hasContent and WatchFrame:IsShown() or false
+    self.trackerShown = hasContent and WatchFrame:IsShown() or false
+    -- Display only leaves no tracker rect for the router: a drag over the list
+    -- turns the camera and a tap cannot open the Quest Log by accident.
+    self.trackerActive = self.trackerShown and not (E.db and E.db.trackerDisplayOnly) or false
     local height = max(30, 38 - (WatchFrame.nextOffset or 0)) * TRACKER_SCALE
     local viewportHeight = self.tracker:GetHeight()
-    if not force and self.trackerLastActive == self.trackerActive and
+    if not force and self.trackerLastActive == self.trackerActive and self.trackerLastShown == self.trackerShown and
             self.trackerLastHeight == height and self.trackerLastViewport == viewportHeight then return end
     self.trackerLastActive, self.trackerLastHeight, self.trackerLastViewport = self.trackerActive, height, viewportHeight
+    self.trackerLastShown = self.trackerShown
     self.trackerMax = max(0, height - viewportHeight)
     self.trackerSlider:SetMinMaxValues(0, self.trackerMax)
     if self.trackerMax > 0 and self.trackerActive then self.trackerSlider:Show() else self.trackerSlider:Hide() end

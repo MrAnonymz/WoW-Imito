@@ -618,6 +618,10 @@
     <string name="imito_l_6c925412a650" formatted="false">Choose an occupied glyph in your active talent group.</string>
     <string name="imito_l_70d7fac94c14" formatted="false">Finish the current action before removing a glyph.</string>
     <string name="imito_l_03c628c9e56f" formatted="false">Tap the glyph you want to remove.</string>
+    <string name="imito_l_0ec7708c072e" formatted="false">WoW Forever is running, but no game window has appeared.</string>
+    <string name="imito_l_acaa955495a1" formatted="false">Install other add-ons</string>
+    <string name="imito_l_993b5b2c8ad1" formatted="false">Exit the game. Unzip an add-on for your client version into that client\'s Interface/AddOns folder. Check for Interface/AddOns/MyAddon/MyAddon.toc without an extra folder. Restart the game and enable it under AddOns on the character screen.</string>
+    <string name="imito_l_7f1ca1302bb4" formatted="false">For Forever, export the whole World of Warcraft folder to shared storage, including .build.info, Data and _forever_. Choose that folder here. Battle.net may need to repair or update it.</string>
     <string name="imito_l_94c6a899b2b2" formatted="false">Preparing your game</string>
     <string name="imito_l_b97afc0fe07c" formatted="false">Downloading game files</string>
     <string name="imito_l_42738ac2bf50" formatted="false">Checking game files</string>
@@ -985,6 +989,19 @@
     <string name="imito_l_4d8ff1caecea" formatted="false">Ambiguous client file names.</string>
     <string name="imito_l_975cefb46473" formatted="false">Unsafe linked client path.</string>
     <string name="imito_l_a3a86568f895" formatted="false">Invalid update checksum.</string>
+    <string name="imito_l_132d774dd979" formatted="false">Quest reward</string>
+    <string name="imito_l_3de44497f0de" formatted="false">Take this reward</string>
+    <string name="imito_l_ffba74cf3b46" formatted="false">Equip: %s</string>
+    <string name="imito_l_5ae29ade56e1" formatted="false">Currently equipped: %s</string>
+    <string name="imito_l_b04bd4bf3023" formatted="false">Ring 1</string>
+    <string name="imito_l_248b97e202da" formatted="false">Ring 2</string>
+    <string name="imito_l_c563bae91eb0" formatted="false">Trinket 1</string>
+    <string name="imito_l_4595f2acfdf9" formatted="false">Trinket 2</string>
+    <string name="imito_l_bd73f463f89f" formatted="false">Main hand</string>
+    <string name="imito_l_5d154d9c57d0" formatted="false">Off hand</string>
+    <string name="imito_l_ce78afd0e6a2" formatted="false">Learn</string>
+    <string name="imito_l_dd8d8d2a56ba" formatted="false">Unlearn</string>
+    <string name="imito_l_1413996f10de" formatted="false">Quest list: display only</string>
     <string name="imito_l_22250ae7e5d4" formatted="false">Game Menu</string>
     <string name="imito_l_42baa5f7a5b4" formatted="false">AddOns</string>
     <string name="imito_l_fec89304c833" formatted="false">Touch UI</string>

@@ -618,6 +618,10 @@
     <string name="imito_l_6c925412a650" formatted="false">Elige un glifo colocado en tu configuración de talentos activa.</string>
     <string name="imito_l_70d7fac94c14" formatted="false">Termina la acción actual antes de quitar un glifo.</string>
     <string name="imito_l_03c628c9e56f" formatted="false">Toca el glifo que quieres quitar.</string>
+    <string name="imito_l_0ec7708c072e" formatted="false">WoW Forever se está ejecutando, pero aún no aparece la ventana del juego.</string>
+    <string name="imito_l_acaa955495a1" formatted="false">Instalar otros complementos</string>
+    <string name="imito_l_993b5b2c8ad1" formatted="false">Cierra el juego. Descomprime un complemento compatible con tu versión en la carpeta Interface/AddOns de ese cliente. Comprueba que la ruta sea Interface/AddOns/MyAddon/MyAddon.toc sin otra carpeta intermedia. Reinicia el juego y actívalo en AddOns en la selección de personaje.</string>
+    <string name="imito_l_7f1ca1302bb4" formatted="false">Para Forever, exporta la carpeta World of Warcraft completa al almacenamiento compartido, incluidos .build.info, Data y _forever_. Selecciona aquí esa carpeta. Puede que Battle.net tenga que reparar o actualizar el juego.</string>
     <string name="imito_l_94c6a899b2b2" formatted="false">Preparando tu juego</string>
     <string name="imito_l_b97afc0fe07c" formatted="false">Descargando archivos del juego</string>
     <string name="imito_l_42738ac2bf50" formatted="false">Comprobando archivos del juego</string>
@@ -985,6 +989,19 @@
     <string name="imito_l_4d8ff1caecea" formatted="false">Nombres de archivos del cliente ambiguos.</string>
     <string name="imito_l_975cefb46473" formatted="false">Ruta del cliente con enlace no seguro.</string>
     <string name="imito_l_a3a86568f895" formatted="false">Suma de comprobación de la actualización no válida.</string>
+    <string name="imito_l_132d774dd979" formatted="false">Recompensa de misión</string>
+    <string name="imito_l_3de44497f0de" formatted="false">Elegir esta recompensa</string>
+    <string name="imito_l_ffba74cf3b46" formatted="false">Equipar: %s</string>
+    <string name="imito_l_5ae29ade56e1" formatted="false">Equipado actualmente: %s</string>
+    <string name="imito_l_b04bd4bf3023" formatted="false">Anillo 1</string>
+    <string name="imito_l_248b97e202da" formatted="false">Anillo 2</string>
+    <string name="imito_l_c563bae91eb0" formatted="false">Abalorio 1</string>
+    <string name="imito_l_4595f2acfdf9" formatted="false">Abalorio 2</string>
+    <string name="imito_l_bd73f463f89f" formatted="false">Mano derecha</string>
+    <string name="imito_l_5d154d9c57d0" formatted="false">Mano izquierda</string>
+    <string name="imito_l_ce78afd0e6a2" formatted="false">Aprender</string>
+    <string name="imito_l_dd8d8d2a56ba" formatted="false">Desaprender</string>
+    <string name="imito_l_1413996f10de" formatted="false">Lista de misiones solo lectura</string>
     <string name="imito_l_22250ae7e5d4" formatted="false">Menú del juego</string>
     <string name="imito_l_42baa5f7a5b4" formatted="false">Complementos</string>
     <string name="imito_l_fec89304c833" formatted="false">Interfaz táctil</string>

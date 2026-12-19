@@ -30,6 +30,7 @@ DualDisplay.lua
 Inventory.lua
 ItemDelete.lua
 ItemDetails.lua
+CoATalents.lua
 Glyphs.lua
 Map.lua
 Video.lua

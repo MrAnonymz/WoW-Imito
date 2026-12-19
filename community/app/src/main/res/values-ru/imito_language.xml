@@ -618,6 +618,10 @@
     <string name="imito_l_6c925412a650" formatted="false">Выбери установленный символ в активном наборе талантов.</string>
     <string name="imito_l_70d7fac94c14" formatted="false">Заверши текущее действие, прежде чем удалять символ.</string>
     <string name="imito_l_03c628c9e56f" formatted="false">Коснись символа, который хочешь удалить.</string>
+    <string name="imito_l_0ec7708c072e" formatted="false">WoW Forever запущен, но окно игры пока не появилось.</string>
+    <string name="imito_l_acaa955495a1" formatted="false">Установка других аддонов</string>
+    <string name="imito_l_993b5b2c8ad1" formatted="false">Закройте игру. Распакуйте аддон для вашей версии клиента в его папку Interface/AddOns. Проверьте путь Interface/AddOns/MyAddon/MyAddon.toc без лишней подпапки. Запустите игру и включите аддон в меню AddOns на экране выбора персонажа.</string>
+    <string name="imito_l_7f1ca1302bb4" formatted="false">Для Forever экспортируйте всю папку World of Warcraft с .build.info, Data и _forever_ в общее хранилище. Выберите её здесь. Battle.net может потребоваться восстановить или обновить игру.</string>
     <string name="imito_l_94c6a899b2b2" formatted="false">Подготовка игры</string>
     <string name="imito_l_b97afc0fe07c" formatted="false">Загрузка файлов игры</string>
     <string name="imito_l_42738ac2bf50" formatted="false">Проверка файлов игры</string>
@@ -985,6 +989,19 @@
     <string name="imito_l_4d8ff1caecea" formatted="false">Неоднозначные имена файлов клиента.</string>
     <string name="imito_l_975cefb46473" formatted="false">Небезопасный путь клиента с символической ссылкой.</string>
     <string name="imito_l_a3a86568f895" formatted="false">Недопустимая контрольная сумма обновления.</string>
+    <string name="imito_l_132d774dd979" formatted="false">Награда за задание</string>
+    <string name="imito_l_3de44497f0de" formatted="false">Взять эту награду</string>
+    <string name="imito_l_ffba74cf3b46" formatted="false">Надеть: %s</string>
+    <string name="imito_l_5ae29ade56e1" formatted="false">Сейчас надето: %s</string>
+    <string name="imito_l_b04bd4bf3023" formatted="false">Кольцо 1</string>
+    <string name="imito_l_248b97e202da" formatted="false">Кольцо 2</string>
+    <string name="imito_l_c563bae91eb0" formatted="false">Аксессуар 1</string>
+    <string name="imito_l_4595f2acfdf9" formatted="false">Аксессуар 2</string>
+    <string name="imito_l_bd73f463f89f" formatted="false">Правая рука</string>
+    <string name="imito_l_5d154d9c57d0" formatted="false">Левая рука</string>
+    <string name="imito_l_ce78afd0e6a2" formatted="false">Изучить</string>
+    <string name="imito_l_dd8d8d2a56ba" formatted="false">Разучить</string>
+    <string name="imito_l_1413996f10de" formatted="false">Список заданий только для чтения</string>
     <string name="imito_l_22250ae7e5d4" formatted="false">Меню игры</string>
     <string name="imito_l_42baa5f7a5b4" formatted="false">Модификации</string>
     <string name="imito_l_fec89304c833" formatted="false">Сенсорный интерфейс</string>

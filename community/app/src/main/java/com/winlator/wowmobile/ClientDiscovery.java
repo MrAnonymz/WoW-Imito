@@ -31,6 +31,12 @@ public final class ClientDiscovery {
     }
     public static Result refresh(List<File> roots,List<File> saved,List<File> foreverSaved,
                                  Validator validator,Validator foreverValidator,BooleanSupplier cancelled) {
+        return refresh(roots,saved,foreverSaved,validator,foreverValidator,cancelled,false);
+    }
+    private static final int AUTO_MAX_NODES=4096, AUTO_MAX_DEPTH=5;
+    private static final long AUTO_MAX_MS=4000L;
+    static Result refresh(List<File> roots,List<File> saved,List<File> foreverSaved,
+                          Validator validator,Validator foreverValidator,BooleanSupplier cancelled,boolean automatic) {
         Map<String,Boolean> checked=new HashMap<>();
         Validator once=root->{
             String path=root.getCanonicalPath();
@@ -78,7 +84,9 @@ public final class ClientDiscovery {
                 (isModern ? result.foreverInstallations : result.clients).add(canonical);
             }catch(IOException|SecurityException unavailable){}
         }
-        Result discovered=scan(roots,once,modern,cancelled,Integer.MAX_VALUE,Integer.MAX_VALUE,Long.MAX_VALUE);
+        Result discovered=automatic
+                ?scan(roots,once,modern,cancelled,AUTO_MAX_NODES,AUTO_MAX_DEPTH,AUTO_MAX_MS,true)
+                :scan(roots,once,modern,cancelled,Integer.MAX_VALUE,Integer.MAX_VALUE,Long.MAX_VALUE);
         result.limited|=discovered.limited;result.visited=discovered.visited;
         for(File path:discovered.clients) {
             if(added.contains(path.getPath()))continue;
@@ -96,6 +104,10 @@ public final class ClientDiscovery {
         return scan(roots,validator,null,cancelled,maxNodes,maxDepth,maxMs);
     }
     static Result scan(List<File> roots,Validator validator,Validator foreverValidator,BooleanSupplier cancelled,int maxNodes,int maxDepth,long maxMs) {
+        return scan(roots,validator,foreverValidator,cancelled,maxNodes,maxDepth,maxMs,false);
+    }
+    private static Result scan(List<File> roots,Validator validator,Validator foreverValidator,BooleanSupplier cancelled,
+                               int maxNodes,int maxDepth,long maxMs,boolean automatic) {
         Result result=new Result(); ArrayDeque<Entry> queue=new ArrayDeque<>(); Set<String> seen=new HashSet<>();
         long start=System.nanoTime();
         for(File root:roots) if(root!=null)queue.add(new Entry(root,0));
@@ -119,6 +131,9 @@ public final class ClientDiscovery {
                         if(name.equals(".build.info"))buildInfo|=Files.isRegularFile(path,LinkOption.NOFOLLOW_LINKS);
                         if(Files.isDirectory(path,LinkOption.NOFOLLOW_LINKS)) {
                             if(name.equals("data"))data=true;
+                            if(automatic && (name.startsWith(".") || name.equals("node_modules") || name.equals("__pycache__") || children.size()>=maxNodes)){
+                                result.limited=true;continue;
+                            }
                             if(!(androidRoot && (name.equals("data") || name.equals("obb"))) && !name.equals("system volume information") &&
                                     !name.equals("$recycle.bin") && !name.equals("lost.dir") && children.size()<maxNodes)
                                 children.add(path.toFile());

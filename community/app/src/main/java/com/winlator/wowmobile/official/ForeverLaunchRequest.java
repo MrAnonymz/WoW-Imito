@@ -7,6 +7,7 @@ public final class ForeverLaunchRequest {
     public static final String COMMAND = "--exec=launch WoWF";
     private static final int MAX_ATTEMPTS = 3;
     private static final long RETRY_DELAY_MS = 10000;
+    private static final long VIEWPORT_WAIT_MS = 60000;
 
     @FunctionalInterface
     public interface Dispatch { boolean send() throws IOException; }
@@ -14,6 +15,7 @@ public final class ForeverLaunchRequest {
     private boolean dispatched, gameSeen, downloadPaused;
     private long sentAt;
     private long initialRequestAt = -1;
+    private long gameObservedAt = -1;
     private int failedAttempts;
     private long retryAt;
     private final boolean automatic;
@@ -64,6 +66,12 @@ public final class ForeverLaunchRequest {
 
     public synchronized void gameSeen() { gameSeen = true; }
 
+    synchronized boolean gameWithoutViewport(Boolean running, boolean visible, long now) {
+        if (visible || Boolean.FALSE.equals(running)) gameObservedAt = -1;
+        else if (Boolean.TRUE.equals(running) && gameObservedAt < 0) gameObservedAt = now;
+        return gameObservedAt >= 0 && now - gameObservedAt >= VIEWPORT_WAIT_MS;
+    }
+
     /** Delegate playable installs to Battle.net; this does not mark an update complete. */
     public static boolean canRequest(ForeverProgress state) {
         if (state == null || !state.signedIn || state.loginForm || state.failed || !state.playable)
@@ -74,7 +82,7 @@ public final class ForeverLaunchRequest {
     }
 
     public synchronized boolean awaitingGame(long now) {
-        return dispatched && !gameSeen && now >= sentAt && now - sentAt < 60000;
+        return dispatched && !gameSeen && now >= sentAt && now - sentAt < VIEWPORT_WAIT_MS;
     }
 
     public synchronized boolean unanswered(long now) {

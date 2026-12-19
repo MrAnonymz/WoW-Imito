@@ -285,10 +285,13 @@ public class GLRenderer implements GLSurfaceView.Renderer, WindowManager.OnWindo
 
     protected void drawFrame() {
         if (viewportNeedsUpdate) {
-            if (fullscreen) {
-                GLES20.glViewport(0, 0, surfaceWidth, surfaceHeight);
-            }
-            else GLES20.glViewport(viewTransformation.viewOffsetX, viewTransformation.viewOffsetY, viewTransformation.viewWidth, viewTransformation.viewHeight);
+            int x = fullscreen ? 0 : viewTransformation.viewOffsetX;
+            int y = fullscreen ? 0 : viewTransformation.viewOffsetY;
+            int width = fullscreen ? surfaceWidth : viewTransformation.viewWidth;
+            int height = fullscreen ? surfaceHeight : viewTransformation.viewHeight;
+            GLES20.glViewport(x, y, width, height);
+            if (wrathrtViewportEnabled && applicationViewportSelector == null && selectedWrathRTViewport != null)
+                GameRuntimeEvidence.classicHostViewport(viewportEvidenceGeneration, x, y, width, height, surfaceWidth, surfaceHeight);
             viewportNeedsUpdate = false;
         }
 
@@ -437,12 +440,12 @@ public class GLRenderer implements GLSurfaceView.Renderer, WindowManager.OnWindo
 
         try (XLock lock = xServer.lock(XServer.Lockable.DRAWABLE_MANAGER)) {
             int first = 0;
-            // The official game surface can entirely cover Battle.net and its
-            // decorated parents. Those pixels contribute nothing to the final
-            // frame. Keep every overlay above it, and retain the original path
-            // for legacy sessions, transparent windows and translated/zoomed views.
-            if (applicationViewportSelector != null && selectedApplicationViewport != null &&
-                    selectedApplicationViewport.isSurface() && !screenOffsetYRelativeToCursor && magnifierZoom == 1.0f) {
+            // A presented game can cover the Wine desktop and its decorated
+            // parents. Keep the windows above it, including transparent overlays.
+            boolean coveredGameViewport = applicationViewportSelector != null
+                    ? selectedApplicationViewport != null && selectedApplicationViewport.isSurface()
+                    : selectedWrathRTViewport != null && selectedWrathRTViewport.hasPresentedFrame();
+            if (coveredGameViewport && !screenOffsetYRelativeToCursor && magnifierZoom == 1.0f) {
                 for (int i = renderableWindows.size() - 1; i >= 0; i--) {
                     RenderableWindow candidate = renderableWindows.get(i);
                     if (candidate.transparent || candidate.content.isOffscreenStorage()) continue;
@@ -545,6 +548,8 @@ public class GLRenderer implements GLSurfaceView.Renderer, WindowManager.OnWindo
                 Window game = findPresentedWrathRTSurface(preferredSurface);
                 if (game == null) game = findPresentedWrathRTSurface(selectedWrathRTViewport);
                 if (game == null) game = findWrathRTSurface(xServer.windowManager.rootWindow);
+                // A new game surface can take over without changing desktop-sized bounds.
+                if (game != null && game != selectedWrathRTViewport) viewportNeedsUpdate = true;
                 selectedWrathRTViewport = game;
                 if (game != null) {
                     Window displayed = game.getSceneWindow();

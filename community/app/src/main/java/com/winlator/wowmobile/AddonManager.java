@@ -64,7 +64,11 @@ final class AddonManager {
                 activity.runOnUiThread(() -> message(activity, "Addon choices saved. Selected bundles will be prepared when you next press Play."));
             } catch (Exception error) { activity.runOnUiThread(() -> message(activity, "Could not finish updating addon choices. Check storage access and try again.")); }
         }));
+        builder.setNeutralButton("Install other add-ons",null);
         AlertDialog dialog=builder.create(); dialog.show(); LauncherOptions.size(dialog);
+        // Keep this dialog and the user's unapplied bundle choices open behind the instructions.
+        dialog.getButton(AlertDialog.BUTTON_NEUTRAL).setOnClickListener(v -> message(activity,
+                "Exit the game. Unzip an add-on for your client version into that client's Interface/AddOns folder. Check for Interface/AddOns/MyAddon/MyAddon.toc without an extra folder. Restart the game and enable it under AddOns on the character screen."));
     }
     private static void message(Activity activity, String text) {
         if (activity.isFinishing() || activity.isDestroyed()) return;

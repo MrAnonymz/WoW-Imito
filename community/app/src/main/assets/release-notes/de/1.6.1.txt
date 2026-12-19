@@ -1,0 +1,6 @@
+# WoW Imito 1.6.1
+
+- Forever kann einen exportierten Spielordner verwenden. Der Launcher erkennt überlappende Spielfenster und meldet, wenn noch kein Fenster erschienen ist.
+- Touch UI bietet Gegenstandsvergleiche, eine Talentvorschau für CoA und eine Option zur Questverfolgung. Bei unlesbaren ersten Bildern wird das Joystick-Signal erneut geprüft.
+- Downloads für Triumvirate, Mauseingaben nach dem Öffnen des Chats und die Auflösungswahl wurden korrigiert. Die automatische Suche ist kürzer. Die manuelle Suche prüft weiter tiefe Ordner.
+- Box64 kann übersetzten Code nach einem regulären Spielende wiederverwenden. Berichte enthalten mehr Details zu Hängern und unerwarteten Abbrüchen.

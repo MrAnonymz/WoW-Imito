@@ -21,11 +21,15 @@ public final class ForeverWindowLayout {
         return Math.max(0, Math.min(canvasHeight - viewportHeight, requested));
     }
 
-    public static WrathRTRenderArea content(int x, int y, int width, int height, boolean game) {
+    public static WrathRTRenderArea content(int x, int y, int width, int height, boolean fullWindow) {
         // Battle.net draws its own minimize/close controls in the first 24 pixels.
         // Imito owns session lifetime; keep those controls outside both image and hit area.
-        int title = game ? 0 : Math.min(LAUNCHER_TITLE_HEIGHT, height - 1);
+        int title = fullWindow ? 0 : Math.min(LAUNCHER_TITLE_HEIGHT, height - 1);
         return new WrathRTRenderArea(x, y + title, width, height - title);
+    }
+
+    static int clampOrigin(int position, int size, int start, int end) {
+        return Math.max(start, Math.min(position, end - size));
     }
 
     public static int canvasHeight(int viewportWidth, int viewportHeight,

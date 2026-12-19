@@ -1,0 +1,6 @@
+# WoW Imito 1.6.1
+
+- Forever puede utilizar una carpeta del juego exportada. El lanzador gestiona las ventanas superpuestas y avisa si aún no aparece la ventana del juego.
+- Touch UI incorpora comparación de objetos, vista previa de talentos para CoA y una opción para el seguimiento de misiones. Si los primeros fotogramas son ilegibles, vuelve a comprobar la señal del joystick.
+- Corregimos la descarga de Triumvirate, el uso del ratón tras abrir el chat y la selección de resolución. La búsqueda automática es más breve. La manual sigue revisando las carpetas más profundas.
+- Box64 puede reutilizar el código traducido después de salir del juego normalmente. Los informes incluyen más detalles sobre bloqueos y cierres inesperados.

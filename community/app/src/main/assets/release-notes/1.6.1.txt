@@ -1,0 +1,6 @@
+# WoW Imito 1.6.1
+
+- Forever can reuse an exported game folder. The launcher handles overlapping game windows and shows when no window has appeared.
+- Touch UI adds item comparisons, a talent preview for CoA and a tracker option. It also checks for the joystick signal when the first frames are unreadable.
+- Fixed Triumvirate downloads, mouse input after opening chat and resolution selection. Automatic client searches are shorter. Manual searches still check deeper folders.
+- Box64 can reuse translated code after a clean exit. Reports include more detail about freezes and unexpected exits.

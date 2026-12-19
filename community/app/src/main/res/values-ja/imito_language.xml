@@ -618,6 +618,10 @@
     <string name="imito_l_6c925412a650" formatted="false">現在のタレント構成で使用中のグリフを選んでください。</string>
     <string name="imito_l_70d7fac94c14" formatted="false">現在の操作を完了してからグリフを解除してください。</string>
     <string name="imito_l_03c628c9e56f" formatted="false">解除したいグリフをタップしてください。</string>
+    <string name="imito_l_0ec7708c072e" formatted="false">WoW Forever は起動していますが、ゲーム画面がまだ表示されていません。</string>
+    <string name="imito_l_acaa955495a1" formatted="false">他のアドオンを導入</string>
+    <string name="imito_l_993b5b2c8ad1" formatted="false">ゲームを終了し、クライアントのバージョンに合うアドオンをそのクライアントの Interface/AddOns に展開します。余分なフォルダーを挟まず、Interface/AddOns/MyAddon/MyAddon.toc になるようにします。ゲームを再起動し、キャラクター選択画面の AddOns から有効にします。</string>
+    <string name="imito_l_7f1ca1302bb4" formatted="false">Forever の場合、.build.info、Data、_forever_ を含む World of Warcraft フォルダー全体を共有ストレージに書き出し、ここで選択します。Battle.net で修復や更新が必要な場合があります。</string>
     <string name="imito_l_94c6a899b2b2" formatted="false">ゲームを準備中</string>
     <string name="imito_l_b97afc0fe07c" formatted="false">ゲームファイルをダウンロード中</string>
     <string name="imito_l_42738ac2bf50" formatted="false">ゲームファイルを確認中</string>
@@ -985,6 +989,19 @@
     <string name="imito_l_4d8ff1caecea" formatted="false">クライアントのファイル名を一意に識別できません。</string>
     <string name="imito_l_975cefb46473" formatted="false">クライアントのリンク先パスが安全ではありません。</string>
     <string name="imito_l_a3a86568f895" formatted="false">更新チェックサムが無効です。</string>
+    <string name="imito_l_132d774dd979" formatted="false">クエスト報酬</string>
+    <string name="imito_l_3de44497f0de" formatted="false">この報酬を受け取る</string>
+    <string name="imito_l_ffba74cf3b46" formatted="false">装備：%s</string>
+    <string name="imito_l_5ae29ade56e1" formatted="false">現在の装備：%s</string>
+    <string name="imito_l_b04bd4bf3023" formatted="false">指輪1</string>
+    <string name="imito_l_248b97e202da" formatted="false">指輪2</string>
+    <string name="imito_l_c563bae91eb0" formatted="false">装身具1</string>
+    <string name="imito_l_4595f2acfdf9" formatted="false">装身具2</string>
+    <string name="imito_l_bd73f463f89f" formatted="false">メインハンド</string>
+    <string name="imito_l_5d154d9c57d0" formatted="false">オフハンド</string>
+    <string name="imito_l_ce78afd0e6a2" formatted="false">習得</string>
+    <string name="imito_l_dd8d8d2a56ba" formatted="false">習得解除</string>
+    <string name="imito_l_1413996f10de" formatted="false">クエスト一覧は表示のみ</string>
     <string name="imito_l_22250ae7e5d4" formatted="false">ゲームメニュー</string>
     <string name="imito_l_42baa5f7a5b4" formatted="false">アドオン</string>
     <string name="imito_l_fec89304c833" formatted="false">タッチUI</string>
