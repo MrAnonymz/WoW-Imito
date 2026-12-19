@@ -57,7 +57,8 @@ extern void reportSwapchainStartup(JMethods* methods, int stage, VkResult result
 extern void getWindowExtent(JMethods* jmethods, int windowId, VkExtent2D* extent);
 extern int getSurfaceMinImageCount();
 
-extern XWindowSwapchain* XWindowSwapchain_create(VkPhysicalDevice physical, VkDevice device, uint32_t graphicsQueueIndex, VkSwapchainCreateInfoKHR* swapchainInfo, JMethods* jmethods, int windowId, bool linearDma);
+extern XWindowSwapchain* XWindowSwapchain_create(VkPhysicalDevice physical, VkDevice device, uint32_t graphicsQueueIndex,
+        VkSwapchainCreateInfoKHR* swapchainInfo, JMethods* jmethods, int windowId, bool linearDma, jobject windowSnapshot, VkResult* result);
 extern void XWindowSwapchain_destroy(VkDevice device, XWindowSwapchain* swapchain);
 extern VkResult XWindowSwapchain_acquireNextImage(XWindowSwapchain* swapchain, uint64_t timeout, VkSemaphore signalSemaphore, VkFence fence, uint32_t* imageIndex);
 extern VkResult XWindowSwapchain_presentImage(XWindowSwapchain* swapchain, uint32_t index);

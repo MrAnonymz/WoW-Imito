@@ -285,10 +285,13 @@ public class GLRenderer implements GLSurfaceView.Renderer, WindowManager.OnWindo
 
     protected void drawFrame() {
         if (viewportNeedsUpdate) {
-            if (fullscreen) {
-                GLES20.glViewport(0, 0, surfaceWidth, surfaceHeight);
-            }
-            else GLES20.glViewport(viewTransformation.viewOffsetX, viewTransformation.viewOffsetY, viewTransformation.viewWidth, viewTransformation.viewHeight);
+            int x = fullscreen ? 0 : viewTransformation.viewOffsetX;
+            int y = fullscreen ? 0 : viewTransformation.viewOffsetY;
+            int width = fullscreen ? surfaceWidth : viewTransformation.viewWidth;
+            int height = fullscreen ? surfaceHeight : viewTransformation.viewHeight;
+            GLES20.glViewport(x, y, width, height);
+            if (wrathrtViewportEnabled && applicationViewportSelector == null && selectedWrathRTViewport != null)
+                GameRuntimeEvidence.classicHostViewport(viewportEvidenceGeneration, x, y, width, height, surfaceWidth, surfaceHeight);
             viewportNeedsUpdate = false;
         }
 
@@ -345,7 +348,11 @@ public class GLRenderer implements GLSurfaceView.Renderer, WindowManager.OnWindo
         Window selected = selectedApplicationViewport;
         if (applicationViewportSelector != null) {
             boolean firstFrame = window.takeNewNativeSurface();
-            if (window != selected && window.isSurface() && applicationViewportSelector.test(window)) {
+            if (window == selected && firstFrame) {
+                // A mapped wrapper can be selected before any pixels arrive.
+                // Clear a pending no-frame recovery offer on its first Present.
+                queueSceneUpdate();
+            } else if (window != selected && window.isSurface() && applicationViewportSelector.test(window)) {
                 int priority = selected == null ? 1 : applicationViewportOrder.compare(window, selected);
                 // On a tie the scene walk chooses the topmost mapped surface. A
                 // same-size replacement can become eligible only at its first Present.
@@ -437,12 +444,12 @@ public class GLRenderer implements GLSurfaceView.Renderer, WindowManager.OnWindo
 
         try (XLock lock = xServer.lock(XServer.Lockable.DRAWABLE_MANAGER)) {
             int first = 0;
-            // The official game surface can entirely cover Battle.net and its
-            // decorated parents. Those pixels contribute nothing to the final
-            // frame. Keep every overlay above it, and retain the original path
-            // for legacy sessions, transparent windows and translated/zoomed views.
-            if (applicationViewportSelector != null && selectedApplicationViewport != null &&
-                    selectedApplicationViewport.isSurface() && !screenOffsetYRelativeToCursor && magnifierZoom == 1.0f) {
+            // A presented game can cover the Wine desktop and its decorated
+            // parents. Keep the windows above it, including transparent overlays.
+            boolean coveredGameViewport = applicationViewportSelector != null
+                    ? selectedApplicationViewport != null && selectedApplicationViewport.isSurface()
+                    : selectedWrathRTViewport != null && selectedWrathRTViewport.hasPresentedFrame();
+            if (coveredGameViewport && !screenOffsetYRelativeToCursor && magnifierZoom == 1.0f) {
                 for (int i = renderableWindows.size() - 1; i >= 0; i--) {
                     RenderableWindow candidate = renderableWindows.get(i);
                     if (candidate.transparent || candidate.content.isOffscreenStorage()) continue;
@@ -532,7 +539,6 @@ public class GLRenderer implements GLSurfaceView.Renderer, WindowManager.OnWindo
     private void updateScene(Window preferredSurface) {
         try (XLock lock = xServer.lock(XServer.Lockable.WINDOW_MANAGER, XServer.Lockable.DRAWABLE_MANAGER)) {
             renderableWindows.clear();
-            collectRenderableWindows(xServer.windowManager.rootWindow, xServer.windowManager.rootWindow.getX(), xServer.windowManager.rootWindow.getY());
             if (applicationViewportSelector != null) {
                 Window application = findApplicationViewport(xServer.windowManager.rootWindow);
                 boolean cleared = selectedApplicationViewport != null && application == null;
@@ -545,6 +551,8 @@ public class GLRenderer implements GLSurfaceView.Renderer, WindowManager.OnWindo
                 Window game = findPresentedWrathRTSurface(preferredSurface);
                 if (game == null) game = findPresentedWrathRTSurface(selectedWrathRTViewport);
                 if (game == null) game = findWrathRTSurface(xServer.windowManager.rootWindow);
+                // A new game surface can take over without changing desktop-sized bounds.
+                if (game != null && game != selectedWrathRTViewport) viewportNeedsUpdate = true;
                 selectedWrathRTViewport = game;
                 if (game != null) {
                     Window displayed = game.getSceneWindow();
@@ -552,6 +560,7 @@ public class GLRenderer implements GLSurfaceView.Renderer, WindowManager.OnWindo
                             displayed.getWidth(), displayed.getHeight()));
                 }
             }
+            collectRenderableWindows(xServer.windowManager.rootWindow, xServer.windowManager.rootWindow.getX(), xServer.windowManager.rootWindow.getY());
             recordViewportState(1);
         }
     }
@@ -671,7 +680,11 @@ public class GLRenderer implements GLSurfaceView.Renderer, WindowManager.OnWindo
         if (displayed == null || displayed.getWidth() < 640 || displayed.getHeight() < 360) return false;
         for (Window owner = window; owner != null; owner = owner.getParent()) {
             String name = owner.getClassName();
-            if (!name.isEmpty()) return GameFolder.isGameExecutable(name);
+            if (name.isEmpty()) continue;
+            if (GameFolder.isGameExecutable(name)) return true;
+            // A Wine render child can carry its own non-executable class.
+            // Never inherit through another process or a property-only helper.
+            if (!window.hasPresentedFrame() || name.toLowerCase(java.util.Locale.ROOT).contains(".exe")) return false;
         }
         return false;
     }
@@ -723,12 +736,31 @@ public class GLRenderer implements GLSurfaceView.Renderer, WindowManager.OnWindo
         if (listener != null) xServerView.post(() -> listener.accept(area));
     }
 
+    // A replacement may cover the live swapchain before its first Present.
+    // Skip only an opaque, unpainted native sibling of the same game. Its
+    // first Present schedules a new scene, even for identical bounds.
+    private boolean coversLiveApplication(Window pending, Window live) {
+        if (live == null || live == pending || !live.hasPresentedFrame() ||
+                pending.getParent() != live.getParent() || pending.getParent() == xServer.windowManager.rootWindow ||
+                pending.getParent().isDesktopWindow() || pending.hasPresentedFrame() || !pending.isSurface() ||
+                pending.getChildCount() != 0 || pending.getType() != Window.Type.NORMAL || pending.getTransientFor() != 0 ||
+                pending.getSceneWindow() != pending || applicationViewportSelector == null ||
+                !applicationViewportSelector.test(pending) || applicationViewportOrder.compare(pending, live) >= 0)
+            return false;
+        int dx = live.getRootX() - pending.getRootX(), dy = live.getRootY() - pending.getRootY();
+        return dx >= 0 && dy >= 0 && dx + live.getWidth() <= pending.getWidth()
+                && dy + live.getHeight() <= pending.getHeight();
+    }
+
     private void collectRenderableWindows(Window window, int x, int y) {
         if (!window.isRenderable()) return;
         if (window != xServer.windowManager.rootWindow && window.attributes.isViewable()) {
             Window parent = window.getParent();
             boolean transparent = window.attributes.isTransparent() || parent.attributes.isTransparent() || parent.isLayered() || window.isLayered();
 
+            boolean pending = !transparent && coversLiveApplication(window, selectedApplicationViewport);
+            window.setWaitingForFirstPaint(pending);
+            if (pending) return; // Only a leaf can be pending.
             if (forceWindowsFullscreen) {
                 short width = window.getWidth();
                 short height = window.getHeight();

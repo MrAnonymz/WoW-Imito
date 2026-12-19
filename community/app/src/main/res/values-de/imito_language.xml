@@ -618,6 +618,17 @@
     <string name="imito_l_6c925412a650" formatted="false">Wähle eine eingesetzte Glyphe in deiner aktiven Talentverteilung.</string>
     <string name="imito_l_70d7fac94c14" formatted="false">Schließe die aktuelle Aktion ab, bevor du eine Glyphe entfernst.</string>
     <string name="imito_l_03c628c9e56f" formatted="false">Tippe auf die Glyphe, die du entfernen möchtest.</string>
+    <string name="imito_l_0ec7708c072e" formatted="false">WoW Forever läuft, aber das Spielfenster ist noch nicht erschienen.</string>
+    <string name="imito_l_acaa955495a1" formatted="false">Weitere Add-ons installieren</string>
+    <string name="imito_l_993b5b2c8ad1" formatted="false">Beende das Spiel. Entpacke ein Add-on für deine Spielversion im Ordner Interface/AddOns des Clients. Prüfe den Pfad Interface/AddOns/MyAddon/MyAddon.toc auf zusätzliche Unterordner. Starte das Spiel neu und aktiviere das Add-on in der Charakterauswahl unter AddOns.</string>
+    <string name="imito_l_7f1ca1302bb4" formatted="false">Exportiere für Forever den ganzen Ordner World of Warcraft mit .build.info, Data und _forever_ in den gemeinsamen Speicher. Wähle ihn hier aus. Battle.net muss die Installation eventuell reparieren oder aktualisieren.</string>
+    <string name="imito_l_1d8df6271637" formatted="false">Battle.net wurde vor dem Spielstart beendet. Tippe auf „Neu laden“.</string>
+    <string name="imito_l_7baca8d84b54" formatted="false">WoW Forever wurde beendet, bevor das Fenster erschien. Tippe in Battle.net auf „Spielen“.</string>
+    <string name="imito_l_7f609ac0257a" formatted="false">Diese WoW Forever-Sitzung neu starten?</string>
+    <string name="imito_l_271d633993dc" formatted="false">WoW Forever konnte nicht automatisch gestartet werden. Tippe in Battle.net auf „Spielen“.</string>
+    <string name="imito_l_cc90cc22d991" formatted="false">Das Spielfenster von WoW Forever ist nicht sichtbar. Du kannst es erneut versuchen.</string>
+    <string name="imito_l_ce6f8bd5d025" formatted="false">WoW Forever wurde nicht vollständig beendet. Kehre vor einem neuen Versuch zum Launcher zurück.</string>
+    <string name="imito_l_fe2fc54531e4" formatted="false">Wähle in Battle.net „Installieren“ oder prüfe deinen Zugang zu WoW Forever.</string>
     <string name="imito_l_94c6a899b2b2" formatted="false">Spiel wird vorbereitet</string>
     <string name="imito_l_b97afc0fe07c" formatted="false">Spieldateien werden heruntergeladen</string>
     <string name="imito_l_42738ac2bf50" formatted="false">Spieldateien werden geprüft</string>
@@ -985,6 +996,19 @@
     <string name="imito_l_4d8ff1caecea" formatted="false">Mehrdeutige Client-Dateinamen.</string>
     <string name="imito_l_975cefb46473" formatted="false">Unsicherer verknüpfter Client-Pfad.</string>
     <string name="imito_l_a3a86568f895" formatted="false">Ungültige Update-Prüfsumme.</string>
+    <string name="imito_l_132d774dd979" formatted="false">Questbelohnung</string>
+    <string name="imito_l_3de44497f0de" formatted="false">Diese Belohnung nehmen</string>
+    <string name="imito_l_ffba74cf3b46" formatted="false">Anlegen: %s</string>
+    <string name="imito_l_5ae29ade56e1" formatted="false">Derzeit angelegt: %s</string>
+    <string name="imito_l_b04bd4bf3023" formatted="false">Ring 1</string>
+    <string name="imito_l_248b97e202da" formatted="false">Ring 2</string>
+    <string name="imito_l_c563bae91eb0" formatted="false">Schmuckstück 1</string>
+    <string name="imito_l_4595f2acfdf9" formatted="false">Schmuckstück 2</string>
+    <string name="imito_l_bd73f463f89f" formatted="false">Waffenhand</string>
+    <string name="imito_l_5d154d9c57d0" formatted="false">Schildhand</string>
+    <string name="imito_l_ce78afd0e6a2" formatted="false">Erlernen</string>
+    <string name="imito_l_dd8d8d2a56ba" formatted="false">Verlernen</string>
+    <string name="imito_l_1413996f10de" formatted="false">Questliste nur anzeigen</string>
     <string name="imito_l_22250ae7e5d4" formatted="false">Spielmenü</string>
     <string name="imito_l_42baa5f7a5b4" formatted="false">Add-ons</string>
     <string name="imito_l_fec89304c833" formatted="false">Touch-Oberfläche</string>

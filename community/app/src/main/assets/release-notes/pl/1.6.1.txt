@@ -1,0 +1,8 @@
+# WoW Imito 1.6.1
+
+- Forever może korzystać z wyeksportowanego folderu gry. Program uruchamiający obsługuje nakładające się okna gry i informuje o braku okna.
+- Touch UI dodaje porównywanie przedmiotów, podgląd talentów w CoA i opcję śledzenia zadań. Gdy pierwsze klatki są nieczytelne, ponawia sprawdzanie sygnału joysticka.
+- Poprawiono pobieranie Triumvirate, działanie myszy po otwarciu czatu i wybór rozdzielczości. Automatyczne wyszukiwanie trwa krócej. Ręczne wciąż obejmuje głębsze foldery.
+- Po prawidłowym zamknięciu gry Box64 może ponownie użyć przetłumaczonego kodu. Raporty zawierają więcej informacji o zawieszeniach i nieoczekiwanym zamknięciu gry.
+- Klasyczne klienty z DXVK 1.10.3 korygują różnice między rozmiarem okna gry i powierzchni renderowania przy zmianie rozdzielczości. Forever odróżnia oczekującą instalację od aktywnego pobierania i oferuje pomoc, gdy logowanie przez Google się zawiesi.
+- Forever używa teraz 32-bitowych bibliotek srvsvc.dll i atlthunk.dll z pakietu WineHQ. Microsoft Defender oznaczył poprzednie pliki jako podejrzane podczas tworzenia pakietu aplikacji.

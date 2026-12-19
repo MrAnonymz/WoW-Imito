@@ -584,6 +584,10 @@ function L:Finish(save,saveCopy)
         E.db.fourWayMovement=self.savedAppearance.fourWayMovement
         E.db.chatPinned=self.savedAppearance.chatPinned
         if E.PinnedChat then E.PinnedChat:Refresh() end
+        if self.toolbar.trackerDisplay then
+            E.db.trackerDisplayOnly=self.savedAppearance.trackerDisplayOnly
+            E.UI:UpdateTracker(true)
+        end
     end
     self.savedAppearance=nil;self.draftCopies=nil
     self.editing=false;self.draft=nil;self.screen:Hide();self.toolbar:Hide()
@@ -689,8 +693,8 @@ function L:Open()
             label:SetPoint("LEFT",b,"RIGHT",4,0);E:Text(label,text)
             return b
         end
-        local function option(text,x,callback)
-            local b=checkButton(text,x,110)
+        local function option(text,x,callback,y,labelWidth)
+            local b=checkButton(text,x,y or 110,labelWidth)
             b:SetScript("OnClick",function() if not busy() then callback() end;L:RefreshOptions() end)
             return b
         end
@@ -703,6 +707,12 @@ function L:Open()
         end)
         bar.pin=option("Pin chat",42,function() if E.PinnedChat then E.PinnedChat:Toggle();L:Relayout() end end)
         bar.pin:ClearAllPoints();bar.pin:SetPoint("TOPLEFT",bar,"TOPLEFT",42,-151)
+        if not WoWImitoForever then
+            bar.trackerDisplay=option("Quest list: display only",42,function()
+                E.db.trackerDisplayOnly=not E.db.trackerDisplayOnly
+                E.UI:UpdateTracker(true);E.UI:Publish()
+            end,187,190)
+        end
         local tutorial=CreateFrame("Button",nil,bar,"UIPanelButtonTemplate")
         tutorial:SetWidth(180);tutorial:SetHeight(32);tutorial:SetPoint("TOP",bar,"TOP",110,-151)
         E:Text(tutorial,"Show tutorial")
@@ -753,7 +763,8 @@ function L:Open()
         button("Reset layout",268,408,120,function() L:Reset() end)
         button("Mirror",396,408,120,function() L:Mirror() end)
     end
-    self.savedAppearance={touchScale=E.db.touchScale,secondSpellRow=E.db.secondSpellRow,fourWayMovement=E.db.fourWayMovement,chatPinned=E.db.chatPinned}
+    self.savedAppearance={touchScale=E.db.touchScale,secondSpellRow=E.db.secondSpellRow,fourWayMovement=E.db.fourWayMovement,chatPinned=E.db.chatPinned,
+        trackerDisplayOnly=E.db.trackerDisplayOnly}
     self.savedAppearance.extraBarPositions=E.db.extraBarPositions
     if E.db.extraBarPositions then
         local positions={}
@@ -776,6 +787,7 @@ function L:RefreshOptions()
     bar.secondRow:SetChecked(E:IsSecondSpellRowEnabled())
     bar.fourWay:SetChecked(E.db.fourWayMovement==true)
     if bar.pin then bar.pin:SetChecked(E.db.chatPinned==true) end
+    if bar.trackerDisplay then bar.trackerDisplay:SetChecked(E.db.trackerDisplayOnly==true) end
     if bar.selected then
         if self.selected then
             local name=E.Locale and E.Locale:Translate(names[self.selected]) or names[self.selected]

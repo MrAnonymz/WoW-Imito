@@ -9,6 +9,7 @@ import android.view.View;
 import android.widget.*;
 import androidx.preference.PreferenceManager;
 import com.winlator.R;
+import com.winlator.wowmobile.official.ForeverClient;
 import java.io.*;
 import java.nio.file.*;
 import java.util.*;
@@ -81,7 +82,9 @@ public final class PublicGameFiles {
                     action(panel, View.NO_ID, R.string.files_remove_download, v -> confirmRemoval(box, managed));
                 break;
             case DEVICE:
-                help(panel, R.string.files_local_help);
+                TextView instructions=help(panel, R.string.files_local_help);
+                if(ForeverClient.available())instructions.append("\n\n"+ImitoLanguage.label(activity,
+                        "For Forever, export the whole World of Warcraft folder to shared storage, including .build.info, Data and _forever_. Choose that folder here. Battle.net may need to repair or update it."));
                 action(panel, R.id.ImitoFindClients, R.string.files_find_installed, v -> {
                     if (!preview) { box.dismiss(); findClients.run(); }
                 });
@@ -240,7 +243,16 @@ public final class PublicGameFiles {
     private void select(File folder){
         checking=true;
         AlertDialog progress=dialog().setTitle("Checking client").setMessage("Recognising your WoW client...").setCancelable(false).show();
-        worker.execute(()->{File result=null;String failure=null;try{result=PublicClientValidator.find(folder,OctoClient::matches);}catch(IOException e){failure=e.getMessage();}
+        worker.execute(()->{
+            File result=null;String failure=null;
+            try {
+                if(ForeverClient.available())
+                    result=com.winlator.wowmobile.official.ForeverInstallation.manualFolder(folder,new GameFolder(folder).getWowExe());
+                if(result==null)result=PublicClientValidator.find(folder,OctoClient::matches);
+            } catch(IOException | SecurityException e){
+                failure=e.getMessage();
+                if(failure==null)failure="This folder is not accessible. Choose a folder outside Android/data and Android/obb.";
+            }
             File selected=result;String message=failure;
             activity.runOnUiThread(()->{
                 checking=false;if(activity.isFinishing()||activity.isDestroyed())return;progress.dismiss();

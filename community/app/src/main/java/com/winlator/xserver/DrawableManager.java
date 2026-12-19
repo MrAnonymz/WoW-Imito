@@ -38,9 +38,27 @@ public class DrawableManager extends XResourceManager implements XResourceManage
         return drawable;
     }
 
-    public void removeDrawable(int id) {
-        Drawable drawable = drawables.get(id);
+    /** Caller holds the drawable manager lock and has allocated the replacement. */
+    boolean replaceDrawable(Drawable previous, Drawable replacement) {
+        if (previous.id != replacement.id || drawables.get(previous.id) != previous) return false;
+        drawables.put(replacement.id, replacement);
+        return true;
+    }
 
+    public void removeDrawable(int id) {
+        retireDrawable(drawables.get(id));
+        drawables.remove(id);
+    }
+
+    void retireReplacedDrawable(Drawable drawable) {
+        try {
+            retireDrawable(drawable);
+        } finally {
+            drawable.setOnDrawListener(null);
+        }
+    }
+
+    private void retireDrawable(Drawable drawable) {
         if (drawable.getTexture() != null) {
             xServer.getRenderer().xServerView.queueEvent(() -> {
                 synchronized (drawable.renderLock) {
@@ -58,7 +76,6 @@ public class DrawableManager extends XResourceManager implements XResourceManage
         if (onDestroyListener != null) onDestroyListener.call(drawable);
 
         drawable.setOnDrawListener(null);
-        drawables.remove(id);
     }
 
     @Override

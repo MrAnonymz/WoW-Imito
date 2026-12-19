@@ -91,7 +91,9 @@ public final class TriumvirateClient {
             }
             List<String> missing=new ArrayList<>();
             missingFiles(missing,files.keySet(),"Wow.exe");
-            if(v2)missingFiles(missing,files.keySet(),"ClientExt.dll","QuestLogExt.dll");
+            // The official v2 lists retired QuestLogExt.dll in December 2026.
+            // Older lists still download and verify it via the normal managed path.
+            if(v2)missingFiles(missing,files.keySet(),"ClientExt.dll");
             if(!v2||full)missingFiles(missing,paths,"AwesomeWotlkLib.dll","skia.dll");
             if(full)missingFiles(missing,files.keySet(),"Data/common.MPQ","Data/lichking.MPQ");
             if(!missing.isEmpty())throw new IOException("Incomplete Triumvirate " + (full?"full":"update") +

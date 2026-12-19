@@ -43,6 +43,7 @@ public final class ForeverActivity extends AppCompatActivity {
     public static final String PREF_VIRTUAL_CAMERA = "forever_virtual_camera";
     private static final String EXTRA_CANCELLED_RETRY = "imito.forever.retry.cancelled";
     private static final String EXTRA_SETUP_RETRY = "imito.forever.retry.setup";
+    private static final String EXTRA_MANUAL_RECOVERY = "imito.forever.retry.manual_play";
     private static WeakReference<ForeverActivity> active = new WeakReference<>(null);
     private XServer server;
     private XServerView display;
@@ -50,7 +51,7 @@ public final class ForeverActivity extends AppCompatActivity {
     private WrathRTTouchView gameTouch;
     private com.winlator.wowmobile.dualdisplay.DualDisplayController secondScreen;
     private com.winlator.wowmobile.dualdisplay.DualDisplayPreparation dualPreparation;
-    private boolean activityResumed;
+    private volatile boolean activityResumed;
     private com.winlator.wowmobile.dualdisplay.DualHudCanvasSettings.Plan dualHudPlan;
     private WrathRTImeController gameIme;
     private ScrollView launcherScroll;
@@ -67,7 +68,7 @@ public final class ForeverActivity extends AppCompatActivity {
     private volatile com.winlator.xserver.extensions.NativePresentTrace nativePresentTrace;
     private ForeverKeyboard editor;
     private XEnvironment environment;
-    private ForeverRuntime runtime;
+    private volatile ForeverRuntime runtime;
     private TextView status;
     private View loadingCover;
     private TextView loadingHint;
@@ -75,6 +76,12 @@ public final class ForeverActivity extends AppCompatActivity {
     private boolean launcherContentReady;
     private boolean launcherStalled;
     private boolean launcherLoginPageStalled;
+    private boolean launcherDialog;
+    private boolean gameWithoutWindow;
+    private Runnable firstPaintTimeout;
+    private com.winlator.xserver.Window awaitingPaint;
+    private boolean retryWithManualPlay;
+    private boolean retryServerStopped;
     private View launcherBar;
     private View gameKeyboard;
     private long lastWorldStateAt = -10000;
@@ -170,6 +177,11 @@ public final class ForeverActivity extends AppCompatActivity {
         guestCanvas.addView(display, new FrameLayout.LayoutParams(-1, -1));
         touch = new TouchpadView(this, server, false);
         touch.setMoveCursorToTouchpoint(true);
+        touch.setOnTouchListener((view, event) -> {
+            if (event.getActionMasked() == MotionEvent.ACTION_DOWN && !gameViewport && runtime != null)
+                return !runtime.launcherInteraction();
+            return false;
+        });
         guestCanvas.addView(touch, new FrameLayout.LayoutParams(-1, -1));
         gameTouch = new WrathRTTouchView(this, server, WrathRTTouchContract.BATCH_STRIP_CELLS);
         gameTouch.setVirtualCameraEnabled(getIntent().getBooleanExtra(EXTRA_VIRTUAL_CAMERA,false));
@@ -193,6 +205,9 @@ public final class ForeverActivity extends AppCompatActivity {
         touch.setExternalMouseCursorListener(display.getRenderer()::setPhysicalMouseCursorVisible);
         touch.setControllerCapturedPointer(event -> blockLauncherPointer(event) || gameTouch.onControllerPointer(event, true),
                 gameTouch::onControllerCaptureLost);
+        gameTouch.setOnCapturedPointerListener((view, event) ->
+                (event.isFromSource(InputDevice.SOURCE_MOUSE_RELATIVE) || event.isFromSource(InputDevice.SOURCE_MOUSE))
+                        && touch.onCapturedPointer(view, event));
         guestCanvas.addView(gameTouch, new FrameLayout.LayoutParams(-1, -1));
         launcherScroll = new ScrollView(this) {
             @Override public boolean onInterceptTouchEvent(MotionEvent event) {
@@ -281,6 +296,17 @@ public final class ForeverActivity extends AppCompatActivity {
         status = new TextView(this); status.setTextColor(0xffe7c77e);
         status.setTextSize(14); status.setPadding(dp(12), 0, dp(12), 0);
         status.setGravity(Gravity.CENTER);
+        status.setMaxLines(2);
+        status.setEllipsize(android.text.TextUtils.TruncateAt.END);
+        status.setOnClickListener(v -> {
+            android.text.Layout layout = status.getLayout();
+            if (layout == null || layout.getLineCount() == 0) return;
+            int last = layout.getLineCount() - 1;
+            if (layout.getEllipsisCount(last) == 0 && layout.getLineBottom(last) <= status.getHeight()) return;
+            com.winlator.wowmobile.PublicTheme.dialog(this).setTitle("Battle.net")
+                    .setMessage(status.getText())
+                    .setPositiveButton(com.winlator.wowmobile.ImitoLanguage.label(this,"OK"), null).show();
+        });
         com.winlator.wowmobile.ImitoLanguage.set(status,"Preparing Battle.net...");
         bar.addView(keyboard, new LinearLayout.LayoutParams(dp(104), -1));
         bar.addView(status, new LinearLayout.LayoutParams(0, -1, 1));
@@ -295,7 +321,10 @@ public final class ForeverActivity extends AppCompatActivity {
         com.winlator.wowmobile.ImitoLanguage.set(reload,"Reload"); reload.setTextSize(14); reload.setMinHeight(0); reload.setMinimumHeight(0);
         reload.setGravity(Gravity.CENTER); reload.setPadding(dp(8), 0, dp(8), 0);
         reload.setVisibility(View.GONE);
-        reload.setOnClickListener(v -> reloadLauncher());
+        reload.setOnClickListener(v -> {
+            if (gameWithoutWindow) showRestartConfirmation();
+            else reloadLauncher();
+        });
         bar.addView(reload, new LinearLayout.LayoutParams(dp(88), -1));
         bar.addView(close, new LinearLayout.LayoutParams(dp(88), -1));
         FrameLayout.LayoutParams barLayout = new FrameLayout.LayoutParams(-1, dp(40), Gravity.TOP);
@@ -405,6 +434,8 @@ public final class ForeverActivity extends AppCompatActivity {
                         getIntent().getIntExtra(EXTRA_ECO_FPS, com.winlator.wowmobile.FramePacingPolicy.ECO_FPS),
                         ForeverAccountAction.parse(getIntent().getStringExtra(EXTRA_ACCOUNT_ACTION)), measured, driverPath, r10, r10Identity);
                 runtime.setDualHudPlan(dualHudPlan);
+                runtime.setActivityResumed(activityResumed);
+                if (getIntent().getBooleanExtra(EXTRA_MANUAL_RECOVERY, false)) runtime.requireManualPlay();
                 runtime.noteSetupRetry(retrySetupStage);
                 if (nativePresentTrace != null) runtime.bindPresentTrace(nativePresentTrace);
                 if (session.isStopping()) return;
@@ -429,28 +460,14 @@ public final class ForeverActivity extends AppCompatActivity {
                     launcherStalled = update.stalled;
                     launcherLoginPageStalled = update.loginPageStalled;
                     gameStarting = update.gameStarting;
-                    if (gameStarting) {
-                        com.winlator.wowmobile.ImitoLanguage.set(loadingHint,update.text);
-                        loadingCover.setVisibility(View.VISIBLE);
-                        showLauncherBar(false);
-                    } else if (update.loginPageStalled || runtime.launcherGraphicsBlocked()) {
-                        loadingCover.setVisibility(View.VISIBLE);
-                        showLauncherBar(update.stalled);
-                    } else if (launcherContentReady && windowArea != null && windowArea.width >= 240 &&
-                            windowArea.height >= ForeverWindowLayout.MIN_LAUNCHER_CONTENT_HEIGHT && launcherWindow != reloadingWindow &&
-                            launcherWindow != null && launcherWindow.attributes.isViewable()) {
-                        loadingCover.setVisibility(View.GONE);
-                        showLauncherBar(true);
-                    }
+                    gameWithoutWindow = update.gameWithoutWindow;
+                    updateLauncherVisibility();
                     com.winlator.wowmobile.ImitoLanguage.set(status,update.loginPageStalled ? "Battle.net" : update.text);
                     if (update.showLoginHelp)
-                        com.winlator.wowmobile.ImitoLanguage.set(loginHelp, launcherStalled ? "Help" : "Sign-in help");
+                        com.winlator.wowmobile.ImitoLanguage.set(loginHelp, launcherRecoveryCovered() ? "Help" : "Sign-in help");
                     loginHelp.setVisibility(update.showLoginHelp ? View.VISIBLE : View.GONE);
-                    reload.setVisibility(update.stalled || update.formReady ? View.VISIBLE : View.GONE);
-                    // Recovery must remain reachable even when the launcher never
-                    // creates a usable window after startup or Reload.
-                    if (update.stalled && !gameStarting && loadingCover.getVisibility() == View.VISIBLE)
-                        showLauncherBar(true);
+                    com.winlator.wowmobile.ImitoLanguage.set(reload, update.gameWithoutWindow ? "Retry" : "Reload");
+                    reload.setVisibility(update.gameWithoutWindow || update.stalled || update.formReady ? View.VISIBLE : View.GONE);
                     runtime.setLauncherSurface(launcherSurface());
                 }), failure -> runOnUiThread(() -> {
                     if (session.isStopping()) return;
@@ -476,23 +493,50 @@ public final class ForeverActivity extends AppCompatActivity {
         return loadingCover.getVisibility() == View.VISIBLE ? "viewable-covered" : "visible";
     }
 
+    private void updateLauncherVisibility() {
+        com.winlator.xserver.Window window = launcherWindow;
+        boolean visible = window != null && window != reloadingWindow && window.attributes.isViewable()
+                && windowArea != null && windowArea.width >= 240
+                && windowArea.height >= ForeverWindowLayout.MIN_LAUNCHER_CONTENT_HEIGHT;
+        boolean show = visible && !gameWithoutWindow && (runtime == null || !runtime.launcherGraphicsBlocked())
+                && (launcherDialog || !gameStarting && !launcherLoginPageStalled && launcherContentReady);
+        loadingCover.setVisibility(show ? View.GONE : View.VISIBLE);
+        showLauncherBar(show || gameWithoutWindow || !gameStarting && launcherStalled);
+    }
+
     private void configureViewport() {
         display.getRenderer().setApplicationViewportClearedListener(() -> {
             if (nativePresentTrace != null)
                 nativePresentTrace.select(null, android.os.SystemClock.elapsedRealtime());
             launcherWindow = null;
             runOnUiThread(() -> {
-                if (session.isStopping() || !gameViewport) return;
+                if (session.isStopping() || launcherWindow != null) return;
+                watchFirstPaint(null);
+                boolean lostGame = gameViewport;
                 gameViewport = false;
+                if (lostGame) setGameInput(false);
                 windowArea = null;
-                setGameInput(false);
+                launcherDialog = false;
                 if (runtime != null) runtime.setGameVisible(false);
                 loadingCover.setVisibility(View.VISIBLE);
                 showLauncherBar(true);
                 updateGameKeyboard();
+                if (runtime != null) runtime.setLauncherSurface(launcherSurface());
             });
         });
         server.windowManager.addOnWindowModificationListener(new com.winlator.xserver.WindowManager.OnWindowModificationListener() {
+            @Override public void onMapWindow(com.winlator.xserver.Window window) {
+                keepLauncherDialogOnScreen(window);
+            }
+            @Override public void onUpdateWindowGeometry(com.winlator.xserver.Window window, boolean resized) {
+                keepLauncherDialogOnScreen(window);
+            }
+            @Override public void onReparentWindow(com.winlator.xserver.Window window, boolean changed) {
+                if (changed) keepLauncherDialogOnScreen(window);
+            }
+            @Override public void onModifyWindowProperty(com.winlator.xserver.Window window, Property property) {
+                keepLauncherDialogOnScreen(window);
+            }
             @Override public void onUnmapWindow(com.winlator.xserver.Window window) {
                 // WindowManager removes children immediately after this event.
                 // Capture ancestry while its tree still exists; the Android
@@ -505,45 +549,44 @@ public final class ForeverActivity extends AppCompatActivity {
                     // now. An obsolete unmap must not rearm its exit watcher.
                     if (lostGame && selectedGameWindow == selectedAtUnmap && !window.attributes.isMapped()) {
                         if (runtime != null) runtime.gameWindowUnmapped();
-                    } else if (window == launcherWindow && !gameViewport &&
-                            !window.attributes.isViewable()) {
-                        // A minimized/closed launcher has no drawable content.
-                        // Keep progress and recovery controls instead of a black canvas.
-                        if (!launcherLoginPageStalled)
-                            com.winlator.wowmobile.ImitoLanguage.set(loadingHint,status.getText());
-                        loadingCover.setVisibility(View.VISIBLE);
-                        showLauncherBar(true);
                     }
                 });
             }
         });
         display.getRenderer().setApplicationViewport(window -> {
             String name = window.getClassName().toLowerCase(java.util.Locale.ROOT);
-            return isLauncherWindow(window) || isGameWindow(window) && (window.isSurface() || isGameClass(name));
+            if (isGameWindow(window)) return window.isSurface() || isGameClass(name);
+            return isTopLevelLauncherWindow(window);
         }, window -> {
             boolean newWindow = launcherWindow != window;
             launcherWindow = window;
             boolean game = isGameWindow(window);
+            boolean dialog = !game && isLauncherDialog(window);
             if (game) selectedGameWindow = window;
             if (nativePresentTrace != null)
                 nativePresentTrace.select(game ? window : null, android.os.SystemClock.elapsedRealtime());
             WrathRTRenderArea area = ForeverWindowLayout.content(window.getRootX(), window.getRootY(),
-                    window.getWidth(), window.getHeight(), game);
+                    window.getWidth(), window.getHeight(), game || dialog);
             runOnUiThread(() -> {
-                if (session.isStopping()) return;
+                if (session.isStopping() || launcherWindow != window) return;
                 boolean changed = !area.sameBounds(windowArea) || game != gameViewport;
                 boolean gameChanged = game != gameViewport;
                 windowArea = area; gameViewport = game;
+                launcherDialog = dialog;
+                if (game && (newWindow || window.hasPresentedFrame())) gameWithoutWindow = false;
+                watchFirstPaint(game ? window : null);
                 if (gameChanged) setGameInput(game);
-                if (runtime != null) runtime.setGameVisible(game);
-                if (area.width >= 240 && area.height >= ForeverWindowLayout.MIN_LAUNCHER_CONTENT_HEIGHT && window != reloadingWindow &&
-                        (game || !gameStarting && launcherContentReady && (runtime == null || !runtime.launcherGraphicsBlocked())))
+                if (runtime != null) runtime.setGameVisible(game, game && window.hasPresentedFrame());
+                if (game) {
                     loadingCover.setVisibility(View.GONE);
-                showLauncherBar(!game && !gameStarting &&
-                        (launcherStalled || loadingCover.getVisibility() != View.VISIBLE));
+                    showLauncherBar(gameWithoutWindow);
+                } else {
+                    updateLauncherVisibility();
+                    if (runtime != null) runtime.setLauncherSurface(launcherSurface());
+                }
                 updateGameKeyboard();
-                if (newWindow && !game) focusLauncher(false);
-                if (game) { reload.setVisibility(View.GONE); com.winlator.wowmobile.ImitoLanguage.set(status,"WoW Forever"); }
+                if ((newWindow || gameChanged) && !game) focusLauncher(false);
+                if (game && !gameWithoutWindow) { reload.setVisibility(View.GONE); com.winlator.wowmobile.ImitoLanguage.set(status,"WoW Forever"); }
                 if (changed) {
                     android.util.Log.w("ImitoForever", "viewport=" + area.width + "x" + area.height + " game=" + game);
                     resizeGuestCanvas();
@@ -557,22 +600,128 @@ public final class ForeverActivity extends AppCompatActivity {
                 touch.setWrathRTRenderArea(area);
                 gameTouch.setRenderArea(area);
             }
-        },
-                java.util.Comparator.comparingInt((com.winlator.xserver.Window window) -> {
-                    // Wine's top-level frame includes window borders. Only the
-                    // presented client surface has the exact addon/input geometry.
-                    if (isGameWindow(window)) return window.isSurface() ? 3 : 2;
-                    // A modal setup dialog takes input before its larger owner.
-                    return window.getTransientFor() > 0 && isLauncherWindow(window) ? 1 : 0;
-                }).thenComparingInt(window -> window.getWidth() * window.getHeight()));
+        }, ForeverActivity::compareViewports);
+    }
+
+    // Never block input or revealing the game on driver validation. A mapped
+    // wrapper without pixels still needs a way out if Play stalls indefinitely.
+    private void watchFirstPaint(com.winlator.xserver.Window window) {
+        if (!activityResumed || window != null && window.hasPresentedFrame()) window = null;
+        if (window == awaitingPaint) return;
+        if (firstPaintTimeout != null) reload.removeCallbacks(firstPaintTimeout);
+        awaitingPaint = window;
+        firstPaintTimeout = null;
+        if (window == null || !activityResumed) return;
+        final com.winlator.xserver.Window expected = window;
+        firstPaintTimeout = () -> {
+            if (expected != awaitingPaint || expected != launcherWindow || !gameViewport ||
+                    !activityResumed || session.isStopping() || expected.hasPresentedFrame()) return;
+            gameWithoutWindow = true;
+            com.winlator.wowmobile.ImitoLanguage.set(status, "WoW Forever has no visible game window. You can retry.");
+            com.winlator.wowmobile.ImitoLanguage.set(reload, "Retry");
+            reload.setVisibility(View.VISIBLE);
+            showLauncherBar(true);
+        };
+        reload.postDelayed(firstPaintTimeout, 60000);
+    }
+
+    private boolean canRestartMissingGame() {
+        return !session.isStopping() && gameWithoutWindow && activityResumed && (!gameViewport ||
+                launcherWindow != null && launcherWindow == awaitingPaint && !launcherWindow.hasPresentedFrame());
+    }
+
+    private static int compareViewports(com.winlator.xserver.Window a, com.winlator.xserver.Window b) {
+        int pa = isGameWindow(a) ? (a.isSurface() ? 3 : 2) : 0;
+        int pb = isGameWindow(b) ? (b.isSurface() ? 3 : 2) : 0;
+        // Wine sets the surface property before supplying pixels. A mapped login
+        // window must not outrank a smaller, already presenting game during load.
+        if (pa == 3 && a.hasPresentedFrame() && a.getWidth() >= 640 && a.getHeight() >= 360) pa++;
+        if (pb == 3 && b.hasPresentedFrame() && b.getWidth() >= 640 && b.getHeight() >= 360) pb++;
+        if (pa != pb) return Integer.compare(pa, pb);
+        // Hit testing and the compositor both prefer the topmost live game.
+        // Size remains a fallback until the first full game frame.
+        return pa == 0 || pa == 4 ? 0 : Integer.compare(a.getWidth() * a.getHeight(), b.getWidth() * b.getHeight());
+    }
+
+    private boolean isTopLevelLauncherWindow(com.winlator.xserver.Window window) {
+        if (window.isDesktopWindow() || isGameWindow(window)) return false;
+        com.winlator.xserver.Window parent = window.getParent();
+        return parent != null && (parent == server.windowManager.rootWindow || parent.isDesktopWindow())
+                && (isLauncherWindow(window) || sharesLauncherProcess(window));
+    }
+
+    private boolean sharesLauncherProcess(com.winlator.xserver.Window window) {
+        int pid = window.getProcessId();
+        if (pid <= 0 || window.getTransientFor() != 0) return false;
+        // Wine also creates plain top-level file pickers without WM_TRANSIENT_FOR.
+        // Establish ownership from a visible, identified launcher in the same process.
+        for (com.winlator.xserver.Window sibling : window.getParent().getChildren()) {
+            if (sibling != window && sibling.attributes.isViewable() && sibling.getProcessId() == pid
+                    && isLauncherClass(sibling.getClassName())) return true;
+        }
+        return false;
+    }
+
+    private boolean isLauncherDialog(com.winlator.xserver.Window window) {
+        return window.getType() == com.winlator.xserver.Window.Type.DIALOG || window.getTransientFor() > 0
+                || !isLauncherClass(window.getClassName())
+                || (window.getRootX() == 0 && window.getRootY() == 0 && window.getWidth() < 1000);
+    }
+
+    private void keepLauncherDialogOnScreen(com.winlator.xserver.Window window) {
+        if (!window.attributes.isViewable() || window.getWidth() < 240 || window.getHeight() < 160
+                || !isTopLevelLauncherWindow(window) || !isLauncherDialog(window)) return;
+        if (dialogFitsDesktop(window)) return;
+        // A geometry callback occurs before ConfigureWindow sends its own
+        // notification. Move after that request and recheck under the X locks.
+        display.post(() -> {
+            if (session.isStopping() || gameViewport) return;
+            try (XLock lock = server.lock(XServer.Lockable.WINDOW_MANAGER, XServer.Lockable.INPUT_DEVICE)) {
+                if (!window.attributes.isViewable() || !isTopLevelLauncherWindow(window)
+                        || !isLauncherDialog(window) || dialogFitsDesktop(window)) return;
+                com.winlator.xserver.Window parent = window.getParent();
+                int left = Math.max(0, -parent.getRootX()), top = Math.max(0, -parent.getRootY());
+                int right = Math.min(parent.getWidth(), server.screenInfo.width - parent.getRootX());
+                int bottom = Math.min(parent.getHeight(), server.screenInfo.height - parent.getRootY());
+                if (right <= left || bottom <= top) return;
+                short x = (short) ForeverWindowLayout.clampOrigin(window.getX(), window.getWidth(), left, right);
+                short y = (short) ForeverWindowLayout.clampOrigin(window.getY(), window.getHeight(), top, bottom);
+                if (x == window.getX() && y == window.getY()) return;
+                window.setX(x);
+                window.setY(y);
+                server.windowManager.triggerOnUpdateWindowGeometry(window, false);
+                boolean overrideRedirect = window.attributes.isOverrideRedirect();
+                com.winlator.xserver.Window previous = window.previousSibling();
+                window.sendEvent(com.winlator.xserver.events.Event.STRUCTURE_NOTIFY,
+                        new com.winlator.xserver.events.ConfigureNotify(window, window, previous, x, y,
+                                window.getWidth(), window.getHeight(), window.getBorderWidth(), overrideRedirect));
+                parent.sendEvent(com.winlator.xserver.events.Event.SUBSTRUCTURE_NOTIFY,
+                        new com.winlator.xserver.events.ConfigureNotify(parent, window, previous, x, y,
+                                window.getWidth(), window.getHeight(), window.getBorderWidth(), overrideRedirect));
+            }
+        });
+    }
+
+    private boolean dialogFitsDesktop(com.winlator.xserver.Window window) {
+        com.winlator.xserver.Window parent = window.getParent();
+        return window.getX() >= 0 && window.getY() >= 0
+                && window.getX() + window.getWidth() <= parent.getWidth()
+                && window.getY() + window.getHeight() <= parent.getHeight()
+                && window.getRootX() >= 0 && window.getRootY() >= 0
+                && window.getRootX() + window.getWidth() <= server.screenInfo.width
+                && window.getRootY() + window.getHeight() <= server.screenInfo.height;
+    }
+
+    private static boolean isLauncherClass(String className) {
+        String name = className.toLowerCase(java.util.Locale.ROOT);
+        return name.contains("battle.net") || name.contains("blizzard") || name.contains("agent.exe");
     }
 
     private boolean isLauncherWindow(com.winlator.xserver.Window window) {
         // Wine setup dialogs may use a generic WM_CLASS. Follow only an actual
         // parent or WM_TRANSIENT_FOR link back to a known launcher window.
         for (int depth = 0; window != null && depth < 12; depth++) {
-            String name = window.getClassName().toLowerCase(java.util.Locale.ROOT);
-            if (name.contains("battle.net") || name.contains("blizzard") || name.contains("agent.exe")) return true;
+            if (isLauncherClass(window.getClassName())) return true;
             com.winlator.xserver.Window owner = window.getTransientFor() > 0
                     ? server.windowManager.getWindow(window.getTransientFor()) : null;
             window = owner != null ? owner : window.getParent();
@@ -590,9 +739,10 @@ public final class ForeverActivity extends AppCompatActivity {
         return name.contains("wow-arm64.exe") || name.equals("wow.exe");
     }
     private static boolean isGameWindow(com.winlator.xserver.Window window) {
+        // A named Wine child can still present the game owned by its top-level window.
         for (com.winlator.xserver.Window owner = window; owner != null; owner = owner.getParent()) {
             String name = owner.getClassName().toLowerCase(java.util.Locale.ROOT);
-            if (!name.isEmpty()) return isGameClass(name);
+            if (isGameClass(name)) return true;
         }
         return false;
     }
@@ -639,11 +789,19 @@ public final class ForeverActivity extends AppCompatActivity {
     }
 
     private void showStatus(String value) { runOnUiThread(() -> { if (!session.isStopping()) com.winlator.wowmobile.ImitoLanguage.set(status,value); }); }
+    private boolean launcherRecoveryCovered() {
+        return launcherStalled && loadingCover.getVisibility() == View.VISIBLE;
+    }
+
     private void showLoginHelp() {
-        if (launcherStalled) {
+        String signInHelp = "If the Google sign-in page does not load, tap Reload. Then sign in with the email and password of your existing Battle.net account. If you need a password, use Battle.net account recovery in your browser.";
+        if (launcherRecoveryCovered()) {
+            String recovery = com.winlator.wowmobile.ImitoLanguage.label(this,
+                    "Reload Battle.net and wait for its window to open. If this screen stays open, close it and use Report a problem from the main screen.");
+            if (launcherLoginPageStalled)
+                recovery += "\n\n" + com.winlator.wowmobile.ImitoLanguage.text(this, signInHelp);
             com.winlator.wowmobile.PublicTheme.dialog(this).setTitle("Battle.net")
-                    .setMessage(com.winlator.wowmobile.ImitoLanguage.label(this,
-                            "Reload Battle.net and wait for its window to open. If this screen stays open, close it and use Report a problem from the main screen."))
+                    .setMessage(recovery)
                     .setPositiveButton(com.winlator.wowmobile.ImitoLanguage.label(this,"Reload"), (dialog, which) -> reloadLauncher())
                     .setNegativeButton(com.winlator.wowmobile.ImitoLanguage.label(this,"Cancel"), null)
                     .show();
@@ -651,8 +809,7 @@ public final class ForeverActivity extends AppCompatActivity {
         }
         com.winlator.wowmobile.PublicTheme.dialog(this)
                 .setTitle(com.winlator.wowmobile.ImitoLanguage.label(this,"Sign-in help"))
-                .setMessage(com.winlator.wowmobile.ImitoLanguage.text(this,
-                        "If the Google sign-in page does not load, tap Reload. Then sign in with the email and password of your existing Battle.net account. If you need a password, use Battle.net account recovery in your browser."))
+                .setMessage(com.winlator.wowmobile.ImitoLanguage.text(this, signInHelp))
                 .setPositiveButton(com.winlator.wowmobile.ImitoLanguage.label(this,"OK"), null)
                 .show();
     }
@@ -785,6 +942,18 @@ public final class ForeverActivity extends AppCompatActivity {
         } else dialog.setPositiveButton(close, (ignored, which) -> stopSession());
         dialog.show();
     }
+    private void showRestartConfirmation() {
+        if (!canRestartMissingGame()) return;
+        com.winlator.wowmobile.PublicTheme.dialog(this).setTitle("WoW Forever")
+                .setMessage(com.winlator.wowmobile.ImitoLanguage.label(this, "Restart this WoW Forever session?"))
+                .setPositiveButton(com.winlator.wowmobile.ImitoLanguage.label(this, "Retry"), (dialog, which) -> {
+                    if (!canRestartMissingGame()) return;
+                    retryWithManualPlay = true;
+                    stopSession(true);
+                })
+                .setNegativeButton(com.winlator.wowmobile.ImitoLanguage.label(this, "Cancel"), null)
+                .show();
+    }
     private void stopSession() {
         stopSession(false);
     }
@@ -799,6 +968,7 @@ public final class ForeverActivity extends AppCompatActivity {
         }
         if (gameTouch != null) gameTouch.releaseAllInputs();
         session.requestStop();
+        watchFirstPaint(null);
         if (status != null) com.winlator.wowmobile.ImitoLanguage.set(status,"Closing...");
         session.stop(() -> runOnUiThread(this::completeSessionStop));
     }
@@ -807,6 +977,10 @@ public final class ForeverActivity extends AppCompatActivity {
         if (isFinishing() || isDestroyed()) return;
         if (!retryAfterCleanup) { finish(); return; }
         retryAfterCleanup = false;
+        if (retryWithManualPlay && !retryServerStopped) {
+            showFailure("WoW Forever did not close completely. Return to the launcher before trying again.");
+            return;
+        }
         // Keep launch choices and discard the old session's derived display handoff.
         Intent launch = getIntent();
         Bundle options = new Bundle();
@@ -814,6 +988,8 @@ public final class ForeverActivity extends AppCompatActivity {
         options.putString(EXTRA_ACCOUNT_ACTION, launch.getStringExtra(EXTRA_ACCOUNT_ACTION));
         options.putBoolean(EXTRA_PANVK_R10, launch.getBooleanExtra(EXTRA_PANVK_R10, false));
         options.putBoolean(EXTRA_VIRTUAL_CAMERA, launch.getBooleanExtra(EXTRA_VIRTUAL_CAMERA,false));
+        options.putBoolean(EXTRA_MANUAL_RECOVERY, retryWithManualPlay
+                || launch.getBooleanExtra(EXTRA_MANUAL_RECOVERY, false));
         if (runtime != null) options.putString(EXTRA_SETUP_RETRY, runtime.setupTimeoutStage());
         options.putBoolean(EXTRA_ECO_ENABLED, launch.getBooleanExtra(EXTRA_ECO_ENABLED, false));
         options.putInt(EXTRA_ECO_FPS, launch.getIntExtra(EXTRA_ECO_FPS,
@@ -824,7 +1000,7 @@ public final class ForeverActivity extends AppCompatActivity {
     }
     private void cleanup() {
         if (storageLease == null) return;
-        try { if (runtime != null) runtime.stop(); }
+        try { if (runtime != null) retryServerStopped = runtime.stop(retryWithManualPlay); }
         finally {
             com.winlator.wowmobile.GameSessionRecord.flushForExit();
             try { if (environment != null) environment.stopEnvironmentComponents(); }
@@ -853,6 +1029,8 @@ public final class ForeverActivity extends AppCompatActivity {
     }
     @Override protected void onPause() {
         activityResumed=false;
+        watchFirstPaint(null);
+        if (runtime != null) runtime.setActivityResumed(false);
         if (nativePresentTrace != null) nativePresentTrace.setResumed(false, android.os.SystemClock.elapsedRealtime());
         if (secondScreen != null) secondScreen.pause();
         com.winlator.wowmobile.GameSessionRecord.phase("background");
@@ -860,6 +1038,8 @@ public final class ForeverActivity extends AppCompatActivity {
         if (display != null) display.onPause(); super.onPause();
     }
     @Override protected void onResume() { super.onResume();activityResumed=true;if (display != null) display.onResume();
+        if (gameViewport) watchFirstPaint(launcherWindow);
+        if (runtime != null) runtime.setActivityResumed(true);
         if (nativePresentTrace != null) nativePresentTrace.setResumed(true, android.os.SystemClock.elapsedRealtime());
         if (secondScreen != null) secondScreen.resume();
         com.winlator.wowmobile.GameSessionRecord.phase("foreground"); }
@@ -895,7 +1075,8 @@ public final class ForeverActivity extends AppCompatActivity {
     // The clickable cover intercepts touchscreen taps, but external input and a
     // previous IME connection can bypass it. Always drain buttons held on Reload.
     private boolean blockLauncherInput() {
-        return !gameViewport && runtime != null && runtime.launcherGraphicsBlocked();
+        return !gameViewport && (gameWithoutWindow || runtime != null
+                && (runtime.launcherGraphicsBlocked() || runtime.appPlayInFlight()));
     }
 
     private boolean blockLauncherPointer(MotionEvent event) {
@@ -907,6 +1088,8 @@ public final class ForeverActivity extends AppCompatActivity {
     @Override public boolean dispatchGenericMotionEvent(MotionEvent event) {
         if (gameViewport && gameTouch != null && gameTouch.onControllerMotion(event)) return true;
         if (blockLauncherPointer(event)) return super.dispatchGenericMotionEvent(event);
+        if (!gameViewport && runtime != null && event.getActionMasked() == MotionEvent.ACTION_BUTTON_PRESS
+                && !runtime.launcherInteraction()) return true;
         return touch != null && touch.onExternalMouseEvent(event) || super.dispatchGenericMotionEvent(event);
     }
     @Override public boolean dispatchKeyEvent(KeyEvent event) {
@@ -915,6 +1098,8 @@ public final class ForeverActivity extends AppCompatActivity {
             if (event.getAction() == KeyEvent.ACTION_UP && server != null) server.keyboard.onKeyEvent(event);
             return super.dispatchKeyEvent(event);
         }
+        if (!gameViewport && runtime != null && event.getAction() == KeyEvent.ACTION_DOWN
+                && !runtime.launcherInteraction()) return true;
         if (event.getAction() == KeyEvent.ACTION_DOWN && gameViewport &&
                 activityResumed && hasWindowFocus() && !session.isStopping())
             ForeverInputFocus.restore(server, selectedGameWindow);
@@ -934,6 +1119,7 @@ public final class ForeverActivity extends AppCompatActivity {
         }
         private void key(int code) {
             if (blockLauncherInput()) return;
+            if (code == KeyEvent.KEYCODE_ENTER && runtime != null && !runtime.launcherInteraction()) return;
             focusLauncher(false);
             server.keyboard.onKeyEvent(new KeyEvent(KeyEvent.ACTION_DOWN, code));
             server.keyboard.onKeyEvent(new KeyEvent(KeyEvent.ACTION_UP, code));
@@ -979,6 +1165,8 @@ public final class ForeverActivity extends AppCompatActivity {
                 @Override public boolean performContextMenuAction(int id) { return false; }
                 @Override public boolean sendKeyEvent(KeyEvent event) {
                     if (blockLauncherInput() && event.getAction() != KeyEvent.ACTION_UP) return true;
+                    if (event.getKeyCode() == KeyEvent.KEYCODE_ENTER && event.getAction() == KeyEvent.ACTION_DOWN
+                            && runtime != null && !runtime.launcherInteraction()) return true;
                     return server.keyboard.onKeyEvent(event);
                 }
                 @Override public boolean performEditorAction(int action) {

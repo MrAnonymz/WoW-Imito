@@ -1,0 +1,8 @@
+# WoW Imito 1.6.1
+
+- Forever can reuse an exported game folder. The launcher handles overlapping game windows and shows when no window has appeared.
+- Touch UI adds item comparisons, a talent preview for CoA and a tracker option. It also checks for the joystick signal when the first frames are unreadable.
+- Fixed Triumvirate downloads, mouse input after opening chat and resolution selection. Automatic client searches are shorter. Manual searches still check deeper folders.
+- Box64 can reuse translated code after a clean exit. Reports include more detail about freezes and unexpected exits.
+- Classic clients using DXVK 1.10.3 handle a mismatch between the game window and its rendering surface during a resolution change. Forever now distinguishes an idle installation from an active download and offers sign-in help if the Google page stalls.
+- Forever now uses the WineHQ versions of two 32-bit libraries, srvsvc.dll and atlthunk.dll. Microsoft Defender flagged the previous files during packaging.

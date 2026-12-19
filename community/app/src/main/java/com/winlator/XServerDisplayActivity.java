@@ -400,6 +400,7 @@ public class XServerDisplayActivity extends AppCompatActivity {
                 classicGraphicsLog = new com.winlator.wowmobile.ClassicGraphicsStartupLog(new File(leasedClient));
             com.winlator.wowmobile.WrathRTGraphicsRecovery.begin(this,customVulkanDriver!=null,leasedClient);
             startupEvidenceGeneration = com.winlator.wowmobile.GameRuntimeEvidence.generation();
+            com.winlator.wowmobile.GameRuntimeEvidence.enableClassicWineFaults(startupEvidenceGeneration);
             com.winlator.wowmobile.WrathRTRuntimeFailure.watchGameExecutable(gameExecutable);
             int fpsLimit = com.winlator.wowmobile.FramePacingPolicy.checkedLimit(getIntent().getIntExtra("wrathrt_fps_limit", com.winlator.wowmobile.FramePacingPolicy.DEFAULT_FPS));
             if ("dxvk".equals(dxwrapper) && dxwrapperConfig != null) {
@@ -566,9 +567,11 @@ public class XServerDisplayActivity extends AppCompatActivity {
             return false;
         for (Window owner = window; owner != null; owner = owner.getParent()) {
             String className = owner.getClassName();
-            if (!className.isEmpty())
-                return !owner.isDesktopWindow() &&
-                        (executable == null ? GameFolder.isGameExecutable(className) : executable.equalsIgnoreCase(className));
+            if (className.isEmpty()) continue;
+            if (owner.isDesktopWindow()) return false;
+            if (executable == null ? GameFolder.isGameExecutable(className) : executable.equalsIgnoreCase(className))
+                return true;
+            if (!window.hasPresentedFrame() || className.toLowerCase(java.util.Locale.ROOT).contains(".exe")) return false;
         }
         return false;
     }
@@ -679,7 +682,10 @@ public class XServerDisplayActivity extends AppCompatActivity {
         if (startupProgress != null) startupProgress.advance(
                 com.winlator.wowmobile.StartupProgress.GAME_CONTENT_SEEN, android.os.SystemClock.elapsedRealtime());
         finishStartupNotice();
-        if (wrathrtSession) com.winlator.wowmobile.WrathRTGraphicsRecovery.presented(this);
+        if (wrathrtSession) {
+            com.winlator.wowmobile.GameSessionRecord.classicPresented();
+            com.winlator.wowmobile.WrathRTGraphicsRecovery.presented(this);
+        }
         if (wrathrtSession) android.util.Log.i("WrathRTStartup", "stage=game_window_content elapsedMs=" +
                 (android.os.SystemClock.elapsedRealtime() - wrathrtStartupStartedAtMs));
         runOnUiThread(() -> {
@@ -924,6 +930,8 @@ public class XServerDisplayActivity extends AppCompatActivity {
     }
 
     private void setupWineSystemFiles() {
+        if (wrathrtSession)
+            com.winlator.wowmobile.GameStartupRecord.recordClassicHost(this, android.os.Process.myPid());
         String appVersion = String.valueOf(AppUtils.getVersionCode(this));
         String rfsVersion = String.valueOf(rootFS.getVersion());
         boolean containerDataChanged = false;
@@ -1114,6 +1122,10 @@ public class XServerDisplayActivity extends AppCompatActivity {
         if ((!nativeRuntime || fexVortekReview) && graphicsDriver[0].equals(GraphicsDrivers.VORTEK)) {
             VortekRendererComponent.Options options = VortekRendererComponent.Options.fromKeyValueSet(this, graphicsDriverConfig[0]);
             if (wrathrtSession) {
+                options.respectNativeMemoryBudget = automaticClassicMemoryPolicy();
+                if (!nativeRuntime && DXWrappers.DXVK.equals(dxwrapper)
+                        && "1.10.3".equals(dxwrapperConfig[0].get("version", "")))
+                    options.classicResizeGameExecutable = gameExecutable;
                 options.backgroundPresentation = vortekBackground;
                 if(customVulkanDriver!=null)customVulkanDriver.verify();
                 options.vkMaxVersion = com.winlator.wowmobile.WrathRTGraphicsProfile.boundedVulkanVersion(
@@ -1245,6 +1257,11 @@ public class XServerDisplayActivity extends AppCompatActivity {
             if (startupActivityResumed) secondScreen.resume();
             touchpadView.setControllerCapturedPointer(event -> wrathrtTouchView.onControllerPointer(event, true),
                     () -> wrathrtTouchView.onControllerCaptureLost());
+            // Chat focuses the IME editor. Android sends captured mouse deltas to
+            // that view until focus changes again, even after the keyboard closes.
+            wrathrtTouchView.setOnCapturedPointerListener((view, event) ->
+                    (event.isFromSource(InputDevice.SOURCE_MOUSE_RELATIVE) || event.isFromSource(InputDevice.SOURCE_MOUSE))
+                            && touchpadView.onCapturedPointer(view, event));
             wrathrtTouchView.setControllerCursorListener(renderer::setControllerCursorVisible);
             renderer.setWrathRTViewportListener(area -> {
                 if (!runtimeSession.isStopping() && !isFinishing() && !isDestroyed() && wrathrtTouchView != null) {
@@ -1467,6 +1484,26 @@ public class XServerDisplayActivity extends AppCompatActivity {
 
     private static final class FramePacingConfigurationException extends IllegalStateException {}
 
+    private boolean automaticClassicMemoryPolicy() {
+        return wrathrtSession && customVulkanDriver == null && !usesNativeFexRuntime()
+                && GraphicsDrivers.VORTEK.equals(graphicsDriver[0]) && DXWrappers.DXVK.equals(dxwrapper)
+                && graphicsDriverConfig[0].getInt("maxDeviceMemory", 0) == 0
+                && dxwrapperConfig[0].getInt("maxDeviceMemory", 0) == 0
+                && !(BuildConfig.WRATHRT_DIAGNOSTICS && new File(getFilesDir(), "wrathrt-manual-graphics").isFile());
+    }
+
+    private boolean classicRuntimeMemoryPressure() {
+        if (com.winlator.wowmobile.GameStartupRecord.classicMemoryRetry(this)) return true;
+        try {
+            android.app.ActivityManager manager = getSystemService(android.app.ActivityManager.class);
+            if (manager == null) return false;
+            android.app.ActivityManager.MemoryInfo memory = new android.app.ActivityManager.MemoryInfo();
+            manager.getMemoryInfo(memory);
+            return com.winlator.wowmobile.WrathRTPerformanceProfile.hasSevereStartupMemoryPressure(
+                    memory.lowMemory, memory.availMem, memory.threshold);
+        } catch (RuntimeException unavailable) { return false; }
+    }
+
     private boolean extractDXWrapperFiles() {
         boolean useDxvk = dxwrapper.equals(DXWrappers.DXVK);
         String version = dxwrapperConfig[0].get("version", DefaultVersion.DXVK(graphicsDriver[0]));
@@ -1479,7 +1516,8 @@ public class XServerDisplayActivity extends AppCompatActivity {
             // not be saved. Recovery will restore the in-game cap on OpenGL.
             int workers = com.winlator.wowmobile.WrathRTHardware.compilerThreads(this);
             if (sharesLegacyCompilerBudget()) workers = com.winlator.wowmobile.WrathRTCompilerBudget.guestWorkers(workers);
-            if (!DXVKConfigDialog.setEnvVars(this, dxwrapperConfig[0], envVars, workers))
+            boolean reclaimUnusedPipelines = automaticClassicMemoryPolicy() && classicRuntimeMemoryPressure();
+            if (!DXVKConfigDialog.setEnvVars(this, dxwrapperConfig[0], envVars, workers, reclaimUnusedPipelines))
                 throw new FramePacingConfigurationException();
         } else {
             dxwrapperConfig[0].put("version", DefaultVersion.WINED3D);

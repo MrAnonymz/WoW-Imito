@@ -1,5 +1,6 @@
 package com.winlator.wowmobile;
 
+import android.app.ActivityManager;
 import android.app.ApplicationExitInfo;
 import android.content.Context;
 import android.content.SharedPreferences;
@@ -9,14 +10,58 @@ import org.json.JSONObject;
 public final class GameStartupRecord {
     private static final String PREFS="imito_startup_result";
     private static final String LOW_AVAILABLE_MEMORY_RETURN = "lowAvailableMemoryReturn";
+    private static final String CLASSIC_MEMORY_DEATH = "classicMemoryDeath";
+    private static final String CLASSIC_MEMORY_RETRY = "classicMemoryRetry";
+    private static final String CLASSIC_HOST_PID = "classicHostPid";
     private static final long HOST_EXIT_WINDOW_MS = 10000;
+    private static final long MEMORY_RETRY_WINDOW_MS = 2L * 60 * 60 * 1000;
     private GameStartupRecord() {}
     public static void begin(Context context,String scope) {
         begin(context,scope,System.currentTimeMillis());
     }
-    public static void begin(Context context,String scope,long started) {
-        context.getSharedPreferences(PREFS,0).edit().clear().putString("scope",scope)
-                .putInt("versionCode",com.winlator.BuildConfig.VERSION_CODE).putLong("started",started).commit();
+    public static synchronized void begin(Context context,String scope,long started) {
+        SharedPreferences record = context.getSharedPreferences(PREFS, 0);
+        boolean memoryRetry = previousClassicMemoryDeath(context, record, scope, started);
+        SharedPreferences.Editor next = record.edit().clear().putString("scope",scope)
+                .putInt("versionCode",com.winlator.BuildConfig.VERSION_CODE).putLong("started",started);
+        if (memoryRetry) next.putBoolean(CLASSIC_MEMORY_RETRY, true);
+        next.commit();
+    }
+
+    /** One retry for the same client after recent exit evidence, independent of the UI notice. */
+    private static boolean previousClassicMemoryDeath(Context context, SharedPreferences record, String scope, long started) {
+        try {
+            long previousStart = record.getLong("started", 0);
+            if (previousStart <= 0 || previousStart > started || !scope.equals(record.getString("scope", ""))
+                    || record.getInt("versionCode", -1) != com.winlator.BuildConfig.VERSION_CODE) return false;
+            long ended = record.getLong("gameEnded", 0);
+            if (record.getBoolean(CLASSIC_MEMORY_DEATH, false) && record.getInt("gameWaitStatus", -1) == 9
+                    && record.getBoolean("gamePresented", false) && ended >= previousStart && ended <= started
+                    && started - ended <= MEMORY_RETRY_WINDOW_MS) return true;
+
+            int pid = record.getInt(CLASSIC_HOST_PID, 0);
+            if (pid <= 0) return false;
+            ActivityManager manager = context.getSystemService(ActivityManager.class);
+            if (manager == null) return false;
+            for (ApplicationExitInfo exit : manager.getHistoricalProcessExitReasons(context.getPackageName(), pid, 1)) {
+                long at = exit.getTimestamp();
+                if (exit.getReason() == ApplicationExitInfo.REASON_LOW_MEMORY && exit.getPid() == pid
+                        && context.getPackageName().equals(exit.getProcessName()) && at >= previousStart
+                        && at < started && started - at <= MEMORY_RETRY_WINDOW_MS) return true;
+            }
+        } catch (RuntimeException unavailable) { /* Launch remains possible without historical records. */ }
+        return false;
+    }
+
+    public static void recordClassicHost(Context context, int pid) {
+        if (pid <= 0) return;
+        try { context.getSharedPreferences(PREFS, 0).edit().putInt(CLASSIC_HOST_PID, pid).commit(); }
+        catch (RuntimeException ignored) { /* Optional evidence. */ }
+    }
+
+    public static boolean classicMemoryRetry(Context context) {
+        try { return context.getSharedPreferences(PREFS, 0).getBoolean(CLASSIC_MEMORY_RETRY, false); }
+        catch (RuntimeException unavailable) { return false; }
     }
     public static void ended(Context context,int status,boolean presented) {
         // Store before the activity tears down Wine and exits its process.
@@ -76,8 +121,9 @@ public final class GameStartupRecord {
         try {
             SharedPreferences.Editor edit = context.getSharedPreferences(PREFS, 0).edit()
                     .putInt("expectedHostExitPid", pid).putLong("expectedHostExitAt", System.currentTimeMillis());
-            if (offerLowMemoryRecovery) edit.putBoolean(LOW_AVAILABLE_MEMORY_RETURN, true);
-            else edit.remove(LOW_AVAILABLE_MEMORY_RETURN);
+            if (offerLowMemoryRecovery) edit.putBoolean(LOW_AVAILABLE_MEMORY_RETURN, true)
+                    .putBoolean(CLASSIC_MEMORY_DEATH, true);
+            else edit.remove(LOW_AVAILABLE_MEMORY_RETURN).remove(CLASSIC_MEMORY_DEATH);
             edit.commit();
         } catch (RuntimeException ignored) { /* Evidence must not prevent exit. */ }
     }

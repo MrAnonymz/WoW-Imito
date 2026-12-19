@@ -21,6 +21,7 @@ public final class GameSessionRecord {
     private final String scope;
     private final long started, clock=SystemClock.elapsedRealtime();
     private final String recordFile;
+    private final boolean classic;
     private final long writeInterval;
     private final JSONArray samples=new JSONArray();
     private final ExecutorService writer=Executors.newSingleThreadExecutor(r->{Thread t=new Thread(r,"imito-session-summary");t.setPriority(Thread.MIN_PRIORITY);return t;});
@@ -36,6 +37,10 @@ public final class GameSessionRecord {
     private String phase="starting";
     private StartupProgress startup;
     private final GameProcessCpu gameCpu=new GameProcessCpu(Runtime.getRuntime().availableProcessors());
+    private final GameProcessCpu foregroundGameCpu;
+    private boolean classicPresented;
+    private long classicMonitorSinceUptime, lastCapturedClassicFrame;
+    private long[] classicFrameGap;
     private long guestRssMiB = -1, guestRssAt;
     private int bridgeFlags, viewportWidth, viewportHeight;
     private boolean bridgeValid, controlsReady, movementReady, tutorialActive, layoutEditing, windowFocused, cursorVisible;
@@ -51,6 +56,8 @@ public final class GameSessionRecord {
     private GameSessionRecord(Context c,String scope){this(c,scope,"support/session.json",4000,System.currentTimeMillis());}
     private GameSessionRecord(Context c,String scope,String file,long interval,long started) {
         context=c.getApplicationContext();this.scope=scope;recordFile=file;writeInterval=interval;this.started=started;
+        classic = "support/session.json".equals(file);
+        foregroundGameCpu = classic ? new GameProcessCpu(Runtime.getRuntime().availableProcessors()) : null;
     }
     public static synchronized void start(Context c,String scope) {
         start(c,scope,System.currentTimeMillis());
@@ -116,7 +123,9 @@ public final class GameSessionRecord {
         return () -> source.launcherStopKillAttempted = true;
     }
     static synchronized void pauseGameCpu(Object source) {
-        if(source!=null && source==active)active.gameCpu.pause();
+        if(source==null || source!=active)return;
+        active.gameCpu.pause();
+        if (active.classic) active.foregroundGameCpu.pause();
     }
     static synchronized void observeGameWatcher(Object source,int state) {
         if(source==null || source!=active)return;
@@ -134,6 +143,30 @@ public final class GameSessionRecord {
             active.guestRssMiB = residentPages * pageBytes / 1048576;
             active.guestRssAt = now;
         } else active.guestRssMiB = -1;
+        if (active.classic && active.classicPresented && Boolean.TRUE.equals(active.activityResumed)) {
+            active.foregroundGameCpu.sample(pid, started, ticks, hz, now, true);
+            active.observeClassicFrameGap(now, SystemClock.uptimeMillis());
+        }
+    }
+
+    public static synchronized void classicPresented() {
+        if (active == null || !active.classic) return;
+        active.classicPresented = true;
+        active.classicMonitorSinceUptime = SystemClock.uptimeMillis();
+    }
+
+    /** Retain one observation per gap even when the compositor never calls back. */
+    private void observeClassicFrameGap(long now, long uptime) {
+        long lastFrameAt = com.winlator.wowmobile.touch.WrathRTBridgeDiagnostics.lastFrameUptime();
+        if (lastFrameAt <= 0 || lastFrameAt < classicMonitorSinceUptime || uptime - lastFrameAt < 5000
+                || lastCapturedClassicFrame == lastFrameAt) return;
+        long[] cpu = foregroundGameCpu.snapshot(now);
+        long cpuRate = cpu == null || cpu[4] > 2000 ? -1 : cpu[1];
+        long cpuWindow = cpuRate < 0 ? 0 : cpu[3];
+        classicFrameGap = new long[]{1, now - clock, uptime - lastFrameAt,
+                lastHeartbeat == 0 ? -1 : Math.max(0, now - lastHeartbeat), cpuRate, cpuWindow};
+        lastCapturedClassicFrame = lastFrameAt;
+        save(true);
     }
 
     /** The existing process watcher keeps memory evidence current when the
@@ -163,7 +196,8 @@ public final class GameSessionRecord {
     public static synchronized boolean gameEndedWithLowAvailableMemory(int status) {
         if (status != 9 || active == null || !active.observedWorld) return false;
         JSONObject signal = active.gameSignalContext;
-        if (signal == null || !Boolean.TRUE.equals(signal.opt("activityResumed"))) return false;
+        if (signal == null || !Boolean.TRUE.equals(signal.opt("activityResumed"))
+                || signal.optBoolean("launcherStopKillAttempted")) return false;
         long ageMs = signal.optLong("sampleAgeMs", -1);
         long availableMiB = signal.optLong("availableRamMiB", -1);
         return ageMs >= 0 && ageMs <= 5000 && availableMiB >= 0 && availableMiB <= 384;
@@ -172,8 +206,10 @@ public final class GameSessionRecord {
     private JSONObject readMemory() throws JSONException {
         ActivityManager.MemoryInfo memory = new ActivityManager.MemoryInfo();
         ((ActivityManager) context.getSystemService(Context.ACTIVITY_SERVICE)).getMemoryInfo(memory);
-        return new JSONObject().put("resourceAtMs", SystemClock.elapsedRealtime() - clock)
+        JSONObject sample = new JSONObject().put("resourceAtMs", SystemClock.elapsedRealtime() - clock)
                 .put("availableRamMiB", memory.availMem / 1048576).put("memoryPressure", memory.lowMemory);
+        if (classic) sample.put("memoryThresholdMiB", memory.threshold / 1048576);
+        return sample;
     }
 
     /** Freeze the last observations before shutdown refreshes the resource counters. */
@@ -197,6 +233,8 @@ public final class GameSessionRecord {
                 if (sampleAt >= 0 && age >= 0) {
                     detail.put("sampleAgeMs", age).put("availableRamMiB", resource.getLong("availableRamMiB"))
                             .put("memoryPressure", resource.getBoolean("memoryPressure"));
+                    if (session.classic && resource.has("memoryThresholdMiB"))
+                        detail.put("memoryThresholdMiB", resource.getLong("memoryThresholdMiB"));
                 }
             }
             if (detail.length() > 0) session.gameSignalContext = detail;
@@ -207,8 +245,14 @@ public final class GameSessionRecord {
     }
     public static synchronized void phase(String value) {
         if(active==null)return;
-        if ("foreground".equals(value)) active.activityResumed = true;
-        if ("background".equals(value)) active.activityResumed = false;
+        if ("foreground".equals(value)) {
+            active.activityResumed = true;
+            active.classicMonitorSinceUptime = SystemClock.uptimeMillis();
+        }
+        if ("background".equals(value)) {
+            active.activityResumed = false;
+            if (active.classic) active.foregroundGameCpu.pause();
+        }
         active.phase=value;active.gameCpu.pause();active.save(true);
         if("activity-ended".equals(value)){active.finish();active=null;}
     }
@@ -271,12 +315,14 @@ public final class GameSessionRecord {
                 if (present.window != null) context.put("nativePresent", new JSONArray(present.window));
                 else context.put("nativePresentWindowUnobserved", true);
                 context.put("nativePresentSignals", new JSONArray(present.signals));
+                if (present.prior != null) context.put("nativePresentPrior", new JSONArray(present.prior));
             }
             long[] cpu=gameCpu.snapshot(now);
             if(cpu!=null)context.put("gameProcessCpu",new JSONArray(cpu));
             if (guestRssMiB >= 0 && now >= guestRssAt)
                 context.put("gameProcessMemory", new JSONArray(new long[]{1, guestRssMiB, now - guestRssAt}));
             if (gameSignalContext != null) context.put("gameSignalContext", gameSignalContext);
+            if (classicFrameGap != null) context.put("classicFrameGap", new JSONArray(classicFrameGap));
             if (gameWatcherState!=0)context.put("classicGameWatch",new JSONArray(new long[]{gameWatcherState,gameWatcherAt}));
             if(startup!=null)context.put("startupProgress",new JSONArray(startup.snapshot(now)));
             root.put("context",context);
@@ -319,7 +365,7 @@ public final class GameSessionRecord {
     }
     private static JSONObject mergeStartupEvidence(JSONObject detail,JSONObject ended) throws JSONException {
         if(ended!=null)for(String key:new String[]{"runtimeFailures","missingLibraries","wineModuleFailures",
-                "wineStartupFailures","wineExceptions","vortekStartup","vortekFailure","runtimePipe","box64StartupFailure",
+                "wineStartupFailures","wineExceptions","classicWineFault","vortekStartup","vortekFailure","runtimePipe","box64StartupFailure",
                 "classicReadyWithoutPresentExit","classicExitBeforeWorld"})
             if(ended.has(key))detail.put(key,ended.get(key));
         return detail;

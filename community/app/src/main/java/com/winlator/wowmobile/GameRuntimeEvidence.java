@@ -47,6 +47,7 @@ public final class GameRuntimeEvidence {
     private static final LinkedHashMap<String,Long> launcherPhaseFirstMs = new LinkedHashMap<>();
     private static final ArrayList<long[]> viewportStates = new ArrayList<>();
     private static long[] worldViewport;
+    private static long[] classicHostViewport;
     private static long worldViewportNanos;
     private static int swapchainRequests, swapchainsReady, swapchainsPresented;
     // Wine 10.10 ntdll/loader.c: only fixed import/initialisation errors, never
@@ -67,7 +68,10 @@ public final class GameRuntimeEvidence {
         "DxvkSubmissionQueue: (?:Command submission failed|Failed to sync fence): (-[124])\\s*$");
     // Wine 10.10 kernelbase/debug.c emits these even with tracing disabled.
     private static final Pattern WINE_EXCEPTION = Pattern.compile(
-        "^wine: Unhandled (?:privileged instruction|page fault on (read|write|execute) access to (?:0x)?([0-9a-fA-F]{1,16})) at address (?:0x)?[0-9a-fA-F]{1,16} \\(thread [0-9a-fA-F]{4,8}\\), starting debugger\\.\\.\\.\\s*$");
+        "^wine: Unhandled (?:privileged instruction|page fault on (read|write|execute) access to (?:0x)?([0-9a-fA-F]{1,16})) at address (?:0x)?([0-9a-fA-F]{1,16}) \\(thread [0-9a-fA-F]{4,8}\\), starting debugger\\.\\.\\.\\s*$");
+    private static boolean classicWineFaultsEnabled;
+    private static String classicWineInstruction;
+    private static long classicWineFaultAtMs;
     private static final String[][] TOKENS = {{"vk_error_device_lost","vulkan_device_lost"},
             {"vk_error_out_of_device_memory","vulkan_device_memory"},
             {"vk_error_out_of_host_memory","vulkan_host_memory"},
@@ -90,6 +94,9 @@ public final class GameRuntimeEvidence {
         clearRuntimePipe();
         viewportStates.clear();
         worldViewport=null;
+        classicHostViewport=null;
+        classicWineFaultsEnabled=false;
+        classicWineInstruction=null;
         vortekStartup=vortekFailure=null; swapchainRequests=swapchainsReady=swapchainsPresented=0;
         lostPresentWait=false;
         classicReadyWithoutPresentExit=false;
@@ -100,6 +107,14 @@ public final class GameRuntimeEvidence {
         launcherPhaseFirstMs.clear();
     }
     public static synchronized long generation() { return generation; }
+    public static synchronized void enableClassicWineFaults(long sourceGeneration) {
+        if (sourceGeneration == generation) classicWineFaultsEnabled = true;
+    }
+    public static synchronized void classicHostViewport(long sourceGeneration, int x, int y, int width, int height,
+                                                         int surfaceWidth, int surfaceHeight) {
+        if (sourceGeneration != generation) return;
+        classicHostViewport = new long[]{1, x, y, width, height, surfaceWidth, surfaceHeight};
+    }
     static synchronized void clearRuntimePipe() {
         runtimePipe = -1;
         box64StartupFailure = "";
@@ -320,6 +335,10 @@ public final class GameRuntimeEvidence {
         if (wineExceptions.size() < 4 && line.startsWith("wine: Unhandled ")) {
             Matcher exception = WINE_EXCEPTION.matcher(line);
             if (exception.matches()) {
+                if (classicWineFaultsEnabled && classicWineInstruction == null) {
+                    classicWineInstruction = exception.group(3).toLowerCase(Locale.ROOT);
+                    classicWineFaultAtMs = (System.nanoTime() - startupClockNanos) / 1_000_000L;
+                }
                 String access = exception.group(1);
                 if (access == null) wineExceptions.add("privileged-instruction");
                 else {
@@ -366,6 +385,8 @@ public final class GameRuntimeEvidence {
                 out.put("wineStartupFailures", startup);
             }
             if (!wineExceptions.isEmpty()) out.put("wineExceptions", new JSONArray(wineExceptions));
+            if (classicWineInstruction != null) out.put("classicWineFault", new JSONArray()
+                    .put(classicWineInstruction).put(classicWineFaultAtMs));
             if(!viewportStates.isEmpty()) {
                 JSONArray views=new JSONArray();for(long[] state:viewportStates)views.put(new JSONArray(state));
                 out.put("viewportStates",views);
@@ -375,6 +396,7 @@ public final class GameRuntimeEvidence {
                 sample[9]=java.util.concurrent.TimeUnit.NANOSECONDS.toMillis(System.nanoTime()-worldViewportNanos);
                 out.put("worldViewport",new JSONArray(sample));
             }
+            if (classicHostViewport != null) out.put("classicHostViewport", new JSONArray(classicHostViewport));
             if(vortekStartup!=null)out.put("vortekStartup",new JSONArray(vortekStartup));
             if(vortekFailure!=null)out.put("vortekFailure",new JSONArray(vortekFailure));}
         catch(JSONException ignored) {}
@@ -476,6 +498,8 @@ public final class GameRuntimeEvidence {
             if (signal.has("sampleAgeMs"))
                 summary += " availableRAM=" + signal.getLong("availableRamMiB") + " MiB, memoryPressure="
                         + signal.getBoolean("memoryPressure") + ", sampleAgeMs=" + signal.getLong("sampleAgeMs");
+            if (signal.has("memoryThresholdMiB"))
+                summary += " threshold=" + signal.getLong("memoryThresholdMiB") + " MiB";
             if (signal.has("launcherStopKillAttempted"))
                 summary += " launcher stop kill attempted=" + (signal.getBoolean("launcherStopKillAttempted") ? "yes" : "no");
             summary += ".\n\n";
@@ -529,6 +553,12 @@ public final class GameRuntimeEvidence {
             line.append(".\n\n");
             if (summary.length() + line.length() <= 700) summary += line;
         }
+        JSONArray fault = clean.optJSONArray("classicWineFault");
+        if (fault != null) {
+            String line = "First Wine exception: guest instruction=0x" + fault.getString(0)
+                    + ", runtime t=" + fault.getLong(1) + " ms.\n\n";
+            if (summary.length() + line.length() <= 700) summary += line;
+        }
         String presentSummary = "";
         JSONArray present = clean.optJSONArray("nativePresent");
         if (present != null) {
@@ -555,6 +585,14 @@ public final class GameRuntimeEvidence {
                     + ", idleUnsubscribed=" + presentSignals.getLong(2)
                     + ", completeUnsubscribed=" + presentSignals.getLong(3) + ".\n\n";
         }
+        JSONArray prior = clean.optJSONArray("nativePresentPrior");
+        if (prior != null) {
+            String cause = prior.getInt(1) == 1 ? "pause" : prior.getInt(1) == 2 ? "selection-cleared" : "window-change";
+            String detail = "Previous Present before " + cause + ": queued=" + prior.getLong(2) +
+                    ", started=" + prior.getLong(3) + ", COPY=" + prior.getLong(4) + ", SKIP=" + prior.getLong(5) +
+                    ", finishAgeMs=" + (prior.getLong(6) < 0 ? "unobserved" : prior.getLong(6)) + ".\n\n";
+            if (presentSummary.length() + detail.length() <= 700) presentSummary += detail;
+        }
         if (present != null && present.length() == 18 && presentSummary.length() + summary.length() > 700) {
             StringBuilder limited = new StringBuilder(presentSummary);
             for (String paragraph : summary.split("\n\n")) {
@@ -563,6 +601,15 @@ public final class GameRuntimeEvidence {
             summary = limited.toString();
         } else {
             summary = presentSummary + summary;
+        }
+        JSONArray gap = clean.optJSONArray("classicFrameGap");
+        if (gap != null) {
+            String line = "Renderer frame gap while game process was running: t=" + gap.getLong(1)
+                    + " ms, frameAgeMs=" + gap.getLong(2)
+                    + ", bridgeAgeMs=" + (gap.getLong(3) < 0 ? "unobserved" : gap.getLong(3))
+                    + (gap.getLong(4) < 0 ? "" : ", gameCPU=" + gap.getLong(4) / 10.0 + "% over " + gap.getLong(5) + " ms")
+                    + ".\n\n";
+            if (summary.length() + line.length() <= 700) summary += line;
         }
         // Reuse counters already collected by the touch bridge. A frame is a
         // compositor callback, not proof of changing game pixels or login.
@@ -585,10 +632,18 @@ public final class GameRuntimeEvidence {
         // viewport geometry. Keep the existing bound for the player's note.
         JSONArray world=clean.optJSONArray("worldViewport");
         JSONArray views=clean.optJSONArray("viewportStates");
+        JSONArray host = clean.optJSONArray("classicHostViewport");
+        if (host != null && world == null) {
+            String line = "Android game viewport: " + rect(host, 1) + ", surface=" + size(host, 5) + ".\n\n";
+            if (summary.length() + line.length() <= 700) summary += line;
+        }
         if(world!=null) {
             String line="World X viewport: window="+size(world,0)+", textureOwner="+size(world,2)
-                    +", shown="+size(world,4)+", desktop="+size(world,6)+", sceneAgeMs="+world.getLong(8)
-                    +", sampleAgeAtCaptureMs="+world.getLong(9)+".\n\n";
+                    +", shown="+size(world,4)+", desktop="+size(world,6);
+            String ages = ", sceneAgeMs="+world.getLong(8)+", sampleAgeAtCaptureMs="+world.getLong(9);
+            if (host != null) line += ", Android=" + rect(host, 1) + "/" + size(host, 5);
+            if (host == null || summary.length() + line.length() + ages.length() + 3 <= 700) line += ages;
+            line += ".\n\n";
             if(summary.length()+line.length()<=700)summary+=line;
         } else if(views!=null && views.length()>0) {
             JSONArray v=views.getJSONArray(views.length()-1);
@@ -654,6 +709,17 @@ public final class GameRuntimeEvidence {
         }
     }
 
+    private static boolean boundedIntegers(JSONArray array, long[] minimum, long[] maximum) {
+        if (array == null || array.length() != minimum.length) return false;
+        for (int i = 0; i < minimum.length; i++) {
+            Object value = array.opt(i);
+            if (!(value instanceof Long || value instanceof Integer)) return false;
+            long number = ((Number) value).longValue();
+            if (number < minimum[i] || number > maximum[i]) return false;
+        }
+        return true;
+    }
+
     public static JSONObject filter(JSONObject raw) throws JSONException {
         JSONObject out=new JSONObject(); if(raw==null)return out;
         out.put("previousForeverClose",foreverCloseOutcome(raw.opt("previousForeverClose")));
@@ -700,6 +766,17 @@ public final class GameRuntimeEvidence {
             }
             if(valid)out.put("worldViewport",world);
         }
+        JSONArray host = raw.optJSONArray("classicHostViewport");
+        if (boundedIntegers(host, new long[]{1, 0, 0, 1, 1, 1, 1},
+                new long[]{1, 32768, 32768, 32768, 32768, 32768, 32768})
+                && host.getLong(1) + host.getLong(3) <= host.getLong(5)
+                && host.getLong(2) + host.getLong(4) <= host.getLong(6))
+            out.put("classicHostViewport", host);
+        JSONArray gap = raw.optJSONArray("classicFrameGap");
+        if (boundedIntegers(gap, new long[]{1, 0, 5000, -1, -1, 0},
+                new long[]{1, 86400000, 86400000, 86400000, 64000, 240000})
+                && (gap.getLong(4) < 0) == (gap.getLong(5) == 0))
+            out.put("classicFrameGap", gap);
         JSONArray memory = raw.optJSONArray("gameProcessMemory");
         if (memory != null && memory.length() == 3 && memory.optLong(0) == 1
                 && (memory.opt(0) instanceof Integer || memory.opt(0) instanceof Long)
@@ -723,6 +800,10 @@ public final class GameRuntimeEvidence {
                     && signal.opt("memoryPressure") instanceof Boolean) {
                 safe.put("availableRamMiB", ram).put("sampleAgeMs", age)
                         .put("memoryPressure", signal.getBoolean("memoryPressure"));
+                Object threshold = signal.opt("memoryThresholdMiB");
+                if ((threshold instanceof Integer || threshold instanceof Long)
+                        && signal.optLong("memoryThresholdMiB") > 0 && signal.optLong("memoryThresholdMiB") <= 1048576)
+                    safe.put("memoryThresholdMiB", threshold);
             }
             if (safe.length() > 0) out.put("gameSignalContext", safe);
         }
@@ -794,6 +875,13 @@ public final class GameRuntimeEvidence {
                 out.put("nativePresent", present);
         }
         if (Boolean.TRUE.equals(raw.opt("nativePresentWindowUnobserved"))) out.put("nativePresentWindowUnobserved", true);
+        JSONArray prior = raw.optJSONArray("nativePresentPrior");
+        if (out.has("nativePresent") && present.optLong(3) == 0 &&
+                boundedIntegers(prior, new long[]{1,1,1,0,0,0,-1},
+                        new long[]{1,3,1000000000,1000000000,1000000000,1000000000,604800000}) &&
+                prior.getLong(2) >= prior.getLong(3) && prior.getLong(3) >= prior.getLong(4) + prior.getLong(5) &&
+                (prior.getLong(4) + prior.getLong(5) == 0) == (prior.getLong(6) == -1))
+            out.put("nativePresentPrior", prior);
         JSONArray presentSignals = raw.optJSONArray("nativePresentSignals");
         if (presentSignals != null && presentSignals.length() == 4 && presentSignals.optLong(0) == 1) {
             boolean valid = true;
@@ -849,6 +937,12 @@ public final class GameRuntimeEvidence {
             }
             if (!safeExceptions.isEmpty()) out.put("wineExceptions", new JSONArray(safeExceptions));
         }
+        JSONArray fault = raw.optJSONArray("classicWineFault");
+        if (out.has("wineExceptions") && fault != null && fault.length() == 2
+                && fault.opt(0) instanceof String && fault.getString(0).matches("[0-9a-f]{1,16}")
+                && (fault.opt(1) instanceof Long || fault.opt(1) instanceof Integer)
+                && fault.getLong(1) >= 0 && fault.getLong(1) <= 86400000)
+            out.put("classicWineFault", fault);
         for(String k:new String[]{"runtimeFailures","missingLibraries"}) {
             JSONArray src=raw.optJSONArray(k),dest=new JSONArray(); LinkedHashSet<String> unique=new LinkedHashSet<>();
             if(src!=null)for(int i=0;i<Math.min(src.length(),64)&&dest.length()<(k.equals("runtimeFailures")?16:8);i++) {

@@ -5,7 +5,7 @@
 #define MEMORY_POOL_MAX_SIZE 65536
 #define SERVER_RING_BUFFER_SIZE 4194304
 #define CLIENT_RING_BUFFER_SIZE 262144
-#define VORTEK_SERVER_PATH "/data/data/dev.wowimito/files/rootfs/tmp/.vortek/V0"
+#define VORTEK_SERVER_PATH "/data/data/pub.wowimito/files/rootfs/tmp/.vortek/V0"
 #define VK_HANDLE_BYTE_COUNT 8
 #define THREAD_POOL_NUM_THREADS 8
 
@@ -113,6 +113,7 @@ typedef struct JMethods {
     jobject obj;
     jmethodID getWindowWidth;
     jmethodID getWindowHeight;
+    jmethodID prepareSwapchainWindow;
     jmethodID attachWindowHardwareBuffer;
     jmethodID releaseWindowHardwareBuffer;
     jmethodID updateWindowContent;

@@ -36,6 +36,14 @@ def check_git():
 
 
 def check_sources():
+    for lib, valid in ((runtime.RETIRED_SERVICE, False), (runtime.SERVICE, True),
+                       (runtime.RETIRED_ATL, False), (runtime.ATL, True)):
+        try:
+            path = runtime.destination("lib/arm64-v8a/" + lib, {}, [])
+        except ValueError:
+            require(not valid, "Rejected the current Wine service DLL")
+        else:
+            require(valid and path == "jniLibs/arm64-v8a/" + lib, "Unsafe Wine service import")
     relocation = runtime.relocate
     pattern = b"/data/data/pub.wowimito/files/rootfs/lib"
     expected = b"/data/data/dev.wowimito/files/rootfs/lib"
@@ -88,8 +96,18 @@ def check_preview():
                        check=True)
 
 
+def check_discovery():
+    tests = ("ClientDiscoveryTest", "ForeverDiscoveryTest")
+    with tempfile.TemporaryDirectory() as classes:
+        subprocess.run(["javac", "-encoding", "UTF-8", "-sourcepath", str(JAVA), "-d", classes,
+                        *(str(ROOT / "tests" / (name + ".java")) for name in tests)], check=True)
+        for name in tests:
+            subprocess.run(["java", "-cp", classes, "com.winlator.wowmobile." + name, classes], check=True)
+
+
 if __name__ == "__main__":
     check_git()
     check_sources()
     check_preview()
+    check_discovery()
     print("PASS: file checks, import boundaries, addon packaging and diagnostic preview.")

@@ -1,3 +1,5 @@
+import java.security.MessageDigest
+
 apply plugin: 'com.android.application'
 
 android {
@@ -7,8 +9,8 @@ android {
         applicationId 'dev.wowimito'
         minSdkVersion 31
         targetSdkVersion 34
-        versionCode 238
-        versionName '1.6.0-community'
+        versionCode 239
+        versionName '1.6.1-community'
         resourceConfigurations += ['en', 'de', 'cs', 'pl', 'ru', 'it', 'zh-rCN', 'ja', 'tr', 'ar', 'es']
         buildConfigField 'boolean', 'WRATHRT_LOCAL_TEST', 'false'
         buildConfigField 'boolean', 'IMITO_FOREVER', 'true'
@@ -75,7 +77,22 @@ tasks.register('checkCommunityRuntime') {
         def lock = new groovy.json.JsonSlurper().parse(rootProject.file('runtime.json'))
         def marker = file('runtime/identity')
         def expected = lock.sha256 + ':' + android.defaultConfig.applicationId + ':1'
+        def libs = file('runtime/jniLibs/arm64-v8a')
+        def retired = [
+            '185da3205b203dfb0ac4797a52354356c671aa0aea8f5e375d3e55679a8eebc4',
+            '4d1c21f140834f78b46961af547254c2142a2e1c834230067fc3e3cf9c573285'
+        ]
+        def required = [
+            '53bfc682dcdaa5d4e100366ca9485d3da28612156b9e64617b552961ceeef3a9',
+            '6115886d7cd1d14abdd0d5adc32140e77e616ead195e6d8f325cb668015cd00d'
+        ]
         if (!marker.isFile() || marker.text.trim() != expected ||
+                retired.any { new File(libs, "libwrathrt_rt_${it}.so").exists() } ||
+                required.any { hash ->
+                    def dll = new File(libs, "libwrathrt_rt_${hash}.so")
+                    !dll.isFile() || dll.length() > 1048576 ||
+                        MessageDigest.getInstance('SHA-256').digest(dll.bytes).encodeHex().toString() != hash
+                } ||
                 file('runtime/assets/wrathrt/WrathRTMobileStart.exe').exists() ||
                 !file('generated-touch/wrathrt/forever/touch.zip').isFile()) {
             throw new GradleException('Missing or outdated runtime. Move app/runtime outside the project and reimport the APK using BUILDING.md.')

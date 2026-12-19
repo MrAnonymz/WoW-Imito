@@ -38,7 +38,7 @@ def archives(root, renamed):
     import zstandard
     links = set()
     if len(renamed) != 155:
-        raise ValueError("Unexpected 1.6.0 runtime layout")
+        raise ValueError("Unexpected 1.6.1 runtime layout")
     for path in ARCHIVES:
         src = root / "assets" / path
         dest = src.with_suffix(".rebased")

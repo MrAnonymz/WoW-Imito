@@ -618,6 +618,17 @@
     <string name="imito_l_6c925412a650" formatted="false">Vyber obsazený slot s glyfem v aktivní sadě talentů.</string>
     <string name="imito_l_70d7fac94c14" formatted="false">Před odstraněním glyfu dokonči aktuální akci.</string>
     <string name="imito_l_03c628c9e56f" formatted="false">Klepni na glyf, který chceš odstranit.</string>
+    <string name="imito_l_0ec7708c072e" formatted="false">WoW Forever běží, ale okno hry se ještě nezobrazilo.</string>
+    <string name="imito_l_acaa955495a1" formatted="false">Instalace dalších doplňků</string>
+    <string name="imito_l_993b5b2c8ad1" formatted="false">Ukonči hru. Doplněk pro svou verzi hry rozbal do složky Interface/AddOns daného klienta. Zkontroluj cestu Interface/AddOns/MyAddon/MyAddon.toc bez složky navíc. Spusť hru a povol doplněk přes AddOns na obrazovce výběru postavy.</string>
+    <string name="imito_l_7f1ca1302bb4" formatted="false">Pro Forever exportuj celou složku World of Warcraft včetně .build.info, Data a _forever_ do sdíleného úložiště. Zde ji vyber. Battle.net může vyžadovat opravu nebo aktualizaci hry.</string>
+    <string name="imito_l_1d8df6271637" formatted="false">Battle.net se ukončil před spuštěním hry. Klepni na Znovu načíst.</string>
+    <string name="imito_l_7baca8d84b54" formatted="false">WoW Forever se ukončil před otevřením okna. Zkus v Battle.net klepnout na Hrát.</string>
+    <string name="imito_l_7f609ac0257a" formatted="false">Restartovat tuto relaci WoW Forever?</string>
+    <string name="imito_l_271d633993dc" formatted="false">WoW Forever se nepodařilo spustit automaticky. Zkus v Battle.net klepnout na Hrát.</string>
+    <string name="imito_l_cc90cc22d991" formatted="false">Okno WoW Forever není vidět. Můžeš to zkusit znovu.</string>
+    <string name="imito_l_ce6f8bd5d025" formatted="false">WoW Forever se zcela neukončil. Před dalším pokusem se vrať do spouštěče.</string>
+    <string name="imito_l_fe2fc54531e4" formatted="false">V Battle.net zvol Instalovat nebo ověř svůj přístup k WoW Forever.</string>
     <string name="imito_l_94c6a899b2b2" formatted="false">Příprava hry</string>
     <string name="imito_l_b97afc0fe07c" formatted="false">Stahování herních souborů</string>
     <string name="imito_l_42738ac2bf50" formatted="false">Kontrola herních souborů</string>
@@ -985,6 +996,19 @@
     <string name="imito_l_4d8ff1caecea" formatted="false">Nejednoznačné názvy souborů klienta.</string>
     <string name="imito_l_975cefb46473" formatted="false">Nebezpečná odkazovaná cesta klienta.</string>
     <string name="imito_l_a3a86568f895" formatted="false">Neplatný kontrolní součet aktualizace.</string>
+    <string name="imito_l_132d774dd979" formatted="false">Odměna za úkol</string>
+    <string name="imito_l_3de44497f0de" formatted="false">Vzít tuto odměnu</string>
+    <string name="imito_l_ffba74cf3b46" formatted="false">Vybavit: %s</string>
+    <string name="imito_l_5ae29ade56e1" formatted="false">Aktuálně vybaveno: %s</string>
+    <string name="imito_l_b04bd4bf3023" formatted="false">Prsten 1</string>
+    <string name="imito_l_248b97e202da" formatted="false">Prsten 2</string>
+    <string name="imito_l_c563bae91eb0" formatted="false">Talisman 1</string>
+    <string name="imito_l_4595f2acfdf9" formatted="false">Talisman 2</string>
+    <string name="imito_l_bd73f463f89f" formatted="false">Hlavní ruka</string>
+    <string name="imito_l_5d154d9c57d0" formatted="false">Druhá ruka</string>
+    <string name="imito_l_ce78afd0e6a2" formatted="false">Naučit</string>
+    <string name="imito_l_dd8d8d2a56ba" formatted="false">Odnaučit</string>
+    <string name="imito_l_1413996f10de" formatted="false">Seznam úkolů jen pro čtení</string>
     <string name="imito_l_22250ae7e5d4" formatted="false">Herní menu</string>
     <string name="imito_l_42baa5f7a5b4" formatted="false">Doplňky</string>
     <string name="imito_l_fec89304c833" formatted="false">Dotykové rozhraní</string>

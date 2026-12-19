@@ -70,6 +70,21 @@ local function syncWindowControl(control, value)
     control:SetChecked(value == "1")
 end
 
+local function setResolution(value)
+    if not valid(value) or value == GetCVar("gxResolution") then return end
+    -- Wrath's native dropdown applies an enumerated mode by index. Updating
+    -- the CVar alone can leave the previous surface active for these modes.
+    if type(GetScreenResolutions) == "function" and type(SetScreenResolution) == "function" then
+        for index, resolution in ipairs({GetScreenResolutions()}) do
+            if resolution == value then
+                SetScreenResolution(index)
+                return
+            end
+        end
+    end
+    SetCVar("gxResolution", value)
+end
+
 -- Modified 3.3.5 clients can replace GraphicsQualityLevels with their own
 -- controls. Use their native setters: texture sliders may be inverted and
 -- raid settings are a separate group. Never invent unsupported CVars.
@@ -264,7 +279,7 @@ function Video:Initialize()
     dropdown.restart = true
     dropdown.GetValue = function() return GetCVar("gxResolution") end
     dropdown.SetValue = function(_, value)
-        if valid(value) and value ~= GetCVar("gxResolution") then SetCVar("gxResolution", value) end
+        setResolution(value)
     end
     dropdown.RefreshValue = refresh
     -- The original panel applies controls in unspecified table order. Set the
@@ -283,7 +298,7 @@ function Video:Initialize()
         if changed or windowChanged then
             SetCVar("gxWindow", "1")
             SetCVar("gxMaximize", "0")
-            if valid(requested) then SetCVar("gxResolution", requested) end
+            setResolution(requested)
             syncWindowControl(VideoOptionsResolutionPanelWindowed, "1")
             syncWindowControl(VideoOptionsResolutionPanelMaximized, "0")
             VideoOptionsFrame.gxRestart = true

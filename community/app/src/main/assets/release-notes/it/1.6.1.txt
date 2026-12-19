@@ -1,0 +1,8 @@
+# WoW Imito 1.6.1
+
+- Forever può riutilizzare una cartella di gioco esportata. Il launcher gestisce le finestre sovrapposte e segnala quando non è ancora comparsa la finestra del gioco.
+- Touch UI aggiunge il confronto degli oggetti, un'anteprima dei talenti per CoA e un'opzione per il tracciamento delle missioni. Se i primi fotogrammi sono illeggibili, ricontrolla il segnale del joystick.
+- Corretti il download di Triumvirate, il mouse dopo l'apertura della chat e la scelta della risoluzione. La ricerca automatica è più breve. Quella manuale continua a esplorare le sottocartelle più profonde.
+- Box64 può riutilizzare il codice tradotto dopo un'uscita regolare. I rapporti includono più dettagli su blocchi e chiusure impreviste.
+- I client classici con DXVK 1.10.3 gestiscono le differenze tra le dimensioni della finestra di gioco e della superficie di rendering al cambio di risoluzione. Forever distingue l’installazione in attesa dal download attivo e offre aiuto se l’accesso con Google si blocca.
+- Forever ora utilizza le librerie a 32 bit srvsvc.dll e atlthunk.dll del pacchetto WineHQ. Microsoft Defender aveva segnalato i file precedenti durante la creazione del pacchetto.

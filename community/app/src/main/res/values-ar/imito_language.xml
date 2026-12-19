@@ -618,6 +618,17 @@
     <string name="imito_l_6c925412a650" formatted="false">اختر نقشًا مُثبتًا في مجموعة المواهب النشطة.</string>
     <string name="imito_l_70d7fac94c14" formatted="false">أكمل الإجراء الحالي قبل إزالة أي نقش.</string>
     <string name="imito_l_03c628c9e56f" formatted="false">المس النقش الذي تريد إزالته.</string>
+    <string name="imito_l_0ec7708c072e" formatted="false">تعمل WoW Forever لكن نافذة اللعبة لم تظهر بعد.</string>
+    <string name="imito_l_acaa955495a1" formatted="false">تثبيت إضافات أخرى</string>
+    <string name="imito_l_993b5b2c8ad1" formatted="false">أغلق اللعبة. فك ضغط إضافة متوافقة مع إصدار اللعبة داخل مجلد Interface/AddOns في عميل اللعبة. تأكد من أن المسار هو Interface/AddOns/MyAddon/MyAddon.toc من دون مجلد إضافي. أعد تشغيل اللعبة وفعّل الإضافة من AddOns في شاشة اختيار الشخصية.</string>
+    <string name="imito_l_7f1ca1302bb4" formatted="false">لاستخدام Forever، صدّر مجلد World of Warcraft كاملًا مع .build.info وData و_forever_ إلى مساحة التخزين المشتركة. اختر المجلد هنا. قد يحتاج Battle.net إلى إصلاح اللعبة أو تحديثها.</string>
+    <string name="imito_l_1d8df6271637" formatted="false">أُغلق Battle.net قبل بدء اللعبة. اضغط على إعادة التحميل.</string>
+    <string name="imito_l_7baca8d84b54" formatted="false">أُغلق WoW Forever قبل ظهور النافذة. جرّب الضغط على «العب» في Battle.net.</string>
+    <string name="imito_l_7f609ac0257a" formatted="false">هل تريد إعادة تشغيل جلسة WoW Forever هذه؟</string>
+    <string name="imito_l_271d633993dc" formatted="false">تعذّر بدء WoW Forever تلقائيًا. جرّب الضغط على «العب» في Battle.net.</string>
+    <string name="imito_l_cc90cc22d991" formatted="false">نافذة لعبة WoW Forever غير ظاهرة. يمكنك إعادة المحاولة.</string>
+    <string name="imito_l_ce6f8bd5d025" formatted="false">لم يُغلق WoW Forever بالكامل. عُد إلى المشغّل قبل إعادة المحاولة.</string>
+    <string name="imito_l_fe2fc54531e4" formatted="false">اختر «تثبيت» في Battle.net أو تحقّق من إمكانية وصولك إلى WoW Forever.</string>
     <string name="imito_l_94c6a899b2b2" formatted="false">جارٍ تجهيز اللعبة</string>
     <string name="imito_l_b97afc0fe07c" formatted="false">جارٍ تنزيل ملفات اللعبة</string>
     <string name="imito_l_42738ac2bf50" formatted="false">جارٍ فحص ملفات اللعبة</string>
@@ -985,6 +996,19 @@
     <string name="imito_l_4d8ff1caecea" formatted="false">أسماء ملفات العميل ملتبسة.</string>
     <string name="imito_l_975cefb46473" formatted="false">مسار العميل المرتبط غير آمن.</string>
     <string name="imito_l_a3a86568f895" formatted="false">مجموع التحقق من التحديث غير صالح.</string>
+    <string name="imito_l_132d774dd979" formatted="false">مكافأة المهمة</string>
+    <string name="imito_l_3de44497f0de" formatted="false">خذ هذه المكافأة</string>
+    <string name="imito_l_ffba74cf3b46" formatted="false">تجهيز: %s</string>
+    <string name="imito_l_5ae29ade56e1" formatted="false">المجهّز حاليًا: %s</string>
+    <string name="imito_l_b04bd4bf3023" formatted="false">الخاتم 1</string>
+    <string name="imito_l_248b97e202da" formatted="false">الخاتم 2</string>
+    <string name="imito_l_c563bae91eb0" formatted="false">الحلية 1</string>
+    <string name="imito_l_4595f2acfdf9" formatted="false">الحلية 2</string>
+    <string name="imito_l_bd73f463f89f" formatted="false">اليد الرئيسية</string>
+    <string name="imito_l_5d154d9c57d0" formatted="false">اليد الثانوية</string>
+    <string name="imito_l_ce78afd0e6a2" formatted="false">تعلّم</string>
+    <string name="imito_l_dd8d8d2a56ba" formatted="false">إلغاء التعلّم</string>
+    <string name="imito_l_1413996f10de" formatted="false">قائمة المهام للعرض فقط</string>
     <string name="imito_l_22250ae7e5d4" formatted="false">قائمة اللعبة</string>
     <string name="imito_l_42baa5f7a5b4" formatted="false">الإضافات</string>
     <string name="imito_l_fec89304c833" formatted="false">واجهة اللمس</string>

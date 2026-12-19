@@ -120,8 +120,16 @@ public final class NativeRuntime {
         File nativeDirectory = new File(context.getApplicationInfo().nativeLibraryDir);
         com.winlator.wowmobile.WrathRTRuntimeTools.upgradeForeverPatchLibrary(root,nativeDirectory);
         try (java.io.InputStream index = context.getAssets().open("wrathrt/forever/native-paths.txt")) {
-            for (File entry : NativeRuntimeIndex.read(root, index))
+            File base = root.getCanonicalFile();
+            File runtimeLibs = new File(base, "opt/proton-10.0-34-arm64ec/lib/wine/i386-windows");
+            File prefixLibs = new File(base, "home/xuser/.wine/drive_c/windows/syswow64");
+            for (File entry : NativeRuntimeIndex.read(root, index)) {
+                // Already refreshed by digest above. A custom link with a similar
+                // basename must never be replaced by the generic name-only pass.
+                if (("srvsvc.dll".equals(entry.getName()) || "atlthunk.dll".equals(entry.getName()))
+                        && (runtimeLibs.equals(entry.getParentFile()) || prefixLibs.equals(entry.getParentFile()))) continue;
                 if (Files.isSymbolicLink(entry.toPath())) refreshReference(entry, nativeDirectory);
+            }
         }
     }
 }

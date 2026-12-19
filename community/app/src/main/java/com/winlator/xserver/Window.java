@@ -31,6 +31,7 @@ public class Window extends XResource {
     private short width;
     private short height;
     private short borderWidth;
+    private long geometryRevision;
     private ArrayMap<String, Object> tags;
     private Window parent;
     public final XClient originClient;
@@ -56,6 +57,7 @@ public class Window extends XResource {
     }
 
     public void setX(short x) {
+        if (this.x != x) geometryRevision++;
         this.x = x;
     }
 
@@ -64,6 +66,7 @@ public class Window extends XResource {
     }
 
     public void setY(short y) {
+        if (this.y != y) geometryRevision++;
         this.y = y;
     }
 
@@ -72,6 +75,7 @@ public class Window extends XResource {
     }
 
     public void setWidth(short width) {
+        if (this.width != width) geometryRevision++;
         this.width = width;
     }
 
@@ -80,6 +84,7 @@ public class Window extends XResource {
     }
 
     public void setHeight(short height) {
+        if (this.height != height) geometryRevision++;
         this.height = height;
     }
 
@@ -88,7 +93,12 @@ public class Window extends XResource {
     }
 
     public void setBorderWidth(short borderWidth) {
+        if (this.borderWidth != borderWidth) geometryRevision++;
         this.borderWidth = borderWidth;
+    }
+
+    public long getGeometryRevision() {
+        return geometryRevision;
     }
 
     public void setTag(Object value) {
@@ -121,6 +131,7 @@ public class Window extends XResource {
 
     public synchronized void setContent(Drawable content) {
         if (this.content != content) {
+            geometryRevision++;
             nativeFramePresented = false;
             newNativeSurface = false;
         }
@@ -205,6 +216,15 @@ public class Window extends XResource {
         return property != null && property.data.get(0) == 1;
     }
 
+    // Set by the compositor only for an unpainted, covering leaf swapchain.
+    // The X11 mapping and events stay intact. Pointer targeting follows the
+    // scene until the next GL scene update admits this window.
+    private volatile boolean waitingForFirstPaint;
+
+    public void setWaitingForFirstPaint(boolean waiting) {
+        waitingForFirstPaint = waiting;
+    }
+
     private volatile boolean nativeFramePresented;
     private volatile boolean newNativeSurface;
 
@@ -287,12 +307,14 @@ public class Window extends XResource {
     public void addChild(Window child) {
         if (child == null || child.parent == this) return;
         child.parent = this;
+        child.geometryRevision++;
         children.add(child);
     }
 
     public void removeChild(Window child) {
         if (child == null || child.parent != this) return;
         child.parent = null;
+        child.geometryRevision++;
         children.remove(child);
     }
 
@@ -530,7 +552,7 @@ public class Window extends XResource {
     public Window getChildByCoords(short x, short y, boolean useFullscreenTransformation) {
         for (int i = children.size()-1; i >= 0; i--) {
             Window child = children.get(i);
-            if (child.attributes.isMapped() && child.containsPoint(x, y, useFullscreenTransformation)) return child;
+            if (!child.waitingForFirstPaint && child.attributes.isMapped() && child.containsPoint(x, y, useFullscreenTransformation)) return child;
         }
         return null;
     }

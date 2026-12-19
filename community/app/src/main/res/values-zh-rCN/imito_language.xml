@@ -618,6 +618,17 @@
     <string name="imito_l_6c925412a650" formatted="false">选择当前天赋组中已装备的雕文。</string>
     <string name="imito_l_70d7fac94c14" formatted="false">请先完成当前操作，再移除雕文。</string>
     <string name="imito_l_03c628c9e56f" formatted="false">轻点要移除的雕文。</string>
+    <string name="imito_l_0ec7708c072e" formatted="false">WoW Forever 正在运行，但游戏窗口尚未出现。</string>
+    <string name="imito_l_acaa955495a1" formatted="false">安装其他插件</string>
+    <string name="imito_l_993b5b2c8ad1" formatted="false">退出游戏。将适合当前客户端版本的插件解压到该客户端的 Interface/AddOns 文件夹中。检查路径是否为 Interface/AddOns/MyAddon/MyAddon.toc，避免多套一层文件夹。重新启动游戏，在角色选择界面的 AddOns 中启用插件。</string>
+    <string name="imito_l_7f1ca1302bb4" formatted="false">使用 Forever 时，请将整个 World of Warcraft 文件夹连同 .build.info、Data 和 _forever_ 导出到共享存储，然后在此选择该文件夹。Battle.net 可能需要修复或更新游戏。</string>
+    <string name="imito_l_1d8df6271637" formatted="false">Battle.net 在游戏启动前已关闭。请点按“重新加载”。</string>
+    <string name="imito_l_7baca8d84b54" formatted="false">WoW Forever 在窗口打开前已关闭。请尝试点按 Battle.net 中的“开始游戏”。</string>
+    <string name="imito_l_7f609ac0257a" formatted="false">要重新启动本次 WoW Forever 会话吗？</string>
+    <string name="imito_l_271d633993dc" formatted="false">无法自动启动 WoW Forever。请尝试点按 Battle.net 中的“开始游戏”。</string>
+    <string name="imito_l_cc90cc22d991" formatted="false">看不到 WoW Forever 游戏窗口。你可以重试。</string>
+    <string name="imito_l_ce6f8bd5d025" formatted="false">WoW Forever 未完全关闭。请返回启动器后重试。</string>
+    <string name="imito_l_fe2fc54531e4" formatted="false">在战网中选择“安装”，或检查你是否有权游玩 WoW Forever。</string>
     <string name="imito_l_94c6a899b2b2" formatted="false">正在准备游戏</string>
     <string name="imito_l_b97afc0fe07c" formatted="false">正在下载游戏文件</string>
     <string name="imito_l_42738ac2bf50" formatted="false">正在检查游戏文件</string>
@@ -985,6 +996,19 @@
     <string name="imito_l_4d8ff1caecea" formatted="false">客户端文件名存在歧义。</string>
     <string name="imito_l_975cefb46473" formatted="false">客户端链接路径不安全。</string>
     <string name="imito_l_a3a86568f895" formatted="false">更新校验和无效。</string>
+    <string name="imito_l_132d774dd979" formatted="false">任务奖励</string>
+    <string name="imito_l_3de44497f0de" formatted="false">领取此奖励</string>
+    <string name="imito_l_ffba74cf3b46" formatted="false">装备：%s</string>
+    <string name="imito_l_5ae29ade56e1" formatted="false">当前装备：%s</string>
+    <string name="imito_l_b04bd4bf3023" formatted="false">戒指1</string>
+    <string name="imito_l_248b97e202da" formatted="false">戒指2</string>
+    <string name="imito_l_c563bae91eb0" formatted="false">饰品1</string>
+    <string name="imito_l_4595f2acfdf9" formatted="false">饰品2</string>
+    <string name="imito_l_bd73f463f89f" formatted="false">主手</string>
+    <string name="imito_l_5d154d9c57d0" formatted="false">副手</string>
+    <string name="imito_l_ce78afd0e6a2" formatted="false">学习</string>
+    <string name="imito_l_dd8d8d2a56ba" formatted="false">遗忘</string>
+    <string name="imito_l_1413996f10de" formatted="false">任务列表仅显示</string>
     <string name="imito_l_22250ae7e5d4" formatted="false">游戏菜单</string>
     <string name="imito_l_42baa5f7a5b4" formatted="false">插件</string>
     <string name="imito_l_fec89304c833" formatted="false">触控界面</string>

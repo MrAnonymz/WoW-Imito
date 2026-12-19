@@ -20,6 +20,7 @@ import com.winlator.xconnector.XInputStream;
 import com.winlator.xenvironment.EnvironmentComponent;
 import com.winlator.xserver.Drawable;
 import com.winlator.xserver.Window;
+import com.winlator.xserver.XLock;
 import com.winlator.xserver.XServer;
 
 import java.io.IOException;
@@ -40,15 +41,40 @@ public class VortekRendererComponent extends EnvironmentComponent implements Con
     private com.winlator.wowmobile.ImitoDriverEnvironment driverSettings;
     private final java.util.concurrent.ConcurrentHashMap<Long, PresentationBuffer> presentationBuffers = new java.util.concurrent.ConcurrentHashMap<>();
     private static final int SURFACE_LOST = -1000000000, OUT_OF_DATE = -1000001004, DEVICE_LOST = -4;
+    private static final int INITIALIZATION_FAILED = -3;
     private static final long BACKGROUND_GRACE_NANOS = TimeUnit.SECONDS.toNanos(120);
     private static final long BACKGROUND_FRAME_NANOS = TimeUnit.MILLISECONDS.toNanos(200);
     private static final long WAIT_SLICE_NANOS = TimeUnit.MILLISECONDS.toNanos(50);
+    private SwapchainWindow presentedClassicChild;
+
+    private static final class SwapchainWindow {
+        final Window window, parent;
+        final Drawable content;
+        final int width, height, ownerPid;
+        final boolean resize;
+        final long parentRevision;
+        volatile long revision;
+
+        SwapchainWindow(Window window, Drawable content, int width, int height, int ownerPid, boolean resize) {
+            this.window = window;
+            this.parent = window.getParent();
+            this.content = content;
+            this.width = width;
+            this.height = height;
+            this.ownerPid = ownerPid;
+            this.resize = resize;
+            this.parentRevision = parent != null ? parent.getGeometryRevision() : 0;
+            this.revision = window.getGeometryRevision();
+        }
+    }
+
     private static final class PresentationBuffer {
+        final SwapchainWindow snapshot;
         final Window window; final Drawable content; final GPUImage image; final int format;
         volatile PresentationFrame pending;
         boolean firstPresented;
-        PresentationBuffer(Window window, Drawable content, GPUImage image, int format) {
-            this.window=window;this.content=content;this.image=image;this.format=format;
+        PresentationBuffer(SwapchainWindow snapshot, GPUImage image, int format) {
+            this.snapshot=snapshot;this.window=snapshot.window;this.content=snapshot.content;this.image=image;this.format=format;
         }
     }
     private static final class PresentationFrame {
@@ -97,11 +123,13 @@ public class VortekRendererComponent extends EnvironmentComponent implements Con
     public static class Options {
         public int vkMaxVersion = VK_MAX_VERSION;
         public short maxDeviceMemory = 0;
+        public boolean respectNativeMemoryBudget;
         public short imageCacheSize = IMAGE_CACHE_SIZE;
         public byte resourceMemoryType = 0;
         public String[] exposedDeviceExtensions = null;
         public String libvulkanPath = null;
         public boolean linearDmaPresentation = false;
+        public String classicResizeGameExecutable;
         public boolean recoverAutomaticPresentation;
         public boolean exactPanvkTextures;
         public BackgroundPresentation backgroundPresentation;
@@ -196,17 +224,109 @@ public class VortekRendererComponent extends EnvironmentComponent implements Con
         return window != null ? window.getHeight() : 0;
     }
 
+    private int classicResizeOwner(Window window, Window parent) {
+        return options.classicResizeGameExecutable != null && !stopping
+                && parent != null && parent != xServer.windowManager.rootWindow
+                && xServer.windowManager.getWindow(parent.id) == parent
+                && window.getMapState() == Window.MapState.VIEWABLE && window.attributes.isViewable() && window.isInputOutput()
+                && window.getX() == 0 && window.getY() == 0 && window.getBorderWidth() == 0
+                && options.classicResizeGameExecutable.equalsIgnoreCase(parent.getClassName())
+                ? parent.getProcessId() : 0;
+    }
+
     @Keep
-    private boolean attachWindowHardwareBuffer(int windowId, int format, long buffer) {
-        Window window=xServer.windowManager.getWindow(windowId);
-        if(window==null || buffer==0)return false;
-        Drawable content=window.getContent();
-        GPUImage image=new GPUImage(content,buffer);
-        PresentationBuffer value=new PresentationBuffer(window,content,image,format);
-        if(presentationBuffers.putIfAbsent(buffer,value)!=null) {
-            xServer.getRenderer().xServerView.queueEvent(image::destroy);return false;
+    private Object prepareSwapchainWindow(int windowId, int width, int height) {
+        if (stopping || width <= 0 || height <= 0 || width > Short.MAX_VALUE || height > Short.MAX_VALUE) return null;
+        try (XLock ignored = xServer.lock(XServer.Lockable.WINDOW_MANAGER, XServer.Lockable.DRAWABLE_MANAGER)) {
+            Window window = xServer.windowManager.getWindow(windowId);
+            if (window == null || !window.isInputOutput()) return null;
+            Window parent = window.getParent();
+            int ownerPid = classicResizeOwner(window, parent);
+            Drawable content = window.getContent();
+            if (content.width != window.getWidth() || content.height != window.getHeight()) return null;
+            if (window.getWidth() != width || window.getHeight() != height) {
+                SwapchainWindow previous = presentedClassicChild;
+                if (ownerPid <= 0 || previous == null || previous.ownerPid != ownerPid || previous.window != window
+                        || previous.parent != parent || previous.content != content
+                        || window.getWidth() != previous.width || window.getHeight() != previous.height) return null;
+                if (!xServer.windowManager.canResizePresentedRenderChild(window, parent, content, previous.revision, width, height)) return null;
+                return new SwapchainWindow(window, content, width, height, ownerPid, true);
+            }
+            if (parent == null || parent.getWidth() != width || parent.getHeight() != height) ownerPid = 0;
+            return new SwapchainWindow(window, content, width, height, ownerPid, false);
         }
-        return true;
+    }
+
+    private boolean currentSwapchainWindow(SwapchainWindow snapshot) {
+        Window window = snapshot.window;
+        return xServer.windowManager.getWindow(window.id) == window
+                && window.getContent() == snapshot.content && window.getWidth() == snapshot.width
+                && window.getHeight() == snapshot.height;
+    }
+
+    private void rememberClassicResizePresentation(SwapchainWindow snapshot) {
+        if (snapshot.ownerPid <= 0) return;
+        try (XLock ignored = xServer.lock(XServer.Lockable.WINDOW_MANAGER)) {
+            if (currentSwapchainWindow(snapshot)
+                    && snapshot.window.getParent() == snapshot.parent && snapshot.window.getGeometryRevision() == snapshot.revision
+                    && classicResizeOwner(snapshot.window, snapshot.parent) == snapshot.ownerPid
+                    && snapshot.parent.getWidth() == snapshot.width && snapshot.parent.getHeight() == snapshot.height)
+                presentedClassicChild = snapshot;
+        }
+    }
+
+    @Keep
+    private int attachWindowHardwareBuffer(int windowId, int format, long buffer, Object prepared) {
+        if (!(prepared instanceof SwapchainWindow) || buffer == 0) return INITIALIZATION_FAILED;
+        SwapchainWindow plan = (SwapchainWindow)prepared;
+        try (XLock ignored = xServer.lock(XServer.Lockable.WINDOW_MANAGER, XServer.Lockable.DRAWABLE_MANAGER)) {
+            if (stopping || windowId != plan.window.id) return SURFACE_LOST;
+            SwapchainWindow snapshot = plan;
+            boolean commitResize = false;
+            if (plan.resize) {
+                if (xServer.windowManager.getWindow(windowId) != plan.window || plan.window.getParent() != plan.parent
+                        || plan.parent.getGeometryRevision() != plan.parentRevision
+                        || classicResizeOwner(plan.window, plan.parent) != plan.ownerPid
+                        || plan.parent.getWidth() != plan.width || plan.parent.getHeight() != plan.height) return SURFACE_LOST;
+                Drawable target = plan.window.getContent();
+                if (plan.window.getWidth() != plan.width || plan.window.getHeight() != plan.height
+                        || target.width != plan.width || target.height != plan.height) {
+                    if (!xServer.windowManager.canResizePresentedRenderChild(plan.window, plan.parent, plan.content,
+                            plan.revision, plan.width, plan.height)) return SURFACE_LOST;
+                    target = new Drawable(plan.content.id, plan.width, plan.height, plan.content.visual);
+                    commitResize = true;
+                }
+                snapshot = new SwapchainWindow(plan.window, target, plan.width, plan.height, plan.ownerPid, false);
+            } else if (!currentSwapchainWindow(plan)) return SURFACE_LOST;
+
+            GPUImage image = new GPUImage(snapshot.content, buffer);
+            PresentationBuffer value = null;
+            boolean committed = false;
+            try {
+                value = new PresentationBuffer(snapshot, image, format);
+                if (presentationBuffers.putIfAbsent(buffer, value) != null) return INITIALIZATION_FAILED;
+                if (commitResize) {
+                    if (!xServer.windowManager.commitPresentedRenderChildResize(plan.window, plan.parent, plan.content,
+                            plan.revision, snapshot.content)) return SURFACE_LOST;
+                    snapshot.revision = snapshot.window.getGeometryRevision();
+                }
+                committed = true;
+                if (commitResize) {
+                    try {
+                        xServer.windowManager.notifyPresentedRenderChildResize(plan.window, plan.parent, plan.content);
+                    } catch (RuntimeException | Error failure) {
+                        android.util.Log.e("VortekResize", "Reporting committed resize", failure);
+                    }
+                }
+                return 0;
+            } finally {
+                if (!committed) {
+                    if (value != null) presentationBuffers.remove(buffer, value);
+                    // This image never reached the renderer or acquired GL resources.
+                    image.destroy();
+                }
+            }
+        }
     }
 
     @Keep
@@ -259,6 +379,7 @@ public class VortekRendererComponent extends EnvironmentComponent implements Con
                     }
                     if(previousTexture!=null && previousTexture.getOwner()==content)previousTexture.destroy();
                 }
+                boolean first = false;
                 synchronized(content.renderLock) {
                     if (content.getTexture()!=target || window.getContent()!=content || xServer.windowManager.getWindow(windowId)!=window) {
                         frame.result=OUT_OF_DATE;return;
@@ -269,9 +390,11 @@ public class VortekRendererComponent extends EnvironmentComponent implements Con
                     content.forceUpdate();target.setNeedsUpdate(false);
                     if(!value.firstPresented) {
                         value.firstPresented=true;
+                        first = true;
                         recordSwapchainStartup(9,0,value.format,content.width,content.height,windowId);
                     }
                 }
+                if (first) rememberClassicResizePresentation(value.snapshot);
                 frame.result=0;
             } catch(RuntimeException failure) {
                 frame.result=DEVICE_LOST;

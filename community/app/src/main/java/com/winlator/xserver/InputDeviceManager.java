@@ -161,6 +161,10 @@ public class InputDeviceManager implements Pointer.OnPointerMotionListener, Keyb
         else {
             Window grabWindow = xServer.grabManager.getWindow();
             if (grabWindow == null) {
+                // A GL scene change can uncover a different swapchain while
+                // the physical pointer is stationary. Re-hit-test before the
+                // implicit grab, leaving any existing X11 grab untouched.
+                if (xServer.windowGraphicsCompatibility) updatePointWindow();
                 grabWindow = pointWindow.getAncestorWithEventId(Event.BUTTON_PRESS);
                 if (grabWindow != null) xServer.grabManager.activatePointerGrab(grabWindow);
             }
